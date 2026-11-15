@@ -12,6 +12,8 @@ export const EXTENSION_GAMES = new Set([
   "mind-matrix", // memoryMatrix
   "reflex", // reactionTime
   "upside-down-reading", // upsideDownReading
+  "card-match", // memoryCards (с 1.0.6, 15.11)
+  "word-groups", // wordGroups (с 1.0.6, 15.11)
 ]);
 
 /** Страницы тестов (`key`) — та же игра, что в расширении. */
