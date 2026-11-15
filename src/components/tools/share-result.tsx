@@ -1,0 +1,282 @@
+"use client";
+
+// Экран результата игры/теста на сайте с кнопкой «Бросить вызов другу» (решение владельца 15.11.2026):
+// маскот, конфетти, крупный результат и одна яркая кнопка — чтобы хотелось поделиться.
+//
+// Как делится:
+//   • телефон (pointer: coarse) — системное «Поделиться» (Web Share) с картинкой-карточкой результата
+//     1080×1080 (рисуется на canvas: маскот, игра, результат, «Сможешь лучше?», brainura.app);
+//     если файл не поддерживается — тем же окном, но текст + ссылка;
+//   • компьютер — панель: Telegram, WhatsApp, X, «Скопировать».
+// Ссылка ведёт на эту же страницу с utm_source=share&utm_medium=<способ>&utm_campaign=<игра>.
+// GA4: стандартное событие `share` (method, content_type = game_result, item_id = игра).
+//
+// 🔒 Маскот без имени (имя нигде не звучит в UI). Текст для друга — на «ты» и без рода говорящего
+// («Все пары найдены…», а не «я нашёл»): пол пользователя неизвестен.
+
+import { useEffect, useRef, useState } from "react";
+import { Copy, Check, RotateCcw, Share2, Send, MessageCircle } from "lucide-react";
+import type { Locale } from "@/lib/i18n";
+
+interface Strings {
+  done: string;
+  record: string;
+  nudge: string;
+  cta: string;
+  again: string;
+  via: string;
+  copy: string;
+  copied: string;
+}
+
+const EN: Strings = {
+  done: "Done!",
+  record: "New personal best! 🏆",
+  nudge: "Think a friend can beat that? Send them the challenge.",
+  cta: "Challenge a friend",
+  again: "Play again",
+  via: "Send the challenge:",
+  copy: "Copy",
+  copied: "Copied!",
+};
+const RU: Strings = {
+  done: "Готово!",
+  record: "Новый рекорд! 🏆",
+  nudge: "Думаете, друг справится лучше? Отправьте ему вызов.",
+  cta: "Бросить вызов другу",
+  again: "Ещё раз",
+  via: "Отправить вызов:",
+  copy: "Скопировать",
+  copied: "Скопировано!",
+};
+const UK: Strings = {
+  done: "Готово!",
+  record: "Новий рекорд! 🏆",
+  nudge: "Думаєте, друг упорається краще? Надішліть йому виклик.",
+  cta: "Кинути виклик другові",
+  again: "Ще раз",
+  via: "Надіслати виклик:",
+  copy: "Скопіювати",
+  copied: "Скопійовано!",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, qa: EN };
+
+export interface ShareResultProps {
+  lang: Locale;
+  /** Ключ игры для аналитики и utm_campaign (`card-match`). */
+  game: string;
+  /** Название игры на языке страницы — на карточке-картинке. */
+  gameName: string;
+  /** Результат одной строкой: «15 ходов · 32 с». */
+  stat: string;
+  /** Личный рекорд побит — маскот с кубком и плашка «Новый рекорд». */
+  record: boolean;
+  /** Текст для друга без ссылки: «Все пары найдены за 15 ходов. Сможешь быстрее?» */
+  shareText: string;
+  /** Короткий вызов на картинке: «Сможешь быстрее?» */
+  challenge: string;
+  onAgain: () => void;
+}
+
+const CONFETTI = ["#667EEA", "#764BA2", "#F6C445", "#FF6B8B", "#3DDC84", "#4A90E2"];
+
+function shareUrl(game: string, medium: string): string {
+  const u = new URL(location.href);
+  u.search = "";
+  u.hash = "";
+  u.searchParams.set("utm_source", "share");
+  u.searchParams.set("utm_medium", medium);
+  u.searchParams.set("utm_campaign", game);
+  return u.toString();
+}
+
+function track(method: string, game: string) {
+  (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.("event", "share", {
+    method,
+    content_type: "game_result",
+    item_id: game,
+  });
+}
+
+/** Картинка-карточка 1080×1080 для системного «Поделиться». */
+async function renderCard(p: ShareResultProps, mascotSrc: string): Promise<File | null> {
+  try {
+    const S = 1080;
+    const c = document.createElement("canvas");
+    c.width = S;
+    c.height = S;
+    const g = c.getContext("2d");
+    if (!g) return null;
+    const bg = g.createLinearGradient(0, 0, S, S);
+    bg.addColorStop(0, "#667EEA");
+    bg.addColorStop(1, "#764BA2");
+    g.fillStyle = bg;
+    g.fillRect(0, 0, S, S);
+    // мягкие круги фона
+    g.fillStyle = "rgba(255,255,255,0.08)";
+    g.beginPath(); g.arc(940, 140, 220, 0, Math.PI * 2); g.fill();
+    g.beginPath(); g.arc(120, 980, 260, 0, Math.PI * 2); g.fill();
+    // конфетти
+    for (let i = 0; i < 60; i++) {
+      g.fillStyle = CONFETTI[i % CONFETTI.length];
+      g.globalAlpha = 0.85;
+      g.save();
+      g.translate((i * 197) % S, (i * 89) % 380 + 20);
+      g.rotate(i);
+      g.fillRect(-9, -4, 18, 8);
+      g.restore();
+    }
+    g.globalAlpha = 1;
+    const img = new Image();
+    img.src = mascotSrc;
+    await img.decode();
+    const h = 400;
+    const w = (img.width / img.height) * h;
+    g.drawImage(img, (S - w) / 2, 120, w, h);
+    const font = getComputedStyle(document.body).fontFamily || "sans-serif";
+    g.textAlign = "center";
+    g.fillStyle = "rgba(255,255,255,0.85)";
+    g.font = `700 52px ${font}`;
+    g.fillText(p.gameName, S / 2, 600);
+    g.fillStyle = "#FFFFFF";
+    let size = 112;
+    g.font = `800 ${size}px ${font}`;
+    while (g.measureText(p.stat).width > S - 120 && size > 56) {
+      size -= 6;
+      g.font = `800 ${size}px ${font}`;
+    }
+    g.fillText(p.stat, S / 2, 730);
+    g.font = `800 64px ${font}`;
+    g.fillStyle = "#F6C445";
+    g.fillText(p.challenge, S / 2, 850);
+    g.fillStyle = "rgba(255,255,255,0.8)";
+    g.font = `700 40px ${font}`;
+    g.fillText("brainura.app", S / 2, 1010);
+    const blob = await new Promise<Blob | null>((r) => c.toBlob(r, "image/png"));
+    return blob ? new File([blob], `brainura-${p.game}.png`, { type: "image/png" }) : null;
+  } catch {
+    return null; // нет картинки — поделимся текстом
+  }
+}
+
+export function ShareResult(p: ShareResultProps) {
+  const tx = STRINGS[p.lang];
+  const box = useRef<HTMLDivElement>(null);
+  const [panel, setPanel] = useState(false);
+  const [copied, setCopied] = useState(false);
+  const mascot = p.record ? "/mascot/res_record.webp" : "/mascot/res_cheer.webp";
+
+  useEffect(() => {
+    box.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }, []);
+
+  const share = async () => {
+    const mobile = typeof matchMedia !== "undefined" && matchMedia("(pointer: coarse)").matches;
+    if (mobile && navigator.share) {
+      const url = shareUrl(p.game, "native");
+      const file = await renderCard(p, mascot);
+      try {
+        if (file && navigator.canShare?.({ files: [file] })) {
+          await navigator.share({ files: [file], text: `${p.shareText} ${url}` });
+        } else {
+          await navigator.share({ text: p.shareText, url });
+        }
+        track("native", p.game);
+        return;
+      } catch (e) {
+        if ((e as Error).name === "AbortError") return; // человек закрыл окно — ничего не делаем
+      }
+    }
+    setPanel(true);
+  };
+
+  const open = (method: string, href: string) => {
+    track(method, p.game);
+    window.open(href, "_blank", "noopener");
+  };
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(`${p.shareText} ${shareUrl(p.game, "copy")}`);
+      setCopied(true);
+      track("copy", p.game);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      /* буфер недоступен — ссылки выше остаются */
+    }
+  };
+  const enc = (m: string) => encodeURIComponent(shareUrl(p.game, m));
+  const txt = encodeURIComponent(p.shareText);
+
+  return (
+    <div
+      ref={box}
+      className="share-pop relative mt-5 overflow-hidden rounded-3xl border border-[var(--color-gradient-purple-start)]/30 bg-gradient-to-br from-[#EEF1FF] via-white to-[#F6EEFF] p-5 shadow-xl sm:p-6"
+    >
+      {/* конфетти */}
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+        {Array.from({ length: 18 }, (_, i) => (
+          <span
+            key={i}
+            className="confetti-bit absolute top-0 block h-2.5 w-1.5 rounded-sm"
+            style={{
+              left: `${(i * 53) % 100}%`,
+              background: CONFETTI[i % CONFETTI.length],
+              animationDelay: `${(i % 6) * 0.12}s`,
+              animationDuration: `${1.6 + (i % 5) * 0.25}s`,
+            }}
+          />
+        ))}
+      </div>
+
+      <div className="relative flex items-center gap-4 sm:gap-6">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={mascot} alt="" width={120} height={120} className="mascot-bounce h-24 w-24 shrink-0 object-contain sm:h-32 sm:w-32" />
+        <div className="min-w-0">
+          <p className="text-sm font-bold uppercase tracking-wide text-[var(--color-gradient-purple-end)]">{p.record ? tx.record : tx.done}</p>
+          <p className="text-gradient mt-1 text-3xl font-black leading-tight sm:text-4xl">{p.stat}</p>
+          <p className="mt-2 text-sm leading-snug text-[var(--color-text-secondary)]">{tx.nudge}</p>
+        </div>
+      </div>
+
+      <div className="relative mt-5 flex flex-col gap-2 sm:flex-row">
+        <button
+          type="button"
+          onClick={share}
+          className="cta-glow btn-gradient inline-flex flex-1 items-center justify-center gap-2 rounded-2xl px-6 py-4 text-lg font-extrabold text-white shadow-lg transition hover:scale-[1.02] active:scale-[0.98]"
+        >
+          <Share2 className="h-5 w-5" aria-hidden="true" />
+          {tx.cta}
+        </button>
+        <button
+          type="button"
+          onClick={p.onAgain}
+          className="inline-flex items-center justify-center gap-2 rounded-2xl border border-[var(--color-border)] bg-white px-5 py-4 text-base font-bold text-[var(--color-text)] transition hover:bg-[var(--color-surface)]"
+        >
+          <RotateCcw className="h-4 w-4" aria-hidden="true" />
+          {tx.again}
+        </button>
+      </div>
+
+      {panel && (
+        <div className="relative mt-4 rounded-2xl bg-white/80 p-3">
+          <p className="text-xs font-semibold text-[var(--color-text-secondary)]">{tx.via}</p>
+          <div className="mt-2 flex flex-wrap gap-2">
+            <button type="button" onClick={() => open("telegram", `https://t.me/share/url?url=${enc("telegram")}&text=${txt}`)} className="share-chip bg-[#229ED9]">
+              <Send className="h-4 w-4" aria-hidden="true" /> Telegram
+            </button>
+            <button type="button" onClick={() => open("whatsapp", `https://wa.me/?text=${txt}%20${enc("whatsapp")}`)} className="share-chip bg-[#25D366]">
+              <MessageCircle className="h-4 w-4" aria-hidden="true" /> WhatsApp
+            </button>
+            <button type="button" onClick={() => open("x", `https://x.com/intent/post?text=${txt}&url=${enc("x")}`)} className="share-chip bg-black">
+              X
+            </button>
+            <button type="button" onClick={copy} className="share-chip bg-[var(--color-text)]">
+              {copied ? <Check className="h-4 w-4" aria-hidden="true" /> : <Copy className="h-4 w-4" aria-hidden="true" />}
+              {copied ? tx.copied : tx.copy}
+            </button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}

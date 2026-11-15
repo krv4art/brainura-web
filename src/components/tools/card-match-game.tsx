@@ -9,6 +9,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
 import { pluralRu } from "@/lib/plural-ru";
 import { loadBest, saveBest } from "./storage";
+import { ShareResult } from "./share-result";
 
 // Пиктограммы — эмодзи фруктов: читаются на любом экране и не зависят от языка.
 const FACES = ["🍎", "🍋", "🍇", "🍓", "🥝", "🍒", "🍑", "🍍", "🥥", "🍌", "🍉", "🫐"];
@@ -42,6 +43,11 @@ interface Strings {
   hint: string;
   card: string;
   sec: string;
+  /** Для экрана результата и карточки «Бросить вызов другу». */
+  name: string;
+  stat: (moves: number, secs: string) => string;
+  share: (moves: number, secs: string) => string;
+  challenge: string;
 }
 
 const EN: Strings = {
@@ -55,6 +61,10 @@ const EN: Strings = {
   hint: "Flip two cards at a time. Matching pairs stay open; the others turn back over. Remember where each picture was and clear the board in as few moves as you can.",
   card: "Card",
   sec: "s",
+  name: "Card Match",
+  stat: (m, s) => `${m} move${m === 1 ? "" : "s"} · ${s} s`,
+  share: (m, s) => `Card Match: every pair found in ${m} move${m === 1 ? "" : "s"} and ${s} s 🧠 Can you beat it?`,
+  challenge: "Can you beat it?",
 };
 
 const RU: Strings = {
@@ -68,6 +78,10 @@ const RU: Strings = {
   hint: "Открывайте по две карточки. Одинаковые остаются открытыми, остальные переворачиваются обратно. Запоминайте, где какая картинка, и откройте всё поле за как можно меньшее число ходов.",
   card: "Карточка",
   sec: "с",
+  name: "Найди пару",
+  stat: (m, s) => `${m} ${pluralRu(m, "ход", "хода", "ходов")} · ${s} с`,
+  share: (m, s) => `«Найди пару»: все пары за ${m} ${pluralRu(m, "ход", "хода", "ходов")} и ${s} с 🧠 Сможешь лучше?`,
+  challenge: "Сможешь лучше?",
 };
 
 const UK: Strings = {
@@ -81,6 +95,10 @@ const UK: Strings = {
   hint: "Відкривайте по дві картки. Однакові лишаються відкритими, решта перевертаються назад. Запам'ятовуйте, де яка картинка, і відкрийте все поле за якомога менше ходів.",
   card: "Картка",
   sec: "с",
+  name: "Знайди пару",
+  stat: (m, s) => `${m} ${pluralRu(m, "хід", "ходи", "ходів")} · ${s} с`,
+  share: (m, s) => `«Знайди пару»: усі пари за ${m} ${pluralRu(m, "хід", "ходи", "ходів")} і ${s} с 🧠 Зможеш краще?`,
+  challenge: "Зможеш краще?",
 };
 
 const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, qa: EN };
@@ -97,6 +115,7 @@ export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const [done, setDone] = useState(false);
   const [elapsed, setElapsed] = useState(0);
   const [best, setBest] = useState<number | null>(null);
+  const [record, setRecord] = useState(false);
   const started = useRef(0);
   const lock = useRef(false);
 
@@ -148,6 +167,9 @@ export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
         setElapsed(performance.now() - started.current);
         setRunning(false);
         setDone(true);
+        // Рекорд — только если был прошлый результат и он побит (первая партия — просто «Готово!»).
+        const prev = loadBest(`card-match-${sizeKey}`);
+        setRecord(prev !== null && m < prev);
         setBest(saveBest(`card-match-${sizeKey}`, m, "min"));
       }
     } else {
@@ -217,18 +239,30 @@ export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
             );
           })}
         </div>
-        {!running && (
+        {!running && !done && (
           <div className="absolute inset-0 flex items-center justify-center">
             <button
               type="button"
               onClick={start}
               className="btn-gradient rounded-full px-8 py-4 text-lg font-bold text-white shadow-xl transition hover:scale-[1.03]"
             >
-              {done ? tx.result(moves, secs) : tx.start}
+              {tx.start}
             </button>
           </div>
         )}
       </div>
+      {done && (
+        <ShareResult
+          lang={lang}
+          game="card-match"
+          gameName={tx.name}
+          stat={tx.stat(moves, secs)}
+          record={record}
+          shareText={tx.share(moves, secs)}
+          challenge={tx.challenge}
+          onAgain={start}
+        />
+      )}
       <p className="mt-3 text-sm text-[var(--color-text-secondary)]">{tx.hint}</p>
     </div>
   );
