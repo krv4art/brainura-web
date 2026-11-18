@@ -13,6 +13,22 @@ const nextConfig: NextConfig = {
       { source: "/f/:code", destination: "/arena.html" },
     ];
   },
+  // 301 со старого адреса brainura.vercel.app на основной домен (путь и query сохраняются).
+  // 🔒 Исключения — иначе ломаются уже выпущенные версии приложения:
+  //   • .well-known — Android assetlinks и iOS AASA проверяются БЕЗ следования редиректам,
+  //     а в приложении зашиты App Links/applinks именно на brainura.vercel.app;
+  //   • d/ c/ f/ + arena* — ссылки Арены (их перехватывает приложение);
+  //   • api/ — POST чата поддержки и прочие запросы с клиента.
+  async redirects() {
+    return [
+      {
+        source: "/:path((?!\\.well-known|api/|api$|d/|c/|f/|arena).*)",
+        has: [{ type: "host", value: "brainura.vercel.app" }],
+        destination: "https://brainura.app/:path",
+        statusCode: 301,
+      },
+    ];
+  },
   // Universal Links iOS: файл без расширения Next отдал бы как octet-stream,
   // а Apple ждёт JSON. Team ID и bundle ID — в docs/arena_web/README.md приложения.
   async headers() {
