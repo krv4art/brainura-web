@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl("en", "/support"), changeFrequency: "monthly", priority: 0.4, alternates: alternates(supportVersions()) },
     { url: absoluteUrl("en", "/privacy"), changeFrequency: "yearly", priority: 0.2 },
     { url: absoluteUrl("en", "/terms"), changeFrequency: "yearly", priority: 0.2 },
+    { url: absoluteUrl("en", "/delete-account"), changeFrequency: "yearly", priority: 0.2 },
   ];
 
   for (const section of Object.keys(SECTIONS) as SectionKey[]) {

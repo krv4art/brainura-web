@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalShell title="Privacy Policy" updated="November 14, 2026">
+    <LegalShell title="Privacy Policy" updated="November 27, 2026">
       <p>
         This Privacy Policy explains how Brainura (&quot;Brainura&quot;,
         &quot;we&quot;, &quot;us&quot;, &quot;our&quot;) collects, uses, shares,
@@ -209,6 +209,58 @@ export default function PrivacyPage() {
         To exercise any of these rights, email us at{" "}
         <a href="mailto:krv4art.dev@gmail.com">krv4art.dev@gmail.com</a>. We
         respond within 30 days.
+      </p>
+
+      <h3>8.1 Deleting your account</h3>
+      <p>
+        You can delete your account at any time inside the app:{" "}
+        <strong>Settings &rarr; Danger Zone &rarr; Delete Account</strong>. No
+        support request is needed. Deletion is immediate and permanent and
+        removes from our servers:
+      </p>
+      <ul>
+        <li>your anonymous account and profile;</li>
+        <li>game results and progress;</li>
+        <li>your nickname and avatar;</li>
+        <li>
+          Arena ratings, friends, invitations and replays of your games;
+        </li>
+        <li>your votes and reports on exercise ideas;</li>
+        <li>support conversations stored on our server.</li>
+      </ul>
+      <p>
+        Progress stored on your device is erased at the same time. We also ask
+        our push-notification and subscription providers (OneSignal, Adapty) to
+        delete the profile linked to your account.
+      </p>
+      <p>What is kept, and why:</p>
+      <ul>
+        <li>
+          <strong>Arena duels you played against other people.</strong> The
+          opponent keeps their result; your side of the duel is detached from
+          you and replaced with a random identifier that cannot be linked back
+          to you. It is shown as an anonymous &quot;Player&quot;.
+        </li>
+        <li>
+          <strong>Exercise ideas that other people voted for.</strong> The
+          idea stays for the community, without any link to you as its author.
+          Ideas without other votes are deleted.
+        </li>
+        <li>
+          <strong>Copies of support messages</strong> already delivered to our
+          support team&apos;s messaging tool. To have them deleted, email us.
+        </li>
+        <li>
+          <strong>Pseudonymous analytics and crash data</strong> (Firebase),
+          kept for the periods in section 7, and{" "}
+          <strong>purchase records</strong> kept by Apple or Google and as
+          required by tax law. Deleting your account does not cancel a
+          subscription: manage it in your App Store or Google Play settings.
+        </li>
+      </ul>
+      <p>
+        If you no longer have the app installed, see{" "}
+        <a href="/delete-account">how to request deletion without the app</a>.
       </p>
 
       <h2>9. International transfers</h2>
