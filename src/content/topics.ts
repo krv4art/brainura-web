@@ -1,0 +1,200 @@
+// Разделы статей портала (PORTAL_PLAN §2 и §11 B2 в репо приложения, 28.11.2026).
+//
+// Адреса статей плоские: `/learn/<slug>`. Раздел — хаб на ТОМ ЖЕ маршруте `/learn/<слаг раздела>`
+// (решение владельца 28.11, §9.5): страница `learn/[slug]` сначала ищет раздел, потом статью.
+// 🔒 Слаг статьи не должен совпадать со слагом раздела — проверка ниже валит сборку.
+//
+// Раздел статьи задаётся по её ключу (`key` = английский слаг) в ARTICLE_TOPIC, а не полем в каждой
+// языковой версии: язык статьи не может «уйти» в другой раздел. Ключа нет в таблице — сборка падает.
+//
+// Хаб раздела на языке есть, только если (1) у раздела есть название на этом языке и (2) в нём есть
+// хотя бы одна статья на этом языке. Названия на языках пишутся вручную (правило локализации).
+
+import type { Locale } from "@/lib/i18n";
+import { DEFAULT_LOCALE, subdomainLocales } from "@/lib/i18n";
+import { ARTICLES_ALL, type Article } from "./articles";
+import { L10N } from "./l10n";
+
+export type TopicKey =
+  | "memory"
+  | "attention"
+  | "speed"
+  | "reading"
+  | "myths"
+  | "science"
+  | "training"
+  | "thinking";
+
+export interface TopicText {
+  slug: string;
+  /** Короткое имя — крошки, подпись карточки. */
+  name: string;
+  h1: string;
+  title: string;
+  description: string;
+}
+
+export const TOPIC_ORDER: TopicKey[] = ["memory", "attention", "thinking", "speed", "reading", "science", "myths", "training"];
+
+export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
+  en: {
+    memory: {
+      slug: "memory",
+      name: "Memory",
+      h1: "Memory: how it works and how to use it better",
+      title: "Memory, Explained: Articles on How Memory Works",
+      description: "Working memory, short- and long-term memory, forgetting and memory techniques, explained with the research behind every claim.",
+    },
+    attention: {
+      slug: "attention",
+      name: "Attention and focus",
+      h1: "Attention and focus: what helps you concentrate",
+      title: "Attention and Focus, Explained",
+      description: "How attention works, why multitasking costs you, and techniques for focus that research supports.",
+    },
+    thinking: {
+      slug: "how-thinking-works",
+      name: "How thinking works",
+      h1: "How thinking works: biases, heuristics and intuition",
+      title: "How Thinking Works: Cognitive Biases and Heuristics, Explained",
+      description: "Cognitive biases, mental shortcuts and intuition: what psychology knows about how we think, with small experiments to try yourself.",
+    },
+    speed: {
+      slug: "reaction-speed",
+      name: "Reaction and processing speed",
+      h1: "Reaction time and processing speed",
+      title: "Reaction Time and Processing Speed, Explained",
+      description: "What reaction time and processing speed are, what is normal, and what actually makes you faster.",
+    },
+    reading: {
+      slug: "reading",
+      name: "Reading and learning",
+      h1: "Reading and learning: speed, comprehension, study",
+      title: "Reading Speed, Comprehension and Learning, Explained",
+      description: "How fast people read, whether speed reading works and how to learn more effectively, based on reading research.",
+    },
+    science: {
+      slug: "brain-science",
+      name: "Brain science",
+      h1: "Brain science in plain language",
+      title: "Brain Science in Plain Language",
+      description: "Neuroplasticity, executive function and other ideas from cognitive science, explained without jargon.",
+    },
+    myths: {
+      slug: "brain-myths",
+      name: "Brain myths",
+      h1: "Brain myths: what the research actually says",
+      title: "Brain Myths Checked Against Research",
+      description: "Do brain games work, do we use 10% of the brain, are there learning styles? Popular claims checked against studies.",
+    },
+    training: {
+      slug: "brain-training",
+      name: "Brain training",
+      h1: "Brain training: what it can and cannot do",
+      title: "Brain Training, Explained",
+      description: "What brain training improves, how to build a routine and how to pick games, based on research.",
+    },
+  },
+  ru: {
+    reading: {
+      slug: "chtenie",
+      name: "Чтение и обучение",
+      h1: "Чтение и обучение: скорость, понимание, учёба",
+      title: "Скорость чтения, понимание текста и обучение",
+      description: "Сколько слов в минуту читают взрослые, работает ли скорочтение и как учиться эффективнее — по исследованиям чтения.",
+    },
+    myths: {
+      slug: "mify-o-mozge",
+      name: "Мифы о мозге",
+      h1: "Мифы о мозге: что говорят исследования",
+      title: "Мифы о мозге — проверка по исследованиям",
+      description: "Помогают ли игры для мозга, используем ли мы 10 % мозга, есть ли стили обучения — популярные утверждения против данных исследований.",
+    },
+  },
+  uk: {
+    reading: {
+      slug: "chytannia",
+      name: "Читання і навчання",
+      h1: "Читання і навчання: швидкість, розуміння, навчання",
+      title: "Швидкість читання, розуміння тексту і навчання",
+      description: "Скільки слів за хвилину читають дорослі, чи працює швидкочитання і як навчатися ефективніше — за дослідженнями читання.",
+    },
+    myths: {
+      slug: "mify-pro-mozok",
+      name: "Міфи про мозок",
+      h1: "Міфи про мозок: що кажуть дослідження",
+      title: "Міфи про мозок — перевірка за дослідженнями",
+      description: "Чи допомагають ігри для мозку, чи використовуємо ми 10 % мозку, чи існують стилі навчання — популярні твердження проти даних досліджень.",
+    },
+  },
+  qa: {
+    reading: {
+      slug: "reading-qa",
+      name: "Reading (QA)",
+      h1: "Reading (QA)",
+      title: "Reading (QA)",
+      description: "QA topic hub.",
+    },
+  },
+};
+
+/** Раздел каждой статьи по ключу (`key` = английский слаг). */
+export const ARTICLE_TOPIC: Record<string, TopicKey> = {
+  "average-reading-speed": "reading",
+  "speed-reading": "reading",
+  "do-brain-games-improve-memory": "myths",
+};
+
+export function articlesOf(lang: Locale): Article[] {
+  return lang === DEFAULT_LOCALE ? ARTICLES_ALL : (L10N[lang]?.articles ?? []);
+}
+
+export function topicOf(a: Article): TopicKey {
+  const key = a.key ?? a.slug;
+  const t = ARTICLE_TOPIC[key];
+  if (!t) throw new Error(`topics.ts: у статьи «${key}» нет раздела в ARTICLE_TOPIC`);
+  return t;
+}
+
+/** Статьи раздела на языке. */
+export function topicArticles(topic: TopicKey, lang: Locale): Article[] {
+  return articlesOf(lang).filter((a) => topicOf(a) === topic);
+}
+
+/** Разделы, у которых на языке есть и название, и статьи. */
+export function topicsOf(lang: Locale): { key: TopicKey; text: TopicText }[] {
+  return TOPIC_ORDER.flatMap((key) => {
+    const text = TOPICS[lang]?.[key];
+    return text && topicArticles(key, lang).length > 0 ? [{ key, text }] : [];
+  });
+}
+
+export function topicBySlug(lang: Locale, slug: string) {
+  return topicsOf(lang).find((t) => t.text.slug === slug);
+}
+
+/** Языки, где есть хаб раздела, — для hreflang. */
+export function topicVersions(topic: TopicKey): { lang: Locale; slug: string }[] {
+  return [DEFAULT_LOCALE, ...subdomainLocales()].flatMap((lang) => {
+    const t = topicsOf(lang).find((x) => x.key === topic);
+    return t ? [{ lang, slug: t.text.slug }] : [];
+  });
+}
+
+/** Хабы разделов языка для sitemap: адрес, дата последней правки статей, hreflang всех версий. */
+export function topicSitemap(lang: Locale, learnPath: (l: Locale) => string) {
+  return topicsOf(lang).map(({ key, text }) => ({
+    path: `${learnPath(lang)}/${text.slug}`,
+    lastmod: topicArticles(key, lang).map((a) => a.updated ?? a.published).sort().at(-1),
+    versions: topicVersions(key).map((v) => ({ lang: v.lang, path: `${learnPath(v.lang)}/${v.slug}` })),
+  }));
+}
+
+// 🔒 Слаг статьи не может совпасть со слагом раздела того же языка (один маршрут `learn/[slug]`).
+for (const lang of [DEFAULT_LOCALE, ...subdomainLocales()]) {
+  const topicSlugs = new Set(Object.values(TOPICS[lang] ?? {}).map((t) => t!.slug));
+  for (const a of articlesOf(lang)) {
+    topicOf(a);
+    if (topicSlugs.has(a.slug)) throw new Error(`topics.ts: слаг статьи «${a.slug}» (${lang}) совпадает со слагом раздела`);
+  }
+}

@@ -17,6 +17,58 @@ import { SECTIONS, hubVersions, pagesOf, versionsOf, type SectionKey } from "@/c
 import { ToolFor } from "@/components/tools/tool-for";
 import { GameFor, PLAYABLE_GAMES } from "@/components/tools/game-for";
 import { EXTENSION_GAMES, EXTENSION_TESTS } from "@/content/extension";
+import { topicArticles, topicOf, topicVersions, topicsOf, type TopicKey, type TopicText } from "@/content/topics";
+
+// ─────────────── разделы статей (хабы /learn/<раздел>, PORTAL_PLAN B2) ───────────────
+
+export function topicMetadata(key: TopicKey, t: TopicText, lang: Locale): Metadata {
+  const path = `${sectionPath(lang, "learn")}/${t.slug}`;
+  const versions = topicVersions(key).map((v) => ({ lang: v.lang, path: `${sectionPath(v.lang, "learn")}/${v.slug}` }));
+  return {
+    title: { absolute: t.title },
+    description: t.description,
+    alternates: alternatesFor(lang, path, versions),
+    openGraph: { title: t.title, description: t.description, url: absoluteUrl(lang, path), type: "website" },
+  };
+}
+
+export function TopicHubView({ topic, t, lang }: { topic: TopicKey; t: TopicText; lang: Locale }) {
+  const ui = UI[lang];
+  const learn = sectionPath(lang, "learn");
+  const crumbs = [
+    { name: ui.nav.home, path: "/" },
+    { name: ui.nav.learn, path: learn },
+    { name: t.name, path: `${learn}/${t.slug}` },
+  ];
+  return (
+    <div className="mx-auto max-w-3xl px-4 pb-20 pt-8 sm:px-6 sm:pt-12">
+      <JsonLd data={breadcrumbLd(crumbs, lang)} />
+      <Breadcrumbs crumbs={crumbs} />
+      <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-[var(--color-text)] sm:text-5xl">{t.h1}</h1>
+      <p className="mt-4 text-lg leading-relaxed text-[var(--color-text-secondary)]">{t.description}</p>
+      <div className="mt-10 space-y-4">
+        {topicArticles(topic, lang).map((a) => (
+          <Link
+            key={a.slug}
+            href={`${learn}/${a.slug}`}
+            className="group block rounded-2xl border border-[var(--color-border)]/70 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+          >
+            <h2 className="text-xl font-bold text-[var(--color-text)]">{a.h1}</h2>
+            <p className="mt-2 text-sm text-[var(--color-text-secondary)]">{a.blurb}</p>
+            <ArrowRight className="mt-3 h-4 w-4 text-[var(--color-primary)]" aria-hidden="true" />
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+/** Крошка раздела статьи — только если у раздела есть хаб на этом языке. */
+function topicCrumb(a: Article, lang: Locale) {
+  const key = topicOf(a);
+  const t = topicsOf(lang).find((x) => x.key === key);
+  return t ? [{ name: t.text.name, path: `${sectionPath(lang, "learn")}/${t.text.slug}` }] : [];
+}
 
 // ─────────────── статьи ───────────────
 
@@ -47,6 +99,7 @@ export function ArticleView({ a, lang }: { a: Article; lang: Locale }) {
       crumbs={[
         { name: ui.nav.home, path: "/" },
         { name: ui.nav.learn, path: sectionPath(lang, "learn") },
+        ...topicCrumb(a, lang),
         { name: a.name, path },
       ]}
       h1={a.h1}

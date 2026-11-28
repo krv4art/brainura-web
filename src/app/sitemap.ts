@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SECTIONS, homeVersions, hubVersions, supportVersions, pagesOf, versionsOf, type SectionKey } from "@/content/registry";
-import { absoluteUrl, LOCALES, type LangVersion } from "@/lib/i18n";
+import { absoluteUrl, LOCALES, sectionPath, type LangVersion } from "@/lib/i18n";
+import { topicSitemap } from "@/content/topics";
 
 // sitemap.xml основного домена (SEO_PLAN §2, шаг 0.2): только английские страницы.
 // У поддоменов языков — свой /sitemap.xml (src/app/[lang]/sitemap.xml). Без /extension/*
@@ -41,6 +42,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
         alternates: alternates(versionsOf(section, p.key)),
       });
     }
+  }
+  // Хабы разделов статей (/learn/<раздел>, src/content/topics.ts)
+  for (const t of topicSitemap("en", (l) => sectionPath(l, "learn"))) {
+    out.push({ url: absoluteUrl("en", t.path), lastModified: t.lastmod, changeFrequency: "weekly", priority: 0.75, alternates: alternates(t.versions) });
   }
   return out;
 }

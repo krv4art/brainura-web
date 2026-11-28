@@ -1,5 +1,6 @@
 import { absoluteUrl, isLocale, LOCALES, sectionPath, subdomainLocales, supportPath, type Locale } from "@/lib/i18n";
 import { supportFor } from "@/content/support";
+import { topicSitemap } from "@/content/topics";
 import { SECTIONS, homeVersions, hubVersions, supportVersions, pagesOf, versionsOf, type SectionKey } from "@/content/registry";
 
 // sitemap.xml поддомена языка: <код>.brainura.app/sitemap.xml (src/proxy.ts переписывает
@@ -36,6 +37,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ lang: s
       urls.push(urlTag(absoluteUrl(lang, `${sectionPath(lang, section)}/${p.slug}`), p.updated, versionsOf(section, p.key)));
     }
   }
+  for (const t of topicSitemap(lang, (l) => sectionPath(l, "learn"))) urls.push(urlTag(absoluteUrl(lang, t.path), t.lastmod, t.versions));
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join("\n")}\n</urlset>\n`;
   return new Response(xml, { headers: { "Content-Type": "application/xml; charset=utf-8" } });
 }
