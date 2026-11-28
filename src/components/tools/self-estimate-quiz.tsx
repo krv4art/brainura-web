@@ -1,0 +1,284 @@
+"use client";
+
+// Мини-тест «оцените себя» для статьи /learn/dunning-kruger-effect (ядро — docs/growth/seo/pages/
+// learn/dunning-kruger-effect.md в репо приложения): сначала человек угадывает, сколько из 10
+// ответит верно, потом отвечает и видит разницу между оценкой и результатом.
+//
+// Вопросы свои (логика и общая эрудиция), с одним бесспорным ответом. Ответы никуда не уходят:
+// ни на сервер, ни в аналитику, ни в localStorage.
+
+import { useState } from "react";
+import type { Locale } from "@/lib/i18n";
+
+interface Question {
+  q: string;
+  options: string[];
+  /** Индекс верного варианта. */
+  answer: number;
+}
+
+// 🔒 Строки — по языкам; новый язык в Locale без своей записи не соберётся.
+interface Strings {
+  title: string;
+  intro: string;
+  start: string;
+  estimateQ: string;
+  estimateHint: string;
+  progress: (i: number, n: number) => string;
+  resultTitle: string;
+  guessed: string;
+  scored: string;
+  verdict: { over: (d: number) => string; under: (d: number) => string; close: string };
+  why: string;
+  review: string;
+  yourAnswer: string;
+  correct: string;
+  again: string;
+  privacy: string;
+  questions: Question[];
+}
+
+const EN: Strings = {
+  title: "Try it on yourself: guess your score first",
+  intro: "Ten quick questions on logic and general knowledge. Before you start, predict how many you will get right. At the end you will see the gap between your guess and your score.",
+  start: "Start",
+  estimateQ: "How many of the 10 questions do you think you will answer correctly?",
+  estimateHint: "Pick a number. There is no wrong guess.",
+  progress: (i, n) => `Question ${i} of ${n}`,
+  resultTitle: "Your guess vs your score",
+  guessed: "You guessed",
+  scored: "You scored",
+  verdict: {
+    over: (d) => `You overestimated yourself by ${d} ${d === 1 ? "answer" : "answers"}.`,
+    under: (d) => `You underestimated yourself by ${d} ${d === 1 ? "answer" : "answers"}.`,
+    close: "Your guess was within one answer of your score. That is good calibration.",
+  },
+  why: "One quiz says little about you: the Dunning–Kruger effect describes averages across many people, and ten questions are a noisy measure. The useful part is the habit of checking a feeling of confidence against a result.",
+  review: "Answers",
+  yourAnswer: "your answer",
+  correct: "correct",
+  again: "Take it again",
+  privacy: "Your answers are not sent or saved anywhere.",
+  questions: [
+    { q: "A notebook and a pen cost $1.10 together. The notebook costs $1.00 more than the pen. How much does the pen cost?", options: ["10 cents", "5 cents", "1 cent", "15 cents"], answer: 1 },
+    { q: "5 printers print 5 pages in 5 minutes. How long would 100 printers take to print 100 pages?", options: ["100 minutes", "20 minutes", "5 minutes", "1 minute"], answer: 2 },
+    { q: "A patch of algae on a pond doubles in size every day. It covers the whole pond on day 48. On which day did it cover half the pond?", options: ["Day 24", "Day 47", "Day 36", "Day 46"], answer: 1 },
+    { q: "Which planet is closest to the Sun?", options: ["Venus", "Mars", "Mercury", "Earth"], answer: 2 },
+    { q: "“All roses are flowers. Some flowers fade quickly. So some roses fade quickly.” Does the conclusion follow?", options: ["Yes, it must be true", "No, it does not follow", "Only in summer", "Yes, if there are many roses"], answer: 1 },
+    { q: "What number comes next: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Anna’s mother has four children: Spring, Summer and Autumn. What is the fourth child’s name?", options: ["Winter", "Anna", "Season", "It cannot be known"], answer: 1 },
+    { q: "A clock shows 3:15. What is the angle between the hour and minute hands?", options: ["0°", "7.5°", "15°", "30°"], answer: 1 },
+    { q: "A fair coin has landed heads five times in a row. What is the chance of heads on the next toss?", options: ["Less than 50%", "Exactly 50%", "More than 50%", "About 3%"], answer: 1 },
+    { q: "A light-year is a unit of…", options: ["time", "distance", "speed", "brightness"], answer: 1 },
+  ],
+};
+
+const RU: Strings = {
+  title: "Проверьте на себе: сначала угадайте свой результат",
+  intro: "Десять коротких вопросов на логику и эрудицию. Перед началом предскажите, сколько ответов будет верными. В конце увидите разницу между оценкой и результатом.",
+  start: "Начать",
+  estimateQ: "Как вы думаете, на сколько из 10 вопросов вы ответите верно?",
+  estimateHint: "Выберите число. Неправильной догадки тут нет.",
+  progress: (i, n) => `Вопрос ${i} из ${n}`,
+  resultTitle: "Ваша оценка и ваш результат",
+  guessed: "Оценка",
+  scored: "Результат",
+  verdict: {
+    over: (d) => `Вы переоценили себя на ${d} ${plural(d, "ответ", "ответа", "ответов")}.`,
+    under: (d) => `Вы недооценили себя на ${d} ${plural(d, "ответ", "ответа", "ответов")}.`,
+    close: "Оценка разошлась с результатом не больше чем на один ответ. Это хорошая калибровка.",
+  },
+  why: "Один тест мало что говорит о вас: эффект Даннинга — Крюгера описывает средние по многим людям, а десять вопросов — шумная мерка. Полезно другое — привычка сверять ощущение уверенности с результатом.",
+  review: "Ответы",
+  yourAnswer: "ваш ответ",
+  correct: "верно",
+  again: "Пройти ещё раз",
+  privacy: "Ответы никуда не отправляются и не сохраняются.",
+  questions: [
+    { q: "Тетрадь и ручка вместе стоят 110 рублей. Тетрадь дороже ручки на 100 рублей. Сколько стоит ручка?", options: ["10 рублей", "5 рублей", "1 рубль", "15 рублей"], answer: 1 },
+    { q: "5 принтеров печатают 5 страниц за 5 минут. За сколько минут 100 принтеров напечатают 100 страниц?", options: ["За 100 минут", "За 20 минут", "За 5 минут", "За 1 минуту"], answer: 2 },
+    { q: "Пятно водорослей на пруду каждый день вырастает вдвое. Весь пруд оно закрывает на 48-й день. В какой день оно закрывало половину пруда?", options: ["На 24-й", "На 47-й", "На 36-й", "На 46-й"], answer: 1 },
+    { q: "Какая планета ближе всех к Солнцу?", options: ["Венера", "Марс", "Меркурий", "Земля"], answer: 2 },
+    { q: "«Все розы — цветы. Некоторые цветы быстро вянут. Значит, некоторые розы быстро вянут». Следует ли вывод из посылок?", options: ["Да, это обязательно так", "Нет, не следует", "Только летом", "Да, если роз много"], answer: 1 },
+    { q: "Какое число следующее: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "У мамы Анны четверо детей: Весна, Лето и Осень. Как зовут четвёртого?", options: ["Зима", "Анна", "Сезон", "Узнать нельзя"], answer: 1 },
+    { q: "Часы показывают 3:15. Какой угол между часовой и минутной стрелками?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Честная монета пять раз подряд упала орлом. Какова вероятность орла при следующем броске?", options: ["Меньше 50 %", "Ровно 50 %", "Больше 50 %", "Около 3 %"], answer: 1 },
+    { q: "Световой год — это единица…", options: ["времени", "расстояния", "скорости", "яркости"], answer: 1 },
+  ],
+};
+
+const UK: Strings = {
+  title: "Перевірте на собі: спершу вгадайте свій результат",
+  intro: "Десять коротких запитань на логіку й ерудицію. Перед початком передбачте, скільки відповідей будуть правильними. Наприкінці побачите різницю між оцінкою і результатом.",
+  start: "Почати",
+  estimateQ: "Як ви думаєте, на скільки з 10 запитань ви відповісте правильно?",
+  estimateHint: "Оберіть число. Неправильної здогадки тут немає.",
+  progress: (i, n) => `Запитання ${i} з ${n}`,
+  resultTitle: "Ваша оцінка і ваш результат",
+  guessed: "Оцінка",
+  scored: "Результат",
+  verdict: {
+    over: (d) => `Ви переоцінили себе на ${d} ${plural(d, "відповідь", "відповіді", "відповідей")}.`,
+    under: (d) => `Ви недооцінили себе на ${d} ${plural(d, "відповідь", "відповіді", "відповідей")}.`,
+    close: "Оцінка розійшлася з результатом не більше ніж на одну відповідь. Це добре калібрування.",
+  },
+  why: "Один тест мало що каже про вас: ефект Даннінга — Крюгера описує середні значення для багатьох людей, а десять запитань — шумна мірка. Корисне інше — звичка звіряти відчуття впевненості з результатом.",
+  review: "Відповіді",
+  yourAnswer: "ваша відповідь",
+  correct: "правильно",
+  again: "Пройти ще раз",
+  privacy: "Відповіді нікуди не надсилаються і не зберігаються.",
+  questions: [
+    { q: "Зошит і ручка разом коштують 110 гривень. Зошит дорожчий за ручку на 100 гривень. Скільки коштує ручка?", options: ["10 гривень", "5 гривень", "1 гривню", "15 гривень"], answer: 1 },
+    { q: "5 принтерів друкують 5 сторінок за 5 хвилин. За скільки хвилин 100 принтерів надрукують 100 сторінок?", options: ["За 100 хвилин", "За 20 хвилин", "За 5 хвилин", "За 1 хвилину"], answer: 2 },
+    { q: "Пляма водоростей на ставку щодня збільшується вдвічі. Увесь ставок вона вкриває на 48-й день. Якого дня вона вкривала половину ставка?", options: ["На 24-й", "На 47-й", "На 36-й", "На 46-й"], answer: 1 },
+    { q: "Яка планета найближча до Сонця?", options: ["Венера", "Марс", "Меркурій", "Земля"], answer: 2 },
+    { q: "«Усі троянди — квіти. Деякі квіти швидко в’януть. Отже, деякі троянди швидко в’януть». Чи випливає висновок із засновків?", options: ["Так, це обов’язково так", "Ні, не випливає", "Лише влітку", "Так, якщо троянд багато"], answer: 1 },
+    { q: "Яке число наступне: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "У мами Анни четверо дітей: Весна, Літо й Осінь. Як звуть четверту дитину?", options: ["Зима", "Анна", "Сезон", "Дізнатися неможливо"], answer: 1 },
+    { q: "Годинник показує 3:15. Який кут між годинною і хвилинною стрілками?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Чесна монета п’ять разів поспіль упала гербом. Яка ймовірність герба при наступному киданні?", options: ["Менше 50 %", "Рівно 50 %", "Більше 50 %", "Близько 3 %"], answer: 1 },
+    { q: "Світловий рік — це одиниця…", options: ["часу", "відстані", "швидкості", "яскравості"], answer: 1 },
+  ],
+};
+
+/** Русский и украинский плюрал: 1 ответ, 2 ответа, 5 ответов. */
+function plural(n: number, one: string, few: string, many: string) {
+  const m10 = n % 10;
+  const m100 = n % 100;
+  if (m10 === 1 && m100 !== 11) return one;
+  if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return few;
+  return many;
+}
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, qa: EN };
+
+type Step = "intro" | "estimate" | "quiz" | "result";
+
+export function SelfEstimateQuiz({ lang = "en" }: { lang?: Locale }) {
+  const t = STRINGS[lang];
+  const qs = t.questions;
+  const [step, setStep] = useState<Step>("intro");
+  const [guess, setGuess] = useState<number | null>(null);
+  const [answers, setAnswers] = useState<number[]>([]);
+
+  const score = answers.filter((a, i) => a === qs[i].answer).length;
+  const i = answers.length;
+
+  function answer(k: number) {
+    const next = [...answers, k];
+    setAnswers(next);
+    if (next.length === qs.length) setStep("result");
+  }
+
+  function restart() {
+    setGuess(null);
+    setAnswers([]);
+    setStep("estimate");
+  }
+
+  const chip = "rounded-2xl border border-[var(--color-border)] bg-white px-4 py-3 text-left font-semibold text-[var(--color-text)] transition hover:border-[var(--color-primary)]";
+
+  return (
+    <div className="rounded-3xl border border-[var(--color-primary)]/20 bg-[var(--color-surface)] p-5 sm:p-6">
+      <p className="text-lg font-bold text-[var(--color-text)]">{t.title}</p>
+
+      {step === "intro" && (
+        <>
+          <p className="mt-2 text-[var(--color-text-secondary)]">{t.intro}</p>
+          <button type="button" onClick={() => setStep("estimate")} className="btn-gradient mt-4 rounded-full px-8 py-3 font-bold text-white">
+            {t.start}
+          </button>
+        </>
+      )}
+
+      {step === "estimate" && (
+        <>
+          <p className="mt-3 font-semibold text-[var(--color-text)]">{t.estimateQ}</p>
+          <p className="mt-1 text-sm text-[var(--color-text-secondary)]">{t.estimateHint}</p>
+          <div className="mt-4 grid grid-cols-6 gap-2 sm:grid-cols-11">
+            {Array.from({ length: qs.length + 1 }, (_, n) => (
+              <button
+                key={n}
+                type="button"
+                onClick={() => {
+                  setGuess(n);
+                  setStep("quiz");
+                }}
+                className="rounded-xl border border-[var(--color-border)] bg-white py-2.5 text-lg font-bold tabular-nums text-[var(--color-text)] transition hover:border-[var(--color-primary)] hover:text-[var(--color-primary)]"
+              >
+                {n}
+              </button>
+            ))}
+          </div>
+        </>
+      )}
+
+      {step === "quiz" && i < qs.length && (
+        <div key={i}>
+          <p className="mt-3 text-sm font-semibold uppercase tracking-wide text-[var(--color-primary)]" aria-live="polite">
+            {t.progress(i + 1, qs.length)}
+          </p>
+          <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-[var(--color-border)]">
+            <div className="h-full rounded-full bg-[var(--color-primary)] transition-all" style={{ width: `${(i / qs.length) * 100}%` }} />
+          </div>
+          <p className="mt-4 text-lg font-semibold text-[var(--color-text)]">{qs[i].q}</p>
+          <div className="mt-4 grid gap-2 sm:grid-cols-2">
+            {qs[i].options.map((o, k) => (
+              <button key={k} type="button" onClick={() => answer(k)} className={chip}>
+                {o}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {step === "result" && guess !== null && (
+        <>
+          <p className="mt-3 text-sm font-semibold uppercase tracking-wide text-[var(--color-primary)]">{t.resultTitle}</p>
+          <div className="mt-3 grid grid-cols-2 gap-3">
+            {[
+              { label: t.guessed, value: guess },
+              { label: t.scored, value: score },
+            ].map((x) => (
+              <div key={x.label} className="rounded-2xl bg-white p-4 text-center">
+                <p className="text-sm text-[var(--color-text-secondary)]">{x.label}</p>
+                <p className="text-4xl font-extrabold tabular-nums text-[var(--color-text)]">
+                  {x.value}
+                  <span className="text-xl font-bold text-[var(--color-muted)]"> / {qs.length}</span>
+                </p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-4 font-semibold text-[var(--color-text)]" aria-live="polite">
+            {guess - score >= 2 ? t.verdict.over(guess - score) : score - guess >= 2 ? t.verdict.under(score - guess) : t.verdict.close}
+          </p>
+          <p className="mt-2 text-sm text-[var(--color-text-secondary)]">{t.why}</p>
+          <details className="mt-4 rounded-2xl bg-white p-4">
+            <summary className="cursor-pointer font-semibold text-[var(--color-text)]">{t.review}</summary>
+            <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm text-[var(--color-text-secondary)]">
+              {qs.map((q, k) => (
+                <li key={k}>
+                  {q.q}{" "}
+                  <strong className={answers[k] === q.answer ? "text-emerald-600" : "text-[var(--color-text)]"}>
+                    {q.options[q.answer]}
+                  </strong>
+                  {answers[k] !== q.answer && (
+                    <> ({t.yourAnswer}: {q.options[answers[k]]})</>
+                  )}
+                  {answers[k] === q.answer && <> ✓ {t.correct}</>}
+                </li>
+              ))}
+            </ol>
+          </details>
+          <button type="button" onClick={restart} className="btn-gradient mt-4 rounded-full px-8 py-3 font-bold text-white">
+            {t.again}
+          </button>
+        </>
+      )}
+
+      <p className="mt-4 text-xs text-[var(--color-muted)]">{t.privacy}</p>
+    </div>
+  );
+}

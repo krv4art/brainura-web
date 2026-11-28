@@ -6,6 +6,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { ArticlePage, GamePage, ToolPage } from "./templates";
 import { BlockSections, Inline } from "./blocks";
+import { WidgetFor } from "@/components/tools/widget-for";
 import { Breadcrumbs, DownloadBlock, JsonLd } from "./parts";
 import { breadcrumbLd } from "@/lib/schema";
 import { absoluteUrl, alternatesFor, sectionPath, type Locale } from "@/lib/i18n";
@@ -114,8 +115,9 @@ export function ArticleView({ a, lang }: { a: Article; lang: Locale }) {
       published={a.published}
       modified={a.updated}
       download={ui.download}
+      tool={a.tool ? <WidgetFor id={a.tool} lang={lang} /> : undefined}
     >
-      <BlockSections sections={a.sections} pagePath={path} labels={ui.blocks} />
+      <BlockSections sections={a.sections} pagePath={path} labels={ui.blocks} lang={lang} />
     </ArticlePage>
   );
 }
@@ -195,6 +197,7 @@ export function GameView({
         sections={[{ id: "how-to-play", h2: ui.game.howToPlay(name), blocks: [{ t: "steps", items: p.howToPlay }] }, ...p.sections]}
         pagePath={path}
         labels={ui.blocks}
+        lang={lang}
       />
     </GamePage>
   );
@@ -239,7 +242,7 @@ export function TestView({ t, lang }: { t: TestPageContent; lang: Locale }) {
       extension={EXTENSION_TESTS.has(t.key)}
       download={t.download}
     >
-      <BlockSections sections={t.sections} pagePath={path} labels={ui.blocks} />
+      <BlockSections sections={t.sections} pagePath={path} labels={ui.blocks} lang={lang} />
     </ToolPage>
   );
 }

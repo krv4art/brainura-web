@@ -106,7 +106,14 @@ export function GamePage(props: BaseProps & { hero?: ReactNode }) {
  * оглавление — над текстом, если переданы `takeaways` и `sections`.
  */
 export function ArticlePage(
-  props: BaseProps & { published: string; modified?: string; takeaways?: string[]; sections?: BlockSection[] },
+  props: BaseProps & {
+    published: string;
+    modified?: string;
+    takeaways?: string[];
+    sections?: BlockSection[];
+    /** Инструмент на первом экране (таймер и т. п.) — сразу под подводкой, над «коротко о главном». */
+    tool?: ReactNode;
+  },
 ) {
   const lang = props.lang ?? "en";
   const t = UI[lang].article;
@@ -124,6 +131,7 @@ export function ArticlePage(
       }
       intro={
         <>
+          {props.tool ? <div className="mt-8">{props.tool}</div> : null}
           {props.takeaways?.length ? <Takeaways title={t.takeaways} items={props.takeaways} /> : null}
           {props.sections && props.sections.length > 2 ? <Toc title={t.toc} sections={props.sections} /> : null}
         </>

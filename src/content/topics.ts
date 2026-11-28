@@ -143,6 +143,9 @@ export const ARTICLE_TOPIC: Record<string, TopicKey> = {
   "average-reading-speed": "reading",
   "speed-reading": "reading",
   "do-brain-games-improve-memory": "myths",
+  "working-memory": "memory",
+  "dunning-kruger-effect": "thinking",
+  "pomodoro-technique": "attention",
 };
 
 export function articlesOf(lang: Locale): Article[] {

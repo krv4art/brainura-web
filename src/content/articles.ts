@@ -9,6 +9,8 @@
 
 import type { FaqItem, Source } from "@/components/seo/parts";
 import type { BlockSection } from "@/components/seo/blocks";
+import type { WidgetId } from "@/components/tools/widget-for";
+import { PORTAL_ARTICLES_1 } from "./articles-portal-1";
 
 export interface Article {
   /** Ключ языковых версий (= английский слаг); у английской можно не указывать. */
@@ -27,6 +29,8 @@ export interface Article {
   faq: FaqItem[];
   sources: Source[];
   related: { href: string; title: string; body: string }[];
+  /** Инструмент на первом экране статьи (tool-первый интент: «pomodoro timer»). */
+  tool?: WidgetId;
   published: string;
   updated?: string;
 }
@@ -663,6 +667,7 @@ export const ARTICLES_ALL: Article[] = [
     published: "2026-11-11",
     updated: "2026-11-12",
   },
+  ...PORTAL_ARTICLES_1,
 ];
 
 export function articleBySlug(slug: string) {

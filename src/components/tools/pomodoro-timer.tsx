@@ -1,0 +1,449 @@
+"use client";
+
+// Таймер помидоро для статьи /learn/pomodoro-technique (ядро — docs/growth/seo/pages/learn/
+// pomodoro-technique.md в репо приложения): 25/5, длинный перерыв после 4 помидоров, свои
+// длительности, звук, время во вкладке, счётчик помидоров за день.
+//
+// Время считаем от момента окончания (endAt), а не тиками: фоновая вкладка троттлит таймеры,
+// и счёт тиками отставал бы. Настройки и счётчик — только в localStorage, без сервера.
+
+import { useCallback, useEffect, useRef, useState } from "react";
+import type { Locale } from "@/lib/i18n";
+
+type Phase = "focus" | "short" | "long";
+
+interface Settings {
+  focus: number;
+  short: number;
+  long: number;
+  longEvery: number;
+  sound: boolean;
+}
+
+const DEFAULTS: Settings = { focus: 25, short: 5, long: 15, longEvery: 4, sound: true };
+const SETTINGS_KEY = "brainura.pomodoro.settings";
+const DAY_KEY = "brainura.pomodoro.day";
+
+// 🔒 Строки — по языкам; новый язык в Locale без своей записи не соберётся.
+interface Strings {
+  phase: Record<Phase, string>;
+  /** Короткая подпись фазы в заголовке вкладки. */
+  tab: Record<Phase, string>;
+  start: string;
+  pause: string;
+  resume: string;
+  reset: string;
+  skip: string;
+  settings: string;
+  done: string;
+  focusMin: string;
+  shortMin: string;
+  longMin: string;
+  longEvery: string;
+  sound: string;
+  restore: string;
+  today: (n: number) => string;
+  cycle: (i: number, n: number) => string;
+  ended: Record<Phase, string>;
+  note: string;
+}
+
+const EN: Strings = {
+  phase: { focus: "Focus", short: "Short break", long: "Long break" },
+  tab: { focus: "Focus", short: "Break", long: "Long break" },
+  start: "Start",
+  pause: "Pause",
+  resume: "Resume",
+  reset: "Reset",
+  skip: "Skip",
+  settings: "Settings",
+  done: "Done",
+  focusMin: "Focus, minutes",
+  shortMin: "Short break, minutes",
+  longMin: "Long break, minutes",
+  longEvery: "Long break after",
+  sound: "Sound at the end",
+  restore: "Back to 25 / 5 / 15",
+  today: (n) => (n === 1 ? "1 pomodoro today" : `${n} pomodoros today`),
+  cycle: (i, n) => `Pomodoro ${i} of ${n}`,
+  ended: {
+    focus: "Pomodoro done. Time for a break.",
+    short: "Break over. Ready for the next pomodoro?",
+    long: "Long break over. Start a new round when you are ready.",
+  },
+  note: "Works offline in this tab, no sign-up. Settings and today’s count stay in your browser only.",
+};
+
+const RU: Strings = {
+  phase: { focus: "Работа", short: "Короткий перерыв", long: "Длинный перерыв" },
+  tab: { focus: "Работа", short: "Перерыв", long: "Длинный перерыв" },
+  start: "Старт",
+  pause: "Пауза",
+  resume: "Продолжить",
+  reset: "Сбросить",
+  skip: "Пропустить",
+  settings: "Настройки",
+  done: "Готово",
+  focusMin: "Работа, минут",
+  shortMin: "Короткий перерыв, минут",
+  longMin: "Длинный перерыв, минут",
+  longEvery: "Длинный перерыв после",
+  sound: "Звук в конце",
+  restore: "Вернуть 25 / 5 / 15",
+  today: (n) => `Помидоров сегодня: ${n}`,
+  cycle: (i, n) => `Помидор ${i} из ${n}`,
+  ended: {
+    focus: "Помидор закончен. Время перерыва.",
+    short: "Перерыв закончился. Готовы к следующему помидору?",
+    long: "Длинный перерыв закончился. Начните новый круг, когда будете готовы.",
+  },
+  note: "Работает в этой вкладке без регистрации. Настройки и счётчик за день хранятся только в вашем браузере.",
+};
+
+const UK: Strings = {
+  phase: { focus: "Робота", short: "Коротка перерва", long: "Довга перерва" },
+  tab: { focus: "Робота", short: "Перерва", long: "Довга перерва" },
+  start: "Старт",
+  pause: "Пауза",
+  resume: "Продовжити",
+  reset: "Скинути",
+  skip: "Пропустити",
+  settings: "Налаштування",
+  done: "Готово",
+  focusMin: "Робота, хвилин",
+  shortMin: "Коротка перерва, хвилин",
+  longMin: "Довга перерва, хвилин",
+  longEvery: "Довга перерва після",
+  sound: "Звук наприкінці",
+  restore: "Повернути 25 / 5 / 15",
+  today: (n) => `Помідорів сьогодні: ${n}`,
+  cycle: (i, n) => `Помідор ${i} з ${n}`,
+  ended: {
+    focus: "Помідор завершено. Час перерви.",
+    short: "Перерва закінчилася. Готові до наступного помідора?",
+    long: "Довга перерва закінчилася. Почніть нове коло, коли будете готові.",
+  },
+  note: "Працює в цій вкладці без реєстрації. Налаштування й лічильник за день зберігаються лише у вашому браузері.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, qa: EN };
+
+function clamp(n: number, lo: number, hi: number) {
+  return Math.min(hi, Math.max(lo, Math.round(n)));
+}
+
+function loadSettings(): Settings {
+  try {
+    const raw = window.localStorage.getItem(SETTINGS_KEY);
+    if (!raw) return DEFAULTS;
+    const v = { ...DEFAULTS, ...JSON.parse(raw) } as Settings;
+    return {
+      focus: clamp(v.focus, 1, 120),
+      short: clamp(v.short, 1, 60),
+      long: clamp(v.long, 1, 90),
+      longEvery: clamp(v.longEvery, 2, 8),
+      sound: Boolean(v.sound),
+    };
+  } catch {
+    return DEFAULTS;
+  }
+}
+
+function saveSettings(s: Settings) {
+  try {
+    window.localStorage.setItem(SETTINGS_KEY, JSON.stringify(s));
+  } catch {
+    /* без хранилища — настройки живут до перезагрузки */
+  }
+}
+
+function today() {
+  const d = new Date();
+  return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
+}
+
+function loadToday(): number {
+  try {
+    const raw = window.localStorage.getItem(DAY_KEY);
+    if (!raw) return 0;
+    const v = JSON.parse(raw) as { day: string; n: number };
+    return v.day === today() ? v.n : 0;
+  } catch {
+    return 0;
+  }
+}
+
+function saveToday(n: number) {
+  try {
+    window.localStorage.setItem(DAY_KEY, JSON.stringify({ day: today(), n }));
+  } catch {
+    /* без хранилища — счётчик до перезагрузки */
+  }
+}
+
+function fmt(ms: number) {
+  const total = Math.max(0, Math.ceil(ms / 1000));
+  const m = Math.floor(total / 60);
+  const s = total % 60;
+  return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+}
+
+/** Три коротких сигнала через Web Audio — без файла. */
+function chime() {
+  try {
+    const Ctx = window.AudioContext ?? (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
+    const ctx = new Ctx();
+    [0, 0.35, 0.7].forEach((t) => {
+      const o = ctx.createOscillator();
+      const g = ctx.createGain();
+      o.type = "sine";
+      o.frequency.value = 880;
+      g.gain.setValueAtTime(0.0001, ctx.currentTime + t);
+      g.gain.exponentialRampToValueAtTime(0.25, ctx.currentTime + t + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + t + 0.28);
+      o.connect(g).connect(ctx.destination);
+      o.start(ctx.currentTime + t);
+      o.stop(ctx.currentTime + t + 0.3);
+    });
+    window.setTimeout(() => ctx.close(), 1500);
+  } catch {
+    /* без звука */
+  }
+}
+
+export function PomodoroTimer({ lang = "en" }: { lang?: Locale }) {
+  const t = STRINGS[lang];
+  const [settings, setSettings] = useState<Settings>(DEFAULTS);
+  const [phase, setPhase] = useState<Phase>("focus");
+  /** Сколько помидоров закончено в текущем круге (до длинного перерыва). */
+  const [inCycle, setInCycle] = useState(0);
+  const [todayCount, setTodayCount] = useState(0);
+  const [remaining, setRemaining] = useState(DEFAULTS.focus * 60_000);
+  const [running, setRunning] = useState(false);
+  const [started, setStarted] = useState(false);
+  const [open, setOpen] = useState(false);
+  const [message, setMessage] = useState<string | null>(null);
+  const endAt = useRef(0);
+  const baseTitle = useRef<string | null>(null);
+
+  const lengthOf = useCallback((p: Phase, s: Settings) => (p === "focus" ? s.focus : p === "short" ? s.short : s.long) * 60_000, []);
+
+  useEffect(() => {
+    const s = loadSettings();
+    setSettings(s);
+    setRemaining(s.focus * 60_000);
+    setTodayCount(loadToday());
+    baseTitle.current = document.title;
+    return () => {
+      if (baseTitle.current) document.title = baseTitle.current;
+    };
+  }, []);
+
+  const goTo = useCallback(
+    (next: Phase, s: Settings) => {
+      setPhase(next);
+      setRemaining(lengthOf(next, s));
+      setRunning(false);
+      setStarted(false);
+    },
+    [lengthOf],
+  );
+
+  const finish = useCallback(
+    (natural: boolean) => {
+      if (natural && settings.sound) chime();
+      if (phase === "focus") {
+        const n = inCycle + 1;
+        if (natural) {
+          const c = todayCount + 1;
+          setTodayCount(c);
+          saveToday(c);
+        }
+        if (n >= settings.longEvery) {
+          setInCycle(settings.longEvery);
+          goTo("long", settings);
+        } else {
+          setInCycle(n);
+          goTo("short", settings);
+        }
+      } else {
+        if (phase === "long") setInCycle(0);
+        goTo("focus", settings);
+      }
+      setMessage(natural ? t.ended[phase] : null);
+    },
+    [phase, inCycle, todayCount, settings, goTo, t],
+  );
+
+  useEffect(() => {
+    if (!running) return;
+    const id = window.setInterval(() => {
+      const left = endAt.current - Date.now();
+      if (left <= 0) {
+        setRemaining(0);
+        finish(true);
+      } else {
+        setRemaining(left);
+      }
+    }, 250);
+    return () => window.clearInterval(id);
+  }, [running, finish]);
+
+  useEffect(() => {
+    if (baseTitle.current === null) return;
+    document.title = started ? `${fmt(remaining)} · ${t.tab[phase]}` : baseTitle.current;
+  }, [remaining, started, phase, t]);
+
+  function toggle() {
+    setMessage(null);
+    if (running) {
+      setRemaining(Math.max(0, endAt.current - Date.now()));
+      setRunning(false);
+    } else {
+      endAt.current = Date.now() + remaining;
+      setRunning(true);
+      setStarted(true);
+    }
+  }
+
+  function reset() {
+    setMessage(null);
+    goTo(phase, settings);
+  }
+
+  function update(patch: Partial<Settings>) {
+    const s = { ...settings, ...patch };
+    setSettings(s);
+    saveSettings(s);
+    if (!started) setRemaining(lengthOf(phase, s));
+  }
+
+  const total = lengthOf(phase, settings);
+  const progress = total > 0 ? 1 - remaining / total : 0;
+  const R = 108;
+  const C = 2 * Math.PI * R;
+  const ring = phase === "focus" ? "var(--color-primary)" : "#10b981";
+  const pos = phase === "focus" ? inCycle + 1 : inCycle;
+
+  const field = (label: string, value: number, lo: number, hi: number, key: keyof Settings) => (
+    <label className="flex items-center justify-between gap-3 text-sm text-[var(--color-text-secondary)]">
+      {label}
+      <input
+        type="number"
+        inputMode="numeric"
+        min={lo}
+        max={hi}
+        value={value}
+        onChange={(e) => update({ [key]: clamp(Number(e.target.value) || lo, lo, hi) } as Partial<Settings>)}
+        className="w-20 rounded-xl border border-[var(--color-border)] bg-white px-3 py-1.5 text-right tabular-nums text-[var(--color-text)] outline-none focus:border-[var(--color-primary)]"
+      />
+    </label>
+  );
+
+  return (
+    <div className="rounded-3xl bg-[var(--color-surface)] p-4 shadow-inner sm:p-6">
+      <div className="flex flex-wrap justify-center gap-2" role="tablist" aria-label={t.settings}>
+        {(["focus", "short", "long"] as Phase[]).map((p) => (
+          <button
+            key={p}
+            type="button"
+            role="tab"
+            aria-selected={p === phase}
+            onClick={() => {
+              setMessage(null);
+              goTo(p, settings);
+            }}
+            className={`rounded-full px-3 py-1 text-sm font-semibold ${p === phase ? "bg-[var(--color-primary)] text-white" : "border border-[var(--color-border)] bg-white text-[var(--color-text)]"}`}
+          >
+            {t.phase[p]}
+          </button>
+        ))}
+      </div>
+
+      <div className="relative mx-auto mt-5 aspect-square w-full max-w-[260px]">
+        <svg viewBox="0 0 240 240" className="h-full w-full -rotate-90" aria-hidden="true">
+          <circle cx="120" cy="120" r={R} fill="none" stroke="var(--color-border)" strokeWidth="10" />
+          <circle
+            cx="120"
+            cy="120"
+            r={R}
+            fill="none"
+            stroke={ring}
+            strokeWidth="10"
+            strokeLinecap="round"
+            strokeDasharray={C}
+            strokeDashoffset={C * (1 - progress)}
+            style={{ transition: running ? "stroke-dashoffset 0.25s linear" : undefined }}
+          />
+        </svg>
+        <div className="absolute inset-0 flex flex-col items-center justify-center">
+          <span className="text-6xl font-extrabold tabular-nums text-[var(--color-text)]" role="timer" aria-live="off">
+            {fmt(remaining)}
+          </span>
+          <span className="mt-1 text-sm font-semibold text-[var(--color-text-secondary)]">{t.phase[phase]}</span>
+        </div>
+      </div>
+
+      <div className="mt-2 flex justify-center gap-1.5" aria-label={t.cycle(Math.max(1, Math.min(pos, settings.longEvery)), settings.longEvery)}>
+        {Array.from({ length: settings.longEvery }, (_, i) => (
+          <span
+            key={i}
+            className={`h-2.5 w-2.5 rounded-full ${i < inCycle ? "bg-[var(--color-primary)]" : "border border-[var(--color-border)] bg-white"}`}
+          />
+        ))}
+      </div>
+
+      <p className="mt-3 min-h-[1.5rem] text-center text-sm font-medium text-[var(--color-text)]" aria-live="polite">
+        {message}
+      </p>
+
+      <div className="mt-2 flex flex-wrap items-center justify-center gap-2">
+        <button type="button" onClick={toggle} className="btn-gradient min-w-[9rem] rounded-full px-8 py-3 text-lg font-bold text-white shadow-lg">
+          {running ? t.pause : started ? t.resume : t.start}
+        </button>
+        <button type="button" onClick={reset} className="rounded-full border border-[var(--color-border)] bg-white px-4 py-2.5 text-sm font-semibold text-[var(--color-text)]">
+          {t.reset}
+        </button>
+        <button type="button" onClick={() => finish(false)} className="rounded-full border border-[var(--color-border)] bg-white px-4 py-2.5 text-sm font-semibold text-[var(--color-text)]">
+          {t.skip}
+        </button>
+        <button
+          type="button"
+          onClick={() => setOpen((v) => !v)}
+          aria-expanded={open}
+          className="rounded-full border border-[var(--color-border)] bg-white px-4 py-2.5 text-sm font-semibold text-[var(--color-text)]"
+        >
+          {open ? t.done : t.settings}
+        </button>
+      </div>
+
+      {open && (
+        <div className="mx-auto mt-4 grid max-w-sm gap-3 rounded-2xl border border-[var(--color-border)] bg-white p-4">
+          {field(t.focusMin, settings.focus, 1, 120, "focus")}
+          {field(t.shortMin, settings.short, 1, 60, "short")}
+          {field(t.longMin, settings.long, 1, 90, "long")}
+          {field(t.longEvery, settings.longEvery, 2, 8, "longEvery")}
+          <label className="flex items-center justify-between gap-3 text-sm text-[var(--color-text-secondary)]">
+            {t.sound}
+            <input type="checkbox" checked={settings.sound} onChange={(e) => update({ sound: e.target.checked })} className="h-5 w-5 accent-[var(--color-primary)]" />
+          </label>
+          <button
+            type="button"
+            onClick={() => {
+              const s = { ...DEFAULTS, sound: settings.sound };
+              setSettings(s);
+              saveSettings(s);
+              if (!started) setRemaining(lengthOf(phase, s));
+            }}
+            className="justify-self-start text-sm font-semibold text-[var(--color-primary)] underline underline-offset-2"
+          >
+            {t.restore}
+          </button>
+        </div>
+      )}
+
+      <p className="mt-4 text-center text-sm tabular-nums text-[var(--color-text-secondary)]">{t.today(todayCount)}</p>
+      <p className="mt-1 text-center text-xs text-[var(--color-muted)]">{t.note}</p>
+    </div>
+  );
+}

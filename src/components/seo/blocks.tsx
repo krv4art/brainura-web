@@ -14,6 +14,8 @@ import path from "node:path";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { AlertTriangle, CheckCircle2, ImageIcon, Lightbulb, Info, XCircle, ArrowRight } from "lucide-react";
+import type { Locale } from "@/lib/i18n";
+import { WidgetFor, type WidgetId } from "@/components/tools/widget-for";
 
 export type Block =
   | { t: "p"; text: string }
@@ -35,7 +37,9 @@ export type Block =
   /** Картинка. id — имя файла без расширения; brief — что должно быть на картинке (для автора). */
   | { t: "figure"; id: string; alt: string; caption?: string; brief: string; aspect?: "16/9" | "4/3" | "1/1" | "3/4" }
   /** Карточка-переход на инструмент или игру посреди текста. */
-  | { t: "cta"; href: string; title: string; text: string; button: string };
+  | { t: "cta"; href: string; title: string; text: string; button: string }
+  /** Интерактив прямо в тексте (мини-тест, демонстрация). Строки — в словаре компонента, по языкам. */
+  | { t: "widget"; id: WidgetId };
 
 export interface BlockSection {
   /** Якорь для оглавления (латиница, через дефис). */
@@ -130,7 +134,7 @@ export interface BlockLabels {
   fact: string;
 }
 
-function BlockView({ b, pagePath, labels }: { b: Block; pagePath: string; labels: BlockLabels }) {
+function BlockView({ b, pagePath, labels, lang }: { b: Block; pagePath: string; labels: BlockLabels; lang: Locale }) {
   switch (b.t) {
     case "p":
       return <p><Inline text={b.text} /></p>;
@@ -307,26 +311,42 @@ function BlockView({ b, pagePath, labels }: { b: Block; pagePath: string; labels
           </span>
         </Link>
       );
+    case "widget":
+      return (
+        <div className="not-prose my-8">
+          <WidgetFor id={b.id} lang={lang} />
+        </div>
+      );
   }
 }
 
-export function Blocks({ blocks, pagePath, labels }: { blocks: Block[]; pagePath: string; labels: BlockLabels }) {
+export function Blocks({ blocks, pagePath, labels, lang = "en" }: { blocks: Block[]; pagePath: string; labels: BlockLabels; lang?: Locale }) {
   return (
     <>
       {blocks.map((b, i) => (
-        <BlockView key={i} b={b} pagePath={pagePath} labels={labels} />
+        <BlockView key={i} b={b} pagePath={pagePath} labels={labels} lang={lang} />
       ))}
     </>
   );
 }
 
-export function BlockSections({ sections, pagePath, labels }: { sections: BlockSection[]; pagePath: string; labels: BlockLabels }) {
+export function BlockSections({
+  sections,
+  pagePath,
+  labels,
+  lang = "en",
+}: {
+  sections: BlockSection[];
+  pagePath: string;
+  labels: BlockLabels;
+  lang?: Locale;
+}) {
   return (
     <>
       {sections.map((s) => (
         <section key={s.id} id={s.id} className="scroll-mt-24">
           <h2>{s.h2}</h2>
-          <Blocks blocks={s.blocks} pagePath={pagePath} labels={labels} />
+          <Blocks blocks={s.blocks} pagePath={pagePath} labels={labels} lang={lang} />
         </section>
       ))}
     </>
@@ -384,7 +404,7 @@ export function countWords(sections: BlockSection[]): number {
         case "mythFact": b.items.forEach((x) => texts.push(x.myth, x.fact)); break;
         case "compare": texts.push(...b.good.items, ...b.bad.items); break;
         case "cta": texts.push(b.title, b.text); break;
-        case "figure": break;
+        case "figure": case "widget": break;
       }
     }
   }
