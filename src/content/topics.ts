@@ -134,6 +134,13 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
     },
   },
   uk: {
+    attention: {
+      slug: "uvaha",
+      name: "Увага і концентрація",
+      h1: "Увага і концентрація: що допомагає зосередитися",
+      title: "Увага і концентрація: як працює увага",
+      description: "Як працює увага, чому багатозадачність коштує дорого і які прийоми зосередження підтримують дослідження.",
+    },
     thinking: {
       slug: "myslennia",
       name: "Як влаштоване мислення",
