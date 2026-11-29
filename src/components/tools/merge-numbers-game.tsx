@@ -132,7 +132,19 @@ const UK: Strings = {
   board: "Поле з числами. Зсувайте плитки стрілками.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, qa: EN };
+const DE: Strings = {
+  score: "Punkte",
+  best: "Rekord",
+  start: "Start",
+  newGame: "Neues Spiel",
+  over: (s) => `Keine Züge mehr · ${s} Punkte – noch einmal`,
+  won: "Sie haben 2048 erreicht!",
+  keepGoing: "Weiterspielen",
+  hint: "Schieben Sie mit den Pfeiltasten oder per Wischen alle Kacheln. Zwei Kacheln mit derselben Zahl verschmelzen zu einer. Planen Sie ein paar Züge voraus: Halten Sie die größte Kachel in einer Ecke und bauen Sie auf sie zu.",
+  board: "Zahlenfeld. Bewegen Sie die Kacheln mit den Pfeiltasten.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, qa: EN };
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

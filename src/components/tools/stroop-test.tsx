@@ -137,7 +137,31 @@ const UK: Strings = {
   ms: "мс",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, qa: EN };
+// Немецкий: «Grün» и «Gelb» начинаются на G — клавиши 1–4, как у uk.
+const DE: Strings = {
+  colors: {
+    red: { label: "Rot", hotkey: "1" },
+    green: { label: "Grün", hotkey: "2" },
+    blue: { label: "Blau", hotkey: "3" },
+    yellow: { label: "Gelb", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Ein Farbwort erscheint in farbiger Schrift. Klicken Sie auf die ",
+    "Schriftfarbe",
+    `, nicht auf das Wort. ${n} Wörter – so schnell und genau wie möglich. Tastatur: ${keys}.`,
+  ],
+  start: "Stroop-Test starten",
+  effect: "Ihr Stroop-Effekt",
+  matching: "Passend",
+  mismatched: "Nicht passend",
+  accuracy: "Genauigkeit",
+  again: "Noch einmal",
+  explain: "Der Stroop-Effekt zeigt, wie viel langsamer Sie antworten, wenn Wort und Schriftfarbe nicht übereinstimmen. Gezählt werden nur richtige Antworten.",
+  smallest: "Ihr bisher kleinster Effekt:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, qa: EN };
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

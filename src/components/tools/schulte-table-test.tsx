@@ -70,7 +70,19 @@ const UK: Strings = {
   sec: "с",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, qa: EN };
+const DE: Strings = {
+  grid: "Feld:",
+  find: "Suchen Sie",
+  errors: (n) => `Fehler ${n}`,
+  best: (n) => `Rekord ${n}×${n}:`,
+  result: (secs, e) => `${secs} s · ${e} Fehler – noch einmal`,
+  start: (n) => `Start ${n}×${n}`,
+  hint: (total) =>
+    `Klicken Sie die Zahlen von 1 bis ${total} der Reihe nach an. Halten Sie den Blick möglichst in der Mitte der Tabelle und suchen Sie die nächste Zahl mit dem peripheren Sehen.`,
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, qa: EN };
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

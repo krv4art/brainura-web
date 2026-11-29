@@ -189,7 +189,44 @@ const UK: Strings = {
     `Кожна правильна відповідь додає ${m === "grid" ? "ще одну клітинку" : "ще одну цифру"}. На кожній довжині дві спроби: тест закінчується після двох помилок поспіль. Рекорд зберігається на вашому пристрої.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, qa: EN };
+const DE: Strings = {
+  modes: { digits: "Zahlen", backwards: "Zahlen rückwärts", grid: "Felder-Reihenfolge" },
+  modeGroup: "Testmodus",
+  best: "Rekord:",
+  length: "Länge",
+  lastTry: " · letzter Versuch",
+  unit: (m, n) => `${n} ${m === "grid" ? "Felder" : "Ziffern"}`,
+  unitWord: (m) => (m === "grid" ? "Felder" : "Ziffern"),
+  cell: (n) => `Feld ${n}`,
+  typeInOrder: "Geben Sie die Ziffern in derselben Reihenfolge ein",
+  typeReverse: "Geben Sie die Ziffern in umgekehrter Reihenfolge ein",
+  check: "Prüfen",
+  tapInOrder: (d, t) => `Tippen Sie die Felder in derselben Reihenfolge an (${d}/${t})`,
+  intro: {
+    grid: "Felder leuchten nacheinander auf. Tippen Sie sie danach in derselben Reihenfolge an.",
+    backwards: "Ziffern erscheinen nacheinander. Geben Sie sie danach rückwärts ein: Aus 4 7 1 wird 174.",
+    digits: "Ziffern erscheinen nacheinander. Geben Sie sie danach in derselben Reihenfolge ein.",
+  },
+  start: "Start",
+  correct: "Richtig!",
+  notQuite: "Nicht ganz",
+  next: (w) => `Weiter: ${w}.`,
+  sequenceWas: "Die Folge war",
+  cellsOrder: " (Felder von links nach rechts, von oben nach unten gezählt)",
+  oneMore: (w) => `. Noch ein Versuch mit ${w}.`,
+  cont: "Weiter",
+  yourSpan: "Ihre Merkspanne",
+  tryAgain: "Noch einmal",
+  typical: {
+    digits: "Die meisten Erwachsenen merken sich etwa 6 bis 8 Ziffern in Reihenfolge.",
+    backwards: "Rückwärts ist es schwerer: Die meisten Erwachsenen schaffen etwa 4 bis 6 Ziffern.",
+    grid: "Bei solchen Reihenfolge-Aufgaben wiederholen die meisten Erwachsenen etwa 5 bis 7 Felder.",
+  },
+  note: (m) =>
+    `Jede richtige Antwort fügt ${m === "grid" ? "ein Feld" : "eine Ziffer"} hinzu. Auf jeder Länge haben Sie zwei Versuche; nach zwei Fehlern in Folge endet der Test. Ihre beste Merkspanne wird auf diesem Gerät gespeichert.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, qa: EN };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

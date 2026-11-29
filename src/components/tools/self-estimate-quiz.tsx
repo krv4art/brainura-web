@@ -152,7 +152,42 @@ function plural(n: number, one: string, few: string, many: string) {
   return many;
 }
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, qa: EN };
+const DE: Strings = {
+  title: "Probieren Sie es selbst: Schätzen Sie zuerst Ihr Ergebnis",
+  intro: "Zehn kurze Fragen zu Logik und Allgemeinwissen. Schätzen Sie vor dem Start, wie viele Sie richtig beantworten. Am Ende sehen Sie den Abstand zwischen Schätzung und Ergebnis.",
+  start: "Start",
+  estimateQ: "Wie viele der 10 Fragen werden Sie wohl richtig beantworten?",
+  estimateHint: "Wählen Sie eine Zahl. Eine falsche Schätzung gibt es nicht.",
+  progress: (i, n) => `Frage ${i} von ${n}`,
+  resultTitle: "Ihre Schätzung und Ihr Ergebnis",
+  guessed: "Geschätzt",
+  scored: "Erreicht",
+  verdict: {
+    over: (d) => `Sie haben sich um ${d} ${d === 1 ? "Antwort" : "Antworten"} überschätzt.`,
+    under: (d) => `Sie haben sich um ${d} ${d === 1 ? "Antwort" : "Antworten"} unterschätzt.`,
+    close: "Ihre Schätzung lag höchstens eine Antwort neben dem Ergebnis. Das ist eine gute Selbsteinschätzung.",
+  },
+  why: "Ein einzelnes Quiz sagt wenig über Sie aus: Der Effekt beschreibt Durchschnitte über viele Menschen, und zehn Fragen sind ein grobes Maß. Nützlich ist die Gewohnheit, ein Gefühl von Sicherheit mit einem Ergebnis abzugleichen.",
+  review: "Antworten",
+  yourAnswer: "Ihre Antwort",
+  correct: "richtig",
+  again: "Noch einmal",
+  privacy: "Ihre Antworten werden nirgendwohin gesendet und nicht gespeichert.",
+  questions: [
+    { q: "Ein Heft und ein Stift kosten zusammen 1,10 €. Das Heft kostet 1,00 € mehr als der Stift. Wie viel kostet der Stift?", options: ["10 Cent", "5 Cent", "1 Cent", "15 Cent"], answer: 1 },
+    { q: "5 Drucker drucken 5 Seiten in 5 Minuten. Wie lange brauchen 100 Drucker für 100 Seiten?", options: ["100 Minuten", "20 Minuten", "5 Minuten", "1 Minute"], answer: 2 },
+    { q: "Ein Algenteppich auf einem Teich verdoppelt jeden Tag seine Größe. Am 48. Tag bedeckt er den ganzen Teich. An welchem Tag bedeckte er die Hälfte?", options: ["Am 24. Tag", "Am 47. Tag", "Am 36. Tag", "Am 46. Tag"], answer: 1 },
+    { q: "Welcher Planet ist der Sonne am nächsten?", options: ["Venus", "Mars", "Merkur", "Erde"], answer: 2 },
+    { q: "„Alle Rosen sind Blumen. Manche Blumen verwelken schnell. Also verwelken manche Rosen schnell.“ Folgt der Schluss aus den Voraussetzungen?", options: ["Ja, er muss stimmen", "Nein, er folgt nicht", "Nur im Sommer", "Ja, wenn es viele Rosen gibt"], answer: 1 },
+    { q: "Welche Zahl kommt als Nächstes: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Annas Mutter hat vier Kinder: Frühling, Sommer und Herbst. Wie heißt das vierte Kind?", options: ["Winter", "Anna", "Jahreszeit", "Das lässt sich nicht wissen"], answer: 1 },
+    { q: "Eine Uhr zeigt 3:15. Wie groß ist der Winkel zwischen Stunden- und Minutenzeiger?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Eine faire Münze ist fünfmal hintereinander auf Kopf gelandet. Wie groß ist die Chance auf Kopf beim nächsten Wurf?", options: ["Unter 50 %", "Genau 50 %", "Über 50 %", "Etwa 3 %"], answer: 1 },
+    { q: "Ein Lichtjahr ist eine Einheit der …", options: ["Zeit", "Entfernung", "Geschwindigkeit", "Helligkeit"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, qa: EN };
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

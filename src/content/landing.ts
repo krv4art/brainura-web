@@ -412,7 +412,133 @@ const UK: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, qa: EN };
+// Deutsch (29.11.2026). Anrede „Sie“ wie in der App; Spielnamen aus exercise_names/de.dart.
+// Screenshots vorerst englisch: das deutsche Store-Set ist veraltet („17 Übungen“) — neue Aufnahmen
+// mit `capture_web.py --lang de` (STATUS_de.md).
+const DE: Landing = {
+  meta: {
+    title: "Brainura – Gehirnjogging in 5 Minuten am Tag",
+    description:
+      "Trainieren Sie Ihr Gehirn in fünf Minuten am Tag: 26 kurze Spiele für Gedächtnis, Konzentration, Denktempo und Logik. 41 Sprachen, Tagesplan, Serien, ohne Werbung.",
+  },
+  badge: "26 Denkspiele · Ohne Werbung",
+  h1: { before: "Trainieren Sie Ihr Gehirn ", nowrap: "5 Minuten", accent: " am Tag", after: "." },
+  lead:
+    "Brainura ist eine Sammlung kurzer Denkspiele für Gedächtnis, Konzentration, Tempo und Logik. Spielen Sie allein oder fordern Sie Freunde heraus, folgen Sie einem Tagesplan und sehen Sie zu, wie Ihre Serie wächst. Ohne Werbung.",
+  stores: {
+    playTop: "Jetzt bei",
+    playName: "Google Play",
+    appleTop: "Laden im",
+    appleName: "App Store",
+    chromeTop: "Zu Chrome hinzufügen",
+    chromeName: "Chrome-Erweiterung",
+    note: "Kostenlose Installation · 13 Spiele sind kostenlos und bleiben es",
+  },
+  areas: ["Gedächtnis", "Konzentration", "Denktempo", "Logik", "Emotionale Intelligenz"],
+  screenshots: {
+    title: "So sieht es aus",
+    lead: "Ein Blick in die Android-App: Ihr tägliches Training, die Arena, der Spielekatalog und Ihre Belohnungen.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Ihr tägliches 5-Minuten-Training" },
+      { src: "/screenshots/shot-2.jpg", caption: "Live-Duelle mit Freunden" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 Spiele – für jede Fähigkeit eines" },
+      { src: "/screenshots/shot-4.jpg", caption: "Level, die mit Ihnen mitwachsen" },
+      { src: "/screenshots/shot-5.jpg", caption: "XP sammeln, Erfolge freischalten" },
+    ],
+  },
+  features: {
+    title: "Was",
+    accent: "drin ist",
+    lead:
+      "Kurze Spiele nach klassischen Aufgaben der kognitiven Psychologie, sortiert nach der Fähigkeit, die sie trainieren: Gedächtnis, Konzentration, Denktempo, Logik und emotionale Intelligenz.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 Denkspiele",
+        body:
+          "Stroop-Test, Schulte-Tabellen, Gedächtnismatrix, Sudoku, Anagramme, Gesichter lesen und viele mehr. Jedes trainiert Gedächtnis, Konzentration, Tempo, Logik oder emotionale Intelligenz. 13 Spiele sind kostenlos und bleiben es, der Rest gehört zu Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Ein Tagesplan für fünf Minuten",
+        body: "Kurze Einheiten, ein Programm für jeden Tag und Erinnerungen, die Sie selbst steuern. Bauen Sie Ihre Serie auf, ohne den Abend zu opfern.",
+      },
+      {
+        icon: "users",
+        title: "Duelle mit Freunden",
+        body:
+          "Bei der täglichen Herausforderung der Arena lösen alle dieselbe Aufgabe, im Live-Duell treten Sie direkt gegen Freunde an. Auf Android verfügbar.",
+      },
+      {
+        icon: "target",
+        title: "Schwierigkeit, die sich anpasst",
+        body:
+          "Die meisten Spiele haben bis zu 80 Level. Läuft es gut, steigt das Level, läuft es schlecht, wird es leichter: fordernd genug gegen Langeweile, aber ohne Sackgassen.",
+      },
+      {
+        icon: "trophy",
+        title: "Serien, XP und Erfolge",
+        body: "Über 100 Erfolge, tägliche Serien und Erfahrungspunkte machen Ihre Regelmäßigkeit sichtbar.",
+      },
+      {
+        icon: "shield",
+        title: "Ohne Werbung, 41 Sprachen",
+        body:
+          "Keine Werbung zwischen den Spielen. Die App gibt es in 41 Sprachen – von Englisch und Spanisch bis Finnisch, Hindi und Thai.",
+      },
+    ],
+  },
+  faq: {
+    title: "Häufige Fragen",
+    lead: "Kurze Antworten. Wenn noch etwas unklar ist, finden Sie mehr auf der {support}.",
+    supportLink: "Hilfeseite",
+    items: [
+      {
+        q: "Wie viel Zeit braucht das?",
+        a: "Eine Einheit dauert etwa fünf Minuten: Wählen Sie ein beliebiges Spiel oder folgen Sie dem Tagesplan. Wenn Sie Lust haben, spielen Sie länger.",
+      },
+      {
+        q: "Beruht das wirklich auf Wissenschaft?",
+        a: "Die Spiele beruhen auf klassischen Aufgaben der kognitiven Psychologie: Stroop-Test, Schulte-Tabellen, Übungen zur Reaktionszeit und zum Arbeitsgedächtnis. Brainura ist eine App zum Trainieren und zur Unterhaltung, kein Medizinprodukt, und wir behaupten nicht, dass sie eine Krankheit erkennt, behandelt oder verhindert.",
+      },
+      {
+        q: "Was kostet die App?",
+        a: "Die Installation ist kostenlos. 13 Spiele sind kostenlos und bleiben es. Die übrigen Spiele gehören zu Premium – einem Abo, das Sie auf Android monatlich oder jährlich abschließen können. Die Preise hängen vom Land ab und stehen im App-Store (in den USA zum Beispiel 5,99 $ im Monat oder 21,99 $ im Jahr). Die iPhone-App ist derzeit kostenlos.",
+      },
+      {
+        q: "Brauche ich ein Konto?",
+        a: "Nein. Es gibt keine Registrierung: App öffnen und loslegen. Die meisten Spiele funktionieren offline; für die Arena und einige andere Funktionen brauchen Sie Internet.",
+      },
+      {
+        q: "Wird der Fortschritt zwischen iPhone und Android synchronisiert?",
+        a: "Noch nicht. Brainura hat keine Konten, daher bleibt Ihr Fortschritt auf dem Gerät, auf dem Sie ihn erspielt haben. Abos werden über Apple oder Google gekauft, ein Kauf auf einer Plattform wird also nicht automatisch auf die andere übertragen.",
+      },
+      {
+        q: "Für wen ist die App gedacht?",
+        a: "Für alle, die ein kurzes tägliches Training für den Kopf suchen. Die Schwierigkeit reicht von leicht bis sehr schwer – Einsteiger finden ihr Level ebenso wie Rätselfans.",
+      },
+      {
+        q: "Was ist die Chrome-Erweiterung?",
+        a: "Eine kostenlose Erweiterung mit 6 Spielen für eine kurze Denkpause bei der Arbeit. Sie installieren sie über die Schaltfläche oben aus dem Chrome Web Store.",
+      },
+    ],
+  },
+  cta: {
+    title: "Starten Sie heute Ihre erste Fünf-Minuten-Einheit",
+    body: "Die Installation ist kostenlos. 13 Spiele sind kostenlos und bleiben es.",
+    play: "Jetzt bei Google Play",
+    apple: "Laden im App Store",
+    chrome: "Chrome-Erweiterung hinzufügen",
+    help: "Brauchen Sie Hilfe? {link}.",
+    helpLink: "Support kontaktieren",
+  },
+  catalog: {
+    title: "Tests, Spiele und Artikel",
+    lead: "Probieren Sie Gehirntraining direkt im Browser aus und erfahren Sie, wie es funktioniert.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, qa: EN };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

@@ -247,9 +247,75 @@ const UK: Ui = {
   },
 };
 
+// Немецкий (de.brainura.app), 29.11.2026. Регистр — «Sie», как в приложении; кавычки „…“, разряды точкой.
+const DE: Ui = {
+  nav: { home: "Startseite", features: "Funktionen", games: "Spiele", tests: "Tests", learn: "Ratgeber", support: "Hilfe", download: "Herunterladen", menu: "Menü" },
+  footer: {
+    brainGames: "Gehirnjogging",
+    brainTests: "Gehirntests",
+    learn: "Ratgeber",
+    privacy: "Datenschutzerklärung",
+    terms: "Nutzungsbedingungen",
+    support: "Hilfe",
+    rights: "Alle Rechte vorbehalten.",
+  },
+  faq: "Häufige Fragen",
+  sources: "Quellen",
+  tryNext: "Probieren Sie auch",
+  store: { play: "Jetzt bei Google Play", appStore: "Laden im App Store", chrome: "Zu Chrome hinzufügen", note: "Kostenlos · ohne Werbung · ohne Konto" },
+  article: {
+    team: "Brainura-Team",
+    minRead: (n) => `${n} Min. Lesezeit`,
+    toc: "In diesem Artikel",
+    takeaways: "Das Wichtigste in Kürze",
+    updated: "Aktualisiert",
+  },
+  blocks: { callout: { tip: "Tipp", note: "Gut zu wissen", warning: "Achtung" }, myth: "Mythos", fact: "Was die Forschung sagt" },
+  hub: {
+    homeTitle: "Gehirnjogging und Tests fürs Gehirn",
+    homeLead: "Kostenlose Online-Tests, kurze Denkspiele und verständliche Artikel über Gedächtnis, Konzentration und Lesen.",
+    testsTitle: "Gedächtnis- und Konzentrationstests online",
+    testsLead: "Schnelle Tests nach klassischen Aufgaben der kognitiven Psychologie. Ohne Anmeldung, Ihr bestes Ergebnis bleibt auf Ihrem Gerät gespeichert.",
+    gamesTitle: "Gehirnjogging für Erwachsene",
+    gamesLead: "Kurze tägliche Denkspiele für Gedächtnis, Konzentration, Tempo und Logik in der App Brainura.",
+    learnTitle: "Ratgeber",
+    learnLead: "Verständliche Artikel über Gedächtnis, Konzentration und Lesen – mit Studien hinter jeder Aussage.",
+    takeTest: "Zum Test",
+    read: "Lesen",
+    about: "Mehr erfahren",
+  },
+  game: {
+    free: "Kostenlos in der App",
+    premium: "Premium-Spiel",
+    howToPlay: (n) => `So spielen Sie ${n}`,
+    playIn: (n) => `${n} in Brainura spielen`,
+    playInBody: "Eines von 26 kurzen Denkspielen, deren Level sich Ihrem Können anpassen. Fünf Minuten am Tag, ohne Werbung und ohne Konto.",
+    playHere: (n) => `${n} online spielen – direkt hier`,
+  },
+  skills: { Memory: "Gedächtnis", Attention: "Konzentration", Speed: "Tempo", Logic: "Logik", Language: "Sprache", Emotions: "Emotionen" },
+  download: {
+    title: "Fünf Minuten Gehirnjogging am Tag",
+    body: "Brainura bietet 26 kurze Spiele für Gedächtnis, Konzentration, Tempo und Logik – ohne Werbung und ohne große Versprechen.",
+  },
+  promo: {
+    title: "Mehr Gehirnjogging in der App",
+    body: "Brainura bietet 26 kurze Spiele für Gedächtnis, Konzentration, Tempo und Logik, einen Tagesplan und Level, die sich Ihnen anpassen. 13 Spiele sind kostenlos.",
+  },
+  notFound: { title: "Seite nicht gefunden", body: "Diese Seite gibt es nicht oder sie ist umgezogen.", home: "Zur Startseite" },
+  consent: {
+    text: "Wir verwenden Cookies von Google Analytics, um zu sehen, welche Seiten nützlich sind. Für Werbung wird nichts genutzt.",
+    accept: "Akzeptieren",
+    decline: "Ablehnen",
+    more: "Datenschutzerklärung",
+    settings: "Cookie-Einstellungen",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
   uk: UK,
+  de: DE,
   qa: EN,
 };

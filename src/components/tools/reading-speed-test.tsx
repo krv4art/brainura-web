@@ -375,7 +375,98 @@ const UK_READING: ReadingLocale = {
   strings: UK_STRINGS,
 };
 
-const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, qa: EN_READING };
+// Deutsch (29.11.2026): 🔒 Norm aus IReST (Trauzettel-Klosinski & Dietz, 2012, IOVS 53(9):5452–5461, Table 2):
+// Deutsch 179 Wörter/Min., 18–35 Jahre, LAUTES Lesen — die Skala sagt das ausdrücklich. Texte auf Deutsch
+// geschrieben (nicht übersetzt), Wörter werden aus dem Text gezählt.
+const DE_PASSAGES: Passage[] = [
+  {
+    key: "bees",
+    label: "Bienen",
+    title: "Der Tanz der Honigbiene",
+    paragraphs: [
+      "Findet eine Honigbiene eine Wiese voller Blüten, behält sie den Fund nicht für sich. Zurück im Stock führt sie auf der senkrechten Wabe einen Tanz auf, der ihren Schwestern zeigt, wohin sie fliegen sollen. Entschlüsselt hat ihn der österreichische Forscher Karl von Frisch, der dafür 1973 den Nobelpreis für Physiologie oder Medizin erhielt.",
+      "Liegen die Blüten nah am Stock, tanzt die Biene im Kreis. Für weiter entfernte Nahrung wechselt sie zum Schwänzeltanz: Sie läuft eine kurze gerade Strecke, wackelt dabei mit dem Hinterleib hin und her, kehrt in einem Bogen zurück und wiederholt den Lauf.",
+      "Die Richtung des geraden Laufs verrät, wo das Futter liegt. Senkrecht nach oben bedeutet „flieg zur Sonne“, vierzig Grad nach rechts geneigt heißt „flieg vierzig Grad rechts von der Sonne“. Die Dauer des Schwänzelns zeigt die Entfernung: Je länger die Biene schwänzelt, desto weiter sind die Blüten.",
+      "Weil die Sonne über den Himmel wandert, gleichen die Bienen die Richtung laufend an. Außerdem trägt die Tänzerin den Duft der Blüten an sich, der hilft, die richtige Wiese zu erkennen.",
+    ],
+    questions: [
+      { q: "Was verrät die Richtung des Schwänzellaufs?", options: ["Wie weit das Futter entfernt ist", "In welcher Richtung zur Sonne das Futter liegt", "Wie viel Nektar die Blüten haben", "Wie viele Bienen fliegen sollen"], answer: 1 },
+      { q: "Wie zeigt der Tanz, dass die Blüten weit weg sind?", options: ["Die Biene tanzt schneller", "Die Biene summt lauter", "Das Schwänzeln dauert länger", "Die Biene dreht sich in beide Richtungen"], answer: 2 },
+      { q: "Was hilft den Bienen außer der Richtung, die richtige Wiese zu finden?", options: ["Der Blütenduft an der Tänzerin", "Die Farbe ihrer Flügel", "Ein lautes Geräusch", "Spuren auf der Wabe"], answer: 0 },
+    ],
+  },
+  {
+    key: "leap",
+    label: "Schaltjahr",
+    title: "Wozu es Schaltjahre gibt",
+    paragraphs: [
+      "Das Jahr, nach dem sich die Jahreszeiten richten, dauert etwa 365,2422 Tage und nicht genau 365. Der zusätzliche Vierteltag wirkt wie eine Kleinigkeit, doch ein Kalender ohne Korrektur fällt alle vier Jahre um ungefähr einen Tag hinter die Natur zurück.",
+      "Julius Caesar führte im Jahr 46 vor Christus eine einfache Regel ein: Jedes vierte Jahr bekommt einen zusätzlichen Tag. Das mittlere Jahr dauerte nun 365,25 Tage und war damit etwa elf Minuten zu lang. Bis zum 16. Jahrhundert hatte sich die Frühlings-Tagundnachtgleiche um fast zehn Tage verschoben.",
+      "Im Jahr 1582 ließ Papst Gregor XIII. den Kalender reformieren: Zehn Tage im Oktober fielen weg, und die Regel wurde verfeinert. Jahre, die durch hundert teilbar sind, gelten nur dann als Schaltjahre, wenn sie auch durch vierhundert teilbar sind. Deshalb war 1900 kein Schaltjahr, 2000 aber schon.",
+    ],
+    questions: [
+      { q: "Warum fällt ein Kalender mit 365 Tagen langsam hinter die Jahreszeiten zurück?", options: ["Die Erde dreht sich langsamer", "Das echte Jahr ist etwas länger als 365 Tage", "Die Monate haben unterschiedlich viele Tage", "Die Tagundnachtgleiche wandert jedes Jahr um eine Woche"], answer: 1 },
+      { q: "Welches dieser Jahre war kein Schaltjahr?", options: ["1600", "1900", "2000", "2024"], answer: 1 },
+      { q: "Wie viele Tage fielen bei der Reform von 1582 weg?", options: ["Drei", "Sieben", "Zehn", "Dreißig"], answer: 2 },
+    ],
+  },
+  {
+    key: "lighthouse",
+    label: "Leuchttürme",
+    title: "Die Linse, die die Küsten erhellte",
+    paragraphs: [
+      "Lange Zeit war das Licht der Leuchttürme zu schwach. Zuerst brannten auf den Türmen Holz und Kohle, später Öllampen mit Spiegeln aus Metall. Doch ein großer Teil des Lichts ging trotzdem in den Himmel oder wurde vom Metall geschluckt.",
+      "Im Jahr 1822 schlug der französische Physiker Augustin Jean Fresnel eine andere Lösung vor. Eine gewöhnliche Linse dieser Größe wäre riesig und schwer geworden, und das dicke Glas hätte Licht verschluckt. Fresnel erkannte, dass nur die gewölbte Oberfläche einer Linse das Licht bricht. Er zerlegte die Linse in dünne Ringe und ordnete sie stufenweise um eine kleine Linse in der Mitte an. So wirkte sie wie eine riesige Linse, brauchte aber viel weniger Glas.",
+      "Die erste Fresnel-Linse wurde 1823 im Leuchtturm von Cordouan in Frankreich eingebaut. Schiffe sahen das Licht nun aus viel größerer Entfernung. Heute steckt Fresnels Idee in Ampeln, Scheinwerfern und flachen Lupen aus Kunststoff.",
+    ],
+    questions: [
+      { q: "Worin bestand Fresnels wichtigste Idee?", options: ["Metall spiegelt besser als Glas", "Nur die gewölbte Oberfläche einer Linse bricht das Licht", "Öl brennt heller als Kohle", "Leuchttürme müssen höher sein"], answer: 1 },
+      { q: "Wo wurde die erste Fresnel-Linse eingebaut?", options: ["In einem Hafen bei Paris", "An der englischen Küste", "Im Leuchtturm von Cordouan in Frankreich", "In einem Leuchtturm in Italien"], answer: 2 },
+      { q: "Wo wird Fresnels Idee heute genutzt?", options: ["In Uhren", "In Ampeln und Scheinwerfern", "In Kompassen", "In Segeln"], answer: 1 },
+    ],
+  },
+];
+
+const DE_STRINGS: Strings = {
+  chooseText: "Text auswählen",
+  text: "Text:",
+  bestLabel: "Rekord:",
+  best: (w) => `${w} Wörter/Min.`,
+  intro: (title, words) =>
+    `„${title}“, ${words} Wörter. Lesen Sie in Ihrem normalen Tempo, so als wollten Sie sich das Gelesene merken. Beantworten Sie danach drei Fragen, ohne in den Text zu schauen.`,
+  start: "Lesen starten",
+  done: "Fertig gelesen",
+  quizHint: "Beantworten Sie drei Fragen, ohne in den Text zu schauen.",
+  seeResult: "Ergebnis anzeigen",
+  yourSpeed: "Ihre Lesegeschwindigkeit",
+  wpm: "Wörter/Min.",
+  summary: (w, secs) => `${w} Wörter in ${secs} s · Verständnis: `,
+  understanding: (c, n) => `${c} von ${n}`,
+  average: (n) => `Richtwert (laut) ${n}`,
+  verdict: {
+    skim: "Das ist deutlich schneller als normales Lesen – vermutlich haben Sie den Text nur überflogen.",
+    missed: "Ihnen sind einige Details entgangen. Lesetempo zählt nur zusammen mit Verständnis – versuchen Sie es noch einmal etwas langsamer.",
+    slow: "Langsamer als der übliche Bereich. Für gründliches Lesen ist das normal, und bei leichten Texten steigt das Tempo mit Übung.",
+    typical: (lo, hi) => `Im üblichen Bereich für Erwachsene: etwa ${lo} bis ${hi} Wörter pro Minute.`,
+    fast: "Schneller als die meisten Erwachsenen – und dabei mit gutem Verständnis.",
+  },
+  answer: "Antwort:",
+  another: "Anderer Text",
+  again: "Noch einmal lesen",
+  note: (skim) =>
+    `Die Zeit läuft von „Lesen starten“ bis „Fertig gelesen“. Ihr bestes Ergebnis wird auf Ihrem Gerät gespeichert, wenn Sie mindestens zwei von drei Fragen richtig beantworten und nicht schneller als ${skim} Wörter pro Minute lesen (darüber ist es Überfliegen). Der Richtwert von 179 Wörtern pro Minute ist die Norm für lautes Lesen bei Erwachsenen von 18 bis 35 Jahren aus der IReST-Studie; leise lesen die meisten schneller.`,
+};
+
+const DE_READING: ReadingLocale = {
+  average: 179,
+  typical: [145, 240],
+  skim: 700,
+  scaleMax: 600,
+  passages: DE_PASSAGES,
+  strings: DE_STRINGS,
+};
+
+const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, qa: EN_READING };
 
 const countWords = (p: Passage) => [p.title, ...p.paragraphs].join(" ").split(/\s+/).filter(Boolean).length;
 

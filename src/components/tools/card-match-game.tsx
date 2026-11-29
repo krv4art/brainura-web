@@ -101,7 +101,24 @@ const UK: Strings = {
   challenge: "Зможеш краще?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, qa: EN };
+const DE: Strings = {
+  size: "Karten:",
+  pairs: (n) => `${n} Paare`,
+  moves: (n) => `${n} ${n === 1 ? "Zug" : "Züge"}`,
+  found: (d, t) => `Paare ${d}/${t}`,
+  best: "Rekord:",
+  start: "Start",
+  result: (m, s) => `${m} ${m === 1 ? "Zug" : "Züge"} · ${s} s – noch einmal`,
+  hint: "Decken Sie immer zwei Karten auf. Passende Paare bleiben offen, die anderen drehen sich wieder um. Merken Sie sich, wo welches Bild lag, und räumen Sie das Feld mit möglichst wenigen Zügen ab.",
+  card: "Karte",
+  sec: "s",
+  name: "Kartenpaare",
+  stat: (m, s) => `${m} ${m === 1 ? "Zug" : "Züge"} · ${s} s`,
+  share: (m, s) => `Kartenpaare: alle Paare in ${m} ${m === 1 ? "Zug" : "Zügen"} und ${s} s gefunden 🧠 Schaffst du das schneller?`,
+  challenge: "Schaffst du das schneller?",  // Nachricht unter Freunden – „du“
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, qa: EN };
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

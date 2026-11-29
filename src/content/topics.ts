@@ -170,6 +170,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Чи допомагають ігри для мозку, чи використовуємо ми 10 % мозку, чи існують стилі навчання — популярні твердження проти даних досліджень.",
     },
   },
+  de: {
+    // 29.11.2026: Rubriken nach den Hauptbegriffen der Artikel (Arbeitsgedächtnis, Dunning-Kruger, Pomodoro).
+    memory: {
+      slug: "gedaechtnis",
+      name: "Gedächtnis",
+      h1: "Gedächtnis: wie es funktioniert und wie man es besser nutzt",
+      title: "Gedächtnis: Artikel darüber, wie unser Gedächtnis arbeitet",
+      description: "Arbeitsgedächtnis, Kurz- und Langzeitgedächtnis, Vergessen und Merktechniken – verständlich erklärt, mit Quellen zu jeder Aussage.",
+    },
+    attention: {
+      slug: "konzentration",
+      name: "Aufmerksamkeit und Konzentration",
+      h1: "Aufmerksamkeit und Konzentration: was beim Fokussieren hilft",
+      title: "Aufmerksamkeit und Konzentration – Artikel",
+      description: "Wie Aufmerksamkeit funktioniert, warum Multitasking Zeit kostet und welche Konzentrationstechniken die Forschung stützt.",
+    },
+    thinking: {
+      slug: "denken",
+      name: "Wie Denken funktioniert",
+      h1: "Wie Denken funktioniert: Denkfehler, Heuristiken und Intuition",
+      title: "Wie Denken funktioniert: Denkfehler einfach erklärt",
+      description: "Kognitive Verzerrungen, gedankliche Abkürzungen und Intuition: Was die Psychologie über unser Denken weiß – mit kleinen Selbstversuchen.",
+    },
+    reading: {
+      slug: "lesen",
+      name: "Lesen und Lernen",
+      h1: "Lesen und Lernen: Tempo, Verständnis, Lernen",
+      title: "Lesegeschwindigkeit, Textverständnis und Lernen",
+      description: "Wie viele Wörter pro Minute Erwachsene lesen, ob Speed Reading funktioniert und wie man wirksamer lernt – nach der Leseforschung.",
+    },
+    myths: {
+      slug: "mythen-ueber-das-gehirn",
+      name: "Mythen über das Gehirn",
+      h1: "Mythen über das Gehirn: was die Forschung sagt",
+      title: "Mythen über das Gehirn im Faktencheck",
+      description: "Hilft Gehirnjogging wirklich, nutzen wir nur 10 % unseres Gehirns, gibt es Lerntypen? Populäre Behauptungen im Vergleich mit den Daten.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

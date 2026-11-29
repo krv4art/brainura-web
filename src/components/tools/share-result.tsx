@@ -59,7 +59,18 @@ const UK: Strings = {
   copy: "Скопіювати",
   copied: "Скопійовано!",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, qa: EN };
+const DE: Strings = {
+  done: "Geschafft!",
+  record: "Neuer persönlicher Rekord! 🏆",
+  nudge: "Glauben Sie, jemand schafft das besser? Schicken Sie die Herausforderung weiter.",
+  cta: "Jemanden herausfordern",
+  again: "Noch einmal",
+  via: "Herausforderung senden:",
+  copy: "Kopieren",
+  copied: "Kopiert!",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, qa: EN };
 
 export interface ShareResultProps {
   lang: Locale;

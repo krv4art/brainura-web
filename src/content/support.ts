@@ -124,7 +124,42 @@ const UK: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, qa: EN };
+// de: 29.11.2026, Schaltflächen wie in der deutschen App („Käufe wiederherstellen“, „Gefahrenzone“).
+const DE: Support = {
+  meta: { title: "Hilfe", description: "Hilfe zu Brainura: Schreiben Sie uns eine E-Mail oder finden Sie die Antwort in den häufigen Fragen." },
+  h1: { before: "Wir sind für Sie ", accent: "da" },
+  lead: "Die meisten Antworten finden Sie unten. Wenn nicht, schreiben Sie uns – wir antworten innerhalb eines Werktags.",
+  email: { title: "Hilfe per E-Mail", body: "Schreiben Sie uns jederzeit an die Adresse unten – wir lesen jede Nachricht." },
+  faqTitle: "Häufige Fragen",
+  items: [
+    {
+      q: "Wie kündige ich mein Abo?",
+      a: "Abos werden über den App Store (iOS) und Google Play (Android) verwaltet. Auf dem iPhone: Einstellungen → Ihr Name → Abonnements → Brainura → Abo kündigen. Auf Android: Google Play → Profilsymbol → Zahlungen & Abos → Abos → Brainura → Abo kündigen. Premium bleibt bis zum Ende des bezahlten Zeitraums aktiv.",
+    },
+    {
+      q: "Ich habe Premium gekauft, aber in der App ist es nicht aktiv.",
+      a: `Öffnen Sie in Brainura den Premium-Bildschirm und tippen Sie auf „Käufe wiederherstellen“. Hilft das nicht, schließen Sie die App vollständig und öffnen Sie sie erneut. Klappt es immer noch nicht? Schreiben Sie an ${SUPPORT_EMAIL} und hängen Sie den Kaufbeleg an – wir kümmern uns innerhalb von 24 Stunden darum.`,
+    },
+    {
+      q: "Kann ich meinen Fortschritt zwischen iPhone und Android übertragen?",
+      a: "Noch nicht. Brainura hat keine Konten, daher bleibt Ihr Fortschritt auf dem Gerät, auf dem Sie ihn erspielt haben. Abos werden über Apple oder Google gekauft, ein Kauf auf einer Plattform wird also nicht automatisch auf die andere übertragen.",
+    },
+    {
+      q: "Was passiert mit meinen Daten, wenn ich die App lösche?",
+      a: `Beim Deinstallieren wird alles gelöscht, was auf dem Gerät gespeichert ist. Um den Fortschritt zu löschen, ohne die App zu entfernen, öffnen Sie Einstellungen → „Gefahrenzone“ → „Fortschritt auf diesem Gerät zurücksetzen“. Sollen auch die mit unserem Server synchronisierten Daten gelöscht werden, schreiben Sie an ${SUPPORT_EMAIL} mit dem Betreff „Data Deletion Request“ – wir löschen sie innerhalb von 30 Tagen. Da Brainura keine Konten hat, nennen Sie bitte Ihren Spitznamen in der App, falls Sie einen festgelegt haben: So finden wir Ihre Daten.`,
+    },
+    {
+      q: "Wie bekomme ich mein Geld zurück?",
+      a: "Erstattungen für Abos wickeln Apple und Google selbst ab: reportaproblem.apple.com (iOS) oder play.google.com/store/account (Android). In der Regel erstatten sie nicht genutzte Abrechnungszeiträume. Wir selbst können Käufe im App Store und bei Google Play nicht erstatten.",
+    },
+    {
+      q: "Ist Brainura für ältere Menschen oder bei Demenz geeignet?",
+      a: "Brainura ist eine App für Training und Wohlbefinden, kein Medizinprodukt. Sie ist nicht dafür gedacht, kognitive Erkrankungen zu erkennen, zu behandeln oder zu heilen. Wenn Sie sich Sorgen um Ihr Gedächtnis oder Denkvermögen machen, wenden Sie sich bitte an eine Ärztin oder einen Arzt.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, qa: EN };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

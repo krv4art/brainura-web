@@ -41,7 +41,17 @@ const WORDS_UK = [
   "драбина", "полуниця", "шоколад", "молоко", "ковдра", "бджола", "книжка", "годинник",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, qa: WORDS_EN };
+// Немецкий (29.11.2026): без слов с другой анаграммой-словом (insel/linse, lampe/ampel, regal/lager, nebel/leben).
+const WORDS_DE = [
+  "garten", "blume", "sommer", "winter", "brücke", "schule", "kuchen", "apfel", "katze", "hammer",
+  "zucker", "spiegel", "flasche", "drache", "zwiebel", "tomate", "gurke", "kerze", "kamera", "rakete",
+  "gabel", "teller", "löffel", "schrank", "koffer", "pinsel", "elefant", "pinguin", "giraffe", "biene",
+  "wolke", "sonne", "fenster", "tasche", "kissen", "decke", "bleistift", "schlüssel", "brille", "fahrrad",
+  "laterne", "kompass", "honig", "zitrone", "karotte", "schnecke", "frosch", "geige", "trommel", "gitarre",
+  "banane", "muschel", "abenteuer", "freund", "teppich", "erdbeere", "schokolade", "regenbogen",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, qa: WORDS_EN };
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -111,7 +121,19 @@ const UK: Strings = {
   sec: "с",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, qa: EN };
+const DE: Strings = {
+  words: (n) => `${n} ${n === 1 ? "Wort" : "Wörter"}`,
+  best: "Rekord:",
+  start: "Start · 60 s",
+  result: (n) => `${n} ${n === 1 ? "Wort" : "Wörter"} in 60 s – noch einmal`,
+  skip: "Überspringen",
+  clear: "Löschen",
+  answerWas: (w) => `Das Wort war „${w.charAt(0).toUpperCase()}${w.slice(1)}“`, // Substantive groß
+  hint: "Bilden Sie aus den vertauschten Buchstaben in 60 Sekunden so viele Wörter wie möglich. Tippen Sie die Buchstaben der Reihe nach an oder schreiben Sie das Wort einfach mit der Tastatur. Kommen Sie nicht weiter, überspringen Sie es: Die Uhr läuft weiter, also verweilen Sie nicht zu lange bei einem Wort.",
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, qa: EN };
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
