@@ -7,9 +7,10 @@ import { UK_TESTS } from "./uk-tests";
 import { UK_GAMES } from "./uk-games";
 import { UK_GAMES_2 } from "./uk-games-2";
 import { UK_ARTICLES } from "./uk-articles";
+import { UK_ARTICLES_2 } from "./uk-articles-2";
 
 export const UK: LocaleContent = {
   tests: UK_TESTS,
   games: [...UK_GAMES, ...UK_GAMES_2],
-  articles: UK_ARTICLES,
+  articles: [...UK_ARTICLES, ...UK_ARTICLES_2],
 };
