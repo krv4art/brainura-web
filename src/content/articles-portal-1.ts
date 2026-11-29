@@ -73,17 +73,17 @@ export const PORTAL_ARTICLES_1: Article[] = [
     blurb: "What working memory is, how the Baddeley model explains it and how much it holds.",
     title: "Working Memory: What It Is, the Baddeley Model and Examples",
     description:
-      "Working memory is the mind’s scratchpad: it holds a few things for seconds while you use them. The Baddeley model, capacity, examples and whether training helps.",
+      "Working memory is the mind’s scratchpad: it holds a few things for seconds while you use them. The Baddeley model, capacity, examples and if training helps.",
     h1: "Working memory: what it is and how it works",
     cluster: "working memory · what is working memory · working memory model · baddeley working memory · working memory vs short term memory",
     lead:
       "Working memory is the small mental workspace where you hold information for a few seconds while you do something with it: add numbers in your head, follow directions, keep track of a conversation. It holds only a handful of items at once, and almost everything you think about passes through it.",
     takeaways: [
-      "**Working memory** holds a small amount of information for seconds and lets you work with it. Short-term memory only holds; working memory holds and manipulates.",
+      "In one line: it **holds a small amount of information for seconds and lets you work with it**. Short-term memory only holds; this workspace holds and manipulates.",
       "The best-known explanation is the **Baddeley and Hitch model**: a central executive that directs attention, plus stores for sounds and words, images and places, and an episodic buffer that binds them together.",
       "Capacity is small: the classic figure is **7 ± 2** items, but later research puts it closer to **about 4** chunks.",
-      "Training on working memory tasks makes you better at those tasks. Evidence that it boosts intelligence or school grades is weak.",
-      "Want to see yours? The backwards digits mode of the [memory test](/tests/memory-test) is a classic working memory task.",
+      "Practising memory-span tasks makes you better at those tasks. Evidence that it boosts intelligence or school grades is weak.",
+      "Want to see yours? The backwards digits mode of the [memory test](/tests/memory-test) is a classic task of this kind.",
     ],
     sections: [
       {
@@ -92,15 +92,15 @@ export const PORTAL_ARTICLES_1: Article[] = [
         blocks: [
           {
             t: "p",
-            text: "In simple terms, working memory is the part of memory you think with. When you read the start of this sentence and still have it in mind by the end, that is working memory. When you hear a phone number and keep it long enough to type it, that is working memory too.",
+            text: "In simple terms, working memory is the part of memory you think with. When you read the start of this sentence and still have it in mind by the end, you are using it. When you hear a phone number and keep it long enough to type it, you are using it too.",
           },
           {
             t: "p",
-            text: "The term was popularised by psychologists **Alan Baddeley and Graham Hitch** in 1974. Their point was that the mind does not just store things briefly; it keeps them active so they can be used for reasoning, understanding and learning. That is why working memory is often described as a mental **workspace** or **scratchpad**.",
+            text: "The term was popularised by psychologists **Alan Baddeley and Graham Hitch** in 1974. Their point was that the mind does not just store things briefly; it keeps them active so they can be used for reasoning, understanding and learning. That is why it is often described as a mental **workspace** or **scratchpad**.",
           },
           {
             t: "h3",
-            text: "Everyday examples of working memory",
+            text: "Working memory examples from everyday life",
           },
           {
             t: "ul",
@@ -125,7 +125,7 @@ export const PORTAL_ARTICLES_1: Article[] = [
         blocks: [
           {
             t: "p",
-            text: "The model Baddeley and Hitch proposed in 1974 split working memory into a control system and two storage systems. In 2000 Baddeley added a fourth part, the episodic buffer. It remains the most widely taught model in psychology courses, including AP Psychology.",
+            text: "The model Baddeley and Hitch proposed in 1974 split this system into a control part and two storage systems. In 2000 Baddeley added a fourth part, the episodic buffer. It remains the most widely taught model in psychology courses, including AP Psychology.",
           },
           {
             t: "table",
@@ -134,14 +134,14 @@ export const PORTAL_ARTICLES_1: Article[] = [
             rows: [
               ["Central executive", "Directs attention, switches between tasks, decides what the stores work on. It stores little itself.", "Deciding to ignore the radio while you count change"],
               ["Phonological loop", "Holds sounds and words for a couple of seconds and refreshes them by silent repetition (inner voice).", "Repeating a phone number under your breath"],
-              ["Visuospatial sketchpad", "Holds images, shapes and locations: visual and spatial working memory.", "Picturing where you parked, or rotating a shape in your mind"],
-              ["Episodic buffer (added in 2000)", "Binds sound, image and meaning into one episode and links working memory to long-term memory.", "Remembering a short scene: who said what, and where"],
+              ["Visuospatial sketchpad", "Holds images, shapes and locations: visual and spatial material.", "Picturing where you parked, or rotating a shape in your mind"],
+              ["Episodic buffer (added in 2000)", "Binds sound, image and meaning into one episode and links the workspace to long-term memory.", "Remembering a short scene: who said what, and where"],
             ],
           },
           {
             t: "figure",
             id: "baddeley-model",
-            alt: "Diagram of the Baddeley working memory model: central executive above, phonological loop, episodic buffer and visuospatial sketchpad below, linked to long-term memory",
+            alt: "Diagram of the Baddeley model: central executive above, phonological loop, episodic buffer and visuospatial sketchpad below, linked to long-term memory",
             caption: "The multicomponent model of working memory (Baddeley & Hitch, 1974; Baddeley, 2000).",
             brief: "Чистая схема в фирменных цветах: сверху блок «Central executive», под ним три блока в ряд — «Phonological loop», «Episodic buffer», «Visuospatial sketchpad»; стрелки от исполнителя к каждому; снизу полоса «Long-term memory» со связями. Подписи по-английски, без мелкого текста.",
             aspect: "16/9",
@@ -158,7 +158,7 @@ export const PORTAL_ARTICLES_1: Article[] = [
         blocks: [
           {
             t: "p",
-            text: "The terms are often used as if they meant the same thing. They overlap, but they are not identical. Short-term memory is about **holding**; working memory is about **holding and using**; long-term memory is about **keeping**.",
+            text: "The terms are often used as if they meant the same thing. They overlap, but they are not identical. Short-term memory is about **holding**; the working kind is about **holding and using**; long-term memory is about **keeping**.",
           },
           {
             t: "table",
@@ -169,13 +169,13 @@ export const PORTAL_ARTICLES_1: Article[] = [
               ["How much", "A few items", "A few items (about 4 chunks)", "No known practical limit"],
               ["Typical task", "Repeat 7 digits as you heard them", "Repeat 7 digits backwards", "Recall what you had for breakfast yesterday"],
             ],
-            note: "Many researchers treat short-term memory as the storage part of working memory rather than a separate system.",
+            note: "Many researchers treat short-term memory as the storage part of the larger system rather than a separate one.",
           },
           {
             t: "cta",
             href: "/tests/memory-test",
             title: "Forwards or backwards: test both",
-            text: "The memory test has a digits mode, a backwards digits mode for working memory and a grid mode for spatial memory. Two minutes, no sign-up.",
+            text: "The memory test has a digits mode, a backwards digits mode and a grid mode for spatial memory. Two minutes, no sign-up.",
             button: "Take the memory test",
           },
         ],
@@ -207,17 +207,17 @@ export const PORTAL_ARTICLES_1: Article[] = [
           },
           {
             t: "p",
-            text: "How long does working memory last? Without rehearsal, a matter of **seconds**: the moment your attention moves elsewhere, the content starts to fade or gets pushed out by new information. Keep repeating it and you can hold it for as long as you keep repeating.",
+            text: "How long does it last? Without rehearsal, a matter of **seconds**: the moment your attention moves elsewhere, the content starts to fade or gets pushed out by new information. Keep repeating it and you can hold it for as long as you keep repeating.",
           },
         ],
       },
       {
         id: "improve",
-        h2: "Can you improve working memory?",
+        h2: "How to improve working memory: what works",
         blocks: [
           {
             t: "p",
-            text: "This is where popular articles and research part ways. Practising working memory tasks reliably makes people better **at those tasks**. The open question is whether the gain spreads to anything else.",
+            text: "This is where popular articles and research part ways. Practising these tasks reliably makes people better **at those tasks**. The open question is whether the gain spreads to anything else.",
           },
           {
             t: "compare",
@@ -232,7 +232,7 @@ export const PORTAL_ARTICLES_1: Article[] = [
             bad: {
               title: "What it does not support",
               items: [
-                "That working memory training raises intelligence.",
+                "That this kind of training raises intelligence.",
                 "That it reliably improves reading, maths or school grades (far transfer).",
                 "That gains last long after you stop practising.",
               ],
@@ -244,7 +244,7 @@ export const PORTAL_ARTICLES_1: Article[] = [
           },
           {
             t: "h3",
-            text: "Practical ways to work with a small working memory",
+            text: "Practical ways to work with a small workspace",
           },
           {
             t: "steps",
@@ -258,7 +258,7 @@ export const PORTAL_ARTICLES_1: Article[] = [
           {
             t: "callout",
             kind: "note",
-            text: "Working memory changes gradually with age, and it dips when you are tired or stressed. If memory problems are getting in the way of daily life, talk to a doctor rather than relying on games or tests.",
+            text: "It changes gradually with age, and it dips when you are tired or stressed. If memory problems are getting in the way of daily life, talk to a doctor rather than relying on games or tests.",
           },
         ],
       },
@@ -274,17 +274,17 @@ export const PORTAL_ARTICLES_1: Article[] = [
             t: "ul",
             items: [
               "**Backwards digits:** hear or see a string of digits and type it in reverse. In the [memory test](/tests/memory-test), choose the backwards mode.",
-              "**Grid positions:** remember which cells lit up and in what order — spatial working memory. [Mind Matrix](/games/mind-matrix) builds on the same idea.",
-              "**Track something invisible:** [Fly](/games/fly) asks you to follow moves in your head without seeing them.",
+              "**Grid positions:** remember which cells lit up and in what order. The grid mode of the same test does exactly this, and the Mind Matrix game in the Brainura app builds on the same idea.",
+              "**Track something invisible:** the Fly game in the app asks you to follow moves in your head without seeing them.",
               "**Hold a goal under distraction:** the [Stroop test](/tests/stroop-test) makes you keep the rule “name the ink colour” while the word pulls you the other way.",
             ],
           },
           {
             t: "cta",
-            href: "/games/mind-matrix",
-            title: "Mind Matrix",
-            text: "Remember where the objects were in the grid. A short, game-style workout for visual and spatial working memory.",
-            button: "See the game",
+            href: "/games/card-match",
+            title: "Card Match",
+            text: "Flip cards and remember where each picture was. A short, game-style workout for visual memory, free in the browser.",
+            button: "Play Card Match",
           },
         ],
       },
@@ -296,22 +296,22 @@ export const PORTAL_ARTICLES_1: Article[] = [
       },
       {
         q: "Is working memory the same as short-term memory?",
-        a: "Not quite. Short-term memory holds information briefly; working memory holds it and lets you manipulate it. Many researchers see short-term memory as the storage part of working memory.",
+        a: "Not quite. Short-term memory holds information briefly; working memory holds it and lets you manipulate it. Many researchers see short-term memory as its storage part.",
       },
       {
-        q: "How many items can working memory hold?",
+        q: "How many items can it hold?",
         a: "About four chunks for most adults when they cannot rehearse or group the items. The older figure of seven, plus or minus two, overestimates it.",
       },
       {
-        q: "How long does working memory last?",
+        q: "How long does it last?",
         a: "Seconds, unless you keep the information active by repeating it or thinking about it. Once your attention moves on, it fades quickly.",
       },
       {
-        q: "Can you train working memory?",
-        a: "You can get better at specific working memory tasks with practice. Meta-analyses find little evidence that this improves intelligence or school performance.",
+        q: "Can you train it?",
+        a: "You can get better at specific memory-span tasks with practice. Meta-analyses find little evidence that this improves intelligence or school performance.",
       },
       {
-        q: "What is a good test of working memory?",
+        q: "What is a good test for it?",
         a: "Backwards digit span is a classic: you repeat a sequence of digits in reverse order. You can try it in the backwards mode of our free memory test.",
       },
     ],
@@ -319,7 +319,7 @@ export const PORTAL_ARTICLES_1: Article[] = [
     related: [
       { href: "/tests/memory-test", title: "Memory test", body: "Digits, backwards digits and grid: find your memory span." },
       { href: "/learn/do-brain-games-improve-memory", title: "Do brain games improve memory?", body: "What training studies actually show." },
-      { href: "/games/mind-matrix", title: "Mind Matrix", body: "Remember where the objects were in the grid." },
+      { href: "/games/card-match", title: "Card Match", body: "The classic pairs game for visual memory." },
     ],
     published: "2026-11-28",
   },
@@ -327,11 +327,11 @@ export const PORTAL_ARTICLES_1: Article[] = [
   // ───────────────────────────── Dunning–Kruger effect ─────────────────────────────
   {
     slug: "dunning-kruger-effect",
-    name: "Dunning–Kruger effect",
+    name: "Dunning–Kruger",
     blurb: "Why beginners can be overconfident — and why some researchers think the effect is a statistical artefact.",
-    title: "Dunning–Kruger Effect: Definition, the Real Graph and Is It Real?",
+    title: "Dunning–Kruger Effect: Definition, Graph and Is It Real?",
     description:
-      "The Dunning–Kruger effect: people with low skill tend to overestimate themselves. The 1999 study, the real graph vs “Mount Stupid”, the critique, and a quiz to try it on yourself.",
+      "The Dunning–Kruger effect: people with low skill tend to overrate themselves. The 1999 study, the real graph vs “Mount Stupid”, the critique and a quiz.",
     h1: "The Dunning–Kruger effect: what it is and whether it is real",
     cluster: "dunning kruger effect · dunning kruger · what is the dunning kruger effect · dunning kruger curve · is the dunning kruger effect real",
     lead:
@@ -346,11 +346,11 @@ export const PORTAL_ARTICLES_1: Article[] = [
     sections: [
       {
         id: "definition",
-        h2: "What is the Dunning–Kruger effect?",
+        h2: "What is the Dunning–Kruger bias, in plain words?",
         blocks: [
           {
             t: "p",
-            text: "The Dunning–Kruger effect is a **cognitive bias in self-assessment**. People who lack skill in an area often rate their own performance as above average. The explanation Dunning and Kruger offered is a “double burden”: the knowledge you need to do a task well is the same knowledge you need to notice that you are doing it badly.",
+            text: "In short, it is a **cognitive bias in self-assessment**. People who lack skill in an area often rate their own performance as above average. The explanation Dunning and Kruger offered is a “double burden”: the knowledge you need to do a task well is the same knowledge you need to notice that you are doing it badly.",
           },
           {
             t: "p",
@@ -358,7 +358,7 @@ export const PORTAL_ARTICLES_1: Article[] = [
           },
           {
             t: "h3",
-            text: "Examples of the Dunning–Kruger effect",
+            text: "Examples from everyday life",
           },
           {
             t: "ul",
@@ -436,7 +436,7 @@ export const PORTAL_ARTICLES_1: Article[] = [
       },
       {
         id: "is-it-real",
-        h2: "Is the Dunning–Kruger effect real?",
+        h2: "Is it real? What the critics found",
         blocks: [
           {
             t: "p",
@@ -504,24 +504,24 @@ export const PORTAL_ARTICLES_1: Article[] = [
               { title: "Check against something outside your head", text: "Scores, deadlines met, a second opinion. A feeling of confidence is information, but it is not evidence." },
               { title: "Ask for specific feedback", text: "“What would you change?” gets more useful answers than “Was it good?”." },
               { title: "Learn a little more before judging", text: "Even a short training in logic made the 1999 participants rate themselves more accurately." },
-              { title: "Notice the opposite trap too", text: "Skilled people often underrate themselves. Feeling like a fraud despite good results is usually called impostor feelings — a different effect from Dunning–Kruger." },
+              { title: "Notice the opposite trap too", text: "Skilled people often underrate themselves. Feeling like a fraud despite good results is usually called impostor feelings — a different thing altogether." },
             ],
           },
           {
             t: "callout",
             kind: "tip",
-            text: "The Dunning–Kruger effect is one of many shortcuts and blind spots in how we think. For a quick feel of another one, try the [Stroop test](/tests/stroop-test): knowing the trick does not stop the word from slowing you down.",
+            text: "This is one of many shortcuts and blind spots in how we think. For a quick feel of another one, try the [Stroop test](/tests/stroop-test): knowing the trick does not stop the word from slowing you down.",
           },
         ],
       },
     ],
     faq: [
       {
-        q: "What is the Dunning–Kruger effect in simple terms?",
+        q: "What does it mean in simple terms?",
         a: "People who are not yet good at something tend to overestimate how good they are, partly because spotting mistakes takes the same skill as avoiding them.",
       },
       {
-        q: "Is the Dunning–Kruger effect real?",
+        q: "So is it real?",
         a: "Partly. Simulations show that much of the classic pattern can come from statistical noise and the general better-than-average tendency. Some studies still find a smaller real effect in low performers.",
       },
       {
@@ -529,11 +529,11 @@ export const PORTAL_ARTICLES_1: Article[] = [
         a: "No. It is a popular illustration, not a result from the 1999 study, which measured people at one point in time and found no peak or valley.",
       },
       {
-        q: "What is the opposite of the Dunning–Kruger effect?",
+        q: "What is the opposite of it?",
         a: "High performers in the study slightly underestimated their standing. Feeling like a fraud despite real success is usually called impostor feelings, which is a separate idea.",
       },
       {
-        q: "Does the Dunning–Kruger effect apply to smart people?",
+        q: "Does it apply to smart people?",
         a: "Yes. It is about skill in a specific area, not general intelligence. Experts in one field can be beginners — and overconfident — in another.",
       },
       {
@@ -555,9 +555,9 @@ export const PORTAL_ARTICLES_1: Article[] = [
     slug: "pomodoro-technique",
     name: "Pomodoro timer",
     blurb: "A free online Pomodoro timer, plus how the technique works and what research says about breaks.",
-    title: "Pomodoro Timer Online — Free, No Sign-Up | Pomodoro Technique Explained",
+    title: "Pomodoro Timer Online, Free — and the Pomodoro Technique",
     description:
-      "Free online Pomodoro timer: 25 minutes of focus, 5-minute breaks, a long break after four rounds. Plus how the Pomodoro Technique works for studying and work, and what research says.",
+      "Free online Pomodoro timer, no sign-up: 25 minutes of focus, 5-minute breaks, a long break after four. How the Pomodoro Technique works and what research says.",
     h1: "Pomodoro timer and the Pomodoro Technique",
     cluster: "pomodoro timer · pomodoro technique · pomodoro · pomodoro method · online pomodoro timer · pomodoro technique for studying",
     lead:
@@ -599,12 +599,32 @@ export const PORTAL_ARTICLES_1: Article[] = [
         ],
       },
       {
+        id: "timer",
+        h2: "How to use this online Pomodoro timer",
+        blocks: [
+          {
+            t: "ul",
+            items: [
+              "**Start / Pause** runs the current block. The time also shows in the browser tab, so you can switch to your work window.",
+              "**Skip** jumps to the next block; **Reset** restarts the current one.",
+              "**Settings** change the focus, short and long break lengths and how many pomodoros come before a long break.",
+              "A soft chime plays when a block ends. The dots under the clock show where you are in the round; the counter shows today’s pomodoros.",
+            ],
+          },
+          {
+            t: "callout",
+            kind: "tip",
+            text: "Keep this tab open in the background. The timer counts from the end time, not by ticks, so it stays accurate even when the tab is hidden.",
+          },
+        ],
+      },
+      {
         id: "why-it-works",
         h2: "Why the Pomodoro method works",
         blocks: [
           {
             t: "p",
-            text: "There is surprisingly little research on the Pomodoro Technique itself. But each of its parts targets a well-known problem with focus.",
+            text: "There is surprisingly little research on the Pomodoro Technique itself. But each of its parts targets a well-known problem with focus, which is why so many people use the Pomodoro technique for focus at work and in study.",
           },
           {
             t: "table",

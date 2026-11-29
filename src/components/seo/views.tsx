@@ -64,6 +64,15 @@ export function TopicHubView({ topic, t, lang }: { topic: TopicKey; t: TopicText
   );
 }
 
+/** «Читайте также» по умолчанию: до 3 статей того же раздела на этом языке (PORTAL_PLAN B2). */
+function sameTopic(a: Article, lang: Locale) {
+  const key = topicOf(a);
+  return topicArticles(key, lang)
+    .filter((x) => x.slug !== a.slug)
+    .slice(0, 3)
+    .map((x) => ({ href: `${sectionPath(lang, "learn")}/${x.slug}`, title: x.name, body: x.blurb }));
+}
+
 /** Крошка раздела статьи — только если у раздела есть хаб на этом языке. */
 function topicCrumb(a: Article, lang: Locale) {
   const key = topicOf(a);
@@ -110,7 +119,7 @@ export function ArticleView({ a, lang }: { a: Article; lang: Locale }) {
       sections={a.sections}
       faq={a.faq}
       sources={a.sources}
-      related={a.related}
+      related={a.related.length ? a.related : sameTopic(a, lang)}
       campaign={`learn-${a.key ?? a.slug}`}
       published={a.published}
       modified={a.updated}

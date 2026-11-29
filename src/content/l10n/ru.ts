@@ -10,9 +10,10 @@ import { RU_GAMES } from "./ru-games";
 import { RU_GAMES_2 } from "./ru-games-2";
 import { RU_ARTICLES } from "./ru-articles";
 import { RU_ARTICLES_2 } from "./ru-articles-2";
+import { RU_ARTICLES_3 } from "./ru-articles-3";
 
 export const RU: LocaleContent = {
   tests: [...RU_TESTS, ...RU_TESTS_2],
   games: [...RU_GAMES, ...RU_GAMES_2],
-  articles: [...RU_ARTICLES, ...RU_ARTICLES_2],
+  articles: [...RU_ARTICLES, ...RU_ARTICLES_2, ...RU_ARTICLES_3],
 };
