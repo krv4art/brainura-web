@@ -263,7 +263,44 @@ const ES: Strings = {
     `Cada respuesta correcta añade ${m === "grid" ? "una casilla" : "una cifra"}. En cada longitud tienes dos intentos; tras dos errores seguidos, el test termina. Tu mejor amplitud se guarda en este dispositivo.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, qa: EN };
+const PT: Strings = {
+  modes: { digits: "Números", backwards: "Números ao contrário", grid: "Ordem dos quadrados" },
+  modeGroup: "Modo do teste",
+  best: "Recorde:",
+  length: "Tamanho",
+  lastTry: " · última tentativa",
+  unit: (m, n) => `${n} ${m === "grid" ? (n === 1 ? "quadrado" : "quadrados") : n === 1 ? "algarismo" : "algarismos"}`,
+  unitWord: (m) => (m === "grid" ? "quadrados" : "algarismos"),
+  cell: (n) => `Quadrado ${n}`,
+  typeInOrder: "Digite os algarismos na mesma ordem",
+  typeReverse: "Digite os algarismos na ordem inversa",
+  check: "Conferir",
+  tapInOrder: (d, t) => `Toque nos quadrados na mesma ordem (${d}/${t})`,
+  intro: {
+    grid: "Os quadrados acendem um após o outro. Depois, toque neles na mesma ordem.",
+    backwards: "Os algarismos aparecem um após o outro. Depois, digite-os ao contrário: 4 7 1 vira 174.",
+    digits: "Os algarismos aparecem um após o outro. Depois, digite-os na mesma ordem.",
+  },
+  start: "Começar",
+  correct: "Certo!",
+  notQuite: "Quase",
+  next: (w) => `Próximo: ${w}.`,
+  sequenceWas: "A sequência era",
+  cellsOrder: " (quadrados contados da esquerda para a direita e de cima para baixo)",
+  oneMore: (w) => `. Mais uma tentativa com ${w}.`,
+  cont: "Continuar",
+  yourSpan: "Sua amplitude de memória",
+  tryAgain: "De novo",
+  typical: {
+    digits: "A maioria dos adultos lembra de 6 a 8 algarismos em ordem.",
+    backwards: "Ao contrário é mais difícil: a maioria dos adultos chega a 4 a 6 algarismos.",
+    grid: "Em tarefas de ordem como esta, a maioria dos adultos repete de 5 a 7 quadrados.",
+  },
+  note: (m) =>
+    `Cada resposta certa acrescenta ${m === "grid" ? "um quadrado" : "um algarismo"}. Em cada tamanho você tem duas tentativas; depois de dois erros seguidos, o teste termina. Sua melhor amplitude fica salva neste dispositivo.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

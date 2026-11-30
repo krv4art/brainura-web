@@ -378,11 +378,78 @@ const ES: Ui = {
   },
 };
 
+// Португальский (pt.brainura.app), 30.11.2026. Бразильский вариант, как в приложении: «você», «celular» не нужен —
+// «telefone»; кавычки “…”, разряды точкой (11.430), десятичная запятая, «50%» слитно (норма BR).
+const PT: Ui = {
+  nav: { home: "Início", features: "Recursos", games: "Jogos", tests: "Testes", learn: "Artigos", support: "Ajuda", download: "Baixar", menu: "Menu" },
+  footer: {
+    brainGames: "Jogos de raciocínio",
+    brainTests: "Testes cognitivos",
+    learn: "Artigos",
+    privacy: "Política de privacidade",
+    terms: "Termos de uso",
+    support: "Ajuda",
+    rights: "Todos os direitos reservados.",
+  },
+  faq: "Perguntas frequentes",
+  sources: "Fontes",
+  tryNext: "Experimente também",
+  store: { play: "Disponível no Google Play", appStore: "Baixar na App Store", chrome: "Usar no Chrome", note: "Grátis · sem anúncios · sem conta" },
+  article: {
+    team: "Equipe Brainura",
+    minRead: (n) => `${n} min de leitura`,
+    toc: "Neste artigo",
+    takeaways: "O essencial",
+    updated: "Atualizado",
+  },
+  blocks: { callout: { tip: "Dica", note: "Vale saber", warning: "Atenção" }, myth: "Mito", fact: "O que diz a ciência" },
+  hub: {
+    homeTitle: "Jogos de raciocínio e testes cognitivos",
+    homeLead: "Testes online grátis, jogos curtos para o cérebro e artigos claros sobre memória, atenção e leitura.",
+    testsTitle: "Testes de memória e atenção online",
+    testsLead: "Testes rápidos baseados em tarefas clássicas da psicologia cognitiva. Sem cadastro; seu melhor resultado fica salvo no seu dispositivo.",
+    gamesTitle: "Jogos de raciocínio para adultos",
+    gamesLead: "Jogos curtos do dia a dia para treinar memória, atenção, velocidade e lógica no app Brainura.",
+    learnTitle: "Artigos",
+    learnLead: "Artigos claros sobre memória, atenção e leitura, com estudos por trás de cada afirmação.",
+    takeTest: "Fazer o teste",
+    read: "Ler",
+    about: "Saiba mais",
+  },
+  game: {
+    free: "Grátis no app",
+    premium: "Jogo Premium",
+    howToPlay: (n) => `Como jogar ${n}`,
+    playIn: (n) => `Jogue ${n} no Brainura`,
+    playInBody: "Um dos 26 jogos curtos para o cérebro, com nível que se ajusta a você. Cinco minutos por dia, sem anúncios e sem conta.",
+    playHere: (n) => `Jogue ${n} online, aqui mesmo`,
+  },
+  skills: { Memory: "Memória", Attention: "Atenção", Speed: "Velocidade", Logic: "Lógica", Language: "Linguagem", Emotions: "Emoções" },
+  download: {
+    title: "Cinco minutos de treino cerebral por dia",
+    body: "O Brainura reúne 26 jogos curtos para memória, atenção, velocidade e lógica, sem anúncios e sem promessas milagrosas.",
+  },
+  promo: {
+    title: "Mais jogos de raciocínio no app",
+    body: "O Brainura tem 26 jogos curtos para memória, atenção, velocidade e lógica, um plano diário e níveis que se ajustam a você. 13 jogos são grátis.",
+  },
+  notFound: { title: "Página não encontrada", body: "Esta página não existe ou foi movida.", home: "Ir para o início" },
+  consent: {
+    text: "Usamos cookies do Google Analytics para saber quais páginas são úteis. Nada é usado para publicidade.",
+    accept: "Aceitar",
+    decline: "Recusar",
+    more: "Política de privacidade",
+    settings: "Configurações de cookies",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
   uk: UK,
   de: DE,
   es: ES,
+  pt: PT,
   qa: EN,
 };

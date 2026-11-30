@@ -64,7 +64,17 @@ const WORDS_ES = [
   "reloj", "zorro", "ventilador",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, qa: WORDS_EN };
+// Português (30.11.2026): sem acentos nem cedilha (digita-se em qualquer teclado) e sem palavras com outro
+// anagrama comum (excluídas castelo/escolta, tesoura/estoura, mala/alma/lama, amor/roma).
+const WORDS_PT = [
+  "janela", "banana", "girafa", "tartaruga", "elefante", "borboleta", "laranja", "colher", "garfo", "tijolo",
+  "bicicleta", "estrela", "chocolate", "biscoito", "cenoura", "pimenta", "inverno", "domingo", "foguete", "espelho",
+  "garrafa", "lanterna", "caracol", "coelho", "tomate", "pepino", "cebola", "ponte", "chuva", "aventura",
+  "tesouro", "mochila", "pincel", "pintura", "martelo", "sapato", "cachecol", "casaco", "travesseiro", "baleia",
+  "cavalo", "galinha", "ovelha", "caranguejo", "formiga", "girassol", "sorvete", "manteiga", "biblioteca", "trompete",
+  "tambor", "raposa", "ventilador", "cadeira", "abacaxi", "morango", "melancia", "caneta", "jardim", "piano",
+];
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN };
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -158,7 +168,19 @@ const ES: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, qa: EN };
+const PT: Strings = {
+  words: (n) => `${n} ${n === 1 ? "palavra" : "palavras"}`,
+  best: "Recorde:",
+  start: "Começar · 60 s",
+  result: (n) => `${n} ${n === 1 ? "palavra" : "palavras"} em 60 s · de novo`,
+  skip: "Pular",
+  clear: "Apagar",
+  answerWas: (w) => `Era “${w}”`,
+  hint: "Forme o máximo de palavras que conseguir com as letras embaralhadas em 60 segundos. Toque nas letras em ordem ou digite a palavra no teclado. Travou? Pule: o relógio continua correndo, então não fique muito tempo numa palavra só.",
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN };
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

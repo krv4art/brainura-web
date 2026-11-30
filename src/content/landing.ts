@@ -662,7 +662,132 @@ const ES: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, qa: EN };
+// pt: 30.11.2026 — apresentação do produto (não é página SEO): «você», como no app (variante brasileira); nomes dos
+// jogos de exercise_names/pt.dart.
+const PT: Landing = {
+  meta: {
+    title: "Brainura: jogos para o cérebro em 5 minutos por dia",
+    description:
+      "Treine o cérebro cinco minutos por dia: 26 jogos curtos para memória, atenção, velocidade de raciocínio e lógica. 41 idiomas, plano diário, sequências e sem anúncios.",
+  },
+  badge: "26 jogos para o cérebro · Sem anúncios",
+  h1: { before: "Treine o cérebro ", nowrap: "5 minutos", accent: " por dia", after: "." },
+  lead:
+    "O Brainura é uma coleção de jogos curtos para memória, atenção, velocidade e lógica. Jogue sozinho ou desafie os amigos, siga um plano diário e veja sua sequência crescer. Sem anúncios.",
+  stores: {
+    playTop: "Disponível no",
+    playName: "Google Play",
+    appleTop: "Baixar na",
+    appleName: "App Store",
+    chromeTop: "Usar no Chrome",
+    chromeName: "Extensão do Chrome",
+    note: "Instalação grátis · 13 jogos são grátis e vão continuar sendo",
+  },
+  areas: ["Memória", "Atenção", "Velocidade de raciocínio", "Lógica", "Inteligência emocional"],
+  screenshots: {
+    title: "Veja como é",
+    lead: "Uma olhada no app para Android: seu treino diário, a Arena, o catálogo de jogos e suas recompensas.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Seu treino diário de 5 minutos" },
+      { src: "/screenshots/shot-2.jpg", caption: "Duelos ao vivo com amigos" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 jogos, um para cada habilidade" },
+      { src: "/screenshots/shot-4.jpg", caption: "Níveis que crescem com você" },
+      { src: "/screenshots/shot-5.jpg", caption: "Ganhe XP e desbloqueie conquistas" },
+    ],
+  },
+  features: {
+    title: "O que",
+    accent: "tem no app",
+    lead:
+      "Jogos curtos baseados em tarefas clássicas da psicologia cognitiva, organizados pela habilidade que treinam: memória, atenção, velocidade de raciocínio, lógica e inteligência emocional.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 jogos para o cérebro",
+        body:
+          "Teste de Stroop, Tabelas de Schulte, Matriz mental, sudoku, anagramas, Leia o rosto e muitos outros. Cada um treina memória, atenção, velocidade, lógica ou inteligência emocional. 13 jogos são grátis e vão continuar sendo; os demais fazem parte do Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Um plano diário de cinco minutos",
+        body: "Sessões curtas, um programa para cada dia e lembretes no horário que você escolher. Mantenha a sequência sem perder a noite.",
+      },
+      {
+        icon: "users",
+        title: "Duelos com amigos",
+        body:
+          "No desafio diário da Arena, todo mundo resolve a mesma tarefa; no duelo ao vivo, você se mede com os amigos. Disponível no Android.",
+      },
+      {
+        icon: "target",
+        title: "Dificuldade que se ajusta",
+        body:
+          "A maioria dos jogos tem até 80 níveis. Se você vai bem, o nível sobe; se fica difícil, desce: desafiador o bastante para não entediar e sem becos sem saída.",
+      },
+      {
+        icon: "trophy",
+        title: "Sequências, XP e conquistas",
+        body: "Mais de 100 conquistas, sequências diárias e pontos de experiência deixam sua constância à vista.",
+      },
+      {
+        icon: "shield",
+        title: "Sem anúncios, 41 idiomas",
+        body:
+          "Nenhum anúncio entre uma partida e outra. O app está em 41 idiomas, do inglês e do português ao finlandês, ao hindi e ao tailandês.",
+      },
+    ],
+  },
+  faq: {
+    title: "Perguntas frequentes",
+    lead: "Respostas curtas. Se ainda ficar alguma dúvida, veja mais na {support}.",
+    supportLink: "página de ajuda",
+    items: [
+      {
+        q: "Quanto tempo leva?",
+        a: "Uma sessão dura cerca de cinco minutos: escolha qualquer jogo ou siga o plano do dia. Se quiser, jogue mais.",
+      },
+      {
+        q: "É mesmo baseado em ciência?",
+        a: "Os jogos se baseiam em tarefas clássicas da psicologia cognitiva: o teste de Stroop, as tabelas de Schulte e exercícios de tempo de reação e de memória de trabalho. O Brainura é um app de treino e entretenimento, não um dispositivo médico, e não afirmamos que ele detecte, trate ou previna qualquer doença.",
+      },
+      {
+        q: "Quanto custa o app?",
+        a: "A instalação é grátis. 13 jogos são grátis e vão continuar sendo. O restante faz parte do Premium, uma assinatura mensal ou anual no Android. Os preços variam de país para país e aparecem na loja de apps (nos Estados Unidos, por exemplo, US$ 5,99 por mês ou US$ 21,99 por ano). O app para iPhone é grátis por enquanto.",
+      },
+      {
+        q: "Preciso criar uma conta?",
+        a: "Não. Não há cadastro: abra o app e comece. A maioria dos jogos funciona offline; a Arena e alguns outros recursos precisam de internet.",
+      },
+      {
+        q: "O progresso sincroniza entre iPhone e Android?",
+        a: "Ainda não. O Brainura não tem contas, então seu progresso fica no aparelho em que você o conquistou. As assinaturas são compradas pela Apple ou pelo Google, por isso uma compra numa plataforma não passa sozinha para a outra.",
+      },
+      {
+        q: "Para quem é o app?",
+        a: "Para quem quer um treino mental curto todos os dias. A dificuldade vai de fácil a muito difícil: quem está começando encontra seu nível, e quem já é fã de quebra-cabeças também.",
+      },
+      {
+        q: "O que é a extensão do Chrome?",
+        a: "Uma extensão gratuita com 6 jogos para uma pausa mental rápida durante o trabalho. Ela é instalada pela Chrome Web Store com o botão acima.",
+      },
+    ],
+  },
+  cta: {
+    title: "Comece hoje sua primeira sessão de cinco minutos",
+    body: "A instalação é grátis. 13 jogos são grátis e vão continuar sendo.",
+    play: "Disponível no Google Play",
+    apple: "Baixar na App Store",
+    chrome: "Adicionar a extensão do Chrome",
+    help: "Precisa de ajuda? {link}.",
+    helpLink: "Fale com o suporte",
+  },
+  catalog: {
+    title: "Testes, jogos e artigos",
+    lead: "Experimente o treino mental direto no navegador e veja como funciona.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

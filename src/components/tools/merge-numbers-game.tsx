@@ -156,7 +156,19 @@ const ES: Strings = {
   board: "Tablero de números. Mueve las fichas con las flechas.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, qa: EN };
+const PT: Strings = {
+  score: "Pontos",
+  best: "Recorde",
+  start: "Começar",
+  newGame: "Novo jogo",
+  over: (s) => `Sem jogadas · ${s} pontos · de novo`,
+  won: "Você chegou a 2048!",
+  keepGoing: "Continuar jogando",
+  hint: "Deslize todas as peças com as setas ou com o dedo. Duas peças com o mesmo número se juntam em uma. Pense algumas jogadas à frente: deixe a peça maior em um canto e construa em direção a ela.",
+  board: "Tabuleiro de números. Mova as peças com as setas.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN };
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",
