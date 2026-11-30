@@ -74,7 +74,18 @@ const WORDS_PT = [
   "cavalo", "galinha", "ovelha", "caranguejo", "formiga", "girassol", "sorvete", "manteiga", "biblioteca", "trompete",
   "tambor", "raposa", "ventilador", "cadeira", "abacaxi", "morango", "melancia", "caneta", "jardim", "piano",
 ];
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN };
+// Italiano (30.11.2026): senza parole che hanno un altro anagramma comune (mela/lame, torta/trota, fiore/fiero, gelato/legato,
+// drago/grado, sole/leso, coperta/porcate).
+const WORDS_IT = [
+  "giardino", "inverno", "estate", "ponte", "scuola", "gatto", "martello", "zucchero", "specchio", "bottiglia",
+  "cipolla", "pomodoro", "cetriolo", "candela", "macchina", "razzo", "forchetta", "piatto", "cucchiaio", "armadio",
+  "valigia", "pennello", "elefante", "pinguino", "giraffa", "nuvola", "finestra", "cuscino", "matita", "chiave",
+  "occhiali", "bicicletta", "lanterna", "bussola", "miele", "limone", "carota", "lumaca", "violino", "tamburo",
+  "chitarra", "banana", "conchiglia", "avventura", "amico", "tappeto", "fragola", "cioccolato", "arcobaleno", "farfalla",
+  "montagna", "ombrello", "cavallo", "tartaruga", "biscotto", "orologio", "telefono", "quaderno",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT };
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -180,7 +191,19 @@ const PT: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN };
+const IT: Strings = {
+  words: (n) => `${n} ${n === 1 ? "parola" : "parole"}`,
+  best: "Record:",
+  start: "Inizia · 60 s",
+  result: (n) => `${n} ${n === 1 ? "parola" : "parole"} in 60 s – ancora una volta`,
+  skip: "Salta",
+  clear: "Cancella",
+  answerWas: (w) => `La parola era «${w}»`,
+  hint: "Forma con le lettere mescolate più parole possibile in 60 secondi. Tocca le lettere in ordine oppure scrivi la parola con la tastiera. Se ti blocchi, salta: il tempo continua a scorrere, quindi non fermarti troppo su una parola.",
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

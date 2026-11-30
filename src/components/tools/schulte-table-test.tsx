@@ -106,7 +106,19 @@ const PT: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN };
+const IT: Strings = {
+  grid: "Griglia:",
+  find: "Cerca",
+  errors: (n) => `Errori ${n}`,
+  best: (n) => `Record ${n}×${n}:`,
+  result: (secs, e) => `${secs} s · ${e} ${e === 1 ? "errore" : "errori"} – ancora una volta`,
+  start: (n) => `Inizia ${n}×${n}`,
+  hint: (total) =>
+    `Tocca i numeri da 1 a ${total} in ordine. Tieni lo sguardo il più possibile al centro della tabella e cerca il numero successivo con la visione periferica.`,
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

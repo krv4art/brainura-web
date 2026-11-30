@@ -168,7 +168,19 @@ const PT: Strings = {
   board: "Tabuleiro de números. Mova as peças com as setas.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN };
+const IT: Strings = {
+  score: "Punti",
+  best: "Record",
+  start: "Inizia",
+  newGame: "Nuova partita",
+  over: (s) => `Nessuna mossa possibile · ${s} punti – ancora una volta`,
+  won: "Hai raggiunto 2048!",
+  keepGoing: "Continua a giocare",
+  hint: "Sposta tutte le tessere con le frecce o con uno swipe. Due tessere con lo stesso numero si uniscono in una. Pensa qualche mossa avanti: tieni la tessera più grande in un angolo e costruisci verso di lei.",
+  board: "Griglia di numeri. Sposta le tessere con le frecce.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

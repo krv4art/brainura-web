@@ -229,7 +229,42 @@ const PT: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN };
+// it: 30.11.2026, pulsanti come nell'app italiana («Ripristina acquisti», «Zona pericolosa»).
+const IT: Support = {
+  meta: { title: "Assistenza", description: "Assistenza Brainura: scrivici un'e-mail o trova la risposta nelle domande frequenti." },
+  h1: { before: "Siamo qui per ", accent: "aiutarti" },
+  lead: "La maggior parte delle risposte è qui sotto. Se non la trovi, scrivici: rispondiamo entro un giorno lavorativo.",
+  email: { title: "Assistenza via e-mail", body: "Scrivici quando vuoi all'indirizzo qui sotto: leggiamo ogni messaggio." },
+  faqTitle: "Domande frequenti",
+  items: [
+    {
+      q: "Come annullo l'abbonamento?",
+      a: "Gli abbonamenti si gestiscono tramite App Store (iOS) e Google Play (Android). Su iPhone: Impostazioni → il tuo nome → Abbonamenti → Brainura → Annulla abbonamento. Su Android: Google Play → icona del profilo → Pagamenti e abbonamenti → Abbonamenti → Brainura → Annulla abbonamento. Premium resta attivo fino alla fine del periodo pagato.",
+    },
+    {
+      q: "Ho acquistato Premium, ma nell'app non è attivo.",
+      a: `In Brainura apri la schermata Premium e tocca «Ripristina acquisti». Se non basta, chiudi completamente l'app e riaprila. Ancora niente? Scrivi a ${SUPPORT_EMAIL} allegando la ricevuta d'acquisto: ce ne occupiamo entro 24 ore.`,
+    },
+    {
+      q: "Posso trasferire i progressi tra iPhone e Android?",
+      a: "Non ancora. Brainura non ha account, quindi i progressi restano sul dispositivo su cui li hai ottenuti. Gli abbonamenti si acquistano tramite Apple o Google, quindi un acquisto su una piattaforma non passa automaticamente all'altra.",
+    },
+    {
+      q: "Cosa succede ai miei dati se elimino l'app?",
+      a: `Disinstallando l'app si cancella tutto ciò che è salvato sul dispositivo. Per cancellare i progressi senza rimuovere l'app, apri Impostazioni → «Zona pericolosa» → «Reimposta i progressi su questo dispositivo». Se vuoi eliminare anche i dati sincronizzati con il nostro server, scrivi a ${SUPPORT_EMAIL} con oggetto «Data Deletion Request»: li eliminiamo entro 30 giorni. Poiché Brainura non ha account, indica il tuo nickname nell'app, se ne hai impostato uno: così troviamo i tuoi dati.`,
+    },
+    {
+      q: "Come ottengo un rimborso?",
+      a: "I rimborsi degli abbonamenti li gestiscono direttamente Apple e Google: reportaproblem.apple.com (iOS) oppure play.google.com/store/account (Android). Di solito rimborsano i periodi di fatturazione non utilizzati. Noi non possiamo rimborsare acquisti fatti su App Store o Google Play.",
+    },
+    {
+      q: "Brainura è adatta agli anziani o in caso di demenza?",
+      a: "Brainura è un'app di allenamento e benessere, non un dispositivo medico. Non è pensata per riconoscere, trattare o curare disturbi cognitivi. Se ti preoccupano la tua memoria o le tue capacità di pensiero, rivolgiti a un medico.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

@@ -22,7 +22,7 @@
 // `qa` — псевдо-язык для проверки механизма: собирается только при SITE_QA_LOCALE=1,
 // открывается на `qa.localhost:<порт>`; в проде его нет.
 
-export type Locale = "en" | "ru" | "uk" | "de" | "es" | "pt" | "qa";
+export type Locale = "en" | "ru" | "uk" | "de" | "es" | "pt" | "it" | "qa";
 
 export interface LocaleInfo {
   /** BCP 47 для hreflang и <html lang>. */
@@ -51,6 +51,8 @@ export const LOCALES: Record<Locale, LocaleInfo> = {
   // pt: 30.11.2026 — тот же набор, что es; бразильский вариант (как в приложении), hreflang «pt» — для BR и PT
   // (STATUS_pt.md в репо приложения). Домен подключается add_site_locale.py pt.
   pt: { hreflang: "pt", host: "pt.brainura.app", nativeName: "Português", dateLocale: "pt-BR" },
+  // it: 30.11.2026 — весь набор de (STATUS_it.md в репо приложения). Домен подключается add_site_locale.py it.
+  it: { hreflang: "it", host: "it.brainura.app", nativeName: "Italiano", dateLocale: "it-IT" },
   qa: { hreflang: "en-GB", host: "qa.brainura.app", nativeName: "QA", dateLocale: "en-GB", preview: true },
 };
 
@@ -78,13 +80,15 @@ export const SECTION_SLUGS: Record<Locale, Record<SectionName, string>> = {
   // pt: 30.11.2026 — по KP Бразилия + Португалия: «jogos de raciocínio» 4 400 (+ «… lógico» 6 600),
   // «teste cognitivo» 1 600; «artigos».
   pt: { tests: "testes-cognitivos", games: "jogos-de-raciocinio", learn: "artigos", compare: "comparativos" },
+  // it: 30.11.2026 — по главным ключам хабов (KP Италия): «giochi per la mente» 2 900, «test cognitivi»; «articoli».
+  it: { tests: "test-cognitivi", games: "giochi-per-la-mente", learn: "articoli", compare: "confronti" },
   // qa: другие слаги, чтобы проверить, что нигде не осталось жёстких «/tests»
   qa: { tests: "testy-qa", games: "igry-qa", learn: "stati-qa", compare: "compare-qa" },
 };
 
 // Адрес страницы поддержки на языке (13.11.2026). Снаружи — локализованный, внутри — `[lang]/support`
 // (прокси переписывает, `/support` на поддомене с другим адресом уводит 308 на него).
-export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", pt: "ajuda", qa: "support-qa" };
+export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", pt: "ajuda", qa: "support-qa", it: "assistenza" };
 
 /** Путь поддержки на языке: supportPath("ru") → "/podderzhka". */
 export function supportPath(lang: Locale): string {

@@ -300,7 +300,44 @@ const PT: Strings = {
     `Cada resposta certa acrescenta ${m === "grid" ? "um quadrado" : "um algarismo"}. Em cada tamanho você tem duas tentativas; depois de dois erros seguidos, o teste termina. Sua melhor amplitude fica salva neste dispositivo.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN };
+const IT: Strings = {
+  modes: { digits: "Cifre", backwards: "Cifre all'indietro", grid: "Sequenza di caselle" },
+  modeGroup: "Modalità del test",
+  best: "Record:",
+  length: "Lunghezza",
+  lastTry: " · ultimo tentativo",
+  unit: (m, n) => `${n} ${m === "grid" ? "caselle" : "cifre"}`,
+  unitWord: (m) => (m === "grid" ? "caselle" : "cifre"),
+  cell: (n) => `Casella ${n}`,
+  typeInOrder: "Scrivi le cifre nello stesso ordine",
+  typeReverse: "Scrivi le cifre in ordine inverso",
+  check: "Verifica",
+  tapInOrder: (d, t) => `Tocca le caselle nello stesso ordine (${d}/${t})`,
+  intro: {
+    grid: "Le caselle si illuminano una dopo l'altra. Poi toccale nello stesso ordine.",
+    backwards: "Le cifre compaiono una alla volta. Poi scrivile al contrario: 4 7 1 diventa 174.",
+    digits: "Le cifre compaiono una alla volta. Poi scrivile nello stesso ordine.",
+  },
+  start: "Inizia",
+  correct: "Giusto!",
+  notQuite: "Non proprio",
+  next: (w) => `Avanti: ${w}.`,
+  sequenceWas: "La sequenza era",
+  cellsOrder: " (caselle contate da sinistra a destra, dall'alto in basso)",
+  oneMore: (w) => `. Ancora un tentativo con ${w}.`,
+  cont: "Continua",
+  yourSpan: "Il tuo span di memoria",
+  tryAgain: "Ancora una volta",
+  typical: {
+    digits: "La maggior parte degli adulti ricorda in ordine da 6 a 8 cifre.",
+    backwards: "All'indietro è più difficile: la maggior parte degli adulti arriva a 4–6 cifre.",
+    grid: "In compiti di sequenza come questo la maggior parte degli adulti ripete da 5 a 7 caselle.",
+  },
+  note: (m) =>
+    `Ogni risposta giusta aggiunge ${m === "grid" ? "una casella" : "una cifra"}. Per ogni lunghezza hai due tentativi; dopo due errori di fila il test finisce. Il tuo span migliore viene salvato su questo dispositivo.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

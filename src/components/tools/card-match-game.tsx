@@ -152,7 +152,24 @@ const PT: Strings = {
   challenge: "Consegue mais rápido?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN };
+const IT: Strings = {
+  size: "Carte:",
+  pairs: (n) => `${n} coppie`,
+  moves: (n) => `${n} ${n === 1 ? "mossa" : "mosse"}`,
+  found: (d, t) => `Coppie ${d}/${t}`,
+  best: "Record:",
+  start: "Inizia",
+  result: (m, s) => `${m} ${m === 1 ? "mossa" : "mosse"} · ${s} s – ancora una volta`,
+  hint: "Scopri due carte alla volta. Le coppie uguali restano scoperte, le altre si girano di nuovo. Ricorda dove stava ogni immagine e libera la griglia con meno mosse possibile.",
+  card: "Carta",
+  sec: "s",
+  name: "Abbina le carte",
+  stat: (m, s) => `${m} ${m === 1 ? "mossa" : "mosse"} · ${s} s`,
+  share: (m, s) => `Abbina le carte: tutte le coppie trovate in ${m} ${m === 1 ? "mossa" : "mosse"} e ${s} s 🧠 Riesci a fare meglio?`,
+  challenge: "Riesci a fare meglio?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

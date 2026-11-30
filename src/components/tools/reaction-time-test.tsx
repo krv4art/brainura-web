@@ -118,7 +118,22 @@ const PT: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN };
+const IT: Strings = {
+  idle: ["Test dei riflessi", "Clicca o tocca qui (oppure premi la barra spaziatrice) per iniziare. Aspetta il verde, poi clicca il più in fretta possibile."],
+  wait: "Aspetta il verde…",
+  go: "CLICCA!",
+  early: ["Troppo presto!", "Hai cliccato prima del verde. Clicca per ripetere questo turno."],
+  shown: (a, t) => `Tentativo ${a} di ${t}. Clicca per continuare.`,
+  doneTitle: (avg) => `${avg} ms di media`,
+  doneSub: "Clicca per un nuovo tentativo.",
+  bestAvg: "La tua media migliore:",
+  fastest: "Il più veloce:",
+  slowest: "il più lento:",
+  deviceNote: "Il tuo dispositivo aggiunge un suo ritardo. Per questo confronta i tuoi valori sullo stesso dispositivo invece che con altre persone.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -92,7 +92,18 @@ const PT: Strings = {
   copied: "Copiado!",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN };
+const IT: Strings = {
+  done: "Fatto!",
+  record: "Nuovo record personale! 🏆",
+  nudge: "Pensi che qualcuno possa fare meglio? Lancia la sfida.",
+  cta: "Sfida qualcuno",
+  again: "Ancora una volta",
+  via: "Invia la sfida:",
+  copy: "Copia",
+  copied: "Copiato!",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
 
 export interface ShareResultProps {
   lang: Locale;

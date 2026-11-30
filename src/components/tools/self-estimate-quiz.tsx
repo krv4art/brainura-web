@@ -257,7 +257,42 @@ const PT: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN };
+const IT: Strings = {
+  title: "Prova tu: prima stima il tuo risultato",
+  intro: "Dieci brevi domande di logica e cultura generale. Prima di iniziare, stima quante ne indovinerai. Alla fine vedrai la distanza tra stima e risultato.",
+  start: "Inizia",
+  estimateQ: "Quante delle 10 domande pensi di indovinare?",
+  estimateHint: "Scegli un numero. Non esiste una stima sbagliata.",
+  progress: (i, n) => `Domanda ${i} di ${n}`,
+  resultTitle: "La tua stima e il tuo risultato",
+  guessed: "Stimato",
+  scored: "Ottenuto",
+  verdict: {
+    over: (d) => `La tua stima ha superato il risultato di ${d} ${d === 1 ? "risposta" : "risposte"}.`,
+    under: (d) => `La tua stima è rimasta sotto il risultato di ${d} ${d === 1 ? "risposta" : "risposte"}.`,
+    close: "La tua stima era al massimo a una risposta dal risultato. È un'autovalutazione precisa.",
+  },
+  why: "Un singolo quiz dice poco di te: l'effetto descrive medie su molte persone, e dieci domande sono una misura grossolana. Utile è l'abitudine di confrontare la sensazione di sicurezza con un risultato.",
+  review: "Risposte",
+  yourAnswer: "La tua risposta",
+  correct: "giusta",
+  again: "Ancora una volta",
+  privacy: "Le tue risposte non vengono inviate da nessuna parte né salvate.",
+  questions: [
+    { q: "Un quaderno e una penna costano insieme 1,10 €. Il quaderno costa 1,00 € più della penna. Quanto costa la penna?", options: ["10 centesimi", "5 centesimi", "1 centesimo", "15 centesimi"], answer: 1 },
+    { q: "5 stampanti stampano 5 pagine in 5 minuti. Quanto ci mettono 100 stampanti a stampare 100 pagine?", options: ["100 minuti", "20 minuti", "5 minuti", "1 minuto"], answer: 2 },
+    { q: "Una macchia di alghe su uno stagno raddoppia ogni giorno. Il 48° giorno copre tutto lo stagno. In che giorno ne copriva metà?", options: ["Il 24° giorno", "Il 47° giorno", "Il 36° giorno", "Il 46° giorno"], answer: 1 },
+    { q: "Qual è il pianeta più vicino al Sole?", options: ["Venere", "Marte", "Mercurio", "Terra"], answer: 2 },
+    { q: "«Tutte le rose sono fiori. Alcuni fiori appassiscono presto. Quindi alcune rose appassiscono presto.» La conclusione segue dalle premesse?", options: ["Sì, deve essere vera", "No, non segue", "Solo d'estate", "Sì, se le rose sono tante"], answer: 1 },
+    { q: "Quale numero viene dopo: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "La mamma di Anna ha quattro figli: Primavera, Estate e Autunno. Come si chiama il quarto?", options: ["Inverno", "Anna", "Stagione", "Non si può sapere"], answer: 1 },
+    { q: "Un orologio segna le 3:15. Quanto misura l'angolo tra lancetta delle ore e dei minuti?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Una moneta equa è uscita testa cinque volte di fila. Qual è la probabilità di testa al lancio successivo?", options: ["Meno del 50%", "Esattamente 50%", "Più del 50%", "Circa il 3%"], answer: 1 },
+    { q: "L'anno luce è un'unità di misura di…", options: ["tempo", "distanza", "velocità", "luminosità"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

@@ -444,6 +444,74 @@ const PT: Ui = {
   },
 };
 
+// Italiano (it.brainura.app), 30.11.2026. Si dà del «tu», come nell'app; virgolette « », migliaia con il punto.
+/** «a» davanti a vocale «a» diventa «ad» (gioca ad Anagrammi). */
+const aIt = (n: string) => (/^[aA]/.test(n) ? `ad ${n}` : `a ${n}`);
+
+const IT: Ui = {
+  nav: { home: "Home", features: "Funzioni", games: "Giochi", tests: "Test", learn: "Articoli", support: "Assistenza", download: "Scarica", menu: "Menu" },
+  footer: {
+    brainGames: "Giochi per la mente",
+    brainTests: "Test cognitivi",
+    learn: "Articoli",
+    privacy: "Informativa sulla privacy",
+    terms: "Termini di utilizzo",
+    support: "Assistenza",
+    rights: "Tutti i diritti riservati.",
+  },
+  faq: "Domande frequenti",
+  sources: "Fonti",
+  tryNext: "Prova anche",
+  store: { play: "Disponibile su Google Play", appStore: "Scarica su App Store", chrome: "Aggiungi a Chrome", note: "Gratis · senza pubblicità · senza account" },
+  article: {
+    team: "Team Brainura",
+    minRead: (n) => `${n} min di lettura`,
+    toc: "In questo articolo",
+    takeaways: "In breve",
+    updated: "Aggiornato",
+  },
+  blocks: { callout: { tip: "Consiglio", note: "Da sapere", warning: "Attenzione" }, myth: "Mito", fact: "Cosa dice la ricerca" },
+  hub: {
+    homeTitle: "Giochi per la mente e test cognitivi",
+    homeLead: "Test online gratuiti, brevi giochi di logica e articoli chiari su memoria, concentrazione e lettura.",
+    testsTitle: "Test cognitivi online gratis",
+    testsLead: "Test rapidi basati su compiti classici della psicologia cognitiva. Senza registrazione, il tuo record resta sul tuo dispositivo.",
+    gamesTitle: "Giochi per la mente per adulti",
+    gamesLead: "Brevi giochi quotidiani per memoria, concentrazione, velocità e logica nell'app Brainura.",
+    learnTitle: "Articoli",
+    learnLead: "Articoli chiari su memoria, concentrazione e lettura, con gli studi dietro ogni affermazione.",
+    takeTest: "Fai il test",
+    read: "Leggi",
+    about: "Scopri di più",
+  },
+  game: {
+    free: "Gratis nell'app",
+    premium: "Gioco Premium",
+    howToPlay: (n) => `Come si gioca ${aIt(n)}`,
+    playIn: (n) => `Gioca ${aIt(n)} in Brainura`,
+    playInBody: "Uno di 26 brevi giochi per la mente, con livelli che si adattano a te. Cinque minuti al giorno, senza pubblicità e senza account.",
+    playHere: (n) => `Gioca ${aIt(n)} online, proprio qui`,
+  },
+  skills: { Memory: "Memoria", Attention: "Concentrazione", Speed: "Velocità", Logic: "Logica", Language: "Linguaggio", Emotions: "Emozioni" },
+  download: {
+    title: "Cinque minuti al giorno per allenare la mente",
+    body: "Brainura offre 26 brevi giochi per memoria, concentrazione, velocità e logica, senza pubblicità e senza grandi promesse.",
+  },
+  promo: {
+    title: "Altri giochi per la mente nell'app",
+    body: "Brainura offre 26 brevi giochi per memoria, concentrazione, velocità e logica, un piano giornaliero e livelli che si adattano a te. 13 giochi sono gratis.",
+  },
+  notFound: { title: "Pagina non trovata", body: "Questa pagina non esiste o è stata spostata.", home: "Torna alla home" },
+  consent: {
+    text: "Usiamo i cookie di Google Analytics per capire quali pagine sono utili. Non li usiamo per la pubblicità.",
+    accept: "Accetta",
+    decline: "Rifiuta",
+    more: "Informativa sulla privacy",
+    settings: "Impostazioni cookie",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -451,5 +519,6 @@ export const UI: Record<Locale, Ui> = {
   de: DE,
   es: ES,
   pt: PT,
+  it: IT,
   qa: EN,
 };

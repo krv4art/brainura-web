@@ -204,7 +204,33 @@ const PT: Strings = {
   note: "Funciona offline nesta aba e sem cadastro. Os ajustes e a contagem de hoje ficam só no seu navegador.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN };
+const IT: Strings = {
+  phase: { focus: "Concentrazione", short: "Pausa breve", long: "Pausa lunga" },
+  tab: { focus: "Lavoro", short: "Pausa", long: "Pausa lunga" },
+  start: "Inizia",
+  pause: "Pausa",
+  resume: "Riprendi",
+  reset: "Azzera",
+  skip: "Salta",
+  settings: "Impostazioni",
+  done: "Fatto",
+  focusMin: "Lavoro, minuti",
+  shortMin: "Pausa breve, minuti",
+  longMin: "Pausa lunga, minuti",
+  longEvery: "Pausa lunga dopo",
+  sound: "Suono alla fine",
+  restore: "Torna a 25 / 5 / 15",
+  today: (n) => (n === 1 ? "1 pomodoro oggi" : `${n} pomodori oggi`),
+  cycle: (i, n) => `Pomodoro ${i} di ${n}`,
+  ended: {
+    focus: "Pomodoro completato. È ora di una pausa.",
+    short: "Pausa finita. Si riparte con il prossimo pomodoro?",
+    long: "Pausa lunga finita. Inizia un nuovo giro quando vuoi.",
+  },
+  note: "Funziona offline in questa scheda, senza registrazione. Impostazioni e contatore di oggi restano solo nel tuo browser.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

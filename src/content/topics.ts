@@ -284,6 +284,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Jogos para o cérebro funcionam, usamos só 10% do cérebro, existem estilos de aprendizagem? Crenças populares diante dos dados.",
     },
   },
+  it: {
+    // 30.11.2026: rubriche secondo le chiavi principali degli articoli (memoria di lavoro, Dunning-Kruger, pomodoro).
+    memory: {
+      slug: "memoria",
+      name: "Memoria",
+      h1: "Memoria: come funziona e come usarla meglio",
+      title: "Memoria: articoli su come funziona la nostra memoria",
+      description: "Memoria di lavoro, a breve e a lungo termine, oblio e tecniche per ricordare, spiegati in modo chiaro, con le fonti di ogni affermazione.",
+    },
+    attention: {
+      slug: "concentrazione",
+      name: "Attenzione e concentrazione",
+      h1: "Attenzione e concentrazione: cosa aiuta a restare concentrati",
+      title: "Attenzione e concentrazione: articoli",
+      description: "Come funziona l'attenzione, perché il multitasking fa perdere tempo e quali tecniche di concentrazione sono sostenute dalla ricerca.",
+    },
+    thinking: {
+      slug: "come-funziona-il-pensiero",
+      name: "Come funziona il pensiero",
+      h1: "Come funziona il pensiero: bias cognitivi, euristiche e intuizione",
+      title: "Come funziona il pensiero: i bias cognitivi spiegati",
+      description: "Bias cognitivi, scorciatoie mentali e intuizione: cosa sa la psicologia del nostro modo di pensare, con piccoli esperimenti da fare su di sé.",
+    },
+    reading: {
+      slug: "lettura",
+      name: "Lettura e studio",
+      h1: "Lettura e studio: velocità, comprensione, apprendimento",
+      title: "Velocità di lettura, comprensione e studio",
+      description: "Quante parole al minuto legge un adulto, se la lettura veloce funziona e come studiare in modo più efficace, secondo la ricerca sulla lettura.",
+    },
+    myths: {
+      slug: "miti-sul-cervello",
+      name: "Miti sul cervello",
+      h1: "Miti sul cervello: cosa dice la ricerca",
+      title: "Miti sul cervello alla prova dei fatti",
+      description: "I giochi per la mente aiutano davvero, usiamo solo il 10% del cervello, esistono gli stili di apprendimento? Affermazioni popolari messe a confronto con i dati.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

@@ -209,7 +209,31 @@ const PT: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN };
+// Italiano: Rosso / Verde / Blu / Giallo — iniziali diverse, tasti R V B G.
+const IT: Strings = {
+  colors: {
+    red: { label: "Rosso", hotkey: "r" },
+    green: { label: "Verde", hotkey: "v" },
+    blue: { label: "Blu", hotkey: "b" },
+    yellow: { label: "Giallo", hotkey: "g" },
+  },
+  intro: (n, keys) => [
+    "Compare il nome di un colore scritto con un inchiostro colorato. Clicca sul ",
+    "colore della scritta",
+    `, non sulla parola. ${n} parole, il più in fretta e con la massima precisione possibile. Tastiera: ${keys}.`,
+  ],
+  start: "Inizia il test di Stroop",
+  effect: "Il tuo effetto Stroop",
+  matching: "Congruenti",
+  mismatched: "Incongruenti",
+  accuracy: "Precisione",
+  again: "Ancora una volta",
+  explain: "L'effetto Stroop mostra quanto rispondi più lentamente quando parola e colore della scritta non coincidono. Contano solo le risposte giuste.",
+  smallest: "Il tuo effetto più piccolo finora:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

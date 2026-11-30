@@ -648,7 +648,98 @@ const PT_READING: ReadingLocale = {
   strings: PT_STRINGS,
 };
 
-const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING };
+// Italiano (30.11.2026): 🔒 norma da IReST (Trauzettel-Klosinski & Dietz, 2012, IOVS 53(9):5452–5461, Table 2):
+// italiano 188 parole/min, 18–35 anni, lettura AD ALTA VOCE — la scala lo dice esplicitamente. Testi scritti in italiano
+// (non tradotti), le parole si contano dal testo.
+const IT_PASSAGES: Passage[] = [
+  {
+    key: "bees",
+    label: "Api",
+    title: "La danza delle api",
+    paragraphs: [
+      "Quando un'ape mellifera scopre un prato pieno di fiori, non tiene la scoperta per sé. Tornata all'alveare, esegue sul favo verticale una danza che indica alle compagne dove volare. A decifrarla fu lo studioso austriaco Karl von Frisch, che per questo ricevette nel 1973 il premio Nobel per la fisiologia o la medicina.",
+      "Se i fiori sono vicini all'alveare, l'ape danza in cerchio. Per il cibo più lontano passa alla danza dell'addome: percorre un breve tratto in linea retta scuotendo l'addome, torna indietro con un arco e ripete il percorso.",
+      "La direzione del tratto rettilineo rivela dove si trova il cibo. Verso l'alto significa «vola verso il sole», inclinato di quaranta gradi a destra vuol dire «vola quaranta gradi a destra del sole». La durata dello scuotimento indica la distanza: più a lungo l'ape si agita, più lontani sono i fiori.",
+      "Poiché il sole si sposta nel cielo, le api correggono di continuo la direzione. Inoltre la danzatrice porta addosso il profumo dei fiori, che aiuta a riconoscere il prato giusto.",
+    ],
+    questions: [
+      { q: "Cosa rivela la direzione del tratto rettilineo?", options: ["Quanto è lontano il cibo", "In che direzione rispetto al sole si trova il cibo", "Quanto nettare hanno i fiori", "Quante api devono partire"], answer: 1 },
+      { q: "Come mostra la danza che i fiori sono lontani?", options: ["L'ape danza più veloce", "L'ape ronza più forte", "Lo scuotimento dura più a lungo", "L'ape gira in entrambe le direzioni"], answer: 2 },
+      { q: "Oltre alla direzione, cosa aiuta le api a trovare il prato giusto?", options: ["Il profumo dei fiori sulla danzatrice", "Il colore delle loro ali", "Un rumore forte", "Tracce sul favo"], answer: 0 },
+    ],
+  },
+  {
+    key: "leap",
+    label: "Anno bisestile",
+    title: "Perché esistono gli anni bisestili",
+    paragraphs: [
+      "L'anno su cui si regolano le stagioni dura circa 365,2422 giorni, non esattamente 365. Quel quarto di giorno in più sembra una piccolezza, ma un calendario senza correzione resterebbe indietro rispetto alla natura di circa un giorno ogni quattro anni.",
+      "Nel 46 avanti Cristo Giulio Cesare introdusse una regola semplice: ogni quattro anni si aggiunge un giorno. L'anno medio durava così 365,25 giorni ed era più lungo di circa undici minuti. Entro il Cinquecento l'equinozio di primavera si era spostato di quasi dieci giorni.",
+      "Nel 1582 papa Gregorio XIII fece riformare il calendario: furono tolti dieci giorni di ottobre e la regola venne precisata. Gli anni divisibili per cento sono bisestili solo se sono divisibili anche per quattrocento. Per questo il 1900 non fu bisestile, mentre il 2000 sì.",
+    ],
+    questions: [
+      { q: "Perché un calendario di 365 giorni resta lentamente indietro rispetto alle stagioni?", options: ["La Terra gira più piano", "L'anno vero è un po' più lungo di 365 giorni", "I mesi hanno un numero diverso di giorni", "L'equinozio si sposta di una settimana all'anno"], answer: 1 },
+      { q: "Quale di questi anni non è stato bisestile?", options: ["1600", "1900", "2000", "2024"], answer: 1 },
+      { q: "Quanti giorni furono tolti con la riforma del 1582?", options: ["Tre", "Sette", "Dieci", "Trenta"], answer: 2 },
+    ],
+  },
+  {
+    key: "lighthouse",
+    label: "Fari",
+    title: "La lente che illuminò le coste",
+    paragraphs: [
+      "Per molto tempo la luce dei fari fu troppo debole. All'inizio sulle torri bruciavano legna e carbone, poi lampade a olio con specchi di metallo. Ma gran parte della luce finiva comunque verso il cielo o veniva assorbita dal metallo.",
+      "Nel 1822 il fisico francese Augustin Jean Fresnel propose un'altra soluzione. Una lente normale di quelle dimensioni sarebbe stata enorme e pesante, e il vetro spesso avrebbe assorbito la luce. Fresnel capì che a deviare la luce è solo la superficie curva di una lente. Divise allora la lente in anelli sottili e li dispose a gradini intorno a una piccola lente centrale. Così funzionava come una lente gigantesca, ma richiedeva molto meno vetro.",
+      "La prima lente di Fresnel fu montata nel 1823 nel faro di Cordouan, in Francia. Le navi vedevano ora la luce da molto più lontano. Oggi l'idea di Fresnel si trova nei semafori, nei fari delle auto e nelle lenti d'ingrandimento piatte di plastica.",
+    ],
+    questions: [
+      { q: "Qual era l'idea principale di Fresnel?", options: ["Il metallo riflette meglio del vetro", "Solo la superficie curva di una lente devia la luce", "L'olio brucia più luminoso del carbone", "I fari devono essere più alti"], answer: 1 },
+      { q: "Dove fu montata la prima lente di Fresnel?", options: ["In un porto vicino a Parigi", "Sulla costa inglese", "Nel faro di Cordouan, in Francia", "In un faro in Italia"], answer: 2 },
+      { q: "Dove si usa oggi l'idea di Fresnel?", options: ["Negli orologi", "Nei semafori e nei fari delle auto", "Nelle bussole", "Nelle vele"], answer: 1 },
+    ],
+  },
+];
+
+const IT_STRINGS: Strings = {
+  chooseText: "Scegli un testo",
+  text: "Testo:",
+  bestLabel: "Record:",
+  best: (w) => `${w} parole/min`,
+  intro: (title, words) =>
+    `«${title}», ${words} parole. Leggi al tuo ritmo normale, come se volessi ricordare quanto letto. Poi rispondi a tre domande senza guardare il testo.`,
+  start: "Inizia a leggere",
+  done: "Ho finito",
+  quizHint: "Rispondi a tre domande senza guardare il testo.",
+  seeResult: "Mostra il risultato",
+  yourSpeed: "La tua velocità di lettura",
+  wpm: "parole/min",
+  summary: (w, secs) => `${w} parole in ${secs} s · comprensione: `,
+  understanding: (c, n) => `${c} su ${n}`,
+  average: (n) => `Riferimento (ad alta voce) ${n}`,
+  verdict: {
+    skim: "È molto più veloce della lettura normale: probabilmente hai solo scorso il testo.",
+    missed: "Ti sono sfuggiti alcuni dettagli. La velocità conta solo insieme alla comprensione: riprova un po' più lentamente.",
+    slow: "Un ritmo più lento della fascia abituale. Per una lettura attenta è normale, e con i testi facili la velocità cresce con la pratica.",
+    typical: (lo, hi) => `Nella fascia abituale per gli adulti: circa da ${lo} a ${hi} parole al minuto.`,
+    fast: "Più veloce della maggior parte degli adulti, e con una buona comprensione.",
+  },
+  answer: "Risposta:",
+  another: "Altro testo",
+  again: "Leggi di nuovo",
+  note: (skim) =>
+    `Il tempo corre da «Inizia a leggere» a «Ho finito». Il tuo risultato migliore viene salvato sul dispositivo se rispondi bene ad almeno due domande su tre e non leggi più di ${skim} parole al minuto (oltre è scorrimento). Il riferimento di 188 parole al minuto è la norma per la lettura ad alta voce degli adulti tra i 18 e i 35 anni dello studio IReST; in silenzio la maggior parte legge più in fretta.`,
+};
+
+const IT_READING: ReadingLocale = {
+  average: 188,
+  typical: [150, 250],
+  skim: 700,
+  scaleMax: 600,
+  passages: IT_PASSAGES,
+  strings: IT_STRINGS,
+};
+
+const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING };
 
 const countWords = (p: Passage) => [p.title, ...p.paragraphs].join(" ").split(/\s+/).filter(Boolean).length;
 
