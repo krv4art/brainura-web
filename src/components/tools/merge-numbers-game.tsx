@@ -144,7 +144,19 @@ const DE: Strings = {
   board: "Zahlenfeld. Bewegen Sie die Kacheln mit den Pfeiltasten.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, qa: EN };
+const ES: Strings = {
+  score: "Puntos",
+  best: "Récord",
+  start: "Empezar",
+  newGame: "Nueva partida",
+  over: (s) => `No quedan movimientos · ${s} puntos · otra vez`,
+  won: "¡Llegaste a 2048!",
+  keepGoing: "Seguir jugando",
+  hint: "Desliza todas las fichas con las flechas o con el dedo. Dos fichas con el mismo número se fusionan en una. Piensa unas jugadas por adelantado: deja la ficha más grande en una esquina y construye hacia ella.",
+  board: "Tablero de números. Mueve las fichas con las flechas.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, qa: EN };
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

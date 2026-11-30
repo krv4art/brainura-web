@@ -187,7 +187,42 @@ const DE: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, qa: EN };
+const ES: Strings = {
+  title: "Pruébalo tú: primero calcula tu resultado",
+  intro: "Diez preguntas cortas de lógica y cultura general. Antes de empezar, calcula cuántas acertarás. Al final verás la distancia entre tu estimación y tu resultado.",
+  start: "Empezar",
+  estimateQ: "¿Cuántas de las 10 preguntas crees que acertarás?",
+  estimateHint: "Elige un número. No hay estimaciones incorrectas.",
+  progress: (i, n) => `Pregunta ${i} de ${n}`,
+  resultTitle: "Tu estimación y tu resultado",
+  guessed: "Estimado",
+  scored: "Acertado",
+  verdict: {
+    over: (d) => `Te sobrestimaste en ${d} ${d === 1 ? "respuesta" : "respuestas"}.`,
+    under: (d) => `Te subestimaste en ${d} ${d === 1 ? "respuesta" : "respuestas"}.`,
+    close: "Tu estimación se quedó a una respuesta o menos del resultado. Es una buena autoevaluación.",
+  },
+  why: "Un solo test dice poco de ti: el efecto describe promedios de muchas personas, y diez preguntas son una medida tosca. Lo útil es la costumbre de contrastar la sensación de seguridad con un resultado.",
+  review: "Respuestas",
+  yourAnswer: "Tu respuesta",
+  correct: "correcta",
+  again: "Otra vez",
+  privacy: "Tus respuestas no se envían a ningún sitio ni se guardan.",
+  questions: [
+    { q: "Un cuaderno y un bolígrafo cuestan juntos 1,10 €. El cuaderno cuesta 1,00 € más que el bolígrafo. ¿Cuánto cuesta el bolígrafo?", options: ["10 céntimos", "5 céntimos", "1 céntimo", "15 céntimos"], answer: 1 },
+    { q: "5 impresoras imprimen 5 páginas en 5 minutos. ¿Cuánto tardan 100 impresoras en imprimir 100 páginas?", options: ["100 minutos", "20 minutos", "5 minutos", "1 minuto"], answer: 2 },
+    { q: "Una mancha de algas en un estanque duplica su tamaño cada día. El día 48 cubre todo el estanque. ¿Qué día cubría la mitad?", options: ["El día 24", "El día 47", "El día 36", "El día 46"], answer: 1 },
+    { q: "¿Qué planeta está más cerca del Sol?", options: ["Venus", "Marte", "Mercurio", "La Tierra"], answer: 2 },
+    { q: "«Todas las rosas son flores. Algunas flores se marchitan rápido. Por tanto, algunas rosas se marchitan rápido». ¿Se deduce la conclusión de las premisas?", options: ["Sí, tiene que ser cierta", "No, no se deduce", "Solo en verano", "Sí, si hay muchas rosas"], answer: 1 },
+    { q: "¿Qué número sigue: 2, 6, 12, 20, 30…?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "La madre de Ana tiene cuatro hijas: Primavera, Verano y Otoño. ¿Cómo se llama la cuarta?", options: ["Invierno", "Ana", "Estación", "No se puede saber"], answer: 1 },
+    { q: "Un reloj marca las 3:15. ¿Qué ángulo forman la aguja de las horas y la de los minutos?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Una moneda normal ha salido cara cinco veces seguidas. ¿Qué probabilidad hay de que salga cara en la siguiente tirada?", options: ["Menos del 50 %", "Exactamente el 50 %", "Más del 50 %", "Alrededor del 3 %"], answer: 1 },
+    { q: "Un año luz es una unidad de…", options: ["tiempo", "distancia", "velocidad", "brillo"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, qa: EN };
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

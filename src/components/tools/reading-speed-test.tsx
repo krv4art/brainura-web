@@ -466,7 +466,98 @@ const DE_READING: ReadingLocale = {
   strings: DE_STRINGS,
 };
 
-const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, qa: EN_READING };
+// Español (30.11.2026): 🔒 norma de IReST (Trauzettel-Klosinski & Dietz, 2012, IOVS 53(9):5452–5461, Table 2):
+// español 218 palabras/min, 18–35 años, lectura EN VOZ ALTA — la escala lo dice expresamente. Textos escritos en
+// español (no traducidos); las palabras se cuentan a partir del texto.
+const ES_PASSAGES: Passage[] = [
+  {
+    key: "bees",
+    label: "Abejas",
+    title: "La danza de la abeja",
+    paragraphs: [
+      "Cuando una abeja melífera encuentra un buen campo de flores, no se guarda el hallazgo. De vuelta en la colmena, baila sobre el panal vertical y así indica a sus compañeras hacia dónde volar. Quien descifró esta danza fue el científico austriaco Karl von Frisch, que recibió por ello el Premio Nobel de Fisiología o Medicina en 1973.",
+      "Si las flores están cerca, la abeja baila en círculos. Para el alimento más lejano cambia a la danza del meneo: recorre una línea recta corta mientras sacude el abdomen de un lado a otro, vuelve trazando un arco y repite el recorrido una y otra vez.",
+      "La dirección de la línea recta señala dónde está el alimento. Hacia arriba significa «vuela hacia el sol»; inclinada cuarenta grados a la derecha, «vuela cuarenta grados a la derecha del sol». La duración del meneo indica la distancia: cuanto más dura, más lejos quedan las flores.",
+      "Como el sol se desplaza por el cielo, las abejas corrigen el ángulo a lo largo del día. Además, la bailarina lleva encima el aroma de las flores, y eso ayuda a reconocer el lugar correcto.",
+    ],
+    questions: [
+      { q: "¿Qué indica la dirección de la línea recta del baile?", options: ["A qué distancia está el alimento", "La dirección del alimento respecto al sol", "Cuánto néctar tienen las flores", "Cuántas abejas deben salir"], answer: 1 },
+      { q: "¿Cómo muestra la danza que las flores están lejos?", options: ["La abeja baila más deprisa", "La abeja zumba más fuerte", "El meneo dura más", "La abeja gira en los dos sentidos"], answer: 2 },
+      { q: "Además de la dirección, ¿qué ayuda a encontrar el lugar correcto?", options: ["El aroma de las flores que lleva la bailarina", "El color de sus alas", "Un sonido fuerte", "Unas marcas en el panal"], answer: 0 },
+    ],
+  },
+  {
+    key: "leap",
+    label: "Año bisiesto",
+    title: "Para qué existen los años bisiestos",
+    paragraphs: [
+      "El año que marca las estaciones dura unos 365,2422 días, no 365 exactos. Ese cuarto de día de más parece poca cosa, pero un calendario sin corrección se retrasa respecto a la naturaleza casi un día cada cuatro años.",
+      "Julio César introdujo en el año 46 antes de Cristo una regla sencilla: uno de cada cuatro años tendría un día más. El año medio pasó a durar 365,25 días, unos once minutos más de la cuenta. En el siglo XVI, el equinoccio de primavera ya se había adelantado casi diez días en el calendario.",
+      "En 1582, el papa Gregorio XIII ordenó reformar el calendario: se suprimieron diez días de octubre y se afinó la regla. Los años divisibles entre cien solo son bisiestos si también lo son entre cuatrocientos. Por eso 1900 no fue bisiesto y 2000 sí.",
+    ],
+    questions: [
+      { q: "¿Por qué un calendario de 365 días se va retrasando respecto a las estaciones?", options: ["La Tierra gira cada vez más despacio", "El año real dura algo más de 365 días", "Los meses tienen distinto número de días", "El equinoccio se mueve una semana cada año"], answer: 1 },
+      { q: "¿Cuál de estos años no fue bisiesto?", options: ["1600", "1900", "2000", "2024"], answer: 1 },
+      { q: "¿Cuántos días se suprimieron con la reforma de 1582?", options: ["Tres", "Siete", "Diez", "Treinta"], answer: 2 },
+    ],
+  },
+  {
+    key: "lighthouse",
+    label: "Faros",
+    title: "La lente que iluminó las costas",
+    paragraphs: [
+      "Durante siglos, la luz de los faros fue demasiado débil. Primero se quemaban leña y carbón en lo alto de las torres; después, lámparas de aceite con espejos de metal. Aun así, buena parte de la luz se perdía hacia el cielo o la absorbía el metal.",
+      "En 1822, el físico francés Augustin Jean Fresnel propuso otra solución. Una lente corriente de ese tamaño habría sido enorme y pesada, y el vidrio grueso se habría tragado parte de la luz. Fresnel se dio cuenta de que solo la superficie curva de una lente desvía la luz. Dividió la lente en anillos finos y los colocó escalonados alrededor de una lente pequeña en el centro. Así funcionaba como una lente gigantesca, pero con mucho menos vidrio.",
+      "La primera lente de Fresnel se instaló en 1823 en el faro de Cordouan, en Francia. Los barcos empezaron a ver la luz desde mucho más lejos. Hoy la idea de Fresnel está en los semáforos, en los faros de los automóviles y en las lupas planas de plástico.",
+    ],
+    questions: [
+      { q: "¿En qué consistía la idea principal de Fresnel?", options: ["El metal refleja mejor que el vidrio", "Solo la superficie curva de una lente desvía la luz", "El aceite da más luz que el carbón", "Los faros deben ser más altos"], answer: 1 },
+      { q: "¿Dónde se instaló la primera lente de Fresnel?", options: ["En un puerto cerca de París", "En la costa inglesa", "En el faro de Cordouan, en Francia", "En un faro de Italia"], answer: 2 },
+      { q: "¿Dónde se usa hoy la idea de Fresnel?", options: ["En los relojes", "En los semáforos y los faros de los automóviles", "En las brújulas", "En las velas de los barcos"], answer: 1 },
+    ],
+  },
+];
+
+const ES_STRINGS: Strings = {
+  chooseText: "Elige un texto",
+  text: "Texto:",
+  bestLabel: "Récord:",
+  best: (w) => `${w} palabras/min`,
+  intro: (title, words) =>
+    `«${title}», ${words} palabras. Lee a tu ritmo normal, como si quisieras recordar lo que lees. Después responde tres preguntas sin mirar el texto.`,
+  start: "Empezar a leer",
+  done: "Ya terminé",
+  quizHint: "Responde tres preguntas sin mirar el texto.",
+  seeResult: "Ver el resultado",
+  yourSpeed: "Tu velocidad lectora",
+  wpm: "palabras/min",
+  summary: (w, secs) => `${w} palabras en ${secs} s · comprensión: `,
+  understanding: (c, n) => `${c} de ${n}`,
+  average: (n) => `referencia (en voz alta) ${n}`,
+  verdict: {
+    skim: "Es mucho más rápido que la lectura normal: probablemente solo echaste un vistazo al texto.",
+    missed: "Se te escaparon algunos detalles. La velocidad solo cuenta junto con la comprensión: prueba otra vez un poco más despacio.",
+    slow: "Más lento que el rango habitual. Para una lectura atenta es normal, y con textos fáciles la velocidad sube con la práctica.",
+    typical: (lo, hi) => `Dentro del rango habitual en adultos: unas ${lo} a ${hi} palabras por minuto.`,
+    fast: "Más rápido que la mayoría de los adultos, y con buena comprensión.",
+  },
+  answer: "Respuesta:",
+  another: "Otro texto",
+  again: "Leer otra vez",
+  note: (skim) =>
+    `El tiempo corre desde «Empezar a leer» hasta «Ya terminé». Tu mejor resultado se guarda en tu dispositivo si aciertas al menos dos de las tres preguntas y no lees a más de ${skim} palabras por minuto (por encima ya es leer en diagonal). La referencia de 218 palabras por minuto es la norma de lectura en voz alta de adultos de 18 a 35 años del estudio IReST; en silencio la mayoría lee más rápido.`,
+};
+
+const ES_READING: ReadingLocale = {
+  average: 218,
+  typical: [175, 290],
+  skim: 700,
+  scaleMax: 600,
+  passages: ES_PASSAGES,
+  strings: ES_STRINGS,
+};
+
+const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, qa: EN_READING };
 
 const countWords = (p: Passage) => [p.title, ...p.paragraphs].join(" ").split(/\s+/).filter(Boolean).length;
 

@@ -51,7 +51,20 @@ const WORDS_DE = [
   "banane", "muschel", "abenteuer", "freund", "teppich", "erdbeere", "schokolade", "regenbogen",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, qa: WORDS_EN };
+// Español (30.11.2026): sin tildes (para escribir sin acentos) y sin palabras con otra anagrama común
+// (excluidas pirata/patria, escuela/secuela, pelota/palote, planeta/plantea, tormenta/montarte,
+// cuaderno/educaron, camino/camión, fresa/frase).
+const WORDS_ES = [
+  "ventana", "manzana", "guitarra", "tortuga", "elefante", "jirafa", "mariposa", "naranja", "cuchara", "tenedor",
+  "ladrillo", "bicicleta", "estrella", "chocolate", "galleta", "zanahoria", "pimienta", "invierno", "domingo", "castillo",
+  "cohete", "espejo", "botella", "maleta", "paraguas", "linterna", "caracol", "conejo", "tomate", "pepino",
+  "cebolla", "familia", "puente", "lluvia", "aventura", "tesoro", "mochila", "tijeras", "pincel", "pintura",
+  "martillo", "sombrero", "zapato", "bufanda", "abrigo", "almohada", "calabaza", "ballena", "caballo", "gallina",
+  "oveja", "cangrejo", "hormiga", "girasol", "helado", "cuchillo", "mantequilla", "biblioteca", "trompeta", "tambor",
+  "reloj", "zorro", "ventilador",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, qa: WORDS_EN };
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -133,7 +146,19 @@ const DE: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, qa: EN };
+const ES: Strings = {
+  words: (n) => `${n} ${n === 1 ? "palabra" : "palabras"}`,
+  best: "Récord:",
+  start: "Empezar · 60 s",
+  result: (n) => `${n} ${n === 1 ? "palabra" : "palabras"} en 60 s · otra vez`,
+  skip: "Saltar",
+  clear: "Borrar",
+  answerWas: (w) => `Era «${w}»`,
+  hint: "Forma tantas palabras como puedas con las letras desordenadas en 60 segundos. Pulsa las letras en orden o escribe la palabra con el teclado. ¿Te atascas? Sáltala: el reloj sigue corriendo, así que no te quedes demasiado en una sola palabra.",
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, qa: EN };
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

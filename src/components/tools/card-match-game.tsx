@@ -118,7 +118,24 @@ const DE: Strings = {
   challenge: "Schaffst du das schneller?",  // Nachricht unter Freunden – „du“
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, qa: EN };
+const ES: Strings = {
+  size: "Cartas:",
+  pairs: (n) => `${n} parejas`,
+  moves: (n) => `${n} ${n === 1 ? "jugada" : "jugadas"}`,
+  found: (d, t) => `Parejas ${d}/${t}`,
+  best: "Récord:",
+  start: "Empezar",
+  result: (m, s) => `${m} ${m === 1 ? "jugada" : "jugadas"} · ${s} s · otra vez`,
+  hint: "Da la vuelta a dos cartas cada vez. Las parejas iguales se quedan boca arriba; las demás vuelven a girarse. Recuerda dónde estaba cada imagen y despeja el tablero en el menor número de jugadas.",
+  card: "Carta",
+  sec: "s",
+  name: "Pares de cartas",
+  stat: (m, s) => `${m} ${m === 1 ? "jugada" : "jugadas"} · ${s} s`,
+  share: (m, s) => `Pares de cartas: encontré todas las parejas en ${m} ${m === 1 ? "jugada" : "jugadas"} y ${s} s 🧠 ¿Lo haces más rápido?`,
+  challenge: "¿Lo haces más rápido?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, qa: EN };
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

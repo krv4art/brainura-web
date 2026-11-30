@@ -22,7 +22,7 @@
 // `qa` — псевдо-язык для проверки механизма: собирается только при SITE_QA_LOCALE=1,
 // открывается на `qa.localhost:<порт>`; в проде его нет.
 
-export type Locale = "en" | "ru" | "uk" | "de" | "qa";
+export type Locale = "en" | "ru" | "uk" | "de" | "es" | "qa";
 
 export interface LocaleInfo {
   /** BCP 47 для hreflang и <html lang>. */
@@ -46,6 +46,8 @@ export const LOCALES: Record<Locale, LocaleInfo> = {
   uk: { hreflang: "uk", host: "uk.brainura.app", nativeName: "Українська", dateLocale: "uk-UA" },
   // de: 29.11.2026 — весь набор uk (STATUS_de.md в репо приложения). Домен подключается add_site_locale.py de.
   de: { hreflang: "de", host: "de.brainura.app", nativeName: "Deutsch", dateLocale: "de-DE" },
+  // es: 30.11.2026 — тот же набор, что de (STATUS_es.md в репо приложения). Домен подключается add_site_locale.py es.
+  es: { hreflang: "es", host: "es.brainura.app", nativeName: "Español", dateLocale: "es-ES" },
   qa: { hreflang: "en-GB", host: "qa.brainura.app", nativeName: "QA", dateLocale: "en-GB", preview: true },
 };
 
@@ -68,13 +70,15 @@ export const SECTION_SLUGS: Record<Locale, Record<SectionName, string>> = {
   uk: { tests: "testy-dlia-mozku", games: "ihry-dlia-mozku", learn: "statti", compare: "porivniannia" },
   // de: 29.11.2026 — «Gehirnjogging» (так в Германии называют игры для мозга), «Gehirntests», «Ratgeber».
   de: { tests: "gehirntests", games: "gehirnjogging", learn: "ratgeber", compare: "vergleiche" },
+  // es: 30.11.2026 — «juegos mentales» / «tests mentales» — как ищут в Испании и Латинской Америке, «artículos».
+  es: { tests: "tests-mentales", games: "juegos-mentales", learn: "articulos", compare: "comparativas" },
   // qa: другие слаги, чтобы проверить, что нигде не осталось жёстких «/tests»
   qa: { tests: "testy-qa", games: "igry-qa", learn: "stati-qa", compare: "compare-qa" },
 };
 
 // Адрес страницы поддержки на языке (13.11.2026). Снаружи — локализованный, внутри — `[lang]/support`
 // (прокси переписывает, `/support` на поддомене с другим адресом уводит 308 на него).
-export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", qa: "support-qa" };
+export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", qa: "support-qa" };
 
 /** Путь поддержки на языке: supportPath("ru") → "/podderzhka". */
 export function supportPath(lang: Locale): string {

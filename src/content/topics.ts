@@ -208,6 +208,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Hilft Gehirnjogging wirklich, nutzen wir nur 10 % unseres Gehirns, gibt es Lerntypen? Populäre Behauptungen im Vergleich mit den Daten.",
     },
   },
+  es: {
+    // 30.11.2026: secciones según las frases principales de los artículos (memoria de trabajo, Dunning-Kruger, Pomodoro).
+    memory: {
+      slug: "memoria",
+      name: "Memoria",
+      h1: "Memoria: cómo funciona y cómo aprovecharla mejor",
+      title: "Memoria: artículos sobre cómo funciona la memoria",
+      description: "Memoria de trabajo, memoria a corto y largo plazo, olvido y técnicas para recordar, explicado con los estudios detrás de cada dato.",
+    },
+    attention: {
+      slug: "atencion-y-concentracion",
+      name: "Atención y concentración",
+      h1: "Atención y concentración: qué ayuda a enfocarse",
+      title: "Atención y concentración: artículos",
+      description: "Cómo funciona la atención, por qué la multitarea sale cara y qué técnicas de concentración respalda la investigación.",
+    },
+    thinking: {
+      slug: "como-pensamos",
+      name: "Cómo pensamos",
+      h1: "Cómo pensamos: sesgos, heurísticos e intuición",
+      title: "Cómo pensamos: sesgos cognitivos explicados",
+      description: "Sesgos cognitivos, atajos mentales e intuición: lo que la psicología sabe sobre cómo pensamos, con pequeños experimentos para probar tú mismo.",
+    },
+    reading: {
+      slug: "lectura",
+      name: "Lectura y aprendizaje",
+      h1: "Lectura y aprendizaje: velocidad, comprensión y estudio",
+      title: "Velocidad lectora, comprensión y aprendizaje",
+      description: "Cuántas palabras por minuto lee un adulto, si funciona la lectura rápida y cómo estudiar mejor, según la investigación sobre la lectura.",
+    },
+    myths: {
+      slug: "mitos-sobre-el-cerebro",
+      name: "Mitos sobre el cerebro",
+      h1: "Mitos sobre el cerebro: lo que dice la ciencia",
+      title: "Mitos sobre el cerebro, contrastados con la ciencia",
+      description: "¿Sirven los juegos mentales, usamos solo el 10 % del cerebro, existen los estilos de aprendizaje? Creencias populares frente a los datos.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

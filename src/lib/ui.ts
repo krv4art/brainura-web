@@ -312,10 +312,77 @@ const DE: Ui = {
   },
 };
 
+// Испанский (es.brainura.app), 30.11.2026. Нейтральный испанский для Испании и Латинской Америки: «tú», как в
+// приложении; без «vosotros» и регионализмов (móvil/celular → teléfono); кавычки «…», разряды пробелом (11 430).
+const ES: Ui = {
+  nav: { home: "Inicio", features: "Funciones", games: "Juegos", tests: "Tests", learn: "Artículos", support: "Ayuda", download: "Descargar", menu: "Menú" },
+  footer: {
+    brainGames: "Juegos mentales",
+    brainTests: "Tests cerebrales",
+    learn: "Artículos",
+    privacy: "Política de privacidad",
+    terms: "Términos de uso",
+    support: "Ayuda",
+    rights: "Todos los derechos reservados.",
+  },
+  faq: "Preguntas frecuentes",
+  sources: "Fuentes",
+  tryNext: "Prueba también",
+  store: { play: "Disponible en Google Play", appStore: "Descárgalo en el App Store", chrome: "Añadir a Chrome", note: "Gratis · sin anuncios · sin cuenta" },
+  article: {
+    team: "Equipo de Brainura",
+    minRead: (n) => `${n} min de lectura`,
+    toc: "En este artículo",
+    takeaways: "Lo esencial",
+    updated: "Actualizado",
+  },
+  blocks: { callout: { tip: "Consejo", note: "Dato útil", warning: "Atención" }, myth: "Mito", fact: "Lo que dice la ciencia" },
+  hub: {
+    homeTitle: "Juegos mentales y tests cerebrales",
+    homeLead: "Tests en línea gratis, juegos mentales cortos y artículos claros sobre memoria, atención y lectura.",
+    testsTitle: "Tests de memoria y atención en línea",
+    testsLead: "Tests rápidos basados en tareas clásicas de la psicología cognitiva. Sin registro; tu mejor resultado se guarda en tu dispositivo.",
+    gamesTitle: "Juegos mentales para adultos",
+    gamesLead: "Juegos cortos de cada día para entrenar la memoria, la atención, la velocidad y la lógica en la app Brainura.",
+    learnTitle: "Artículos",
+    learnLead: "Artículos claros sobre memoria, atención y lectura, con estudios detrás de cada afirmación.",
+    takeTest: "Hacer el test",
+    read: "Leer",
+    about: "Ver más",
+  },
+  game: {
+    free: "Gratis en la app",
+    premium: "Juego Premium",
+    howToPlay: (n) => `Cómo jugar a ${n}`,
+    playIn: (n) => `Juega a ${n} en Brainura`,
+    playInBody: "Uno de los 26 juegos mentales cortos cuyo nivel se adapta a ti. Cinco minutos al día, sin anuncios y sin cuenta.",
+    playHere: (n) => `Juega a ${n} en línea, aquí mismo`,
+  },
+  skills: { Memory: "Memoria", Attention: "Atención", Speed: "Velocidad", Logic: "Lógica", Language: "Lenguaje", Emotions: "Emociones" },
+  download: {
+    title: "Cinco minutos de entrenamiento mental al día",
+    body: "Brainura reúne 26 juegos cortos para la memoria, la atención, la velocidad y la lógica, sin anuncios y sin grandes promesas.",
+  },
+  promo: {
+    title: "Más juegos mentales en la app",
+    body: "Brainura tiene 26 juegos cortos para la memoria, la atención, la velocidad y la lógica, un plan diario y niveles que se adaptan a ti. 13 juegos son gratis.",
+  },
+  notFound: { title: "Página no encontrada", body: "Esta página no existe o se ha movido.", home: "Ir al inicio" },
+  consent: {
+    text: "Usamos cookies de Google Analytics para saber qué páginas resultan útiles. No se usan para publicidad.",
+    accept: "Aceptar",
+    decline: "Rechazar",
+    more: "Política de privacidad",
+    settings: "Configuración de cookies",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
   uk: UK,
   de: DE,
+  es: ES,
   qa: EN,
 };

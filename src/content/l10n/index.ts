@@ -17,6 +17,7 @@ import { QA } from "./qa";
 import { RU } from "./ru";
 import { UK } from "./uk";
 import { DE } from "./de";
+import { ES } from "./es";
 
 /** Инструменты в браузере — у каждого свой словарь строк по языкам. */
 export type ToolKey = "memory-test" | "reading-speed-test" | "reaction-time-test" | "schulte-table" | "stroop-test";
@@ -57,5 +58,6 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   ru: RU,
   uk: UK,
   de: DE,
+  es: ES,
   qa: QA,
 };

@@ -226,7 +226,44 @@ const DE: Strings = {
     `Jede richtige Antwort fügt ${m === "grid" ? "ein Feld" : "eine Ziffer"} hinzu. Auf jeder Länge haben Sie zwei Versuche; nach zwei Fehlern in Folge endet der Test. Ihre beste Merkspanne wird auf diesem Gerät gespeichert.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, qa: EN };
+const ES: Strings = {
+  modes: { digits: "Números", backwards: "Números al revés", grid: "Orden de casillas" },
+  modeGroup: "Modo del test",
+  best: "Récord:",
+  length: "Longitud",
+  lastTry: " · último intento",
+  unit: (m, n) => `${n} ${m === "grid" ? (n === 1 ? "casilla" : "casillas") : n === 1 ? "cifra" : "cifras"}`,
+  unitWord: (m) => (m === "grid" ? "casillas" : "cifras"),
+  cell: (n) => `Casilla ${n}`,
+  typeInOrder: "Escribe las cifras en el mismo orden",
+  typeReverse: "Escribe las cifras en orden inverso",
+  check: "Comprobar",
+  tapInOrder: (d, t) => `Toca las casillas en el mismo orden (${d}/${t})`,
+  intro: {
+    grid: "Las casillas se iluminan una tras otra. Después, tócalas en el mismo orden.",
+    backwards: "Las cifras aparecen una tras otra. Después, escríbelas al revés: 4 7 1 se convierte en 174.",
+    digits: "Las cifras aparecen una tras otra. Después, escríbelas en el mismo orden.",
+  },
+  start: "Empezar",
+  correct: "¡Correcto!",
+  notQuite: "No del todo",
+  next: (w) => `Siguiente: ${w}.`,
+  sequenceWas: "La secuencia era",
+  cellsOrder: " (casillas contadas de izquierda a derecha y de arriba abajo)",
+  oneMore: (w) => `. Un intento más con ${w}.`,
+  cont: "Seguir",
+  yourSpan: "Tu amplitud de memoria",
+  tryAgain: "Otra vez",
+  typical: {
+    digits: "La mayoría de los adultos recuerda unas 6 a 8 cifras en orden.",
+    backwards: "Al revés cuesta más: la mayoría de los adultos llega a unas 4 a 6 cifras.",
+    grid: "En tareas de orden como esta, la mayoría de los adultos repite unas 5 a 7 casillas.",
+  },
+  note: (m) =>
+    `Cada respuesta correcta añade ${m === "grid" ? "una casilla" : "una cifra"}. En cada longitud tienes dos intentos; tras dos errores seguidos, el test termina. Tu mejor amplitud se guarda en este dispositivo.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, qa: EN };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];
