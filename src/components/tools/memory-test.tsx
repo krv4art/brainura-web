@@ -9,6 +9,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
+import { pluralPl } from "@/lib/plural-pl";
 import { pluralRu } from "@/lib/plural-ru";
 import { loadBest, saveBest } from "./storage";
 
@@ -374,7 +375,44 @@ const FR: Strings = {
     `Chaque bonne réponse ajoute ${m === "grid" ? "une case" : "un chiffre"}. Vous avez deux essais par longueur ; après deux erreurs de suite, le test s'arrête. Votre meilleur empan est enregistré sur cet appareil.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
+const PL: Strings = {
+  modes: { digits: "Cyfry", backwards: "Cyfry od końca", grid: "Sekwencja pól" },
+  modeGroup: "Tryb testu",
+  best: "Rekord:",
+  length: "Długość",
+  lastTry: " · ostatnia próba",
+  unit: (m, n) => `${n} ${m === "grid" ? pluralPl(n, "pole", "pola", "pól") : pluralPl(n, "cyfra", "cyfry", "cyfr")}`,
+  unitWord: (m) => (m === "grid" ? "pól" : "cyfr"),
+  cell: (n) => `Pole ${n}`,
+  typeInOrder: "Wpisz cyfry w tej samej kolejności",
+  typeReverse: "Wpisz cyfry w odwrotnej kolejności",
+  check: "Sprawdź",
+  tapInOrder: (d, t) => `Stukaj pola w tej samej kolejności (${d}/${t})`,
+  intro: {
+    grid: "Pola zapalają się jedno po drugim. Potem stuknij je w tej samej kolejności.",
+    backwards: "Cyfry pojawiają się po jednej. Potem wpisz je od końca: 4 7 1 to 174.",
+    digits: "Cyfry pojawiają się po jednej. Potem wpisz je w tej samej kolejności.",
+  },
+  start: "Start",
+  correct: "Dobrze!",
+  notQuite: "Nie do końca",
+  next: (w) => `Dalej: ${w}.`,
+  sequenceWas: "Sekwencja to",
+  cellsOrder: " (pola liczone od lewej do prawej, z góry na dół)",
+  oneMore: (w) => `. Jeszcze jedna próba z ${w}.`,
+  cont: "Dalej",
+  yourSpan: "Twój zakres pamięci",
+  tryAgain: "Jeszcze raz",
+  typical: {
+    digits: "Większość dorosłych zapamiętuje w kolejności od 6 do 8 cyfr.",
+    backwards: "Od końca jest trudniej: większość dorosłych dochodzi do 4–6 cyfr.",
+    grid: "W takich zadaniach z sekwencją większość dorosłych powtarza od 5 do 7 pól.",
+  },
+  note: (m) =>
+    `Każda dobra odpowiedź dodaje ${m === "grid" ? "jedno pole" : "jedną cyfrę"}. Na każdą długość masz dwie próby; po dwóch błędach z rzędu test się kończy. Twój najlepszy wynik zapisuje się na tym urządzeniu.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

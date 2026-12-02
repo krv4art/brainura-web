@@ -6,6 +6,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
+import { pluralPl } from "@/lib/plural-pl";
 import { pluralRu } from "@/lib/plural-ru";
 import { loadBest, saveBest } from "./storage";
 
@@ -130,7 +131,19 @@ const FR: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
+const PL: Strings = {
+  grid: "Siatka:",
+  find: "Szukaj",
+  errors: (n) => `Błędy ${n}`,
+  best: (n) => `Rekord ${n}×${n}:`,
+  result: (secs, e) => `${secs} s · ${e} ${pluralPl(e, "błąd", "błędy", "błędów")} – jeszcze raz`,
+  start: (n) => `Start ${n}×${n}`,
+  hint: (total) =>
+    `Stukaj liczby od 1 do ${total} po kolei. Trzymaj wzrok jak najbliżej środka tablicy i szukaj kolejnej liczby widzeniem peryferyjnym.`,
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

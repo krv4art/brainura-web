@@ -7,6 +7,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
+import { pluralPl } from "@/lib/plural-pl";
 import { pluralRu } from "@/lib/plural-ru";
 import { loadBest, saveBest } from "./storage";
 import { ShareResult } from "./share-result";
@@ -186,7 +187,24 @@ const FR: Strings = {
   challenge: "Saurez-vous faire mieux ?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
+const PL: Strings = {
+  size: "Karty:",
+  pairs: (n) => `${n} ${pluralPl(n, "para", "pary", "par")}`,
+  moves: (n) => `${n} ${pluralPl(n, "ruch", "ruchy", "ruchów")}`,
+  found: (d, t) => `Pary ${d}/${t}`,
+  best: "Rekord:",
+  start: "Start",
+  result: (m, s) => `${m} ${pluralPl(m, "ruch", "ruchy", "ruchów")} · ${s} s – jeszcze raz`,
+  hint: "Odkrywaj po dwie karty. Pasujące pary zostają odkryte, pozostałe znów się zakrywają. Zapamiętaj, gdzie był każdy obrazek, i wyczyść planszę w jak najmniejszej liczbie ruchów.",
+  card: "Karta",
+  sec: "s",
+  name: "Pary kart",
+  stat: (m, s) => `${m} ${pluralPl(m, "ruch", "ruchy", "ruchów")} · ${s} s`,
+  share: (m, s) => `Pary kart: wszystkie pary w ${m} ${pluralPl(m, "ruchu", "ruchach", "ruchach")} i ${s} s 🧠 Dasz radę lepiej?`,
+  challenge: "Dasz radę lepiej?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

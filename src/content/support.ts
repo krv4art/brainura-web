@@ -299,7 +299,42 @@ const FR: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
+// pl: 02.12.2026, przyciski jak w polskiej aplikacji („Przywróć zakupy”, „Strefa zagrożenia”).
+const PL: Support = {
+  meta: { title: "Pomoc", description: "Pomoc Brainura: napisz do nas e-mail albo znajdź odpowiedź w najczęstszych pytaniach." },
+  h1: { before: "Jesteśmy tu, żeby ", accent: "pomóc" },
+  lead: "Większość odpowiedzi znajdziesz poniżej. Jeśli nie ma tej, której szukasz, napisz do nas — odpowiadamy w ciągu jednego dnia roboczego.",
+  email: { title: "Pomoc przez e-mail", body: "Napisz do nas kiedy chcesz na adres poniżej — czytamy każdą wiadomość." },
+  faqTitle: "Najczęstsze pytania",
+  items: [
+    {
+      q: "Jak anulować subskrypcję?",
+      a: "Subskrypcjami zarządza się w App Store (iOS) i Google Play (Android). Na iPhonie: Ustawienia → twoje imię → Subskrypcje → Brainura → Anuluj subskrypcję. Na Androidzie: Google Play → ikona profilu → Płatności i subskrypcje → Subskrypcje → Brainura → Anuluj subskrypcję. Premium działa do końca opłaconego okresu.",
+    },
+    {
+      q: "Premium jest opłacone, ale w aplikacji nie działa.",
+      a: `W Brainura otwórz ekran Premium i stuknij „Przywróć zakupy”. Jeśli to nie pomoże, całkowicie zamknij aplikację i otwórz ją ponownie. Nadal nic? Napisz na ${SUPPORT_EMAIL} i dołącz potwierdzenie zakupu — zajmiemy się tym w ciągu 24 godzin.`,
+    },
+    {
+      q: "Czy mogę przenieść postępy między iPhone'em a Androidem?",
+      a: "Jeszcze nie. Brainura nie ma kont, więc postępy zostają na urządzeniu, na którym powstały. Subskrypcje kupuje się przez Apple albo Google, więc zakup na jednej platformie nie przechodzi automatycznie na drugą.",
+    },
+    {
+      q: "Co się stanie z moimi danymi, jeśli usunę aplikację?",
+      a: `Odinstalowanie aplikacji usuwa wszystko, co jest zapisane na urządzeniu. Żeby skasować postępy bez usuwania aplikacji, otwórz Ustawienia → „Strefa zagrożenia” → „Zresetuj postęp na tym urządzeniu”. Jeśli chcesz usunąć także dane zsynchronizowane z naszym serwerem, napisz na ${SUPPORT_EMAIL} z tematem „Data Deletion Request” — usuniemy je w ciągu 30 dni. Brainura nie ma kont, więc podaj swój nick z aplikacji, jeśli jest ustawiony — po nim znajdziemy twoje dane.`,
+    },
+    {
+      q: "Jak dostać zwrot pieniędzy?",
+      a: "Zwroty za subskrypcje obsługują bezpośrednio Apple i Google: reportaproblem.apple.com (iOS) albo play.google.com/store/account (Android). Zwykle zwracają niewykorzystane okresy rozliczeniowe. Sami nie możemy zwrócić pieniędzy za zakupy w App Store ani Google Play.",
+    },
+    {
+      q: "Czy Brainura nadaje się dla seniorów albo przy demencji?",
+      a: "Brainura to aplikacja treningowa i rozrywkowa, a nie wyrób medyczny. Nie służy do rozpoznawania, leczenia ani łagodzenia zaburzeń poznawczych. Jeśli niepokoi cię twoja pamięć albo myślenie, porozmawiaj z lekarzem.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

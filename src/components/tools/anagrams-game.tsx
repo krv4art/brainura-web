@@ -9,6 +9,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
+import { pluralPl } from "@/lib/plural-pl";
 import { pluralRu } from "@/lib/plural-ru";
 import { loadBest, saveBest } from "./storage";
 
@@ -96,7 +97,18 @@ const WORDS_FR = [
   "pingouin", "escargot", "valise", "boussole", "lanterne", "aventure", "ballon", "coussin", "marteau", "pinceau",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR };
+// Polski (02.12.2026): słowa bez polskich znaków (wpisywanie z klawiatury) i bez drugiego anagramu
+// (wykluczone m.in. lampa/palma, kot/tok, mapa/pama, kosz/szok).
+const WORDS_PL = [
+  "telefon", "parasol", "pomidor", "rower", "samolot", "kalendarz", "marchew", "cebula", "kapusta", "banan",
+  "cytryna", "truskawka", "malina", "ananas", "kaktus", "gitara", "bateria", "kanapa", "poduszka", "dywan",
+  "zegarek", "okulary", "plecak", "walizka", "kompas", "latarnia", "biblioteka", "herbata", "czekolada", "cukierek",
+  "motyl", "pingwin", "krokodyl", "jaszczurka", "kangur", "delfin", "papuga", "kamera", "komputer", "telewizor",
+  "drabina", "kominek", "piekarnia", "zabawka", "przygoda", "tajemnica", "kalkulator", "magnes", "wiatrak", "ocean",
+  "wulkan", "pustynia", "planeta", "kometa", "rakieta", "statek", "autobus", "tramwaj", "skrzynia", "ogrodnik",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL };
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -226,7 +238,19 @@ const FR: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
+const PL: Strings = {
+  words: (n) => `${n} ${pluralPl(n, "słowo", "słowa", "słów")}`,
+  best: "Rekord:",
+  start: "Start · 60 s",
+  result: (n) => `${n} ${pluralPl(n, "słowo", "słowa", "słów")} w 60 s – jeszcze raz`,
+  skip: "Pomiń",
+  clear: "Wyczyść",
+  answerWas: (w) => `Słowo to „${w}”`,
+  hint: "Ułóż z pomieszanych liter jak najwięcej słów w 60 sekund. Stukaj litery po kolei albo wpisz słowo z klawiatury. Jeśli utkniesz, pomiń — czas leci dalej, więc nie zatrzymuj się za długo przy jednym słowie.",
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

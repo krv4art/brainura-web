@@ -9,6 +9,7 @@
 
 import { useState } from "react";
 import type { Locale } from "@/lib/i18n";
+import { pluralPl } from "@/lib/plural-pl";
 
 interface Question {
   q: string;
@@ -327,7 +328,42 @@ const FR: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
+const PL: Strings = {
+  title: "Sprawdź się: najpierw oceń swój wynik",
+  intro: "Dziesięć krótkich pytań z logiki i wiedzy ogólnej. Zanim zaczniesz, oszacuj, na ile odpowiesz dobrze. Na końcu zobaczysz różnicę między oceną a wynikiem.",
+  start: "Start",
+  estimateQ: "Na ile z 10 pytań odpowiesz dobrze?",
+  estimateHint: "Wybierz liczbę. Nie ma złej oceny.",
+  progress: (i, n) => `Pytanie ${i} z ${n}`,
+  resultTitle: "Twoja ocena i twój wynik",
+  guessed: "Ocena",
+  scored: "Wynik",
+  verdict: {
+    over: (d) => `Twoja ocena była wyższa niż wynik o ${d} ${pluralPl(d, "odpowiedź", "odpowiedzi", "odpowiedzi")}.`,
+    under: (d) => `Twoja ocena była niższa niż wynik o ${d} ${pluralPl(d, "odpowiedź", "odpowiedzi", "odpowiedzi")}.`,
+    close: "Twoja ocena różniła się od wyniku najwyżej o jedną odpowiedź. To trafna samoocena.",
+  },
+  why: "Jeden quiz mówi o tobie niewiele: efekt opisuje średnie z wielu osób, a dziesięć pytań to zgrubny pomiar. Przydaje się nawyk porównywania poczucia pewności z wynikiem.",
+  review: "Odpowiedzi",
+  yourAnswer: "Twoja odpowiedź",
+  correct: "poprawna",
+  again: "Jeszcze raz",
+  privacy: "Twoje odpowiedzi nigdzie nie są wysyłane ani zapisywane.",
+  questions: [
+    { q: "Zeszyt i długopis kosztują razem 1,10 zł. Zeszyt kosztuje o 1,00 zł więcej niż długopis. Ile kosztuje długopis?", options: ["10 groszy", "5 groszy", "1 grosz", "15 groszy"], answer: 1 },
+    { q: "5 drukarek drukuje 5 stron w 5 minut. Ile czasu zajmie 100 drukarkom wydrukowanie 100 stron?", options: ["100 minut", "20 minut", "5 minut", "1 minuta"], answer: 2 },
+    { q: "Plama glonów na stawie podwaja się każdego dnia. 48. dnia pokrywa cały staw. Którego dnia pokrywała połowę?", options: ["24. dnia", "47. dnia", "36. dnia", "46. dnia"], answer: 1 },
+    { q: "Która planeta jest najbliżej Słońca?", options: ["Wenus", "Mars", "Merkury", "Ziemia"], answer: 2 },
+    { q: "„Wszystkie róże są kwiatami. Niektóre kwiaty szybko więdną. Zatem niektóre róże szybko więdną.” Czy wniosek wynika z przesłanek?", options: ["Tak, musi być prawdziwy", "Nie, nie wynika", "Tylko latem", "Tak, jeśli róż jest dużo"], answer: 1 },
+    { q: "Jaka liczba jest następna: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Mama Ani ma czworo dzieci: Wiosnę, Lato i Jesień. Jak ma na imię czwarte?", options: ["Zima", "Ania", "Pora roku", "Nie da się tego wiedzieć"], answer: 1 },
+    { q: "Zegar pokazuje 3:15. Jaki kąt tworzą wskazówka godzinowa i minutowa?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Uczciwa moneta wypadła reszką pięć razy z rzędu. Jakie jest prawdopodobieństwo reszki w następnym rzucie?", options: ["Mniej niż 50%", "Dokładnie 50%", "Więcej niż 50%", "Około 3%"], answer: 1 },
+    { q: "Rok świetlny to jednostka…", options: ["czasu", "odległości", "prędkości", "jasności"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

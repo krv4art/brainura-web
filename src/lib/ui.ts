@@ -590,6 +590,83 @@ const FR: Ui = {
   },
 };
 
+// pl: 02.12.2026 — «ty», как в приложении; кавычки „…”. «grać w» + винительный падеж: женский род меняет окончание
+// (krzyżówka → krzyżówkę), мужской одушевлённый тоже (wąż → węża) — для таких имён готовая форма.
+const W_PL: Record<string, string> = {
+  "Krzyżówka matematyczna": "w krzyżówkę matematyczną",
+  "Szybka matematyka": "w Szybką matematykę",
+  "Matematyczny wąż": "w Matematycznego węża",
+  "Pary kart": "w pary",
+  Anagramy: "w anagramy",
+  Sudoku: "w sudoku",
+  Shikaku: "w shikaku",
+};
+const wPl = (n: string) => W_PL[n] ?? `w „${n}”`;
+
+const PL: Ui = {
+  nav: { home: "Strona główna", features: "Funkcje", games: "Gry", tests: "Testy", learn: "Artykuły", support: "Pomoc", download: "Pobierz", menu: "Menu" },
+  footer: {
+    brainGames: "Gry logiczne",
+    brainTests: "Testy kognitywne",
+    learn: "Artykuły",
+    privacy: "Polityka prywatności",
+    terms: "Warunki korzystania",
+    support: "Pomoc",
+    rights: "Wszelkie prawa zastrzeżone.",
+  },
+  faq: "Najczęstsze pytania",
+  sources: "Źródła",
+  tryNext: "Spróbuj też",
+  store: { play: "Pobierz z Google Play", appStore: "Pobierz z App Store", chrome: "Dodaj do Chrome", note: "Za darmo · bez reklam · bez konta" },
+  article: {
+    team: "Zespół Brainura",
+    minRead: (n) => `${n} min czytania`,
+    toc: "W tym artykule",
+    takeaways: "W skrócie",
+    updated: "Aktualizacja",
+  },
+  blocks: { callout: { tip: "Wskazówka", note: "Warto wiedzieć", warning: "Uwaga" }, myth: "Mit", fact: "Co mówią badania" },
+  hub: {
+    homeTitle: "Gry logiczne i testy kognitywne",
+    homeLead: "Darmowe testy online, krótkie gry logiczne i przystępne artykuły o pamięci, koncentracji i czytaniu.",
+    testsTitle: "Darmowe testy kognitywne online",
+    testsLead: "Szybkie testy oparte na klasycznych zadaniach psychologii poznawczej. Bez rejestracji — twój rekord zostaje na twoim urządzeniu.",
+    gamesTitle: "Gry logiczne dla dorosłych",
+    gamesLead: "Krótkie codzienne gry na pamięć, koncentrację, szybkość i logikę w aplikacji Brainura.",
+    learnTitle: "Artykuły",
+    learnLead: "Przystępne artykuły o pamięci, koncentracji i czytaniu, z badaniami za każdym twierdzeniem.",
+    takeTest: "Zrób test",
+    read: "Czytaj",
+    about: "Więcej",
+  },
+  game: {
+    free: "Za darmo w aplikacji",
+    premium: "Gra Premium",
+    howToPlay: (n) => `Jak grać ${wPl(n)}`,
+    playIn: (n) => `Zagraj ${wPl(n)} w Brainura`,
+    playInBody: "Jedna z 26 krótkich gier logicznych, z poziomami, które dopasowują się do ciebie. Pięć minut dziennie, bez reklam i bez konta.",
+    playHere: (n) => `Zagraj ${wPl(n)} online, tutaj`,
+  },
+  skills: { Memory: "Pamięć", Attention: "Koncentracja", Speed: "Szybkość", Logic: "Logika", Language: "Język", Emotions: "Emocje" },
+  download: {
+    title: "Pięć minut dziennie na trening umysłu",
+    body: "Brainura to 26 krótkich gier na pamięć, koncentrację, szybkość i logikę — bez reklam i bez wielkich obietnic.",
+  },
+  promo: {
+    title: "Więcej gier logicznych w aplikacji",
+    body: "Brainura to 26 krótkich gier na pamięć, koncentrację, szybkość i logikę, codzienny plan i poziomy, które dopasowują się do ciebie. 13 gier jest darmowych.",
+  },
+  notFound: { title: "Nie znaleziono strony", body: "Ta strona nie istnieje albo została przeniesiona.", home: "Wróć na stronę główną" },
+  consent: {
+    text: "Używamy plików cookie Google Analytics, żeby wiedzieć, które strony są przydatne. Nie używamy ich do reklam.",
+    accept: "Akceptuję",
+    decline: "Odrzucam",
+    more: "Polityka prywatności",
+    settings: "Ustawienia cookie",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -599,5 +676,6 @@ export const UI: Record<Locale, Ui> = {
   pt: PT,
   it: IT,
   fr: FR,
+  pl: PL,
   qa: EN,
 };

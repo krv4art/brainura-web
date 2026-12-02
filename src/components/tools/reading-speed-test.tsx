@@ -830,7 +830,98 @@ const FR_READING: ReadingLocale = {
   strings: FR_STRINGS,
 };
 
-const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING };
+// Polski (02.12.2026): 🔒 norma IReST (Trauzettel-Klosinski & Dietz, 2012, IOVS 53(9):5452–5461, Table 2):
+// polski 166 słów/min, 18–35 lat, czytanie NA GŁOS — skala mówi to wprost. Teksty napisane po polsku
+// (nie tłumaczone), słowa liczone z tekstu.
+const PL_PASSAGES: Passage[] = [
+  {
+    key: "bees",
+    label: "Pszczoły",
+    title: "Taniec pszczół",
+    paragraphs: [
+      "Kiedy pszczoła miodna znajdzie łąkę pełną kwiatów, nie zatrzymuje odkrycia dla siebie. Po powrocie do ula wykonuje na pionowym plastrze taniec, który pokazuje towarzyszkom, dokąd lecieć. Odczytał go austriacki badacz Karl von Frisch, który w 1973 roku otrzymał za to Nagrodę Nobla w dziedzinie fizjologii lub medycyny.",
+      "Jeśli kwiaty rosną blisko ula, pszczoła tańczy w kółko. Przy dalszym pożywieniu przechodzi do tańca wywijanego: przebiega krótki odcinek w linii prostej, poruszając odwłokiem, wraca łukiem i powtarza całą drogę.",
+      "Kierunek prostego odcinka zdradza, gdzie jest pożywienie. Pionowo w górę oznacza „leć w stronę słońca”, a odchylenie o czterdzieści stopni w prawo — „leć czterdzieści stopni na prawo od słońca”. Czas wywijania mówi o odległości: im dłużej pszczoła się trzęsie, tym dalej są kwiaty.",
+      "Ponieważ słońce przesuwa się po niebie, pszczoły stale poprawiają kierunek. Tancerka nosi też na sobie zapach kwiatów, który pomaga rozpoznać właściwą łąkę.",
+    ],
+    questions: [
+      { q: "Co zdradza kierunek prostego odcinka tańca?", options: ["Jak daleko jest pożywienie", "W którą stronę względem słońca jest pożywienie", "Ile nektaru mają kwiaty", "Ile pszczół ma wylecieć"], answer: 1 },
+      { q: "Jak taniec pokazuje, że kwiaty są daleko?", options: ["Pszczoła tańczy szybciej", "Pszczoła głośniej brzęczy", "Wywijanie trwa dłużej", "Pszczoła kręci się w obie strony"], answer: 2 },
+      { q: "Co oprócz kierunku pomaga pszczołom znaleźć właściwą łąkę?", options: ["Zapach kwiatów na tancerce", "Kolor ich skrzydeł", "Głośny dźwięk", "Ślady na plastrze"], answer: 0 },
+    ],
+  },
+  {
+    key: "leap",
+    label: "Rok przestępny",
+    title: "Skąd się wziął rok przestępny",
+    paragraphs: [
+      "Rok, według którego powracają pory roku, trwa około 365,2422 dnia, a nie równe 365 dni. Ta dodatkowa ćwiartka doby wydaje się drobiazgiem, ale kalendarz bez poprawki spóźniałby się względem przyrody mniej więcej o jeden dzień co cztery lata.",
+      "W 46 roku przed naszą erą Juliusz Cezar wprowadził prostą zasadę: co cztery lata dodaje się jeden dzień. Przeciętny rok trwał wtedy 365,25 dnia, czyli był za długi o około jedenaście minut. Do XVI wieku równonoc wiosenna przesunęła się prawie o dziesięć dni.",
+      "W 1582 roku papież Grzegorz XIII zarządził reformę kalendarza: usunięto dziesięć dni października i doprecyzowano zasadę. Lata podzielne przez sto są przestępne tylko wtedy, gdy dzielą się także przez czterysta. Dlatego rok 1900 nie był przestępny, a rok 2000 był.",
+    ],
+    questions: [
+      { q: "Dlaczego kalendarz z 365 dniami powoli rozjeżdża się z porami roku?", options: ["Ziemia obraca się wolniej", "Prawdziwy rok jest trochę dłuższy niż 365 dni", "Miesiące mają różną liczbę dni", "Równonoc przesuwa się o tydzień na rok"], answer: 1 },
+      { q: "Który z tych lat nie był przestępny?", options: ["1600", "1900", "2000", "2024"], answer: 1 },
+      { q: "Ile dni usunięto podczas reformy w 1582 roku?", options: ["Trzy", "Siedem", "Dziesięć", "Trzydzieści"], answer: 2 },
+    ],
+  },
+  {
+    key: "lighthouse",
+    label: "Latarnie",
+    title: "Soczewka, która oświetliła wybrzeża",
+    paragraphs: [
+      "Przez długi czas światło latarni morskich było za słabe. Na początku na wieżach palono drewno i węgiel, później lampy olejne z metalowymi lustrami. Mimo to dużo światła uciekało w niebo albo ginęło w metalu.",
+      "W 1822 roku francuski fizyk Augustin Fresnel zaproponował inne rozwiązanie. Zwykła soczewka takiej wielkości byłaby ogromna i ciężka, a gruba warstwa szkła pochłaniałaby światło. Fresnel zrozumiał, że światło załamuje tylko zakrzywiona powierzchnia soczewki. Podzielił więc soczewkę na cienkie pierścienie i ułożył je schodkowo wokół małej soczewki środkowej. Całość działała jak olbrzymia soczewka, ale wymagała dużo mniej szkła.",
+      "Pierwszą soczewkę Fresnela zamontowano w 1823 roku w latarni Cordouan we Francji. Statki widziały odtąd światło z dużo większej odległości. Dziś pomysł Fresnela znajdziemy w sygnalizacji świetlnej, reflektorach samochodów i płaskich plastikowych lupach.",
+    ],
+    questions: [
+      { q: "Na czym polegał główny pomysł Fresnela?", options: ["Metal odbija lepiej niż szkło", "Światło załamuje tylko zakrzywiona powierzchnia soczewki", "Olej pali się jaśniej niż węgiel", "Latarnie powinny być wyższe"], answer: 1 },
+      { q: "Gdzie zamontowano pierwszą soczewkę Fresnela?", options: ["W porcie pod Paryżem", "Na wybrzeżu Anglii", "W latarni Cordouan we Francji", "W latarni na Helu"], answer: 2 },
+      { q: "Gdzie dziś wykorzystuje się pomysł Fresnela?", options: ["W zegarkach", "W sygnalizacji świetlnej i reflektorach samochodów", "W kompasach", "W żaglach"], answer: 1 },
+    ],
+  },
+];
+
+const PL_STRINGS: Strings = {
+  chooseText: "Wybierz tekst",
+  text: "Tekst:",
+  bestLabel: "Rekord:",
+  best: (w) => `${w} słów/min`,
+  intro: (title, words) =>
+    `„${title}”, ${words} słów. Czytaj w swoim zwykłym tempie, tak żeby zapamiętać treść. Potem odpowiedz na trzy pytania bez zaglądania do tekstu.`,
+  start: "Zacznij czytać",
+  done: "Gotowe",
+  quizHint: "Odpowiedz na trzy pytania bez zaglądania do tekstu.",
+  seeResult: "Pokaż wynik",
+  yourSpeed: "Twoja szybkość czytania",
+  wpm: "słów/min",
+  summary: (w, secs) => `${w} słów w ${secs} s · rozumienie: `,
+  understanding: (c, n) => `${c} z ${n}`,
+  average: (n) => `Punkt odniesienia (na głos) ${n}`,
+  verdict: {
+    skim: "To dużo szybciej niż zwykłe czytanie — tekst został raczej przejrzany.",
+    missed: "Kilka szczegółów umknęło. Szybkość liczy się tylko razem z rozumieniem — spróbuj trochę wolniej.",
+    slow: "Tempo wolniejsze niż typowy przedział. Przy uważnym czytaniu to normalne, a przy łatwych tekstach szybkość rośnie z praktyką.",
+    typical: (lo, hi) => `W typowym przedziale dla dorosłych: mniej więcej od ${lo} do ${hi} słów na minutę.`,
+    fast: "Szybciej niż większość dorosłych, i to z dobrym rozumieniem.",
+  },
+  answer: "Odpowiedź:",
+  another: "Inny tekst",
+  again: "Czytaj jeszcze raz",
+  note: (skim) =>
+    `Czas liczy się od „Zacznij czytać” do „Gotowe”. Najlepszy wynik zapisuje się na urządzeniu, jeśli dobrze odpowiesz na co najmniej dwa z trzech pytań i nie przekroczysz ${skim} słów na minutę (powyżej to przeglądanie). Punkt odniesienia 166 słów na minutę to norma czytania na głos dorosłych w wieku 18–35 lat z badania IReST; po cichu większość osób czyta szybciej.`,
+};
+
+const PL_READING: ReadingLocale = {
+  average: 166,
+  typical: [130, 230],
+  skim: 700,
+  scaleMax: 600,
+  passages: PL_PASSAGES,
+  strings: PL_STRINGS,
+};
+
+const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING };
 
 const countWords = (p: Passage) => [p.title, ...p.paragraphs].join(" ").split(/\s+/).filter(Boolean).length;
 

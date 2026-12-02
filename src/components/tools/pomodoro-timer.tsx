@@ -256,7 +256,33 @@ const FR: Strings = {
   note: "Fonctionne hors ligne dans cet onglet, sans inscription. Les réglages et le compteur du jour restent uniquement dans votre navigateur.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
+const PL: Strings = {
+  phase: { focus: "Skupienie", short: "Krótka przerwa", long: "Długa przerwa" },
+  tab: { focus: "Praca", short: "Przerwa", long: "Długa przerwa" },
+  start: "Start",
+  pause: "Pauza",
+  resume: "Wznów",
+  reset: "Resetuj",
+  skip: "Pomiń",
+  settings: "Ustawienia",
+  done: "Gotowe",
+  focusMin: "Praca, minuty",
+  shortMin: "Krótka przerwa, minuty",
+  longMin: "Długa przerwa, minuty",
+  longEvery: "Długa przerwa po",
+  sound: "Dźwięk na koniec",
+  restore: "Przywróć 25 / 5 / 15",
+  today: (n) => `${n} pomodoro dzisiaj`,
+  cycle: (i, n) => `Pomodoro ${i} z ${n}`,
+  ended: {
+    focus: "Pomodoro skończone. Czas na przerwę.",
+    short: "Koniec przerwy. Lecimy z kolejnym pomodoro?",
+    long: "Koniec długiej przerwy. Zacznij nową rundę, kiedy chcesz.",
+  },
+  note: "Działa offline w tej karcie, bez rejestracji. Ustawienia i dzisiejszy licznik zostają tylko w twojej przeglądarce.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

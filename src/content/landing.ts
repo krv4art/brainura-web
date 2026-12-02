@@ -1036,7 +1036,131 @@ const FR: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
+// pl: 02.12.2026 — «ty», jak w aplikacji; nazwy gier według exercise_names/pl.dart.
+const PL: Landing = {
+  meta: {
+    title: "Brainura – Trenuj umysł 5 minut dziennie",
+    description:
+      "Trenuj umysł pięć minut dziennie: 26 krótkich gier na pamięć, koncentrację, szybkość myślenia i logikę. 41 języków, codzienny plan, serie, bez reklam.",
+  },
+  badge: "26 gier logicznych · Bez reklam",
+  h1: { before: "Trenuj umysł ", nowrap: "5 minut", accent: " dziennie", after: "." },
+  lead:
+    "Brainura to zbiór krótkich gier logicznych, które ćwiczą pamięć, koncentrację, szybkość i logikę. Graj w pojedynkę albo rzuć wyzwanie znajomym, trzymaj się codziennego planu i patrz, jak rośnie twoja seria. Bez reklam.",
+  stores: {
+    playTop: "Pobierz z",
+    playName: "Google Play",
+    appleTop: "Pobierz z",
+    appleName: "App Store",
+    chromeTop: "Dodaj do Chrome",
+    chromeName: "Rozszerzenie Chrome",
+    note: "Instalacja za darmo · 13 gier jest darmowych i takie zostanie",
+  },
+  areas: ["Pamięć", "Koncentracja", "Szybkość myślenia", "Logika", "Inteligencja emocjonalna"],
+  screenshots: {
+    title: "Tak to wygląda",
+    lead: "Rzut oka na aplikację na Androida: twój codzienny trening, Arena, katalog gier i nagrody.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Twój codzienny trening na 5 minut" },
+      { src: "/screenshots/shot-2.jpg", caption: "Pojedynki na żywo ze znajomymi" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 gier, każda na inną umiejętność" },
+      { src: "/screenshots/shot-4.jpg", caption: "Poziomy, które rosną razem z tobą" },
+      { src: "/screenshots/shot-5.jpg", caption: "Zbieraj XP, odblokowuj osiągnięcia" },
+    ],
+  },
+  features: {
+    title: "Co",
+    accent: "znajdziesz w środku",
+    lead:
+      "Krótkie gry oparte na klasycznych zadaniach psychologii poznawczej, uporządkowane według umiejętności, którą ćwiczą: pamięci, koncentracji, szybkości myślenia, logiki i inteligencji emocjonalnej.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 gier logicznych",
+        body:
+          "Test Stroopa, tablice Schultego, Matryca pamięci, sudoku, anagramy, Empata i wiele innych. Każda gra ćwiczy pamięć, koncentrację, szybkość, logikę albo inteligencję emocjonalną. 13 gier jest darmowych i takie zostanie, reszta należy do Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Codzienny plan na pięć minut",
+        body: "Krótkie sesje, plan na każdy dzień i przypomnienia ustawione po twojemu. Buduj serię bez poświęcania wieczoru.",
+      },
+      {
+        icon: "users",
+        title: "Pojedynki ze znajomymi",
+        body:
+          "W codziennym wyzwaniu Areny wszyscy rozwiązują to samo zadanie, a w pojedynku na żywo grasz bezpośrednio ze znajomymi. Dostępne na Androidzie.",
+      },
+      {
+        icon: "target",
+        title: "Trudność, która się dopasowuje",
+        body:
+          "Większość gier ma do 80 poziomów. Kiedy idzie dobrze, poziom rośnie; kiedy gorzej — spada: na tyle wymagająco, żeby się nie nudzić, i bez ślepych zaułków.",
+      },
+      {
+        icon: "trophy",
+        title: "Serie, XP i osiągnięcia",
+        body: "Ponad 100 osiągnięć, codzienne serie i punkty doświadczenia sprawiają, że twoja regularność jest widoczna.",
+      },
+      {
+        icon: "shield",
+        title: "Bez reklam, 41 języków",
+        body:
+          "Żadnych reklam między grami. Aplikacja jest dostępna w 41 językach — od angielskiego i hiszpańskiego po fiński, hindi i tajski.",
+      },
+    ],
+  },
+  faq: {
+    title: "Najczęstsze pytania",
+    lead: "Krótkie odpowiedzi. Jeśli coś jest niejasne, więcej znajdziesz na {support}.",
+    supportLink: "stronie pomocy",
+    items: [
+      {
+        q: "Ile czasu to zajmuje?",
+        a: "Jedna sesja trwa około pięciu minut: wybierz dowolną grę albo idź za codziennym planem. Jeśli masz ochotę, graj dłużej.",
+      },
+      {
+        q: "Czy to naprawdę ma podstawy naukowe?",
+        a: "Gry opierają się na klasycznych zadaniach psychologii poznawczej: teście Stroopa, tablicach Schultego, ćwiczeniach czasu reakcji i pamięci roboczej. Brainura to aplikacja treningowa i rozrywkowa, a nie wyrób medyczny — nie twierdzimy, że rozpoznaje, leczy albo zapobiega jakiejkolwiek chorobie.",
+      },
+      {
+        q: "Ile kosztuje aplikacja?",
+        a: "Instalacja jest darmowa. 13 gier jest darmowych i takie zostanie. Pozostałe należą do Premium — subskrypcji, którą na Androidzie możesz wykupić na miesiąc albo na rok. Ceny zależą od kraju i są widoczne w sklepie (w USA na przykład 5,99 $ miesięcznie albo 21,99 $ rocznie). Aplikacja na iPhone'a jest na razie darmowa.",
+      },
+      {
+        q: "Czy potrzebne jest konto?",
+        a: "Nie. Nie ma rejestracji: otwierasz aplikację i zaczynasz. Większość gier działa offline; Arena i kilka innych funkcji wymagają internetu.",
+      },
+      {
+        q: "Czy postępy synchronizują się między iPhone'em a Androidem?",
+        a: "Jeszcze nie. Brainura nie ma kont, więc twoje postępy zostają na urządzeniu, na którym powstały. Subskrypcje kupuje się przez Apple albo Google, więc zakup na jednej platformie nie przechodzi automatycznie na drugą.",
+      },
+      {
+        q: "Dla kogo jest ta aplikacja?",
+        a: "Dla każdego, kto szuka krótkiego codziennego treningu umysłu. Trudność idzie od łatwej do bardzo trudnej: swój poziom znajdą i początkujący, i miłośnicy łamigłówek.",
+      },
+      {
+        q: "Co to jest rozszerzenie Chrome?",
+        a: "Darmowe rozszerzenie z 6 grami na krótką przerwę dla głowy w pracy. Zainstalujesz je z Chrome Web Store przyciskiem powyżej.",
+      },
+    ],
+  },
+  cta: {
+    title: "Zacznij dziś swoją pierwszą pięciominutową sesję",
+    body: "Instalacja jest darmowa. 13 gier jest darmowych i takie zostanie.",
+    play: "Pobierz z Google Play",
+    apple: "Pobierz z App Store",
+    chrome: "Dodaj rozszerzenie do Chrome",
+    help: "Potrzebujesz pomocy? {link}.",
+    helpLink: "Napisz do nas",
+  },
+  catalog: {
+    title: "Testy, gry i artykuły",
+    lead: "Wypróbuj trening umysłu prosto w przeglądarce i zobacz, jak działa.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

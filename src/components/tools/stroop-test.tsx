@@ -257,7 +257,31 @@ const FR: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
+// Polski: Czerwony / Zielony / Niebieski / Żółty — „Ż” trudno wpisać bez polskiego układu klawiatury, więc klawisze 1–4 (jak de).
+const PL: Strings = {
+  colors: {
+    red: { label: "Czerwony", hotkey: "1" },
+    green: { label: "Zielony", hotkey: "2" },
+    blue: { label: "Niebieski", hotkey: "3" },
+    yellow: { label: "Żółty", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Pojawia się nazwa koloru napisana kolorowym tuszem. Kliknij ",
+    "kolor tuszu",
+    `, a nie słowo. ${n} słów, jak najszybciej i jak najdokładniej. Klawiatura: ${keys}.`,
+  ],
+  start: "Zacznij test Stroopa",
+  effect: "Twój efekt Stroopa",
+  matching: "Zgodne",
+  mismatched: "Niezgodne",
+  accuracy: "Trafność",
+  again: "Jeszcze raz",
+  explain: "Efekt Stroopa pokazuje, o ile wolniej odpowiadasz, gdy słowo i kolor tuszu się nie zgadzają. Liczą się tylko poprawne odpowiedzi.",
+  smallest: "Twój najmniejszy efekt do tej pory:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -148,7 +148,22 @@ const FR: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
+const PL: Strings = {
+  idle: ["Test reakcji", "Kliknij albo stuknij tutaj (albo naciśnij spację), żeby zacząć. Poczekaj na zielony, potem kliknij jak najszybciej."],
+  wait: "Czekaj na zielony…",
+  go: "KLIKNIJ!",
+  early: ["Za wcześnie!", "Kliknięcie przed zielonym. Kliknij, żeby powtórzyć tę rundę."],
+  shown: (a, t) => `Próba ${a} z ${t}. Kliknij, żeby kontynuować.`,
+  doneTitle: (avg) => `Średnio ${avg} ms`,
+  doneSub: "Kliknij, żeby spróbować jeszcze raz.",
+  bestAvg: "Twoja najlepsza średnia:",
+  fastest: "Najszybsza:",
+  slowest: "najwolniejsza:",
+  deviceNote: "Twoje urządzenie dodaje własne opóźnienie. Dlatego porównuj swoje wyniki na tym samym urządzeniu, a nie z wynikami innych osób.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

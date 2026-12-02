@@ -192,7 +192,19 @@ const FR: Strings = {
   board: "Grille de nombres. Déplacez les tuiles avec les flèches.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
+const PL: Strings = {
+  score: "Punkty",
+  best: "Rekord",
+  start: "Start",
+  newGame: "Nowa gra",
+  over: (s) => `Brak ruchów · ${s} pkt – jeszcze raz`,
+  won: "Masz 2048!",
+  keepGoing: "Graj dalej",
+  hint: "Przesuwaj wszystkie kafelki strzałkami albo przeciągnięciem palca. Dwa kafelki z tą samą liczbą łączą się w jeden. Myśl kilka ruchów do przodu: trzymaj największy kafelek w rogu i buduj w jego stronę.",
+  board: "Plansza z liczbami. Przesuwaj kafelki strzałkami.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

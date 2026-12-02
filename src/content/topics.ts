@@ -360,6 +360,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Les jeux cérébraux aident-ils vraiment, n'utilise-t-on que 10 % du cerveau, les styles d'apprentissage existent-ils ? Des affirmations populaires confrontées aux données.",
     },
   },
+  pl: {
+    // 02.12.2026: działy według głównych fraz artykułów (pamięć robocza, Dunning-Kruger, pomodoro).
+    memory: {
+      slug: "pamiec",
+      name: "Pamięć",
+      h1: "Pamięć: jak działa i jak z niej lepiej korzystać",
+      title: "Pamięć: artykuły o tym, jak działa nasza pamięć",
+      description: "Pamięć robocza, krótkotrwała i długotrwała, zapominanie i techniki zapamiętywania — przystępnie, ze źródłem przy każdym twierdzeniu.",
+    },
+    attention: {
+      slug: "koncentracja",
+      name: "Uwaga i koncentracja",
+      h1: "Uwaga i koncentracja: co naprawdę pomaga się skupić",
+      title: "Uwaga i koncentracja: artykuły",
+      description: "Jak działa uwaga, dlaczego wielozadaniowość kradnie czas i które techniki koncentracji mają poparcie w badaniach.",
+    },
+    thinking: {
+      slug: "jak-dziala-myslenie",
+      name: "Jak działa myślenie",
+      h1: "Jak działa myślenie: błędy poznawcze, heurystyki i intuicja",
+      title: "Jak działa myślenie: błędy poznawcze wyjaśnione",
+      description: "Błędy poznawcze, skróty myślowe i intuicja: co psychologia wie o naszym myśleniu, z małymi eksperymentami do zrobienia na sobie.",
+    },
+    reading: {
+      slug: "czytanie",
+      name: "Czytanie i nauka",
+      h1: "Czytanie i nauka: tempo, rozumienie, zapamiętywanie",
+      title: "Szybkość czytania, rozumienie i nauka",
+      description: "Ile słów na minutę czyta dorosły, czy szybkie czytanie działa i jak uczyć się skuteczniej — według badań nad czytaniem.",
+    },
+    myths: {
+      slug: "mity-o-mozgu",
+      name: "Mity o mózgu",
+      h1: "Mity o mózgu: co mówią badania",
+      title: "Mity o mózgu w zderzeniu z faktami",
+      description: "Czy gry logiczne pomagają, czy używamy tylko 10% mózgu, czy istnieją style uczenia się? Popularne twierdzenia kontra dane.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",
