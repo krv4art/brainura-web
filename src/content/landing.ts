@@ -1160,7 +1160,131 @@ const PL: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
+// nl: 02.12.2026 — «je», zoals in de app; spelnamen volgens exercise_names/nl.dart.
+const NL: Landing = {
+  meta: {
+    title: "Brainura – Train je brein 5 minuten per dag",
+    description:
+      "Train je brein vijf minuten per dag: 26 korte spelletjes voor geheugen, concentratie, denksnelheid en logica. 41 talen, dagplan, reeksen, zonder advertenties.",
+  },
+  badge: "26 denkspelletjes · Zonder advertenties",
+  h1: { before: "Train je brein ", nowrap: "5 minuten", accent: " per dag", after: "." },
+  lead:
+    "Brainura is een verzameling korte denkspelletjes die je geheugen, concentratie, snelheid en logica trainen. Speel alleen of daag vrienden uit, volg een dagplan en zie je reeks groeien. Zonder advertenties.",
+  stores: {
+    playTop: "Ontdek het op",
+    playName: "Google Play",
+    appleTop: "Download in de",
+    appleName: "App Store",
+    chromeTop: "Toevoegen aan Chrome",
+    chromeName: "Chrome-extensie",
+    note: "Gratis te installeren · 13 spellen zijn gratis en blijven dat",
+  },
+  areas: ["Geheugen", "Concentratie", "Denksnelheid", "Logica", "Emotionele intelligentie"],
+  screenshots: {
+    title: "Zo ziet het eruit",
+    lead: "Een kijkje in de Android-app: je dagelijkse training, de Arena, de spelcatalogus en je beloningen.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Je dagelijkse training van 5 minuten" },
+      { src: "/screenshots/shot-2.jpg", caption: "Live duels met vrienden" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 spellen, één voor elke vaardigheid" },
+      { src: "/screenshots/shot-4.jpg", caption: "Levels die met je meegroeien" },
+      { src: "/screenshots/shot-5.jpg", caption: "Verdien XP, ontgrendel prestaties" },
+    ],
+  },
+  features: {
+    title: "Wat je",
+    accent: "erin vindt",
+    lead:
+      "Korte spelletjes op basis van klassieke taken uit de cognitieve psychologie, ingedeeld naar de vaardigheid die ze trainen: geheugen, concentratie, denksnelheid, logica en emotionele intelligentie.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 denkspelletjes",
+        body:
+          "Stroop-test, Schulte-tabellen, Geheugenmatrix, sudoku, anagrammen, Gezichten lezen en nog veel meer. Elk spel traint geheugen, concentratie, snelheid, logica of emotionele intelligentie. 13 spellen zijn gratis en blijven dat; de rest hoort bij Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Een dagplan van vijf minuten",
+        body: "Korte sessies, een plan voor elke dag en herinneringen die je zelf instelt. Bouw je reeks op zonder je avond op te offeren.",
+      },
+      {
+        icon: "users",
+        title: "Duels met vrienden",
+        body:
+          "In de dagelijkse uitdaging van de Arena lost iedereen dezelfde taak op; in een live duel speel je direct tegen vrienden. Beschikbaar op Android.",
+      },
+      {
+        icon: "target",
+        title: "Moeilijkheid die meebeweegt",
+        body:
+          "De meeste spellen hebben tot 80 levels. Gaat het goed, dan stijgt het level; gaat het minder, dan zakt het: uitdagend genoeg om je niet te vervelen, zonder doodlopende wegen.",
+      },
+      {
+        icon: "trophy",
+        title: "Reeksen, XP en prestaties",
+        body: "Meer dan 100 prestaties, dagelijkse reeksen en ervaringspunten maken je regelmaat zichtbaar.",
+      },
+      {
+        icon: "shield",
+        title: "Zonder advertenties, 41 talen",
+        body:
+          "Geen advertenties tussen de spellen door. De app is beschikbaar in 41 talen, van Engels en Spaans tot Fins, Hindi en Thai.",
+      },
+    ],
+  },
+  faq: {
+    title: "Veelgestelde vragen",
+    lead: "Korte antwoorden. Is iets niet duidelijk, kijk dan op de {support}.",
+    supportLink: "hulppagina",
+    items: [
+      {
+        q: "Hoeveel tijd kost het?",
+        a: "Een sessie duurt ongeveer vijf minuten: kies een willekeurig spel of volg het dagplan. Heb je zin in meer, speel dan langer.",
+      },
+      {
+        q: "Is het echt wetenschappelijk onderbouwd?",
+        a: "De spellen zijn gebaseerd op klassieke taken uit de cognitieve psychologie: de Stroop-test, Schulte-tabellen, oefeningen voor reactietijd en werkgeheugen. Brainura is een app voor training en ontspanning, geen medisch hulpmiddel, en we beweren niet dat de app een ziekte opspoort, behandelt of voorkomt.",
+      },
+      {
+        q: "Wat kost de app?",
+        a: "Installeren is gratis. 13 spellen zijn gratis en blijven dat. De rest hoort bij Premium, een abonnement dat je op Android per maand of per jaar kunt afsluiten. De prijzen verschillen per land en staan in de store (in de VS bijvoorbeeld $ 5,99 per maand of $ 21,99 per jaar). De iPhone-app is op dit moment gratis.",
+      },
+      {
+        q: "Heb ik een account nodig?",
+        a: "Nee. Er is geen registratie: open de app en begin. De meeste spellen werken offline; voor de Arena en een paar andere functies heb je internet nodig.",
+      },
+      {
+        q: "Wordt de voortgang gesynchroniseerd tussen iPhone en Android?",
+        a: "Nog niet. Brainura heeft geen accounts, dus je voortgang blijft op het apparaat waarop je hem hebt opgebouwd. Abonnementen koop je via Apple of Google, dus een aankoop op het ene platform gaat niet automatisch mee naar het andere.",
+      },
+      {
+        q: "Voor wie is de app?",
+        a: "Voor iedereen die een korte dagelijkse breintraining zoekt. De moeilijkheid loopt van makkelijk tot heel moeilijk: zowel beginners als puzzelliefhebbers vinden hun niveau.",
+      },
+      {
+        q: "Wat is de Chrome-extensie?",
+        a: "Een gratis extensie met 6 spelletjes voor een korte denkpauze tijdens het werk. Je installeert hem via de Chrome Web Store met de knop hierboven.",
+      },
+    ],
+  },
+  cta: {
+    title: "Begin vandaag je eerste sessie van vijf minuten",
+    body: "Installeren is gratis. 13 spellen zijn gratis en blijven dat.",
+    play: "Ontdek het op Google Play",
+    apple: "Download in de App Store",
+    chrome: "Chrome-extensie toevoegen",
+    help: "Hulp nodig? {link}.",
+    helpLink: "Neem contact op",
+  },
+  catalog: {
+    title: "Tests, spellen en artikelen",
+    lead: "Probeer breintraining direct in je browser en ontdek hoe het werkt.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

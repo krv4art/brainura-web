@@ -398,6 +398,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Czy gry logiczne pomagają, czy używamy tylko 10% mózgu, czy istnieją style uczenia się? Popularne twierdzenia kontra dane.",
     },
   },
+  nl: {
+    // 02.12.2026: rubrieken op basis van de hoofdzoektermen van de artikelen (werkgeheugen, Dunning-Kruger, pomodoro).
+    memory: {
+      slug: "geheugen",
+      name: "Geheugen",
+      h1: "Geheugen: hoe het werkt en hoe je het beter gebruikt",
+      title: "Geheugen: artikelen over hoe ons geheugen werkt",
+      description: "Werkgeheugen, kortetermijn- en langetermijngeheugen, vergeten en onthoudtechnieken, helder uitgelegd en met een bron bij elke bewering.",
+    },
+    attention: {
+      slug: "concentratie",
+      name: "Aandacht en concentratie",
+      h1: "Aandacht en concentratie: wat echt helpt om je te focussen",
+      title: "Aandacht en concentratie: artikelen",
+      description: "Hoe aandacht werkt, waarom multitasken tijd kost en welke concentratietechnieken door onderzoek worden gesteund.",
+    },
+    thinking: {
+      slug: "hoe-denken-werkt",
+      name: "Hoe denken werkt",
+      h1: "Hoe denken werkt: denkfouten, vuistregels en intuïtie",
+      title: "Hoe denken werkt: cognitieve biases uitgelegd",
+      description: "Denkfouten, mentale shortcuts en intuïtie: wat de psychologie weet over hoe we denken, met kleine experimenten om zelf te doen.",
+    },
+    reading: {
+      slug: "lezen",
+      name: "Lezen en leren",
+      h1: "Lezen en leren: tempo, begrip, onthouden",
+      title: "Leessnelheid, begrip en leren",
+      description: "Hoeveel woorden per minuut een volwassene leest, of snellezen werkt en hoe je slimmer leert, volgens het onderzoek naar lezen.",
+    },
+    myths: {
+      slug: "mythes-over-het-brein",
+      name: "Mythes over het brein",
+      h1: "Mythes over het brein: wat het onderzoek zegt",
+      title: "Mythes over het brein getoetst aan de feiten",
+      description: "Helpen denkspelletjes echt, gebruiken we maar 10% van ons brein, bestaan leerstijlen? Populaire beweringen naast de data gelegd.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

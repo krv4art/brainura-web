@@ -204,7 +204,19 @@ const PL: Strings = {
   board: "Plansza z liczbami. Przesuwaj kafelki strzałkami.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
+const NL: Strings = {
+  score: "Punten",
+  best: "Record",
+  start: "Start",
+  newGame: "Nieuw spel",
+  over: (s) => `Geen zetten meer · ${s} punten – nog een keer`,
+  won: "Je hebt 2048!",
+  keepGoing: "Verder spelen",
+  hint: "Schuif alle tegels met de pijltjestoetsen of door te vegen. Twee tegels met hetzelfde getal smelten samen tot één. Denk een paar zetten vooruit: houd de grootste tegel in een hoek en bouw ernaartoe.",
+  board: "Bord met getallen. Schuif de tegels met de pijltjestoetsen.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

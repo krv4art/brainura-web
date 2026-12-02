@@ -412,7 +412,44 @@ const PL: Strings = {
     `Każda dobra odpowiedź dodaje ${m === "grid" ? "jedno pole" : "jedną cyfrę"}. Na każdą długość masz dwie próby; po dwóch błędach z rzędu test się kończy. Twój najlepszy wynik zapisuje się na tym urządzeniu.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
+const NL: Strings = {
+  modes: { digits: "Cijfers", backwards: "Cijfers achterstevoren", grid: "Reeks vakjes" },
+  modeGroup: "Testmodus",
+  best: "Record:",
+  length: "Lengte",
+  lastTry: " · laatste poging",
+  unit: (m, n) => `${n} ${m === "grid" ? (n === 1 ? "vakje" : "vakjes") : (n === 1 ? "cijfer" : "cijfers")}`,
+  unitWord: (m) => (m === "grid" ? "vakjes" : "cijfers"),
+  cell: (n) => `Vakje ${n}`,
+  typeInOrder: "Typ de cijfers in dezelfde volgorde",
+  typeReverse: "Typ de cijfers in omgekeerde volgorde",
+  check: "Controleren",
+  tapInOrder: (d, t) => `Tik de vakjes in dezelfde volgorde aan (${d}/${t})`,
+  intro: {
+    grid: "De vakjes lichten een voor een op. Tik ze daarna in dezelfde volgorde aan.",
+    backwards: "De cijfers verschijnen een voor een. Typ ze daarna achterstevoren: 4 7 1 wordt 174.",
+    digits: "De cijfers verschijnen een voor een. Typ ze daarna in dezelfde volgorde.",
+  },
+  start: "Start",
+  correct: "Goed!",
+  notQuite: "Net niet",
+  next: (w) => `Volgende: ${w}.`,
+  sequenceWas: "De reeks was",
+  cellsOrder: " (vakjes geteld van links naar rechts, van boven naar beneden)",
+  oneMore: (w) => `. Nog één poging met ${w}.`,
+  cont: "Verder",
+  yourSpan: "Je geheugenspan",
+  tryAgain: "Nog een keer",
+  typical: {
+    digits: "De meeste volwassenen onthouden 6 tot 8 cijfers in de goede volgorde.",
+    backwards: "Achterstevoren is moeilijker: de meeste volwassenen komen tot 4 à 6 cijfers.",
+    grid: "Bij zulke reekstaken herhalen de meeste volwassenen 5 tot 7 vakjes.",
+  },
+  note: (m) =>
+    `Elk goed antwoord voegt ${m === "grid" ? "een vakje" : "een cijfer"} toe. Per lengte heb je twee pogingen; na twee fouten op rij stopt de test. Je beste span wordt op dit apparaat bewaard.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

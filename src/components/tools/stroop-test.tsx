@@ -281,7 +281,31 @@ const PL: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
+// Nederlands: Rood / Groen / Blauw / Geel — Groen en Geel beginnen allebei met G, dus toetsen 1–4 (zoals de).
+const NL: Strings = {
+  colors: {
+    red: { label: "Rood", hotkey: "1" },
+    green: { label: "Groen", hotkey: "2" },
+    blue: { label: "Blauw", hotkey: "3" },
+    yellow: { label: "Geel", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Er verschijnt een kleurwoord in gekleurde inkt. Klik op de ",
+    "kleur van de inkt",
+    `, niet op het woord. ${n} woorden, zo snel en zo precies mogelijk. Toetsenbord: ${keys}.`,
+  ],
+  start: "Start de Stroop-test",
+  effect: "Je Stroop-effect",
+  matching: "Congruent",
+  mismatched: "Incongruent",
+  accuracy: "Nauwkeurigheid",
+  again: "Nog een keer",
+  explain: "Het Stroop-effect laat zien hoeveel trager je antwoordt als woord en inktkleur niet overeenkomen. Alleen goede antwoorden tellen mee.",
+  smallest: "Je kleinste effect tot nu toe:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -921,7 +921,98 @@ const PL_READING: ReadingLocale = {
   strings: PL_STRINGS,
 };
 
-const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING };
+// Nederlands (02.12.2026): 🔒 norm IReST (Trauzettel-Klosinski & Dietz, 2012, IOVS 53(9):5452–5461, Table 2):
+// Nederlands 202 woorden/min, 18–35 jaar, HARDOP lezen — de schaal zegt dat expliciet. Teksten in het Nederlands
+// geschreven (niet vertaald), woorden geteld uit de tekst.
+const NL_PASSAGES: Passage[] = [
+  {
+    key: "bees",
+    label: "Bijen",
+    title: "De dans van de bijen",
+    paragraphs: [
+      "Als een honingbij een wei vol bloemen vindt, houdt ze die ontdekking niet voor zichzelf. Terug in de kast voert ze op de verticale raat een dans uit die haar zusters laat zien waar ze heen moeten vliegen. De Oostenrijkse onderzoeker Karl von Frisch ontcijferde die dans en kreeg daarvoor in 1973 de Nobelprijs voor Fysiologie of Geneeskunde.",
+      "Liggen de bloemen dicht bij de kast, dan danst de bij in een rondje. Voor voedsel verder weg schakelt ze over op de kwispeldans: ze loopt een kort stuk rechtdoor terwijl ze met haar achterlijf schudt, keert in een boog terug en herhaalt het hele traject.",
+      "De richting van het rechte stuk verraadt waar het voedsel is. Recht omhoog betekent ‘vlieg naar de zon’, veertig graden naar rechts betekent ‘vlieg veertig graden rechts van de zon’. Hoe lang de bij kwispelt, zegt iets over de afstand: hoe langer het schudden duurt, hoe verder weg de bloemen.",
+      "Omdat de zon langs de hemel schuift, passen de bijen de richting steeds aan. De danseres draagt bovendien de geur van de bloemen bij zich, en die helpt de anderen de juiste wei te herkennen.",
+    ],
+    questions: [
+      { q: "Wat verraadt de richting van het rechte stuk van de dans?", options: ["Hoe ver het voedsel is", "In welke richting ten opzichte van de zon het voedsel ligt", "Hoeveel nectar de bloemen hebben", "Hoeveel bijen moeten uitvliegen"], answer: 1 },
+      { q: "Hoe laat de dans zien dat de bloemen ver weg zijn?", options: ["De bij danst sneller", "De bij zoemt harder", "Het kwispelen duurt langer", "De bij draait in beide richtingen"], answer: 2 },
+      { q: "Wat helpt de bijen naast de richting om de juiste wei te vinden?", options: ["De geur van de bloemen op de danseres", "De kleur van hun vleugels", "Een hard geluid", "Sporen op de raat"], answer: 0 },
+    ],
+  },
+  {
+    key: "leap",
+    label: "Schrikkeljaar",
+    title: "Waarom er schrikkeljaren zijn",
+    paragraphs: [
+      "Het jaar waarin de seizoenen terugkeren duurt ongeveer 365,2422 dagen, niet precies 365. Dat extra kwart dag lijkt een kleinigheid, maar een kalender zonder correctie zou ongeveer één dag per vier jaar achter gaan lopen op de natuur.",
+      "In 46 voor Christus voerde Julius Caesar een eenvoudige regel in: elke vier jaar komt er een dag bij. Het gemiddelde jaar duurde toen 365,25 dagen en was dus ongeveer elf minuten te lang. Tegen de zestiende eeuw was de lente-equinox bijna tien dagen verschoven.",
+      "In 1582 liet paus Gregorius XIII de kalender hervormen: tien dagen in oktober werden geschrapt en de regel werd aangescherpt. Jaren die deelbaar zijn door honderd, zijn alleen een schrikkeljaar als ze ook deelbaar zijn door vierhonderd. Daarom was 1900 geen schrikkeljaar, maar 2000 wel.",
+    ],
+    questions: [
+      { q: "Waarom loopt een kalender van 365 dagen langzaam uit de pas met de seizoenen?", options: ["De aarde draait langzamer", "Het echte jaar is iets langer dan 365 dagen", "Maanden hebben een verschillend aantal dagen", "De equinox verschuift een week per jaar"], answer: 1 },
+      { q: "Welk van deze jaren was geen schrikkeljaar?", options: ["1600", "1900", "2000", "2024"], answer: 1 },
+      { q: "Hoeveel dagen werden bij de hervorming van 1582 geschrapt?", options: ["Drie", "Zeven", "Tien", "Dertig"], answer: 2 },
+    ],
+  },
+  {
+    key: "lighthouse",
+    label: "Vuurtorens",
+    title: "De lens die de kusten verlichtte",
+    paragraphs: [
+      "Lange tijd was het licht van vuurtorens te zwak. Eerst brandden er hout en kolen boven op de torens, later olielampen met metalen spiegels. Toch ging een groot deel van het licht de lucht in of verdween het in het metaal.",
+      "In 1822 bedacht de Franse natuurkundige Augustin Fresnel iets anders. Een gewone lens van die grootte zou enorm en loodzwaar zijn, en het dikke glas zou veel licht opslokken. Fresnel begreep dat alleen het gebogen oppervlak van een lens het licht afbuigt. Hij verdeelde de lens daarom in dunne ringen en zette die trapsgewijs rond een kleine middenlens. Het geheel werkte als een reusachtige lens, maar met veel minder glas.",
+      "De eerste fresnellens werd in 1823 geplaatst in de vuurtoren van Cordouan in Frankrijk. Schepen zagen het licht voortaan van veel verder weg. Tegenwoordig vind je het idee van Fresnel terug in verkeerslichten, autokoplampen en platte plastic vergrootglazen.",
+    ],
+    questions: [
+      { q: "Wat was het belangrijkste idee van Fresnel?", options: ["Metaal weerkaatst beter dan glas", "Alleen het gebogen oppervlak van een lens buigt het licht af", "Olie brandt feller dan kolen", "Vuurtorens moeten hoger zijn"], answer: 1 },
+      { q: "Waar werd de eerste fresnellens geplaatst?", options: ["In een haven bij Parijs", "Aan de Engelse kust", "In de vuurtoren van Cordouan in Frankrijk", "In de vuurtoren van Scheveningen"], answer: 2 },
+      { q: "Waar wordt het idee van Fresnel nu gebruikt?", options: ["In horloges", "In verkeerslichten en autokoplampen", "In kompassen", "In zeilen"], answer: 1 },
+    ],
+  },
+];
+
+const NL_STRINGS: Strings = {
+  chooseText: "Kies een tekst",
+  text: "Tekst:",
+  bestLabel: "Record:",
+  best: (w) => `${w} woorden/min`,
+  intro: (title, words) =>
+    `‘${title}’, ${words} woorden. Lees in je gewone tempo, alsof je de inhoud wilt onthouden. Beantwoord daarna drie vragen zonder in de tekst te kijken.`,
+  start: "Begin met lezen",
+  done: "Klaar",
+  quizHint: "Beantwoord drie vragen zonder in de tekst te kijken.",
+  seeResult: "Toon resultaat",
+  yourSpeed: "Je leessnelheid",
+  wpm: "woorden/min",
+  summary: (w, secs) => `${w} woorden in ${secs} s · begrip: `,
+  understanding: (c, n) => `${c} van ${n}`,
+  average: (n) => `Referentie (hardop) ${n}`,
+  verdict: {
+    skim: "Dat is veel sneller dan gewoon lezen: waarschijnlijk is de tekst vooral gescand.",
+    missed: "Er zijn een paar details ontsnapt. Snelheid telt alleen samen met begrip: probeer het iets langzamer.",
+    slow: "Een tempo onder de gebruikelijke marge. Bij aandachtig lezen is dat normaal, en bij makkelijke teksten groeit de snelheid met oefening.",
+    typical: (lo, hi) => `Binnen de gebruikelijke marge voor volwassenen: ongeveer ${lo} tot ${hi} woorden per minuut.`,
+    fast: "Sneller dan de meeste volwassenen, en met goed begrip.",
+  },
+  answer: "Antwoord:",
+  another: "Andere tekst",
+  again: "Opnieuw lezen",
+  note: (skim) =>
+    `De tijd loopt van ‘Begin met lezen’ tot ‘Klaar’. Je beste resultaat wordt op het apparaat bewaard als je minstens twee van de drie vragen goed hebt en niet sneller leest dan ${skim} woorden per minuut (daarboven is het scannen). De referentie van 202 woorden per minuut is de norm voor hardop lezen door volwassenen van 18 tot 35 jaar uit het IReST-onderzoek; stil lezen de meeste mensen sneller.`,
+};
+
+const NL_READING: ReadingLocale = {
+  average: 202,
+  typical: [160, 260],
+  skim: 700,
+  scaleMax: 600,
+  passages: NL_PASSAGES,
+  strings: NL_STRINGS,
+};
+
+const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING, nl: NL_READING };
 
 const countWords = (p: Passage) => [p.title, ...p.paragraphs].join(" ").split(/\s+/).filter(Boolean).length;
 

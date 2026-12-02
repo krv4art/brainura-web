@@ -125,7 +125,18 @@ const PL: Strings = {
   copied: "Skopiowano!",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
+const NL: Strings = {
+  done: "Klaar!",
+  record: "Nieuw persoonlijk record! 🏆",
+  nudge: "Denk je dat iemand het beter kan? Daag diegene uit.",
+  cta: "Daag iemand uit",
+  again: "Nog een keer",
+  via: "Stuur de uitdaging:",
+  copy: "Kopiëren",
+  copied: "Gekopieerd!",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
 
 export interface ShareResultProps {
   lang: Locale;

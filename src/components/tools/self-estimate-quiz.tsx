@@ -363,7 +363,42 @@ const PL: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
+const NL: Strings = {
+  title: "Probeer het zelf: schat eerst je score",
+  intro: "Tien korte vragen over logica en algemene kennis. Schat voor je begint hoeveel je er goed hebt. Aan het eind zie je het verschil tussen je schatting en je score.",
+  start: "Start",
+  estimateQ: "Hoeveel van de 10 vragen denk je goed te hebben?",
+  estimateHint: "Kies een getal. Een foute schatting bestaat niet.",
+  progress: (i, n) => `Vraag ${i} van ${n}`,
+  resultTitle: "Je schatting en je score",
+  guessed: "Geschat",
+  scored: "Behaald",
+  verdict: {
+    over: (d) => `Je schatting lag ${d} ${d === 1 ? "antwoord" : "antwoorden"} boven je score.`,
+    under: (d) => `Je schatting lag ${d} ${d === 1 ? "antwoord" : "antwoorden"} onder je score.`,
+    close: "Je schatting zat hooguit één antwoord naast je score. Dat is een nauwkeurige zelfinschatting.",
+  },
+  why: "Eén quiz zegt weinig over jou: het effect beschrijft gemiddelden over veel mensen, en tien vragen zijn een grove meting. Nuttig is de gewoonte om je gevoel van zekerheid naast een resultaat te leggen.",
+  review: "Antwoorden",
+  yourAnswer: "Jouw antwoord",
+  correct: "goed",
+  again: "Nog een keer",
+  privacy: "Je antwoorden worden nergens naartoe gestuurd en niet bewaard.",
+  questions: [
+    { q: "Een schrift en een pen kosten samen € 1,10. Het schrift kost € 1,00 meer dan de pen. Hoeveel kost de pen?", options: ["10 cent", "5 cent", "1 cent", "15 cent"], answer: 1 },
+    { q: "5 printers printen 5 pagina's in 5 minuten. Hoe lang doen 100 printers over 100 pagina's?", options: ["100 minuten", "20 minuten", "5 minuten", "1 minuut"], answer: 2 },
+    { q: "Een plek algen op een vijver verdubbelt elke dag. Op dag 48 bedekt hij de hele vijver. Op welke dag bedekte hij de helft?", options: ["Dag 24", "Dag 47", "Dag 36", "Dag 46"], answer: 1 },
+    { q: "Welke planeet staat het dichtst bij de zon?", options: ["Venus", "Mars", "Mercurius", "Aarde"], answer: 2 },
+    { q: "‘Alle rozen zijn bloemen. Sommige bloemen verwelken snel. Dus sommige rozen verwelken snel.’ Volgt de conclusie uit de premissen?", options: ["Ja, die moet waar zijn", "Nee, die volgt niet", "Alleen in de zomer", "Ja, als er veel rozen zijn"], answer: 1 },
+    { q: "Welk getal komt hierna: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "De moeder van Anna heeft vier kinderen: Lente, Zomer en Herfst. Hoe heet het vierde?", options: ["Winter", "Anna", "Seizoen", "Dat kun je niet weten"], answer: 1 },
+    { q: "Een klok wijst 3:15 aan. Hoe groot is de hoek tussen de uren- en de minutenwijzer?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Een eerlijke munt is vijf keer achter elkaar op kop gevallen. Hoe groot is de kans op kop bij de volgende worp?", options: ["Minder dan 50%", "Precies 50%", "Meer dan 50%", "Ongeveer 3%"], answer: 1 },
+    { q: "Een lichtjaar is een eenheid van…", options: ["tijd", "afstand", "snelheid", "helderheid"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

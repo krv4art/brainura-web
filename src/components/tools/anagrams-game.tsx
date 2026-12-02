@@ -108,7 +108,18 @@ const WORDS_PL = [
   "wulkan", "pustynia", "planeta", "kometa", "rakieta", "statek", "autobus", "tramwaj", "skrzynia", "ogrodnik",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL };
+// Nederlands (02.12.2026): woorden zonder accenten en zonder ander gangbaar anagram
+// (uitgesloten o.a. lamp/palm, hamer/harem, regen/genre, stoel/loste, deken/kende).
+const WORDS_NL = [
+  "tafel", "fiets", "paraplu", "appel", "banaan", "citroen", "aardbei", "tomaat", "wortel", "komkommer",
+  "olifant", "giraffe", "pinguin", "schildpad", "vlinder", "konijn", "zebra", "spiegel", "kussen", "sleutel",
+  "telefoon", "computer", "camera", "gitaar", "trommel", "viool", "trompet", "ballon", "raket", "vliegtuig",
+  "trein", "kompas", "lantaarn", "bibliotheek", "school", "handschoen", "sjaal", "koffer", "horloge", "schaar",
+  "schroef", "emmer", "gieter", "tuinman", "bakker", "dokter", "avontuur", "zomer", "winter", "herfst",
+  "maandag", "chocola", "pannenkoek", "boterham", "spinazie", "broccoli", "regenboog", "vuurtoren", "molen", "kasteel",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL };
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -250,7 +261,19 @@ const PL: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
+const NL: Strings = {
+  words: (n) => `${n} ${n === 1 ? "woord" : "woorden"}`,
+  best: "Record:",
+  start: "Start · 60 s",
+  result: (n) => `${n} ${n === 1 ? "woord" : "woorden"} in 60 s – nog een keer`,
+  skip: "Overslaan",
+  clear: "Wissen",
+  answerWas: (w) => `Het woord was ‘${w}’`,
+  hint: "Maak in 60 seconden zoveel mogelijk woorden van de gehusselde letters. Tik de letters in volgorde aan of typ het woord. Kom je er niet uit, sla het dan over: de tijd loopt door, dus blijf niet te lang op één woord hangen.",
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

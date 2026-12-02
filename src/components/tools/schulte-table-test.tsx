@@ -143,7 +143,19 @@ const PL: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
+const NL: Strings = {
+  grid: "Raster:",
+  find: "Zoek",
+  errors: (n) => `Fouten ${n}`,
+  best: (n) => `Record ${n}×${n}:`,
+  result: (secs, e) => `${secs} s · ${e} ${e === 1 ? "fout" : "fouten"} – nog een keer`,
+  start: (n) => `Start ${n}×${n}`,
+  hint: (total) =>
+    `Tik de getallen van 1 tot ${total} op volgorde aan. Houd je blik zo veel mogelijk in het midden van de tabel en zoek het volgende getal met je perifere zicht.`,
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

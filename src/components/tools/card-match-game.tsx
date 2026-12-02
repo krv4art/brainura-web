@@ -204,7 +204,24 @@ const PL: Strings = {
   challenge: "Dasz radę lepiej?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
+const NL: Strings = {
+  size: "Kaarten:",
+  pairs: (n) => `${n} ${n === 1 ? "paar" : "paren"}`,
+  moves: (n) => `${n} ${n === 1 ? "zet" : "zetten"}`,
+  found: (d, t) => `Paren ${d}/${t}`,
+  best: "Record:",
+  start: "Start",
+  result: (m, s) => `${m} ${m === 1 ? "zet" : "zetten"} · ${s} s – nog een keer`,
+  hint: "Draai steeds twee kaarten om. Gelijke paren blijven open liggen, de rest draait weer terug. Onthoud waar elk plaatje lag en maak het bord leeg in zo weinig mogelijk zetten.",
+  card: "Kaart",
+  sec: "s",
+  name: "Kaartparen",
+  stat: (m, s) => `${m} ${m === 1 ? "zet" : "zetten"} · ${s} s`,
+  share: (m, s) => `Kaartparen: alle paren gevonden in ${m} ${m === 1 ? "zet" : "zetten"} en ${s} s 🧠 Kun jij het beter?`,
+  challenge: "Kun jij het beter?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

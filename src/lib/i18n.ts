@@ -22,7 +22,7 @@
 // `qa` — псевдо-язык для проверки механизма: собирается только при SITE_QA_LOCALE=1,
 // открывается на `qa.localhost:<порт>`; в проде его нет.
 
-export type Locale = "en" | "ru" | "uk" | "de" | "es" | "pt" | "it" | "fr" | "pl" | "qa";
+export type Locale = "en" | "ru" | "uk" | "de" | "es" | "pt" | "it" | "fr" | "pl" | "nl" | "qa";
 
 export interface LocaleInfo {
   /** BCP 47 для hreflang и <html lang>. */
@@ -58,6 +58,8 @@ export const LOCALES: Record<Locale, LocaleInfo> = {
   fr: { hreflang: "fr", host: "fr.brainura.app", nativeName: "Français", dateLocale: "fr-FR" },
   // pl: 02.12.2026 — весь набор fr (STATUS_pl.md в репо приложения). Домен подключается add_site_locale.py pl.
   pl: { hreflang: "pl", host: "pl.brainura.app", nativeName: "Polski", dateLocale: "pl-PL" },
+  // nl: 02.12.2026 — весь набор pl (STATUS_nl.md в репо приложения); hreflang «nl» — для NL и BE. Домен — add_site_locale.py nl.
+  nl: { hreflang: "nl", host: "nl.brainura.app", nativeName: "Nederlands", dateLocale: "nl-NL" },
   qa: { hreflang: "en-GB", host: "qa.brainura.app", nativeName: "QA", dateLocale: "en-GB", preview: true },
 };
 
@@ -92,13 +94,15 @@ export const SECTION_SLUGS: Record<Locale, Record<SectionName, string>> = {
   fr: { tests: "tests-cognitifs", games: "jeux-cerebraux", learn: "articles", compare: "comparatifs" },
   // pl: 02.12.2026 — по KP Польша: «gry logiczne» 40 500 (так в Польше зовут игры для ума), «test kognitywny» 210; «artykuły».
   pl: { tests: "testy-kognitywne", games: "gry-logiczne", learn: "artykuly", compare: "porownania" },
+  // nl: 02.12.2026 — по KP Нидерланды: «denkspelletjes» 1 300, «cognitieve test» 880; «artikelen».
+  nl: { tests: "cognitieve-tests", games: "denkspelletjes", learn: "artikelen", compare: "vergelijkingen" },
   // qa: другие слаги, чтобы проверить, что нигде не осталось жёстких «/tests»
   qa: { tests: "testy-qa", games: "igry-qa", learn: "stati-qa", compare: "compare-qa" },
 };
 
 // Адрес страницы поддержки на языке (13.11.2026). Снаружи — локализованный, внутри — `[lang]/support`
 // (прокси переписывает, `/support` на поддомене с другим адресом уводит 308 на него).
-export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", pt: "ajuda", qa: "support-qa", it: "assistenza", fr: "aide", pl: "pomoc" };
+export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", pt: "ajuda", qa: "support-qa", it: "assistenza", fr: "aide", pl: "pomoc", nl: "hulp" };
 
 /** Путь поддержки на языке: supportPath("ru") → "/podderzhka". */
 export function supportPath(lang: Locale): string {

@@ -667,6 +667,71 @@ const PL: Ui = {
   },
 };
 
+// nl: 02.12.2026 — «je», как в приложении; кавычки ‘…’. Имена игр не склоняются: «Zo speel je …».
+const NL: Ui = {
+  nav: { home: "Home", features: "Functies", games: "Spellen", tests: "Tests", learn: "Artikelen", support: "Hulp", download: "Downloaden", menu: "Menu" },
+  footer: {
+    brainGames: "Denkspelletjes",
+    brainTests: "Cognitieve tests",
+    learn: "Artikelen",
+    privacy: "Privacybeleid",
+    terms: "Gebruiksvoorwaarden",
+    support: "Hulp",
+    rights: "Alle rechten voorbehouden.",
+  },
+  faq: "Veelgestelde vragen",
+  sources: "Bronnen",
+  tryNext: "Probeer ook",
+  store: { play: "Ontdek het op Google Play", appStore: "Download in de App Store", chrome: "Toevoegen aan Chrome", note: "Gratis · zonder advertenties · zonder account" },
+  article: {
+    team: "Team Brainura",
+    minRead: (n) => `${n} min lezen`,
+    toc: "In dit artikel",
+    takeaways: "In het kort",
+    updated: "Bijgewerkt",
+  },
+  blocks: { callout: { tip: "Tip", note: "Goed om te weten", warning: "Let op" }, myth: "Mythe", fact: "Wat het onderzoek zegt" },
+  hub: {
+    homeTitle: "Denkspelletjes en cognitieve tests",
+    homeLead: "Gratis online tests, korte denkspelletjes en heldere artikelen over geheugen, concentratie en lezen.",
+    testsTitle: "Gratis cognitieve tests online",
+    testsLead: "Snelle tests op basis van klassieke taken uit de cognitieve psychologie. Zonder registratie: je record blijft op je eigen apparaat.",
+    gamesTitle: "Denkspelletjes voor volwassenen",
+    gamesLead: "Korte dagelijkse spelletjes voor geheugen, concentratie, snelheid en logica in de Brainura-app.",
+    learnTitle: "Artikelen",
+    learnLead: "Heldere artikelen over geheugen, concentratie en lezen, met het onderzoek achter elke bewering.",
+    takeTest: "Doe de test",
+    read: "Lezen",
+    about: "Meer weten",
+  },
+  game: {
+    free: "Gratis in de app",
+    premium: "Premium-spel",
+    howToPlay: (n) => `Zo speel je ${n}`,
+    playIn: (n) => `Speel ${n} in Brainura`,
+    playInBody: "Een van de 26 korte denkspelletjes, met levels die zich aan jou aanpassen. Vijf minuten per dag, zonder advertenties en zonder account.",
+    playHere: (n) => `Speel ${n} hier online`,
+  },
+  skills: { Memory: "Geheugen", Attention: "Concentratie", Speed: "Snelheid", Logic: "Logica", Language: "Taal", Emotions: "Emoties" },
+  download: {
+    title: "Vijf minuten per dag voor je brein",
+    body: "Brainura heeft 26 korte spelletjes voor geheugen, concentratie, snelheid en logica, zonder advertenties en zonder grote beloftes.",
+  },
+  promo: {
+    title: "Meer denkspelletjes in de app",
+    body: "Brainura heeft 26 korte spelletjes voor geheugen, concentratie, snelheid en logica, een dagplan en levels die zich aan jou aanpassen. 13 spellen zijn gratis.",
+  },
+  notFound: { title: "Pagina niet gevonden", body: "Deze pagina bestaat niet of is verplaatst.", home: "Terug naar home" },
+  consent: {
+    text: "We gebruiken cookies van Google Analytics om te zien welke pagina's nuttig zijn. We gebruiken ze niet voor advertenties.",
+    accept: "Accepteren",
+    decline: "Weigeren",
+    more: "Privacybeleid",
+    settings: "Cookie-instellingen",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -677,5 +742,6 @@ export const UI: Record<Locale, Ui> = {
   it: IT,
   fr: FR,
   pl: PL,
+  nl: NL,
   qa: EN,
 };

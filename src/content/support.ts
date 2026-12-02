@@ -334,7 +334,42 @@ const PL: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL };
+// nl: 02.12.2026, knoppen zoals in de Nederlandse app (‘Aankopen herstellen’, ‘Gevarenzone’).
+const NL: Support = {
+  meta: { title: "Hulp", description: "Hulp bij Brainura: stuur ons een e-mail of vind het antwoord in de veelgestelde vragen." },
+  h1: { before: "We helpen je ", accent: "graag" },
+  lead: "De meeste antwoorden staan hieronder. Staat het jouwe er niet bij, mail ons dan: we antwoorden binnen één werkdag.",
+  email: { title: "Hulp per e-mail", body: "Mail ons wanneer je wilt op het adres hieronder: we lezen elk bericht." },
+  faqTitle: "Veelgestelde vragen",
+  items: [
+    {
+      q: "Hoe zeg ik mijn abonnement op?",
+      a: "Abonnementen beheer je in de App Store (iOS) en Google Play (Android). Op de iPhone: Instellingen → je naam → Abonnementen → Brainura → Annuleer abonnement. Op Android: Google Play → profielicoon → Betalingen en abonnementen → Abonnementen → Brainura → Abonnement opzeggen. Premium blijft actief tot het einde van de betaalde periode.",
+    },
+    {
+      q: "Ik heb Premium gekocht, maar in de app werkt het niet.",
+      a: `Open in Brainura het Premium-scherm en tik op ‘Aankopen herstellen’. Helpt dat niet, sluit de app dan helemaal af en open hem opnieuw. Nog steeds niets? Mail naar ${SUPPORT_EMAIL} met het aankoopbewijs erbij: we regelen het binnen 24 uur.`,
+    },
+    {
+      q: "Kan ik mijn voortgang overzetten tussen iPhone en Android?",
+      a: "Nog niet. Brainura heeft geen accounts, dus je voortgang blijft op het apparaat waarop je hem hebt opgebouwd. Abonnementen koop je via Apple of Google, dus een aankoop op het ene platform gaat niet automatisch mee naar het andere.",
+    },
+    {
+      q: "Wat gebeurt er met mijn gegevens als ik de app verwijder?",
+      a: `Als je de app verwijdert, wordt alles gewist wat op het apparaat staat. Wil je je voortgang wissen zonder de app te verwijderen, open dan Instellingen → ‘Gevarenzone’ → ‘Voortgang op dit apparaat resetten’. Wil je ook de gegevens verwijderen die met onze server zijn gesynchroniseerd, mail dan naar ${SUPPORT_EMAIL} met als onderwerp ‘Data Deletion Request’: we verwijderen ze binnen 30 dagen. Omdat Brainura geen accounts heeft, vermeld je je bijnaam uit de app, als je er een hebt ingesteld: zo vinden we je gegevens.`,
+    },
+    {
+      q: "Hoe krijg ik mijn geld terug?",
+      a: "Terugbetalingen van abonnementen regelen Apple en Google zelf: reportaproblem.apple.com (iOS) of play.google.com/store/account (Android). Meestal betalen ze ongebruikte factuurperiodes terug. Wij kunnen aankopen via de App Store of Google Play niet zelf terugbetalen.",
+    },
+    {
+      q: "Is Brainura geschikt voor ouderen of bij dementie?",
+      a: "Brainura is een app voor training en ontspanning, geen medisch hulpmiddel. De app is niet bedoeld om cognitieve stoornissen op te sporen, te behandelen of te genezen. Maak je je zorgen over je geheugen of denkvermogen, bespreek het dan met je huisarts.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];
