@@ -377,7 +377,31 @@ const CS: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS};
+// Svenska: Röd / Grön / Blå / Gul — Grön och Gul börjar båda på G, därför tangenterna 1–4.
+const SV: Strings = {
+  colors: {
+    red: { label: "Röd", hotkey: "1" },
+    green: { label: "Grön", hotkey: "2" },
+    blue: { label: "Blå", hotkey: "3" },
+    yellow: { label: "Gul", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Ett färgord visas i färgat bläck. Klicka på ",
+    "bläckets färg",
+    `, inte på ordet. ${n} ord, så snabbt och rätt du kan. Tangentbord: ${keys}.`,
+  ],
+  start: "Starta Stroop-testet",
+  effect: "Din Stroopeffekt",
+  matching: "Lika",
+  mismatched: "Olika",
+  accuracy: "Träffsäkerhet",
+  again: "En gång till",
+  explain: "Stroopeffekten är hur mycket långsammare du svarar när ordet och bläcket inte stämmer. Bara rätta svar räknas.",
+  smallest: "Din minsta effekt hittills:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

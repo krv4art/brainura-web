@@ -504,7 +504,42 @@ const CS: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS};
+const SV: Strings = {
+  title: "Testa själv: gissa först ditt resultat",
+  intro: "Tio korta frågor om logik och allmänbildning. Innan du börjar, gissa hur många du får rätt. På slutet ser du skillnaden mellan gissning och resultat.",
+  start: "Start",
+  estimateQ: "Hur många av de 10 frågorna tror du att du får rätt?",
+  estimateHint: "Välj ett tal. Det finns ingen fel gissning.",
+  progress: (i, n) => `Fråga ${i} av ${n}`,
+  resultTitle: "Din gissning och ditt resultat",
+  guessed: "Gissat",
+  scored: "Resultat",
+  verdict: {
+    over: (d) => `Din gissning låg ${d} ${d === 1 ? "svar" : "svar"} över resultatet.`,
+    under: (d) => `Din gissning låg ${d} ${d === 1 ? "svar" : "svar"} under resultatet.`,
+    close: "Gissningen låg högst ett svar från resultatet. Det är en träffsäker självbedömning.",
+  },
+  why: "Ett enda quiz säger lite om dig: effekten beskriver genomsnitt för många människor, och tio frågor är ett grovt mått. Det användbara är vanan att jämföra känslan av säkerhet med ett resultat.",
+  review: "Svar",
+  yourAnswer: "Ditt svar",
+  correct: "rätt",
+  again: "En gång till",
+  privacy: "Dina svar skickas ingenstans och sparas inte.",
+  questions: [
+    { q: "Ett block och en penna kostar tillsammans 11 kronor. Blocket kostar 10 kronor mer än pennan. Vad kostar pennan?", options: ["1 krona", "50 öre", "10 öre", "1,50 kronor"], answer: 1 },
+    { q: "5 skrivare skriver ut 5 sidor på 5 minuter. Hur lång tid tar det för 100 skrivare att skriva ut 100 sidor?", options: ["100 minuter", "20 minuter", "5 minuter", "1 minut"], answer: 2 },
+    { q: "Algerna i en damm fördubblas varje dag. Dag 48 täcker de hela dammen. Vilken dag täckte de halva?", options: ["Dag 24", "Dag 47", "Dag 36", "Dag 46"], answer: 1 },
+    { q: "Vilken planet ligger närmast solen?", options: ["Venus", "Mars", "Merkurius", "Jorden"], answer: 2 },
+    { q: "”Alla rosor är blommor. Vissa blommor vissnar snabbt. Alltså vissnar vissa rosor snabbt.” Följer slutsatsen av premisserna?", options: ["Ja, den måste vara sann", "Nej, den följer inte", "Bara på sommaren", "Ja, om det finns många rosor"], answer: 1 },
+    { q: "Vilket tal kommer sedan: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Annas mamma har fyra barn: Vår, Sommar och Höst. Vad heter det fjärde?", options: ["Vinter", "Anna", "Årstid", "Det går inte att veta"], answer: 1 },
+    { q: "En klocka visar 3.15. Hur stor är vinkeln mellan tim- och minutvisaren?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Ett ärligt mynt har landat på krona fem gånger i rad. Hur stor är chansen för krona nästa gång?", options: ["Under 50 %", "Exakt 50 %", "Över 50 %", "Ungefär 3 %"], answer: 1 },
+    { q: "Ett ljusår är en enhet för…", options: ["tid", "avstånd", "hastighet", "ljusstyrka"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

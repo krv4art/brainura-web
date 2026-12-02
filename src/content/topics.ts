@@ -550,6 +550,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Pomáhají logické hry, používáme jen 10 % mozku, existují styly učení? Populární tvrzení porovnaná s daty.",
     },
   },
+  sv: {
+    // 02.12.2026: rubriker efter artiklarnas huvudsökord (arbetsminne, Dunning-Kruger-effekten, pomodoro, speed reading).
+    memory: {
+      slug: "minne",
+      name: "Minne",
+      h1: "Minne: hur det fungerar och hur du använder det bättre",
+      title: "Minne: artiklar om hur minnet fungerar",
+      description: "Arbetsminne, korttids- och långtidsminne, glömska och minnestekniker, lättläst förklarat och med forskning bakom varje påstående.",
+    },
+    attention: {
+      slug: "koncentration",
+      name: "Uppmärksamhet och koncentration",
+      h1: "Uppmärksamhet och koncentration: det som faktiskt hjälper",
+      title: "Uppmärksamhet och koncentration: artiklar",
+      description: "Hur uppmärksamhet fungerar, varför multitasking kostar tid och vilka koncentrationstekniker forskningen stöder.",
+    },
+    thinking: {
+      slug: "hur-vi-tanker",
+      name: "Hur vi tänker",
+      h1: "Hur vi tänker: kognitiva fel, tumregler och intuition",
+      title: "Hur vi tänker: kognitiva bias förklarade",
+      description: "Tankefel, mentala genvägar och intuition: vad psykologin vet, med små experiment som du kan göra själv.",
+    },
+    reading: {
+      slug: "lasning",
+      name: "Läsning och lärande",
+      h1: "Läsning och lärande: tempo, förståelse, minne",
+      title: "Läshastighet, förståelse och lärande",
+      description: "Hur många ord per minut en vuxen läser, om speed reading fungerar och hur du lär dig smartare, enligt läsforskningen.",
+    },
+    myths: {
+      slug: "myter-om-hjarnan",
+      name: "Myter om hjärnan",
+      h1: "Myter om hjärnan: vad forskningen säger",
+      title: "Myter om hjärnan granskade mot fakta",
+      description: "Hjälper hjärngympa, använder vi bara 10 % av hjärnan, finns inlärningsstilar? Populära påståenden jämförda med data.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

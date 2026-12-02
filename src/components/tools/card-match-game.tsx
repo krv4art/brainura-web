@@ -273,7 +273,24 @@ const CS: Strings = {
   challenge: "Dáte to líp?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS};
+const SV: Strings = {
+  size: "Kort:",
+  pairs: (n) => `${n} ${n === 1 ? "par" : "par"}`,
+  moves: (n) => `${n} ${n === 1 ? "drag" : "drag"}`,
+  found: (d, t) => `Par ${d}/${t}`,
+  best: "Rekord:",
+  start: "Start",
+  result: (m, s) => `${m} drag · ${s} s – en gång till`,
+  hint: "Vänd två kort i taget. Lika bilder ligger kvar uppvända, resten vänds tillbaka. Kom ihåg var varje bild låg och töm brädet på så få drag som möjligt.",
+  card: "Kort",
+  sec: "s",
+  name: "Kortmatchning",
+  stat: (m, s) => `${m} drag · ${s} s`,
+  share: (m, s) => `Kortmatchning: alla par på ${m} drag och ${s} s 🧠 Klarar du det bättre?`,
+  challenge: "Klarar du det bättre?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

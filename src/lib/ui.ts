@@ -924,6 +924,70 @@ const CS: Ui = {
   },
 };
 
+const SV: Ui = {
+  nav: { home: "Hem", features: "Funktioner", games: "Spel", tests: "Tester", learn: "Artiklar", support: "Hjälp", download: "Ladda ner", menu: "Meny" },
+  footer: {
+    brainGames: "Hjärngympa",
+    brainTests: "Kognitiva tester",
+    learn: "Artiklar",
+    privacy: "Integritetspolicy",
+    terms: "Användarvillkor",
+    support: "Hjälp",
+    rights: "Alla rättigheter förbehållna.",
+  },
+  faq: "Vanliga frågor",
+  sources: "Källor",
+  tryNext: "Testa också",
+  store: { play: "Ladda ned på Google Play", appStore: "Hämta i App Store", chrome: "Lägg till i Chrome", note: "Gratis · utan reklam · utan konto" },
+  article: {
+    team: "Brainura-teamet",
+    minRead: (n) => `${n} min läsning`,
+    toc: "I den här artikeln",
+    takeaways: "Kort sagt",
+    updated: "Uppdaterad",
+  },
+  blocks: { callout: { tip: "Tips", note: "Bra att veta", warning: "Obs!" }, myth: "Myt", fact: "Vad forskningen säger" },
+  hub: {
+    homeTitle: "Hjärngympa och kognitiva tester",
+    homeLead: "Gratis tester online, korta hjärngympaspel och lättlästa artiklar om minne, koncentration och läsning.",
+    testsTitle: "Gratis kognitiva tester online",
+    testsLead: "Korta tester byggda på klassiska uppgifter från kognitiv psykologi: minnestest, reaktionstest, Stroop-test, Schulte-tabell och läshastighet. Ingen registrering.",
+    gamesTitle: "Hjärngympa för vuxna",
+    gamesLead: "Korta dagliga hjärngympaspel för minne, koncentration, snabbhet och logik i appen Brainura. Några kan du spela direkt här, med regler och tips.",
+    learnTitle: "Artiklar",
+    learnLead: "Lättlästa artiklar om minne, koncentration och läsning, med forskningen bakom varje påstående: speed reading, arbetsminne, Dunning-Kruger och mer.",
+    takeTest: "Gör testet",
+    read: "Läs",
+    about: "Läs mer",
+  },
+  game: {
+    free: "Gratis i appen",
+    premium: "Premiumspel",
+    howToPlay: (n) => `Så spelar du ${n}`,
+    playIn: (n) => `Spela ${n} i Brainura`,
+    playInBody: "Ett av 26 korta hjärngympaspel, med nivåer som anpassar sig efter dig. Fem minuter om dagen, utan reklam och utan konto.",
+    playHere: (n) => `Spela ${n} online här`,
+  },
+  skills: { Memory: "Minne", Attention: "Koncentration", Speed: "Snabbhet", Logic: "Logik", Language: "Språk", Emotions: "Känslor" },
+  download: {
+    title: "Fem minuter om dagen för hjärnan",
+    body: "Brainura har 26 korta spel för minne, koncentration, snabbhet och logik, utan reklam och utan stora löften.",
+  },
+  promo: {
+    title: "Mer hjärngympa i appen",
+    body: "Brainura har 26 korta spel för minne, koncentration, snabbhet och logik, en dagsplan och nivåer som anpassar sig efter dig. 13 spel är gratis.",
+  },
+  notFound: { title: "Sidan hittades inte", body: "Sidan finns inte eller har flyttats.", home: "Till startsidan" },
+  consent: {
+    text: "Vi använder kakor från Google Analytics för att se vilka sidor som är användbara. Vi använder dem inte för reklam.",
+    accept: "Godkänn",
+    decline: "Avböj",
+    more: "Integritetspolicy",
+    settings: "Kakinställningar",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -938,5 +1002,6 @@ export const UI: Record<Locale, Ui> = {
   ja: JA,
   tr: TR,
   cs: CS,
+  sv: SV,
   qa: EN,
 };

@@ -192,7 +192,19 @@ const CS: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS};
+const SV: Strings = {
+  grid: "Rutnät:",
+  find: "Hitta",
+  errors: (n) => `Fel ${n}`,
+  best: (n) => `Rekord ${n}×${n}:`,
+  result: (secs, e) => `${secs} s · ${e} fel – en gång till`,
+  start: (n) => `Start ${n}×${n}`,
+  hint: (total) =>
+    `Tryck på talen från 1 till ${total} i ordning. Håll blicken så mycket som möjligt i mitten av tabellen och leta efter nästa tal med det perifera seendet.`,
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

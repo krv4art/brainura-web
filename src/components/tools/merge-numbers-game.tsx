@@ -252,7 +252,19 @@ const CS: Strings = {
   board: "Hrací deska s čísly. Dlaždice posouvejte šipkami.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS};
+const SV: Strings = {
+  score: "Poäng",
+  best: "Rekord",
+  start: "Start",
+  newGame: "Nytt spel",
+  over: (s) => `Inga drag kvar · ${s} poäng – en gång till`,
+  won: "Du nådde 2048!",
+  keepGoing: "Spela vidare",
+  hint: "Skjut alla brickor med piltangenterna eller genom att svepa. Två brickor med samma tal slås ihop till en. Tänk några drag framåt: håll den största brickan i ett hörn och bygg mot den.",
+  board: "Spelplan med tal. Skjut brickorna med piltangenterna.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

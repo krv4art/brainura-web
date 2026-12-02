@@ -471,7 +471,41 @@ const CS: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS };
+const SV: Support = {
+  meta: { title: "Hjälp", description: "Hjälp med Brainura: mejla oss eller hitta svaret bland vanliga frågor. Avsluta prenumeration, återställa köp, återbetalning och radering av data." },
+  h1: { before: "Vi hjälper ", accent: "gärna till" },
+  lead: "De flesta svaren finns nedan. Hittar du inte ditt, mejla oss: vi svarar inom en arbetsdag.",
+  email: { title: "Hjälp via mejl", body: "Skriv till adressen nedan när du vill: vi läser varje meddelande." },
+  faqTitle: "Vanliga frågor",
+  items: [
+    {
+      q: "Hur avslutar jag min prenumeration?",
+      a: "Prenumerationer hanteras i App Store (iOS) och Google Play (Android). På iPhone: Inställningar → ditt namn → Prenumerationer → Brainura → Avsluta prenumeration. På Android: Google Play → profilikonen → Betalningar och prenumerationer → Prenumerationer → Brainura → Avsluta prenumeration. Premium fungerar till slutet av den betalda perioden.",
+    },
+    {
+      q: "Jag har köpt Premium, men det fungerar inte i appen.",
+      a: `Öppna Premium-skärmen i Brainura och tryck på ”Återställ köp”. Hjälper det inte, stäng appen helt och öppna den igen. Fortfarande inget? Mejla ${SUPPORT_EMAIL} och bifoga kvittot: vi löser det inom 24 timmar.`,
+    },
+    {
+      q: "Kan jag flytta mina framsteg mellan iPhone och Android?",
+      a: "Inte än. Brainura har inga konton, så framstegen stannar på enheten där du gjorde dem. Prenumerationer köps via Apple eller Google, så ett köp på en plattform följer inte automatiskt med till den andra.",
+    },
+    {
+      q: "Vad händer med mina data om jag tar bort appen?",
+      a: `Tar du bort appen raderas allt som finns sparat på enheten. Vill du nollställa framstegen utan att ta bort appen, öppna Inställningar → ”Riskzon” → ”Återställ framsteg”. Vill du också radera data som synkats med vår server, mejla ${SUPPORT_EMAIL} med ämnet ”Data Deletion Request”: vi raderar dem inom 30 dagar. Eftersom Brainura inte har konton, skriv gärna ditt smeknamn i appen om du har valt ett: då hittar vi dina data.`,
+    },
+    {
+      q: "Hur får jag pengarna tillbaka?",
+      a: "Återbetalningar av prenumerationer sköts av Apple och Google: reportaproblem.apple.com (iOS) eller play.google.com/store/account (Android). Oftast betalas oanvända faktureringsperioder tillbaka. Köp via App Store eller Google Play kan vi inte återbetala själva.",
+    },
+    {
+      q: "Passar Brainura för äldre eller vid demens?",
+      a: "Brainura är en app för träning och avkoppling, inte en medicinteknisk produkt. Den är inte avsedd att upptäcka, behandla eller bota kognitiva störningar. Är du orolig för ditt minne eller tänkande, prata med din vårdcentral.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

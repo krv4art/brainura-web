@@ -1100,7 +1100,95 @@ const TR_READING: ReadingLocale = {
   strings: TR_STRINGS,
 };
 
-const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING, nl: NL_READING , ja: EN_READING, tr: TR_READING, cs: EN_READING};
+const SV_PASSAGES: Passage[] = [
+  {
+    key: "bees",
+    label: "Bin",
+    title: "Binas dans",
+    paragraphs: [
+      "När ett honungsbi hittar en äng full av blommor behåller det inte upptäckten för sig själv. Tillbaka i kupan utför det en dans på den lodräta vaxkakan som visar systrarna vart de ska flyga. Den österrikiske forskaren Karl von Frisch tolkade dansen och fick Nobelpriset i fysiologi eller medicin 1973.",
+      "Ligger blommorna nära kupan dansar biet i en ring. För mat längre bort går det över till vickdansen: det går en kort sträcka rakt fram medan det skakar bakkroppen, vänder i en båge och upprepar hela banan.",
+      "Riktningen på den raka delen avslöjar var maten finns. Rakt uppåt betyder ”flyg mot solen”, fyrtio grader åt höger betyder ”flyg fyrtio grader till höger om solen”. Hur länge biet vickar säger något om avståndet: ju längre skakningen pågår, desto längre bort är blommorna.",
+      "Eftersom solen vandrar över himlen justerar bina hela tiden riktningen. Dansaren bär dessutom med sig doften av blommorna, och den hjälper de andra att känna igen rätt äng.",
+    ],
+    questions: [
+      { q: "Vad avslöjar riktningen på dansens raka del?", options: ["Hur långt bort maten är", "Åt vilket håll från solen maten finns", "Hur mycket nektar blommorna har", "Hur många bin som ska flyga ut"], answer: 1 },
+      { q: "Hur visar dansen att blommorna är långt bort?", options: ["Biet dansar snabbare", "Biet surrar högre", "Vickandet pågår längre", "Biet vänder åt båda hållen"], answer: 2 },
+      { q: "Vad hjälper bina att hitta rätt äng förutom riktningen?", options: ["Blommornas doft på dansaren", "Vingarnas färg", "Ett högt ljud", "Spår på vaxkakan"], answer: 0 },
+    ],
+  },
+  {
+    key: "leap",
+    label: "Skottår",
+    title: "Varför det finns skottår",
+    paragraphs: [
+      "Året då årstiderna kommer tillbaka är ungefär 365,2422 dagar långt, inte exakt 365. Den extra kvartsdagen verkar obetydlig, men en kalender utan korrigering skulle hamna ungefär en dag efter naturen vart fjärde år.",
+      "År 46 före Kristus införde Julius Caesar en enkel regel: vart fjärde år läggs en dag till. Det genomsnittliga året blev då 365,25 dagar och alltså ungefär elva minuter för långt. På 1500-talet hade vårdagjämningen förskjutits nästan tio dagar.",
+      "År 1582 lät påven Gregorius XIII reformera kalendern: tio dagar i oktober ströks och regeln skärptes. År som är delbara med hundra blir skottår bara om de också är delbara med fyrahundra. Därför var 1900 inget skottår, men 2000 var det.",
+    ],
+    questions: [
+      { q: "Varför halkar en kalender på 365 dagar långsamt efter årstiderna?", options: ["Jorden snurrar långsammare", "Det verkliga året är lite längre än 365 dagar", "Månaderna har olika många dagar", "Dagjämningen flyttar sig en vecka per år"], answer: 1 },
+      { q: "Vilket av de här åren var inget skottår?", options: ["1600", "1900", "2000", "2024"], answer: 1 },
+      { q: "Hur många dagar ströks vid reformen 1582?", options: ["Tre", "Sju", "Tio", "Trettio"], answer: 2 },
+    ],
+  },
+  {
+    key: "lighthouse",
+    label: "Fyrar",
+    title: "Linsen som lyste upp kusterna",
+    paragraphs: [
+      "Länge var fyrarnas ljus för svagt. Först brann ved och kol uppe i tornen, senare oljelampor med metallspeglar. Ändå gick en stor del av ljuset upp i luften eller försvann i metallen.",
+      "År 1822 kom den franske fysikern Augustin Fresnel på något annat. En vanlig lins i den storleken skulle bli enorm och tung, och det tjocka glaset skulle svälja mycket ljus. Fresnel insåg att det bara är linsens krökta yta som bryter ljuset. Därför delade han linsen i tunna ringar och placerade dem trappstegsvis runt en liten mittlins. Helheten fungerade som en jättelik lins, men med mycket mindre glas.",
+      "Den första fresnellinsen sattes 1823 i fyren Cordouan i Frankrike. Fartygen kunde nu se ljuset från mycket längre håll. I dag finns Fresnels idé i trafikljus, billyktor och platta förstoringsglas av plast.",
+    ],
+    questions: [
+      { q: "Vad var Fresnels viktigaste idé?", options: ["Metall reflekterar bättre än glas", "Bara linsens krökta yta bryter ljuset", "Olja brinner starkare än kol", "Fyrar måste vara högre"], answer: 1 },
+      { q: "Var placerades den första fresnellinsen?", options: ["I en hamn nära Paris", "På Englands kust", "I fyren Cordouan i Frankrike", "I Långe Jan på Öland"], answer: 2 },
+      { q: "Var används Fresnels idé i dag?", options: ["I armbandsur", "I trafikljus och billyktor", "I kompasser", "I segel"], answer: 1 },
+    ],
+  },
+];
+
+const SV_STRINGS: Strings = {
+  chooseText: "Välj en text",
+  text: "Text:",
+  bestLabel: "Rekord:",
+  best: (w) => `${w} ord/min`,
+  intro: (title, words) =>
+    `”${title}”, ${words} ord. Läs i din vanliga takt, som om du ville komma ihåg innehållet. Svara sedan på tre frågor utan att titta i texten.`,
+  start: "Börja läsa",
+  done: "Klar",
+  quizHint: "Svara på tre frågor utan att titta i texten.",
+  seeResult: "Visa resultat",
+  yourSpeed: "Din läshastighet",
+  wpm: "ord/min",
+  summary: (w, secs) => `${w} ord på ${secs} s · förståelse: `,
+  understanding: (c, n) => `${c} av ${n}`,
+  average: (n) => `Referens (högt) ${n}`,
+  verdict: {
+    skim: "Det är mycket snabbare än vanlig läsning: troligen skummade du texten.",
+    missed: "Några detaljer slank förbi. Hastighet räknas bara tillsammans med förståelse: prova lite långsammare.",
+    slow: "En takt under det vanliga spannet. Vid noggrann läsning är det normalt, och med lätta texter ökar hastigheten med övning.",
+    typical: (lo, hi) => `Inom det vanliga spannet för vuxna: ungefär ${lo} till ${hi} ord per minut.`,
+    fast: "Snabbare än de flesta vuxna, och med god förståelse.",
+  },
+  answer: "Svar:",
+  another: "En annan text",
+  again: "Läs igen",
+  note: (skim) =>
+    `Tiden går från ”Börja läsa” till ”Klar”. Ditt bästa resultat sparas på enheten om du har minst två av tre rätt och inte läser snabbare än ${skim} ord per minut (där börjar skumläsning). Referensen 199 ord per minut är normen för högläsning på svenska hos vuxna 18–35 år i IReST-studien; tyst läser de flesta snabbare.`,
+};
+
+const SV_READING: ReadingLocale = {
+  average: 199,
+  typical: [160, 260],
+  skim: 700,
+  scaleMax: 600,
+  passages: SV_PASSAGES,
+  strings: SV_STRINGS,
+};
+
+const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING, nl: NL_READING , ja: EN_READING, tr: TR_READING, cs: EN_READING, sv: SV_READING};
 
 const countWords = (p: Passage) => [p.title, ...p.paragraphs].join(" ").split(/\s+/).filter(Boolean).length;
 

@@ -387,7 +387,33 @@ const CS: Strings = {
   note: "Funguje v této záložce i offline, bez registrace. Nastavení a dnešní počítadlo zůstávají jen ve vašem prohlížeči.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS};
+const SV: Strings = {
+  phase: { focus: "Fokus", short: "Kort paus", long: "Lång paus" },
+  tab: { focus: "Arbete", short: "Paus", long: "Lång paus" },
+  start: "Start",
+  pause: "Paus",
+  resume: "Fortsätt",
+  reset: "Återställ",
+  skip: "Hoppa över",
+  settings: "Inställningar",
+  done: "Klar",
+  focusMin: "Arbete, minuter",
+  shortMin: "Kort paus, minuter",
+  longMin: "Lång paus, minuter",
+  longEvery: "Lång paus efter",
+  sound: "Ljud vid slutet",
+  restore: "Tillbaka till 25 / 5 / 15",
+  today: (n) => `${n} ${n === 1 ? "pomodoro" : "pomodoros"} i dag`,
+  cycle: (i, n) => `Pomodoro ${i} av ${n}`,
+  ended: {
+    focus: "Pomodoro klar. Dags för paus.",
+    short: "Pausen är slut. Kör vi nästa pomodoro?",
+    long: "Den långa pausen är slut. Starta en ny omgång när du vill.",
+  },
+  note: "Fungerar offline i den här fliken, utan registrering. Inställningarna och dagens räknare stannar i din webbläsare.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

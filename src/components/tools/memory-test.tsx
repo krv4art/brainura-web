@@ -561,7 +561,44 @@ const CS: Strings = {
     `Každá správná odpověď přidá ${m === "grid" ? "jedno políčko" : "jednu číslici"}. Na každou délku máte dva pokusy; po dvou chybách za sebou test skončí. Nejlepší rozsah se uloží v tomto zařízení.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS};
+const SV: Strings = {
+  modes: { digits: "Siffror", backwards: "Siffror baklänges", grid: "Rutor i följd" },
+  modeGroup: "Testläge",
+  best: "Rekord:",
+  length: "Längd",
+  lastTry: " · sista försöket",
+  unit: (m, n) => `${n} ${m === "grid" ? (n === 1 ? "ruta" : "rutor") : (n === 1 ? "siffra" : "siffror")}`,
+  unitWord: (m) => (m === "grid" ? "rutor" : "siffror"),
+  cell: (n) => `Ruta ${n}`,
+  typeInOrder: "Skriv siffrorna i samma ordning",
+  typeReverse: "Skriv siffrorna i omvänd ordning",
+  check: "Kontrollera",
+  tapInOrder: (d, t) => `Tryck på rutorna i samma ordning (${d}/${t})`,
+  intro: {
+    grid: "Rutorna lyser upp en i taget. Tryck sedan på dem i samma ordning.",
+    backwards: "Siffrorna visas en i taget. Skriv dem sedan baklänges: 4 7 1 blir 174.",
+    digits: "Siffrorna visas en i taget. Skriv dem sedan i samma ordning.",
+  },
+  start: "Start",
+  correct: "Rätt!",
+  notQuite: "Nästan",
+  next: (w) => `Nästa: ${w}.`,
+  sequenceWas: "Följden var",
+  cellsOrder: " (rutorna räknade från vänster till höger, uppifrån och ned)",
+  oneMore: (w) => `. Ett försök till med ${w}.`,
+  cont: "Fortsätt",
+  yourSpan: "Ditt minnesspann",
+  tryAgain: "En gång till",
+  typical: {
+    digits: "De flesta vuxna minns 6 till 8 siffror i rätt ordning.",
+    backwards: "Baklänges är svårare: de flesta vuxna klarar 4 till 6 siffror.",
+    grid: "I sådana ordningsuppgifter upprepar de flesta vuxna 5 till 7 rutor.",
+  },
+  note: (m) =>
+    `Varje rätt svar lägger till ${m === "grid" ? "en ruta" : "en siffra"}. Du har två försök per längd; två fel i rad avslutar testet. Ditt bästa spann sparas på den här enheten.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

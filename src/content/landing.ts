@@ -1653,7 +1653,130 @@ const CS: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS };
+const SV: Landing = {
+  meta: {
+    title: "Brainura – Träna hjärnan 5 minuter om dagen",
+    description:
+      "Träna hjärnan fem minuter om dagen: 26 korta hjärngympaspel för minne, koncentration, tankesnabbhet och logik. 41 språk, dagsplan, streaks, utan reklam.",
+  },
+  badge: "26 hjärngympaspel · Utan reklam",
+  h1: { before: "Träna hjärnan ", nowrap: "5 minuter", accent: " om dagen", after: "." },
+  lead:
+    "Brainura är en samling korta hjärngympaspel som tränar minne, koncentration, snabbhet och logik. Spela själv eller utmana vänner, följ en dagsplan och se din streak växa. Utan reklam.",
+  stores: {
+    playTop: "Ladda ned på",
+    playName: "Google Play",
+    appleTop: "Hämta i",
+    appleName: "App Store",
+    chromeTop: "Lägg till i Chrome",
+    chromeName: "Chrome-tillägg",
+    note: "Gratis att installera · 13 spel är gratis och förblir det",
+  },
+  areas: ["Minne", "Koncentration", "Tankesnabbhet", "Logik", "Emotionell intelligens"],
+  screenshots: {
+    title: "Så ser det ut",
+    lead: "En titt i Android-appen: daglig träning, Arenan, spelkatalogen och belöningar.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Din dagliga träning på 5 minuter" },
+      { src: "/screenshots/shot-2.jpg", caption: "Livedueller med vänner" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 spel, ett för varje förmåga" },
+      { src: "/screenshots/shot-4.jpg", caption: "Nivåer som växer med dig" },
+      { src: "/screenshots/shot-5.jpg", caption: "Samla XP, lås upp prestationer" },
+    ],
+  },
+  features: {
+    title: "Det här",
+    accent: "finns i appen",
+    lead:
+      "Korta spel byggda på klassiska uppgifter från kognitiv psykologi, ordnade efter förmågan de tränar: minne, koncentration, tankesnabbhet, logik och emotionell intelligens.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 hjärngympaspel",
+        body:
+          "Stroop-test, Schulte-tabeller, Minnesmatris, sudoku, anagram, Gissa känslan och många fler. Varje spel tränar minne, koncentration, snabbhet, logik eller emotionell intelligens. 13 spel är gratis och förblir det; resten ingår i Premium.",
+      },
+      {
+        icon: "timer",
+        title: "En dagsplan på fem minuter",
+        body: "Korta pass, en plan för varje dag och påminnelser när du vill. Bygg din streak utan att offra kvällen.",
+      },
+      {
+        icon: "users",
+        title: "Dueller med vänner",
+        body:
+          "I Arenans dagliga utmaning löser alla samma uppgift; i en liveduell spelar du direkt mot vänner. Finns på Android.",
+      },
+      {
+        icon: "target",
+        title: "Svårighet som anpassar sig",
+        body:
+          "De flesta spel har upp till 80 nivåer. Går det bra stiger nivån, går det trögt sjunker den: tillräckligt svårt för att inte bli tråkigt, utan återvändsgränder.",
+      },
+      {
+        icon: "trophy",
+        title: "Streaks, XP och prestationer",
+        body: "Över 100 prestationer, dagliga streaks och erfarenhetspoäng gör din regelbundenhet synlig.",
+      },
+      {
+        icon: "shield",
+        title: "Utan reklam, 41 språk",
+        body:
+          "Ingen reklam mellan spelen. Appen finns på 41 språk, från engelska och spanska till finska, hindi och thailändska.",
+      },
+    ],
+  },
+  faq: {
+    title: "Vanliga frågor",
+    lead: "Korta svar. Hittar du inte ditt, titta på {support}.",
+    supportLink: "hjälpsidan",
+    items: [
+      {
+        q: "Hur lång tid tar det?",
+        a: "Ett pass tar ungefär fem minuter: välj vilket spel du vill eller följ dagsplanen. Har du lust kan du spela längre.",
+      },
+      {
+        q: "Är det verkligen vetenskapligt?",
+        a: "Spelen bygger på klassiska uppgifter från kognitiv psykologi: Stroop-testet, Schulte-tabeller, övningar för reaktionstid och arbetsminne. Brainura är en app för träning och avkoppling, inte en medicinteknisk produkt, och vi påstår inte att den upptäcker, behandlar eller förebygger någon sjukdom.",
+      },
+      {
+        q: "Vad kostar appen?",
+        a: "Det är gratis att installera. 13 spel är gratis och förblir det. Resten ingår i Premium, en prenumeration som du på Android kan ta per månad eller per år. Priserna varierar mellan länder och visas i butiken (i USA till exempel 5,99 USD i månaden eller 21,99 USD om året). iPhone-appen är gratis just nu.",
+      },
+      {
+        q: "Behöver jag ett konto?",
+        a: "Nej. Ingen registrering: öppna appen och sätt igång. De flesta spel fungerar offline; för Arenan och några andra funktioner behövs internet.",
+      },
+      {
+        q: "Synkas framstegen mellan iPhone och Android?",
+        a: "Inte än. Brainura har inga konton, så framstegen stannar på enheten där du gjorde dem. Prenumerationer köps via Apple eller Google, så ett köp på en plattform följer inte automatiskt med till den andra.",
+      },
+      {
+        q: "Vem passar appen för?",
+        a: "Alla som vill ha en kort daglig hjärnträning. Svårigheten går från lätt till mycket svår: både nybörjare och pusselfantaster hittar sin nivå.",
+      },
+      {
+        q: "Vad är Chrome-tillägget?",
+        a: "Ett gratis tillägg med 6 spel för en kort hjärnpaus under arbetsdagen. Du installerar det från Chrome Web Store med knappen ovan.",
+      },
+    ],
+  },
+  cta: {
+    title: "Börja ditt första femminuterspass i dag",
+    body: "Gratis att installera. 13 spel är gratis och förblir det.",
+    play: "Ladda ned på Google Play",
+    apple: "Hämta i App Store",
+    chrome: "Lägg till Chrome-tillägget",
+    help: "Behöver du hjälp? {link}.",
+    helpLink: "Kontakta oss",
+  },
+  catalog: {
+    title: "Tester, spel och artiklar",
+    lead: "Prova hjärnträning direkt i webbläsaren och se hur det fungerar.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

@@ -141,7 +141,17 @@ const WORDS_CS = [
   "motyl", "jezevec", "veverka", "holub", "drak", "robot", "princezna", "kometa", "planeta", "sopka",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS};
+// Svenska (02.12.2026): ord utan andra vanliga anagram (bl.a. tomat/motat uteslutet).
+const WORDS_SV = [
+  "telefon", "paraply", "banan", "citron", "jordgubbe", "hallon", "ananas", "kaktus", "gitarr", "batteri",
+  "soffa", "kudde", "klocka", "glasögon", "ryggsäck", "resväska", "kompass", "fyrtorn", "bibliotek", "choklad",
+  "pannkaka", "kanelbulle", "lingon", "blåbär", "potatis", "morot", "gurka", "paprika", "elefant", "giraff",
+  "pingvin", "sköldpadda", "fjäril", "kanin", "zebra", "krokodil", "ekorre", "igelkott", "uggla", "flygplan",
+  "cykel", "raket", "ballong", "kamera", "trumpet", "fiol", "trumma", "vante", "halsduk", "regnbåge",
+  "snögubbe", "vulkan", "planet", "komet", "slott", "kyrka", "nyckel", "spegel", "fotboll", "sjöstjärna",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -319,7 +329,19 @@ const CS: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS};
+const SV: Strings = {
+  words: (n) => `${n} ord`,
+  best: "Rekord:",
+  start: "Start · 60 s",
+  result: (n) => `${n} ord på 60 s – en gång till`,
+  skip: "Hoppa över",
+  clear: "Rensa",
+  answerWas: (w) => `Ordet var ”${w}”`,
+  hint: "Bilda så många ord du kan av de blandade bokstäverna på 60 sekunder. Tryck på bokstäverna i ordning eller skriv ordet. Kör du fast, hoppa över: tiden går vidare, så fastna inte på ett ord.",
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -169,7 +169,18 @@ const CS: Strings = {
   copied: "Zkopírováno!",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS};
+const SV: Strings = {
+  done: "Klart!",
+  record: "Nytt personbästa! 🏆",
+  nudge: "Tror du att någon klarar det bättre? Utmana dem.",
+  cta: "Utmana",
+  again: "En gång till",
+  via: "Skicka utmaningen:",
+  copy: "Kopiera",
+  copied: "Kopierat!",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV};
 
 export interface ShareResultProps {
   lang: Locale;
