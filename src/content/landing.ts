@@ -1407,7 +1407,130 @@ const JA: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA };
+const TR: Landing = {
+  meta: {
+    title: "Brainura – Günde 5 dakikada beynini çalıştır",
+    description:
+      "Günde beş dakika beyin egzersizi: hafıza, dikkat, düşünme hızı ve mantık için 26 kısa zeka oyunu. 41 dil, günlük plan, seriler, reklam yok.",
+  },
+  badge: "26 zeka oyunu · Reklamsız",
+  h1: { before: "Beynini ", nowrap: "günde 5 dakika", accent: " çalıştır", after: "." },
+  lead:
+    "Brainura; hafızanı, dikkatini, hızını ve mantığını çalıştıran kısa zeka oyunlarından oluşan bir koleksiyon. Tek başına oyna ya da arkadaşlarına meydan oku, günlük plana uy ve serinin büyüdüğünü gör. Reklam yok.",
+  stores: {
+    playTop: "Hemen edinin",
+    playName: "Google Play",
+    appleTop: "İndirin",
+    appleName: "App Store",
+    chromeTop: "Chrome'a ekle",
+    chromeName: "Chrome uzantısı",
+    note: "Kurulum ücretsiz · 13 oyun ücretsiz ve öyle kalacak",
+  },
+  areas: ["Hafıza", "Dikkat", "Düşünme hızı", "Mantık", "Duygusal zeka"],
+  screenshots: {
+    title: "Uygulamaya göz at",
+    lead: "Android uygulamasından görüntüler: günlük antrenman, Arena, oyun kataloğu ve ödüller.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Günlük 5 dakikalık antrenmanın" },
+      { src: "/screenshots/shot-2.jpg", caption: "Arkadaşlarınla canlı düellolar" },
+      { src: "/screenshots/shot-3.jpg", caption: "Her beceri için bir oyun, toplam 26" },
+      { src: "/screenshots/shot-4.jpg", caption: "Seninle birlikte yükselen seviyeler" },
+      { src: "/screenshots/shot-5.jpg", caption: "XP kazan, başarımların kilidini aç" },
+    ],
+  },
+  features: {
+    title: "İçinde",
+    accent: "neler var",
+    lead:
+      "Bilişsel psikolojinin klasik görevlerine dayanan kısa oyunlar, çalıştırdıkları beceriye göre gruplanmış: hafıza, dikkat, düşünme hızı, mantık ve duygusal zeka.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 zeka oyunu",
+        body:
+          "Stroop Testi, Schulte Tabloları, Zihin Matrisi, sudoku, anagramlar, Duyguyu Bil ve daha fazlası. Her oyun hafızayı, dikkati, hızı, mantığı ya da duygusal zekayı çalıştırır. 13 oyun ücretsiz ve öyle kalacak; diğerleri Premium'a dahil.",
+      },
+      {
+        icon: "timer",
+        title: "Beş dakikalık günlük plan",
+        body: "Kısa seanslar, her gün için bir plan ve saatini kendin seçtiğin hatırlatıcılar. Akşamını feda etmeden serini büyüt.",
+      },
+      {
+        icon: "users",
+        title: "Arkadaşlarınla düello",
+        body:
+          "Arena'nın günlük meydan okumasında herkes aynı görevi çözer; canlı düelloda doğrudan arkadaşlarına karşı oynarsın. Android'de kullanılabilir.",
+      },
+      {
+        icon: "target",
+        title: "Sana uyan zorluk",
+        body:
+          "Çoğu oyunda 80'e kadar seviye var. İyi gidersen seviye yükselir, zorlanırsan düşer: sıkılmayacağın kadar zor, çıkmaza girmeyeceğin kadar kolay.",
+      },
+      {
+        icon: "trophy",
+        title: "Seriler, XP ve başarımlar",
+        body: "100'den fazla başarım, günlük seriler ve deneyim puanları düzenini görünür kılar.",
+      },
+      {
+        icon: "shield",
+        title: "Reklamsız, 41 dil",
+        body:
+          "Oyunların arasında reklam yok. Uygulama İngilizce ve İspanyolcadan Fince, Hintçe ve Taycaya kadar 41 dilde kullanılabilir.",
+      },
+    ],
+  },
+  faq: {
+    title: "Sık sorulan sorular",
+    lead: "Kısa cevaplar. Yanıtını bulamazsan {support} göz at.",
+    supportLink: "destek sayfasına",
+    items: [
+      {
+        q: "Ne kadar zaman alıyor?",
+        a: "Bir seans yaklaşık beş dakika sürer: istediğin bir oyunu seç ya da günlük plana uy. Canın isterse daha uzun oyna.",
+      },
+      {
+        q: "Gerçekten bilime mi dayanıyor?",
+        a: "Oyunlar bilişsel psikolojinin klasik görevlerine dayanır: Stroop testi, Schulte tabloları, tepki süresi ve çalışma belleği alıştırmaları. Brainura bir antrenman ve eğlence uygulamasıdır, tıbbi cihaz değildir; herhangi bir hastalığı tespit ettiğini, tedavi ettiğini ya da önlediğini iddia etmiyoruz.",
+      },
+      {
+        q: "Uygulama ne kadar?",
+        a: "Kurulum ücretsiz. 13 oyun ücretsiz ve öyle kalacak. Diğerleri, Android'de aylık ya da yıllık olarak alınabilen Premium aboneliğe dahil. Fiyatlar ülkeye göre değişir ve mağazada gösterilir (örneğin ABD'de ayda 5,99 dolar ya da yılda 21,99 dolar). iPhone uygulaması şimdilik ücretsiz.",
+      },
+      {
+        q: "Hesap açmam gerekiyor mu?",
+        a: "Hayır. Kayıt yok: uygulamayı aç ve başla. Çoğu oyun çevrimdışı çalışır; Arena ve birkaç başka özellik için internet gerekir.",
+      },
+      {
+        q: "İlerleme iPhone ile Android arasında senkronize oluyor mu?",
+        a: "Henüz değil. Brainura'da hesap olmadığı için ilerlemen, kazandığın cihazda kalır. Abonelikler Apple ya da Google üzerinden satın alındığından, bir platformdaki satın alma diğerine otomatik olarak geçmez.",
+      },
+      {
+        q: "Kimler için?",
+        a: "Günlük kısa bir beyin egzersizi arayan herkes için. Zorluk kolaydan çok zora kadar uzanır: yeni başlayanlar da bulmaca meraklıları da kendi seviyesini bulur.",
+      },
+      {
+        q: "Chrome uzantısı nedir?",
+        a: "İş arasında kısa bir zihin molası için 6 oyun içeren ücretsiz bir uzantı. Yukarıdaki düğmeyle Chrome Web Mağazası'ndan yükleyebilirsin.",
+      },
+    ],
+  },
+  cta: {
+    title: "İlk beş dakikalık seansına bugün başla",
+    body: "Kurulum ücretsiz. 13 oyun ücretsiz ve öyle kalacak.",
+    play: "Google Play'den edinin",
+    apple: "App Store'dan indirin",
+    chrome: "Chrome uzantısını ekle",
+    help: "Yardım mı lazım? {link}.",
+    helpLink: "Bize yaz",
+  },
+  catalog: {
+    title: "Testler, oyunlar ve makaleler",
+    lead: "Beyin egzersizini doğrudan tarayıcında dene ve nasıl çalıştığını gör.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

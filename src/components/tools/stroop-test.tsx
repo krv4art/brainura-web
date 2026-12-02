@@ -329,7 +329,31 @@ const JA: Strings = {
   ms: "ミリ秒",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA};
+// Türkçe: Kırmızı / Yeşil / Mavi / Sarı — baş harfler farklı, kısayollar K Y M S.
+const TR: Strings = {
+  colors: {
+    red: { label: "Kırmızı", hotkey: "k" },
+    green: { label: "Yeşil", hotkey: "y" },
+    blue: { label: "Mavi", hotkey: "m" },
+    yellow: { label: "Sarı", hotkey: "s" },
+  },
+  intro: (n, keys) => [
+    "Renkli mürekkeple bir renk adı görünür. Kelimeye değil, ",
+    "mürekkebin rengine",
+    ` tıkla. ${n} kelime, olabildiğince hızlı ve doğru. Klavye: ${keys}.`,
+  ],
+  start: "Stroop testini başlat",
+  effect: "Stroop etkin",
+  matching: "Uyumlu",
+  mismatched: "Uyumsuz",
+  accuracy: "Doğruluk",
+  again: "Tekrar dene",
+  explain: "Stroop etkisi, kelime ile mürekkep rengi çeliştiğinde ne kadar yavaş cevap verdiğindir. Yalnızca doğru cevaplar sayılır.",
+  smallest: "Şimdiye kadarki en küçük etkin:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

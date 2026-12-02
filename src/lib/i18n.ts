@@ -22,7 +22,7 @@
 // `qa` — псевдо-язык для проверки механизма: собирается только при SITE_QA_LOCALE=1,
 // открывается на `qa.localhost:<порт>`; в проде его нет.
 
-export type Locale = "en" | "ru" | "uk" | "de" | "es" | "pt" | "it" | "fr" | "pl" | "nl" | "ja" | "qa";
+export type Locale = "en" | "ru" | "uk" | "de" | "es" | "pt" | "it" | "fr" | "pl" | "nl" | "ja" | "tr" | "qa";
 
 export interface LocaleInfo {
   /** BCP 47 для hreflang и <html lang>. */
@@ -63,6 +63,8 @@ export const LOCALES: Record<Locale, LocaleInfo> = {
   // ja: 02.12.2026 — набор без теста чтения и статьи о норме чтения (нормы IReST для японского нет, правило 12.10),
   // без анаграмм и «чтения в зеркале» (в приложении скрыты для CJK). STATUS_ja.md в репо приложения.
   ja: { hreflang: "ja", host: "ja.brainura.app", nativeName: "日本語", dateLocale: "ja-JP" },
+  // tr: 02.12.2026 — весь набор (STATUS_tr.md в репо приложения). Домен — add_site_locale.py tr.
+  tr: { hreflang: "tr", host: "tr.brainura.app", nativeName: "Türkçe", dateLocale: "tr-TR" },
   qa: { hreflang: "en-GB", host: "qa.brainura.app", nativeName: "QA", dateLocale: "en-GB", preview: true },
 };
 
@@ -101,13 +103,15 @@ export const SECTION_SLUGS: Record<Locale, Record<SectionName, string>> = {
   nl: { tests: "cognitieve-tests", games: "denkspelletjes", learn: "artikelen", compare: "vergelijkingen" },
   // ja: 02.12.2026 — по KP Япония: «脳トレ» 40 500 → noutore; «脳 テスト»; статьи — kiji; сравнения — hikaku.
   ja: { tests: "nou-test", games: "noutore", learn: "kiji", compare: "hikaku" },
+  // tr: 02.12.2026 — по KP Турция: «zeka oyunları» 74 000; «beyin testleri»; «makaleler».
+  tr: { tests: "beyin-testleri", games: "zeka-oyunlari", learn: "makaleler", compare: "karsilastirmalar" },
   // qa: другие слаги, чтобы проверить, что нигде не осталось жёстких «/tests»
   qa: { tests: "testy-qa", games: "igry-qa", learn: "stati-qa", compare: "compare-qa" },
 };
 
 // Адрес страницы поддержки на языке (13.11.2026). Снаружи — локализованный, внутри — `[lang]/support`
 // (прокси переписывает, `/support` на поддомене с другим адресом уводит 308 на него).
-export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", pt: "ajuda", qa: "support-qa", it: "assistenza", fr: "aide", pl: "pomoc", nl: "hulp", ja: "support" };
+export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", pt: "ajuda", qa: "support-qa", it: "assistenza", fr: "aide", pl: "pomoc", nl: "hulp", ja: "support", tr: "destek" };
 
 /** Путь поддержки на языке: supportPath("ru") → "/podderzhka". */
 export function supportPath(lang: Locale): string {

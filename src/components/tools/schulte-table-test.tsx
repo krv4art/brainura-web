@@ -167,7 +167,19 @@ const JA: Strings = {
   sec: "秒",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA};
+const TR: Strings = {
+  grid: "Tablo:",
+  find: "Bul",
+  errors: (n) => `Hata ${n}`,
+  best: (n) => `Rekor ${n}×${n}:`,
+  result: (secs, e) => `${secs} sn · ${e} hata – tekrar dene`,
+  start: (n) => `${n}×${n} başla`,
+  hint: (total) =>
+    `1'den ${total}'e kadar olan sayılara sırayla dokun. Bakışını olabildiğince tablonun ortasında tut ve sıradaki sayıyı çevresel görüşünle ara.`,
+  sec: "sn",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

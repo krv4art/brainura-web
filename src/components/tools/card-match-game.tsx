@@ -238,7 +238,24 @@ const JA: Strings = {
   challenge: "あなたは超えられる？",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA};
+const TR: Strings = {
+  size: "Kartlar:",
+  pairs: (n) => `${n} çift`,
+  moves: (n) => `${n} hamle`,
+  found: (d, t) => `Çiftler ${d}/${t}`,
+  best: "Rekor:",
+  start: "Başla",
+  result: (m, s) => `${m} hamle · ${s} sn – tekrar dene`,
+  hint: "Her seferinde iki kart çevir. Aynı resimler açık kalır, diğerleri yeniden kapanır. Her resmin nerede olduğunu aklında tut ve tahtayı olabildiğince az hamleyle temizle.",
+  card: "Kart",
+  sec: "sn",
+  name: "Kart Eşleştirme",
+  stat: (m, s) => `${m} hamle · ${s} sn`,
+  share: (m, s) => `Kart Eşleştirme: tüm çiftleri ${m} hamlede ve ${s} saniyede buldum 🧠 Sen daha iyisini yapabilir misin?`,
+  challenge: "Daha iyisini yapabilir misin?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

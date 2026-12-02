@@ -119,7 +119,17 @@ const WORDS_NL = [
   "maandag", "chocola", "pannenkoek", "boterham", "spinazie", "broccoli", "regenboog", "vuurtoren", "molen", "kasteel",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN};
+// Türkçe (02.12.2026): başka yaygın anagramı olmayan kelimeler (elma/alem, kalem/kelam, orman/roman, deniz/dizen çıkarıldı).
+const WORDS_TR = [
+  "telefon", "şemsiye", "domates", "bisiklet", "havuç", "soğan", "lahana", "limon", "çilek", "ananas",
+  "kaktüs", "gitar", "kanepe", "yastık", "gözlük", "bavul", "pusula", "kütüphane", "çikolata", "penguen",
+  "zürafa", "kaplumbağa", "kelebek", "tavşan", "anahtar", "bilgisayar", "kamera", "davul", "keman", "trompet",
+  "balon", "roket", "uçurtma", "ıspanak", "brokoli", "gökkuşağı", "değirmen", "eldiven", "makas", "bahçıvan",
+  "fırıncı", "doktor", "macera", "yağmur", "sonbahar", "pazartesi", "börek", "sandviç", "portakal", "karpuz",
+  "maydanoz", "patlıcan", "salatalık", "sincap", "kirpi", "baykuş", "yunus", "kartal", "ördek", "bulut",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -273,7 +283,19 @@ const NL: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN};
+const TR: Strings = {
+  words: (n) => `${n} kelime`,
+  best: "Rekor:",
+  start: "Başla · 60 sn",
+  result: (n) => `60 saniyede ${n} kelime – tekrar dene`,
+  skip: "Geç",
+  clear: "Sil",
+  answerWas: (w) => `Kelime “${w}” idi`,
+  hint: "60 saniyede karışık harflerden olabildiğince çok kelime bul. Harflere sırayla dokun ya da kelimeyi yaz. Takılırsan geç: süre işlemeye devam eder, tek kelimede fazla oyalanma.",
+  sec: "sn",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

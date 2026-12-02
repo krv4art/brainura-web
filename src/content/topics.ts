@@ -474,6 +474,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "脳トレは本当に効くのか、脳は10%しか使われていないのか、学習スタイルはあるのか。よく聞く説をデータと照らし合わせます。",
     },
   },
+  tr: {
+    // 02.12.2026: rubrikler makalelerin ana anahtar kelimelerine göre (çalışma belleği, Dunning-Kruger etkisi, pomodoro, hızlı okuma).
+    memory: {
+      slug: "hafiza",
+      name: "Hafıza",
+      h1: "Hafıza: nasıl çalışır ve nasıl daha iyi kullanılır",
+      title: "Hafıza: belleğin nasıl çalıştığına dair makaleler",
+      description: "Çalışma belleği, kısa ve uzun süreli bellek, unutma ve ezberleme teknikleri: her iddianın kaynağıyla birlikte, anlaşılır bir dille.",
+    },
+    attention: {
+      slug: "dikkat",
+      name: "Dikkat ve odaklanma",
+      h1: "Dikkat ve odaklanma: gerçekten işe yarayanlar",
+      title: "Dikkat ve odaklanma üzerine makaleler",
+      description: "Dikkatin nasıl çalıştığı, aynı anda birden fazla işin neden zaman kaybettirdiği ve araştırmaların desteklediği odaklanma teknikleri.",
+    },
+    thinking: {
+      slug: "dusunme",
+      name: "Düşünme nasıl işler",
+      h1: "Düşünme nasıl işler: bilişsel yanlılıklar, kestirmeler, sezgi",
+      title: "Düşünme nasıl işler: bilişsel yanlılıklar",
+      description: "Düşünme hataları, zihinsel kestirmeler ve sezgi hakkında psikolojinin bildikleri; kendin deneyebileceğin küçük deneylerle birlikte.",
+    },
+    reading: {
+      slug: "okuma",
+      name: "Okuma ve öğrenme",
+      h1: "Okuma ve öğrenme: hız, anlama, akılda tutma",
+      title: "Okuma hızı, anlama ve öğrenme",
+      description: "Bir yetişkin dakikada kaç kelime okur, hızlı okuma işe yarar mı, nasıl daha akıllıca öğrenilir: okuma araştırmalarına göre.",
+    },
+    myths: {
+      slug: "beyin-efsaneleri",
+      name: "Beyin efsaneleri",
+      h1: "Beyin efsaneleri: araştırmalar ne diyor",
+      title: "Beyin hakkındaki efsaneler ve gerçekler",
+      description: "Zeka oyunları gerçekten işe yarar mı, beynimizin yalnızca %10'unu mu kullanıyoruz, öğrenme stilleri var mı? Popüler iddialar verilerle karşılaştırılıyor.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

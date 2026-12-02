@@ -334,7 +334,33 @@ const JA: Strings = {
   note: "このタブの中でオフラインでも動き、登録は不要です。設定と今日の回数は、お使いのブラウザにだけ保存されます。",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA};
+const TR: Strings = {
+  phase: { focus: "Odak", short: "Kısa mola", long: "Uzun mola" },
+  tab: { focus: "Çalışma", short: "Mola", long: "Uzun mola" },
+  start: "Başla",
+  pause: "Duraklat",
+  resume: "Devam et",
+  reset: "Sıfırla",
+  skip: "Atla",
+  settings: "Ayarlar",
+  done: "Tamam",
+  focusMin: "Çalışma, dakika",
+  shortMin: "Kısa mola, dakika",
+  longMin: "Uzun mola, dakika",
+  longEvery: "Uzun mola, şu kadar pomodorodan sonra",
+  sound: "Bitişte ses",
+  restore: "25 / 5 / 15'e dön",
+  today: (n) => `Bugün ${n} pomodoro`,
+  cycle: (i, n) => `Pomodoro ${i} / ${n}`,
+  ended: {
+    focus: "Pomodoro bitti. Mola zamanı.",
+    short: "Mola bitti. Sıradaki pomodoroya geçelim mi?",
+    long: "Uzun mola bitti. Yeni bir turu istediğin zaman başlat.",
+  },
+  note: "Bu sekmede çevrimdışı da çalışır, kayıt gerekmez. Ayarlar ve bugünkü sayaç yalnızca tarayıcında kalır.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

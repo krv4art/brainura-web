@@ -486,7 +486,44 @@ const JA: Strings = {
     `正解するたびに${m === "grid" ? "マス" : "桁"}が1つ増えます。それぞれの長さで2回まで挑戦でき、2回続けて間違えるとテストは終わります。最高記録はこの端末に保存されます。`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA};
+const TR: Strings = {
+  modes: { digits: "Rakamlar", backwards: "Tersten rakamlar", grid: "Kare dizisi" },
+  modeGroup: "Test modu",
+  best: "Rekor:",
+  length: "Uzunluk",
+  lastTry: " · son deneme",
+  unit: (m, n) => `${n} ${m === "grid" ? "kare" : "rakam"}`,
+  unitWord: (m) => (m === "grid" ? "kare" : "rakam"),
+  cell: (n) => `Kare ${n}`,
+  typeInOrder: "Rakamları aynı sırayla yaz",
+  typeReverse: "Rakamları ters sırayla yaz",
+  check: "Kontrol et",
+  tapInOrder: (d, t) => `Karelere aynı sırayla dokun (${d}/${t})`,
+  intro: {
+    grid: "Kareler tek tek yanar. Sonra onlara aynı sırayla dokun.",
+    backwards: "Rakamlar tek tek görünür. Sonra onları tersten yaz: 4 7 1 ise 174.",
+    digits: "Rakamlar tek tek görünür. Sonra onları aynı sırayla yaz.",
+  },
+  start: "Başla",
+  correct: "Doğru!",
+  notQuite: "Az kaldı",
+  next: (w) => `Sıradaki: ${w}.`,
+  sequenceWas: "Dizi şuydu:",
+  cellsOrder: " (kareler soldan sağa, yukarıdan aşağıya numaralandı)",
+  oneMore: (w) => `. ${w} ile bir deneme hakkın daha var.`,
+  cont: "Devam",
+  yourSpan: "Hafıza kapasiten",
+  tryAgain: "Tekrar dene",
+  typical: {
+    digits: "Yetişkinlerin çoğu 6 ila 8 rakamı doğru sırayla hatırlar.",
+    backwards: "Tersten daha zordur: yetişkinlerin çoğu 4 ila 6 rakama ulaşır.",
+    grid: "Bu tür sıra görevlerinde yetişkinlerin çoğu 5 ila 7 kareyi tekrarlar.",
+  },
+  note: (m) =>
+    `Her doğru cevap bir ${m === "grid" ? "kare" : "rakam"} ekler. Her uzunlukta iki deneme hakkın var; üst üste iki hatada test biter. En iyi sonucun bu cihazda saklanır.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

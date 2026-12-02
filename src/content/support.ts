@@ -403,7 +403,41 @@ const JA: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA };
+const TR: Support = {
+  meta: { title: "Destek", description: "Brainura desteği: bize e-posta gönder ya da cevabı sık sorulan sorularda bul. Abonelik iptali, satın alımları geri yükleme, iade ve veri silme." },
+  h1: { before: "Yardım etmekten ", accent: "mutluluk duyarız" },
+  lead: "Cevapların çoğu aşağıda. Seninkini bulamazsan bize e-posta gönder: bir iş günü içinde yanıtlarız.",
+  email: { title: "E-postayla destek", body: "Aşağıdaki adrese istediğin zaman yaz: her mesajı okuyoruz." },
+  faqTitle: "Sık sorulan sorular",
+  items: [
+    {
+      q: "Aboneliğimi nasıl iptal ederim?",
+      a: "Abonelikler App Store (iOS) ve Google Play (Android) üzerinden yönetilir. iPhone'da: Ayarlar → adın → Abonelikler → Brainura → Aboneliği İptal Et. Android'de: Google Play → profil simgesi → Ödemeler ve abonelikler → Abonelikler → Brainura → Aboneliği iptal et. Premium, ödenmiş dönemin sonuna kadar etkin kalır.",
+    },
+    {
+      q: "Premium satın aldım ama uygulamada çalışmıyor.",
+      a: `Brainura'da Premium ekranını aç ve “Satın Alımları Geri Yükle”ye dokun. İşe yaramazsa uygulamayı tamamen kapatıp yeniden aç. Hâlâ olmuyorsa satın alma makbuzuyla birlikte ${SUPPORT_EMAIL} adresine yaz: 24 saat içinde çözeriz.`,
+    },
+    {
+      q: "İlerlememi iPhone ile Android arasında taşıyabilir miyim?",
+      a: "Henüz değil. Brainura'da hesap olmadığı için ilerlemen, kazandığın cihazda kalır. Abonelikler Apple ya da Google üzerinden satın alındığından, bir platformdaki satın alma diğerine otomatik olarak geçmez.",
+    },
+    {
+      q: "Uygulamayı silersem verilerime ne olur?",
+      a: `Uygulamayı silmek, cihazda kayıtlı her şeyi siler. Uygulamayı silmeden ilerlemeni sıfırlamak istersen Ayarlar → “Tehlikeli Bölge” → “İlerlemeyi Sıfırla”yı aç. Sunucumuzla senkronize edilen verileri de silmek istersen ${SUPPORT_EMAIL} adresine “Data Deletion Request” konusuyla yaz: 30 gün içinde sileriz. Brainura'da hesap olmadığı için, uygulamada bir takma ad belirlediysen onu da yaz: verilerini bulmamıza yardımcı olur.`,
+    },
+    {
+      q: "Paramı nasıl geri alırım?",
+      a: "Abonelik iadelerini Apple ve Google kendisi yönetir: reportaproblem.apple.com (iOS) ya da play.google.com/store/account (Android). Genellikle kullanılmayan fatura dönemleri iade edilir. App Store veya Google Play üzerinden yapılan satın alımları biz doğrudan iade edemeyiz.",
+    },
+    {
+      q: "Brainura yaşlılar ya da demans için uygun mu?",
+      a: "Brainura bir antrenman ve eğlence uygulamasıdır, tıbbi cihaz değildir. Bilişsel bozuklukları tespit etmek, tedavi etmek ya da iyileştirmek için tasarlanmamıştır. Hafızan ya da düşünme becerilerin konusunda endişelerin varsa bir doktora danış.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

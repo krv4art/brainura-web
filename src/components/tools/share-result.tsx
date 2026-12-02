@@ -147,7 +147,18 @@ const JA: Strings = {
   copied: "コピーしました！",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA};
+const TR: Strings = {
+  done: "Bitti!",
+  record: "Yeni kişisel rekor! 🏆",
+  nudge: "Daha iyisini yapabilecek biri mi var? Ona meydan oku.",
+  cta: "Meydan oku",
+  again: "Tekrar dene",
+  via: "Meydan okumayı gönder:",
+  copy: "Kopyala",
+  copied: "Kopyalandı!",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR};
 
 export interface ShareResultProps {
   lang: Locale;

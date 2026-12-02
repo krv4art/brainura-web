@@ -193,7 +193,22 @@ const JA: Strings = {
   ms: "ミリ秒",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA};
+const TR: Strings = {
+  idle: ["Refleks testi", "Başlamak için buraya tıkla ya da dokun (veya boşluk tuşuna bas). Yeşili bekle, sonra olabildiğince hızlı tıkla."],
+  wait: "Yeşili bekle…",
+  go: "TIKLA!",
+  early: ["Çok erken!", "Yeşil yanmadan tıkladın. Bu turu tekrarlamak için tıkla."],
+  shown: (a, t) => `Deneme ${a} / ${t}. Devam etmek için tıkla.`,
+  doneTitle: (avg) => `Ortalama ${avg} ms`,
+  doneSub: "Yeniden denemek için tıkla.",
+  bestAvg: "En iyi ortalaman:",
+  fastest: "En hızlı:",
+  slowest: "en yavaş:",
+  deviceNote: "Cihazın da kendi gecikmesini ekler. Sürelerini başkalarınınkiyle değil, aynı cihazdaki kendi sonuçlarınla karşılaştır.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -796,6 +796,70 @@ const JA: Ui = {
   },
 };
 
+const TR: Ui = {
+  nav: { home: "Ana sayfa", features: "Özellikler", games: "Oyunlar", tests: "Testler", learn: "Makaleler", support: "Destek", download: "İndir", menu: "Menü" },
+  footer: {
+    brainGames: "Zeka oyunları",
+    brainTests: "Beyin testleri",
+    learn: "Makaleler",
+    privacy: "Gizlilik politikası",
+    terms: "Kullanım koşulları",
+    support: "Destek",
+    rights: "Tüm hakları saklıdır.",
+  },
+  faq: "Sık sorulan sorular",
+  sources: "Kaynaklar",
+  tryNext: "Bunu da dene",
+  store: { play: "Google Play'den edinin", appStore: "App Store'dan indirin", chrome: "Chrome'a ekle", note: "Ücretsiz · reklamsız · hesap gerekmez" },
+  article: {
+    team: "Brainura ekibi",
+    minRead: (n) => `${n} dk okuma`,
+    toc: "Bu makalede",
+    takeaways: "Kısaca",
+    updated: "Güncelleme",
+  },
+  blocks: { callout: { tip: "İpucu", note: "Bilmekte fayda var", warning: "Dikkat" }, myth: "Yaygın inanış", fact: "Araştırmalar ne diyor" },
+  hub: {
+    homeTitle: "Zeka oyunları ve beyin testleri",
+    homeLead: "Ücretsiz online testler, kısa zeka oyunları ve hafıza, dikkat ve okuma üzerine anlaşılır makaleler.",
+    testsTitle: "Ücretsiz online beyin testleri",
+    testsLead: "Bilişsel psikolojinin klasik görevlerine dayanan kısa testler: refleks, hafıza, Stroop, Schulte tablosu ve okuma hızı. Kayıt yok, rekorun cihazında kalır.",
+    gamesTitle: "Yetişkinler için zeka oyunları",
+    gamesLead: "Brainura uygulamasında hafıza, dikkat, hız ve mantık için kısa günlük zeka oyunları. Bazılarını burada hemen oyna; kurallar ve ipuçları da burada.",
+    learnTitle: "Makaleler",
+    learnLead: "Hafıza, dikkat ve okuma üzerine, her iddianın arkasındaki araştırmayla anlaşılır makaleler: hızlı okuma, çalışma belleği, Dunning-Kruger etkisi.",
+    takeTest: "Teste başla",
+    read: "Oku",
+    about: "Daha fazlası",
+  },
+  game: {
+    free: "Uygulamada ücretsiz",
+    premium: "Premium oyun",
+    howToPlay: (n) => `${n} nasıl oynanır`,
+    playIn: (n) => `Brainura'da oyna: ${n}`,
+    playInBody: "Seviyesi sana göre ayarlanan 26 kısa zeka oyunundan biri. Günde beş dakika, reklamsız ve hesap gerektirmeden.",
+    playHere: (n) => `${n}: burada online oyna`,
+  },
+  skills: { Memory: "Hafıza", Attention: "Dikkat", Speed: "Hız", Logic: "Mantık", Language: "Dil", Emotions: "Duygular" },
+  download: {
+    title: "Beynin için günde beş dakika",
+    body: "Brainura'da hafıza, dikkat, hız ve mantık için 26 kısa oyun var; reklam da, büyük vaatler de yok.",
+  },
+  promo: {
+    title: "Uygulamada daha fazla zeka oyunu",
+    body: "Brainura'da hafıza, dikkat, hız ve mantık için 26 kısa oyun, günlük bir plan ve sana göre ayarlanan seviyeler var. 13 oyun ücretsiz.",
+  },
+  notFound: { title: "Sayfa bulunamadı", body: "Bu sayfa yok ya da taşındı.", home: "Ana sayfaya dön" },
+  consent: {
+    text: "Hangi sayfaların işe yaradığını görmek için Google Analytics çerezlerini kullanıyoruz. Reklam için kullanmıyoruz.",
+    accept: "Kabul et",
+    decline: "Reddet",
+    more: "Gizlilik politikası",
+    settings: "Çerez ayarları",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -808,5 +872,6 @@ export const UI: Record<Locale, Ui> = {
   pl: PL,
   nl: NL,
   ja: JA,
+  tr: TR,
   qa: EN,
 };

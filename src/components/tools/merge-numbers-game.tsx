@@ -228,7 +228,19 @@ const JA: Strings = {
   board: "数字の盤面。矢印キーでタイルを動かします。",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA};
+const TR: Strings = {
+  score: "Puan",
+  best: "Rekor",
+  start: "Başla",
+  newGame: "Yeni oyun",
+  over: (s) => `Hamle kalmadı · ${s} puan – tekrar dene`,
+  won: "2048'e ulaştın!",
+  keepGoing: "Devam et",
+  hint: "Ok tuşlarıyla ya da kaydırarak tüm karoları birlikte hareket ettir. Aynı sayıdaki iki karo birleşip tek karo olur. Birkaç hamle ilerisini düşün: en büyük karoyu bir köşede tut ve oraya doğru büyüt.",
+  board: "Sayı tahtası. Karoları ok tuşlarıyla hareket ettir.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

@@ -433,7 +433,42 @@ const JA: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA};
+const TR: Strings = {
+  title: "Kendin dene: önce puanını tahmin et",
+  intro: "Mantık ve genel kültürle ilgili on kısa soru. Başlamadan önce kaç tanesini doğru yapacağını tahmin et. Sonunda tahminin ile puanın arasındaki farkı göreceksin.",
+  start: "Başla",
+  estimateQ: "10 sorudan kaçını doğru yapacağını düşünüyorsun?",
+  estimateHint: "Bir sayı seç. Yanlış tahmin diye bir şey yok.",
+  progress: (i, n) => `Soru ${i} / ${n}`,
+  resultTitle: "Tahminin ve puanın",
+  guessed: "Tahmin",
+  scored: "Sonuç",
+  verdict: {
+    over: (d) => `Tahminin, puanının ${d} cevap üstündeydi.`,
+    under: (d) => `Tahminin, puanının ${d} cevap altındaydı.`,
+    close: "Tahminin puanından en fazla bir cevap saptı. Bu, isabetli bir öz değerlendirme.",
+  },
+  why: "Tek bir test senin hakkında pek bir şey söylemez: etki, birçok insanın ortalamasını tarif eder ve on soru kaba bir ölçümdür. Faydalı olan, emin olma hissini bir sonuçla karşılaştırma alışkanlığıdır.",
+  review: "Cevaplar",
+  yourAnswer: "Senin cevabın",
+  correct: "doğru",
+  again: "Tekrar dene",
+  privacy: "Cevapların hiçbir yere gönderilmez ve saklanmaz.",
+  questions: [
+    { q: "Bir defter ve bir kalem birlikte 1,10 TL. Defter, kalemden 1 TL daha pahalı. Kalem kaç kuruş?", options: ["10 kuruş", "5 kuruş", "1 kuruş", "15 kuruş"], answer: 1 },
+    { q: "5 yazıcı 5 sayfayı 5 dakikada basıyor. 100 yazıcı 100 sayfayı kaç dakikada basar?", options: ["100 dakika", "20 dakika", "5 dakika", "1 dakika"], answer: 2 },
+    { q: "Bir göldeki yosun her gün iki katına çıkıyor. 48. günde gölün tamamını kaplıyor. Gölün yarısını hangi gün kaplamıştı?", options: ["24. gün", "47. gün", "36. gün", "46. gün"], answer: 1 },
+    { q: "Güneşe en yakın gezegen hangisidir?", options: ["Venüs", "Mars", "Merkür", "Dünya"], answer: 2 },
+    { q: "“Bütün güller çiçektir. Bazı çiçekler çabuk solar. O hâlde bazı güller çabuk solar.” Bu sonuç öncüllerden çıkar mı?", options: ["Evet, kesinlikle doğru", "Hayır, çıkmaz", "Sadece yazın", "Evet, gül çoksa"], answer: 1 },
+    { q: "Sırada hangi sayı var: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Ayşe'nin annesinin dört çocuğu var: Bahar, Yaz ve Güz. Dördüncünün adı ne?", options: ["Kış", "Ayşe", "Mevsim", "Bilinemez"], answer: 1 },
+    { q: "Saat 3.15'i gösteriyor. Akrep ile yelkovan arasındaki açı kaç derece?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Hilesiz bir para üst üste beş kez yazı geldi. Bir sonraki atışta yazı gelme olasılığı nedir?", options: ["%50'den az", "Tam %50", "%50'den fazla", "Yaklaşık %3"], answer: 1 },
+    { q: "Işık yılı neyin birimidir?", options: ["zaman", "uzaklık", "hız", "parlaklık"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

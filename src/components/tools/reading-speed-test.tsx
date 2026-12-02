@@ -1012,7 +1012,95 @@ const NL_READING: ReadingLocale = {
   strings: NL_STRINGS,
 };
 
-const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING, nl: NL_READING , ja: EN_READING};
+const TR_PASSAGES: Passage[] = [
+  {
+    key: "bees",
+    label: "Arılar",
+    title: "Arıların dansı",
+    paragraphs: [
+      "Bir bal arısı çiçeklerle dolu bir çayır bulduğunda bu keşfi kendine saklamaz. Kovana döner ve dikey peteğin üzerinde, kız kardeşlerine nereye uçmaları gerektiğini gösteren bir dans yapar. Bu dansı Avusturyalı araştırmacı Karl von Frisch çözdü ve 1973'te Fizyoloji veya Tıp alanında Nobel Ödülü aldı.",
+      "Çiçekler kovana yakınsa arı daireler çizerek dans eder. Daha uzaktaki yiyecek için sallanma dansına geçer: karnını sallayarak kısa bir mesafe dümdüz yürür, bir yay çizerek geri döner ve aynı yolu yeniden tekrarlar.",
+      "Düz bölümün yönü yiyeceğin nerede olduğunu ele verir. Dümdüz yukarı “güneşe doğru uç” demektir, sağa kırk derece “güneşin kırk derece sağına uç” demektir. Arının ne kadar uzun sallandığı ise mesafeyle ilgili bilgi verir: sallanma ne kadar uzun sürerse çiçekler o kadar uzaktadır.",
+      "Güneş gökyüzünde ilerlediği için arılar yönü sürekli düzeltir. Dansçı ayrıca çiçeklerin kokusunu da üzerinde taşır; bu koku, diğerlerinin doğru çayırı tanımasına yardım eder.",
+    ],
+    questions: [
+      { q: "Dansın düz bölümünün yönü neyi gösterir?", options: ["Yiyeceğin ne kadar uzakta olduğunu", "Yiyeceğin güneşe göre hangi yönde olduğunu", "Çiçeklerde ne kadar nektar olduğunu", "Kaç arının uçması gerektiğini"], answer: 1 },
+      { q: "Dans, çiçeklerin uzakta olduğunu nasıl gösterir?", options: ["Arı daha hızlı dans eder", "Arı daha yüksek sesle vızıldar", "Sallanma daha uzun sürer", "Arı iki yöne de döner"], answer: 2 },
+      { q: "Yönün yanı sıra arıların doğru çayırı bulmasına ne yardım eder?", options: ["Dansçının üzerindeki çiçek kokusu", "Kanatlarının rengi", "Yüksek bir ses", "Petekteki izler"], answer: 0 },
+    ],
+  },
+  {
+    key: "leap",
+    label: "Artık yıl",
+    title: "Artık yıllar neden var",
+    paragraphs: [
+      "Mevsimlerin geri döndüğü yıl tam 365 gün değil, yaklaşık 365,2422 gün sürer. Bu fazladan çeyrek gün önemsiz görünür, ama düzeltilmeyen bir takvim doğanın yaklaşık her dört yılda bir gün gerisinde kalırdı.",
+      "Jül Sezar MÖ 46'da basit bir kural getirdi: her dört yılda bir, takvime bir gün eklenecekti. Böylece ortalama yıl 365,25 gün sürdü ve gerçek yıldan yaklaşık on bir dakika uzun oldu. On altıncı yüzyıla gelindiğinde ilkbahar ekinoksu neredeyse on gün kaymıştı.",
+      "Papa XIII. Gregorius 1582'de takvimi yeniden düzenletti: ekim ayından on gün çıkarıldı ve kural sıkılaştırıldı. Yüze bölünebilen yıllar ancak dört yüze de bölünebiliyorsa artık yıl olur. Bu yüzden 1900 artık yıl değildi, 2000 ise artık yıldı.",
+    ],
+    questions: [
+      { q: "365 günlük bir takvim neden mevsimlerin gerisinde kalır?", options: ["Dünya daha yavaş döner", "Gerçek yıl 365 günden biraz uzundur", "Ayların gün sayısı farklıdır", "Ekinoks her yıl bir hafta kayar"], answer: 1 },
+      { q: "Bu yıllardan hangisi artık yıl değildi?", options: ["1600", "1900", "2000", "2024"], answer: 1 },
+      { q: "1582 düzenlemesinde kaç gün çıkarıldı?", options: ["Üç", "Yedi", "On", "Otuz"], answer: 2 },
+    ],
+  },
+  {
+    key: "lighthouse",
+    label: "Deniz fenerleri",
+    title: "Kıyıları aydınlatan mercek",
+    paragraphs: [
+      "Uzun süre deniz fenerlerinin ışığı çok zayıftı. Önce kulelerin tepesinde odun ve kömür yakıldı, sonra metal aynalı yağ lambaları kullanıldı. Yine de ışığın büyük kısmı gökyüzüne gidiyor ya da metalde kayboluyordu.",
+      "Fransız fizikçi Augustin Fresnel 1822'de başka bir şey düşündü. O büyüklükte sıradan bir mercek devasa ve çok ağır olur, kalın cam da ışığın çoğunu yutardı. Fresnel, ışığı yalnızca merceğin eğri yüzeyinin büktüğünü anladı. Bu yüzden merceği ince halkalara böldü ve bunları küçük bir orta merceğin çevresine basamak basamak yerleştirdi. Bütün, dev bir mercek gibi çalışıyordu ama çok daha az cam içeriyordu.",
+      "İlk Fresnel merceği 1823'te Fransa'daki Cordouan Deniz Feneri'ne yerleştirildi. Gemiler ışığı artık çok daha uzaktan görebiliyordu. Bugün Fresnel'in fikrini trafik ışıklarında, otomobil farlarında ve düz plastik büyüteçlerde bulabilirsin.",
+    ],
+    questions: [
+      { q: "Fresnel'in temel fikri neydi?", options: ["Metal ışığı camdan iyi yansıtır", "Işığı yalnızca merceğin eğri yüzeyi büker", "Yağ kömürden parlak yanar", "Fenerler daha yüksek olmalı"], answer: 1 },
+      { q: "İlk Fresnel merceği nereye yerleştirildi?", options: ["Paris yakınındaki bir limana", "İngiltere kıyısına", "Fransa'daki Cordouan Deniz Feneri'ne", "İstanbul'daki Kız Kulesi'ne"], answer: 2 },
+      { q: "Fresnel'in fikri bugün nerede kullanılıyor?", options: ["Saatlerde", "Trafik ışıklarında ve otomobil farlarında", "Pusulalarda", "Yelkenlerde"], answer: 1 },
+    ],
+  },
+];
+
+const TR_STRINGS: Strings = {
+  chooseText: "Bir metin seç",
+  text: "Metin:",
+  bestLabel: "Rekor:",
+  best: (w) => `${w} kelime/dk`,
+  intro: (title, words) =>
+    `“${title}”, ${words} kelime. Her zamanki hızında, içeriği hatırlamak ister gibi oku. Sonra metne bakmadan üç soruyu cevapla.`,
+  start: "Okumaya başla",
+  done: "Bitti",
+  quizHint: "Metne bakmadan üç soruyu cevapla.",
+  seeResult: "Sonucu göster",
+  yourSpeed: "Okuma hızın",
+  wpm: "kelime/dk",
+  summary: (w, secs) => `${secs} saniyede ${w} kelime · anlama: `,
+  understanding: (c, n) => `${n} sorudan ${c}`,
+  average: (n) => `Referans (sesli) ${n}`,
+  verdict: {
+    skim: "Bu, normal okumadan çok daha hızlı: büyük olasılıkla metne göz gezdirdin.",
+    missed: "Birkaç ayrıntı kaçtı. Hız ancak anlamayla birlikte değerlidir: biraz daha yavaş dene.",
+    slow: "Olağan aralığın altında bir hız. Dikkatli okurken bu normaldir; kolay metinlerde hız pratikle artar.",
+    typical: (lo, hi) => `Yetişkinler için olağan aralıkta: dakikada yaklaşık ${lo} ila ${hi} kelime.`,
+    fast: "Yetişkinlerin çoğundan hızlı, üstelik iyi anlayarak.",
+  },
+  answer: "Cevap:",
+  another: "Başka metin",
+  again: "Yeniden oku",
+  note: (skim) =>
+    `Süre “Okumaya başla”dan “Bitti”ye kadar işler. Üç sorudan en az ikisini doğru cevaplarsan ve dakikada ${skim} kelimeden hızlı okumazsan (bunun üstü göz gezdirmedir) en iyi sonucun cihazda saklanır. Dakikada 166 kelimelik referans, IReST araştırmasında 18–35 yaş arası yetişkinlerin Türkçe sesli okuma normudur; sessiz okurken çoğu insan daha hızlıdır.`,
+};
+
+const TR_READING: ReadingLocale = {
+  average: 166,
+  typical: [130, 230],
+  skim: 700,
+  scaleMax: 600,
+  passages: TR_PASSAGES,
+  strings: TR_STRINGS,
+};
+
+const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING, nl: NL_READING , ja: EN_READING, tr: TR_READING};
 
 const countWords = (p: Passage) => [p.title, ...p.paragraphs].join(" ").split(/\s+/).filter(Boolean).length;
 
