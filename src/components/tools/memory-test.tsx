@@ -449,7 +449,44 @@ const NL: Strings = {
     `Elk goed antwoord voegt ${m === "grid" ? "een vakje" : "een cijfer"} toe. Per lengte heb je twee pogingen; na twee fouten op rij stopt de test. Je beste span wordt op dit apparaat bewaard.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
+const JA: Strings = {
+  modes: { digits: "数字", backwards: "数字を逆順に", grid: "マスの順番" },
+  modeGroup: "テストのモード",
+  best: "最高記録：",
+  length: "長さ",
+  lastTry: "・最後のチャンス",
+  unit: (m, n) => `${n}${m === "grid" ? "マス" : "桁"}`,
+  unitWord: (m) => (m === "grid" ? "マス" : "桁"),
+  cell: (n) => `マス ${n}`,
+  typeInOrder: "同じ順番で数字を入力してください",
+  typeReverse: "逆の順番で数字を入力してください",
+  check: "確認",
+  tapInOrder: (d, t) => `同じ順番でマスをタップしてください（${d}/${t}）`,
+  intro: {
+    grid: "マスが1つずつ光ります。光った順番どおりにタップしてください。",
+    backwards: "数字が1つずつ表示されます。そのあと逆の順番で入力してください。4 7 1 なら 174 です。",
+    digits: "数字が1つずつ表示されます。そのあと同じ順番で入力してください。",
+  },
+  start: "スタート",
+  correct: "正解！",
+  notQuite: "惜しい",
+  next: (w) => `次は${w}です。`,
+  sequenceWas: "正解は",
+  cellsOrder: "（マスは左から右、上から下の順に数えています）",
+  oneMore: (w) => `。${w}でもう一度挑戦できます。`,
+  cont: "続ける",
+  yourSpan: "あなたの記憶範囲",
+  tryAgain: "もう一度",
+  typical: {
+    digits: "多くの大人は、6〜8桁の数字を正しい順番で覚えられます。",
+    backwards: "逆順はもっと難しく、多くの大人は4〜6桁までです。",
+    grid: "こうした順番の課題では、多くの大人は5〜7マスを再現できます。",
+  },
+  note: (m) =>
+    `正解するたびに${m === "grid" ? "マス" : "桁"}が1つ増えます。それぞれの長さで2回まで挑戦でき、2回続けて間違えるとテストは終わります。最高記録はこの端末に保存されます。`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

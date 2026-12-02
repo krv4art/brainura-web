@@ -732,6 +732,70 @@ const NL: Ui = {
   },
 };
 
+const JA: Ui = {
+  nav: { home: "ホーム", features: "特徴", games: "脳トレ", tests: "テスト", learn: "記事", support: "サポート", download: "ダウンロード", menu: "メニュー" },
+  footer: {
+    brainGames: "脳トレゲーム",
+    brainTests: "脳のテスト",
+    learn: "記事",
+    privacy: "プライバシーポリシー",
+    terms: "利用規約",
+    support: "サポート",
+    rights: "All rights reserved.",
+  },
+  faq: "よくある質問",
+  sources: "参考文献",
+  tryNext: "こちらもどうぞ",
+  store: { play: "Google Play で手に入れよう", appStore: "App Store からダウンロード", chrome: "Chrome に追加", note: "無料・広告なし・登録不要" },
+  article: {
+    team: "Brainura 編集部",
+    minRead: (n) => `${n}分で読めます`,
+    toc: "目次",
+    takeaways: "まとめ",
+    updated: "更新日",
+  },
+  blocks: { callout: { tip: "ヒント", note: "補足", warning: "注意" }, myth: "よくある説", fact: "研究でわかっていること" },
+  hub: {
+    homeTitle: "脳トレゲームと脳のテスト",
+    homeLead: "無料のオンラインテスト、短い脳トレゲーム、記憶力・集中力・読書についてのわかりやすい記事。",
+    testsTitle: "無料でできる脳のテスト",
+    testsLead: "反射神経テスト、記憶力テスト、ストループテスト、シュルテテーブル。認知心理学の古典的な課題をもとにした短いテストです。登録は不要で、記録はお使いの端末にだけ保存されます。",
+    gamesTitle: "大人の脳トレゲーム",
+    gamesLead: "記憶力・集中力・スピード・論理を鍛える、Brainura アプリの短い脳トレゲーム。2048や神経衰弱はこのサイトでもすぐに遊べます。ルールとコツもあわせて紹介します。",
+    learnTitle: "記事",
+    learnLead: "記憶力・集中力・読書について、根拠となる研究を添えてわかりやすく解説します。速読、ワーキングメモリ、ダニングクルーガー効果、ポモドーロ・テクニックなど。",
+    takeTest: "テストを受ける",
+    read: "読む",
+    about: "詳しく見る",
+  },
+  game: {
+    free: "アプリで無料",
+    premium: "プレミアムのゲーム",
+    howToPlay: (n) => `${n}の遊び方`,
+    playIn: (n) => `Brainura で${n}を遊ぶ`,
+    playInBody: "26種類の短い脳トレゲームのひとつで、レベルは腕前に合わせて変わります。1日5分、広告なし、アカウント登録も不要です。",
+    playHere: (n) => `${n}をここで遊ぶ`,
+  },
+  skills: { Memory: "記憶力", Attention: "集中力", Speed: "スピード", Logic: "論理", Language: "言語", Emotions: "感情" },
+  download: {
+    title: "1日5分の脳トレ",
+    body: "Brainura には記憶力・集中力・スピード・論理を鍛える26種類の短いゲームがあります。広告はなく、大げさな約束もしません。",
+  },
+  promo: {
+    title: "アプリにはもっと脳トレゲームがあります",
+    body: "Brainura には記憶力・集中力・スピード・論理を鍛える26種類の短いゲーム、毎日のプラン、腕前に合わせて変わるレベルがあります。13種類は無料です。",
+  },
+  notFound: { title: "ページが見つかりません", body: "このページは存在しないか、移動しました。", home: "ホームに戻る" },
+  consent: {
+    text: "どのページが役に立っているかを知るために、Google アナリティクスの Cookie を使用しています。広告には使いません。",
+    accept: "同意する",
+    decline: "拒否する",
+    more: "プライバシーポリシー",
+    settings: "Cookie の設定",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -743,5 +807,6 @@ export const UI: Record<Locale, Ui> = {
   fr: FR,
   pl: PL,
   nl: NL,
+  ja: JA,
   qa: EN,
 };

@@ -155,7 +155,19 @@ const NL: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
+const JA: Strings = {
+  grid: "マス目：",
+  find: "探す数字",
+  errors: (n) => `ミス ${n}`,
+  best: (n) => `${n}×${n} の最高記録：`,
+  result: (secs, e) => `${secs}秒・ミス${e}回 – もう一度`,
+  start: (n) => `${n}×${n} でスタート`,
+  hint: (total) =>
+    `1から${total}までの数字を順番にタップします。視線はできるだけ表の中央に置いたまま、周辺視野で次の数字を探しましょう。`,
+  sec: "秒",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

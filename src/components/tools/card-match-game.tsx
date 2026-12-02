@@ -221,7 +221,24 @@ const NL: Strings = {
   challenge: "Kun jij het beter?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
+const JA: Strings = {
+  size: "カード：",
+  pairs: (n) => `${n}組`,
+  moves: (n) => `${n}手`,
+  found: (d, t) => `ペア ${d}/${t}`,
+  best: "最高記録：",
+  start: "スタート",
+  result: (m, s) => `${m}手・${s}秒 – もう一度`,
+  hint: "カードを2枚ずつめくります。同じ絵ならそのまま開いたまま、違えば裏に戻ります。どこに何があったかを覚えて、できるだけ少ない手数ですべてのペアをそろえましょう。",
+  card: "カード",
+  sec: "秒",
+  name: "カードマッチ",
+  stat: (m, s) => `${m}手・${s}秒`,
+  share: (m, s) => `カードマッチ：${m}手・${s}秒で全ペアをそろえました 🧠 あなたは超えられる？`,
+  challenge: "あなたは超えられる？",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

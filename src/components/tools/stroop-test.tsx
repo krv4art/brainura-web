@@ -305,7 +305,31 @@ const NL: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
+// 日本語：赤 / 緑 / 青 / 黄 — ラテン文字のキーがないので 1–4。
+const JA: Strings = {
+  colors: {
+    red: { label: "赤", hotkey: "1" },
+    green: { label: "緑", hotkey: "2" },
+    blue: { label: "青", hotkey: "3" },
+    yellow: { label: "黄", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "色の名前が、別の色の文字で表示されます。単語の意味ではなく",
+    "文字の色",
+    `をクリックしてください。全${n}語、できるだけ速く正確に。キーボード：${keys}。`,
+  ],
+  start: "ストループテストを始める",
+  effect: "あなたのストループ効果",
+  matching: "一致",
+  mismatched: "不一致",
+  accuracy: "正答率",
+  again: "もう一度",
+  explain: "ストループ効果とは、単語の意味と文字の色が食い違うときに、答えがどれだけ遅くなるかのことです。正解した回答だけを数えます。",
+  smallest: "これまでで最小の効果：",
+  ms: "ミリ秒",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

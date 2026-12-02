@@ -436,6 +436,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Helpen denkspelletjes echt, gebruiken we maar 10% van ons brein, bestaan leerstijlen? Populaire beweringen naast de data gelegd.",
     },
   },
+  ja: {
+    // 02.12.2026: ルブリカ — по главным ключам статей (ワーキングメモリ, ダニングクルーガー効果, ポモドーロ, 速読).
+    memory: {
+      slug: "kioku",
+      name: "記憶",
+      h1: "記憶のしくみと、上手な使い方",
+      title: "記憶についての記事",
+      description: "ワーキングメモリ、短期記憶と長期記憶、忘れるしくみと覚え方。すべての説明に出典を添えて、わかりやすく解説します。記憶力テストもあります。",
+    },
+    attention: {
+      slug: "shuchuryoku",
+      name: "注意と集中力",
+      h1: "注意と集中力：本当に集中に役立つこと",
+      title: "注意と集中力についての記事",
+      description: "注意のしくみ、マルチタスクで時間を失う理由、研究で裏づけのある集中のテクニック。ポモドーロ・テクニックから、注意力を試すテストまで。",
+    },
+    thinking: {
+      slug: "shiko-no-shikumi",
+      name: "思考のしくみ",
+      h1: "思考のしくみ：認知バイアス、ヒューリスティック、直感",
+      title: "思考のしくみと認知バイアス",
+      description: "考え方のくせ、頭の近道、直感について心理学がわかっていること。ダニングクルーガー効果など、自分で試せる小さな実験つきで解説します。",
+    },
+    reading: {
+      slug: "dokusho",
+      name: "読書と学び",
+      h1: "読書と学び：速さ、理解、記憶",
+      title: "読書と学びについての記事",
+      description: "速読は本当に効果があるのか、どう学べば身につくのか。目の動きや理解についての読書の研究にもとづいて、わかりやすく解説します。",
+    },
+    myths: {
+      slug: "nou-no-shinwa",
+      name: "脳の神話",
+      h1: "脳の神話：研究は何を示しているか",
+      title: "脳にまつわる俗説を事実で確かめる",
+      description: "脳トレは本当に効くのか、脳は10%しか使われていないのか、学習スタイルはあるのか。よく聞く説をデータと照らし合わせます。",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

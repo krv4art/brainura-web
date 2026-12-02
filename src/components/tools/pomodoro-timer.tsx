@@ -308,7 +308,33 @@ const NL: Strings = {
   note: "Werkt offline in dit tabblad, zonder registratie. Instellingen en de teller van vandaag blijven alleen in je browser.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
+const JA: Strings = {
+  phase: { focus: "集中", short: "短い休憩", long: "長い休憩" },
+  tab: { focus: "作業", short: "休憩", long: "長い休憩" },
+  start: "スタート",
+  pause: "一時停止",
+  resume: "再開",
+  reset: "リセット",
+  skip: "スキップ",
+  settings: "設定",
+  done: "完了",
+  focusMin: "作業（分）",
+  shortMin: "短い休憩（分）",
+  longMin: "長い休憩（分）",
+  longEvery: "長い休憩までのポモドーロ数",
+  sound: "終了時に音を鳴らす",
+  restore: "25 / 5 / 15 に戻す",
+  today: (n) => `今日のポモドーロ：${n}回`,
+  cycle: (i, n) => `ポモドーロ ${i} / ${n}`,
+  ended: {
+    focus: "ポモドーロ終了。休憩しましょう。",
+    short: "休憩終了。次のポモドーロを始めますか？",
+    long: "長い休憩が終わりました。好きなときに次のセットを始めてください。",
+  },
+  note: "このタブの中でオフラインでも動き、登録は不要です。設定と今日の回数は、お使いのブラウザにだけ保存されます。",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

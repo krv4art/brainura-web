@@ -216,7 +216,19 @@ const NL: Strings = {
   board: "Bord met getallen. Schuif de tegels met de pijltjestoetsen.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
+const JA: Strings = {
+  score: "スコア",
+  best: "最高記録",
+  start: "スタート",
+  newGame: "新しいゲーム",
+  over: (s) => `もう動かせません・${s}点 – もう一度`,
+  won: "2048 達成！",
+  keepGoing: "続ける",
+  hint: "矢印キーかスワイプで、すべてのタイルを一度に動かします。同じ数字のタイルがぶつかると1枚に合体します。数手先を考えて、いちばん大きいタイルを角に置き、そこに向かって育てましょう。",
+  board: "数字の盤面。矢印キーでタイルを動かします。",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

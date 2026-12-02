@@ -369,7 +369,41 @@ const NL: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL };
+const JA: Support = {
+  meta: { title: "サポート", description: "Brainura のサポート。メールでのお問い合わせと、よくある質問への回答。サブスクリプションの解約、購入の復元、返金、データの削除について。" },
+  h1: { before: "お困りのことは", accent: "お気軽に" },
+  lead: "ほとんどの答えは下にあります。見つからない場合はメールでご連絡ください。1営業日以内にお返事します。",
+  email: { title: "メールでのお問い合わせ", body: "下のアドレスにいつでもメールをお送りください。すべてのメッセージに目を通しています。" },
+  faqTitle: "よくある質問",
+  items: [
+    {
+      q: "サブスクリプションを解約するには？",
+      a: "サブスクリプションは App Store（iOS）と Google Play（Android）で管理します。iPhone では「設定」→ 自分の名前 →「サブスクリプション」→ Brainura →「サブスクリプションをキャンセルする」。Android では Google Play → プロフィールアイコン →「お支払いと定期購入」→「定期購入」→ Brainura →「定期購入を解約」。プレミアムは支払い済みの期間が終わるまで使えます。",
+    },
+    {
+      q: "プレミアムを購入したのに、アプリで有効になりません。",
+      a: `Brainura のプレミアム画面を開き、「購入を復元」をタップしてください。それでも直らない場合は、アプリを完全に終了してから開き直してください。まだ解決しなければ、購入の明細を添えて ${SUPPORT_EMAIL} までご連絡ください。24時間以内に対応します。`,
+    },
+    {
+      q: "iPhone と Android の間で進捗を移せますか？",
+      a: "まだできません。Brainura にはアカウントがないため、進捗は記録した端末に残ります。サブスクリプションは Apple または Google を通じて購入するので、一方で購入しても、もう一方には自動では引き継がれません。",
+    },
+    {
+      q: "アプリを削除すると、データはどうなりますか？",
+      a: `アプリを削除すると、端末に保存されたデータはすべて消えます。アプリを削除せずに進捗を消したい場合は、「設定」→「危険な操作」→「この端末の進捗をリセット」を開いてください。サーバーと同期されたデータも削除したい場合は、件名を「Data Deletion Request」として ${SUPPORT_EMAIL} にメールをお送りください。30日以内に削除します。Brainura にはアカウントがないので、アプリでニックネームを設定している場合はそれも書き添えてください。データを探す手がかりになります。`,
+    },
+    {
+      q: "返金を受けるには？",
+      a: "サブスクリプションの返金は Apple と Google が直接扱います。reportaproblem.apple.com（iOS）または play.google.com/store/account（Android）から申請してください。多くの場合、使っていない請求期間分が返金されます。App Store や Google Play での購入を私たちが直接返金することはできません。",
+    },
+    {
+      q: "Brainura は高齢の方や認知症の方に向いていますか？",
+      a: "Brainura はトレーニングと気分転換のためのアプリで、医療機器ではありません。認知機能の障害を見つけたり、治療したりするためのものではありません。記憶力や考える力に不安がある場合は、かかりつけの医師にご相談ください。",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];
