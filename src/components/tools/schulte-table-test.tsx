@@ -4,6 +4,7 @@
 // по «Start», ошибки считаются, но не останавливают. Точка в центре — ориентир
 // для взгляда (держать его в центре и искать периферийным зрением).
 
+import { pluralCs } from "@/lib/plural-cs";
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
 import { pluralPl } from "@/lib/plural-pl";
@@ -179,7 +180,19 @@ const TR: Strings = {
   sec: "sn",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR};
+const CS: Strings = {
+  grid: "Tabulka:",
+  find: "Najděte",
+  errors: (n) => `Chyby ${n}`,
+  best: (n) => `Rekord ${n}×${n}:`,
+  result: (secs, e) => `${secs} s · ${e} ${pluralCs(e, "chyba", "chyby", "chyb")} – znovu`,
+  start: (n) => `Start ${n}×${n}`,
+  hint: (total) =>
+    `Klepejte na čísla od 1 do ${total} popořadě. Pohled držte co nejvíc uprostřed tabulky a další číslo hledejte periferním viděním.`,
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -240,7 +240,19 @@ const TR: Strings = {
   board: "Sayı tahtası. Karoları ok tuşlarıyla hareket ettir.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR};
+const CS: Strings = {
+  score: "Body",
+  best: "Rekord",
+  start: "Start",
+  newGame: "Nová hra",
+  over: (s) => `Žádné další tahy · ${s} bodů – znovu`,
+  won: "Máte 2048!",
+  keepGoing: "Hrát dál",
+  hint: "Šipkami nebo přejetím posunete všechny dlaždice najednou. Dvě dlaždice se stejným číslem se spojí v jednu. Myslete pár tahů dopředu: největší dlaždici držte v rohu a stavějte k ní.",
+  board: "Hrací deska s čísly. Dlaždice posouvejte šipkami.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

@@ -5,6 +5,7 @@
 // меньшее число ходов. Ход = открытая пара карточек. Рекорд — меньше ходов на
 // каждом размере поля. Раскладка — только по «Начать» (SSR без случайности).
 
+import { pluralCs } from "@/lib/plural-cs";
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
 import { pluralPl } from "@/lib/plural-pl";
@@ -255,7 +256,24 @@ const TR: Strings = {
   challenge: "Daha iyisini yapabilir misin?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR};
+const CS: Strings = {
+  size: "Karty:",
+  pairs: (n) => `${n} ${pluralCs(n, "dvojice", "dvojice", "dvojic")}`,
+  moves: (n) => `${n} ${pluralCs(n, "tah", "tahy", "tahů")}`,
+  found: (d, t) => `Dvojice ${d}/${t}`,
+  best: "Rekord:",
+  start: "Start",
+  result: (m, s) => `${m} ${pluralCs(m, "tah", "tahy", "tahů")} · ${s} s – znovu`,
+  hint: "Otáčejte vždy dvě karty. Stejné obrázky zůstanou odkryté, ostatní se znovu otočí. Pamatujte si, kde který obrázek leží, a vyčistěte stůl na co nejméně tahů.",
+  card: "Karta",
+  sec: "s",
+  name: "Pexeso",
+  stat: (m, s) => `${m} ${pluralCs(m, "tah", "tahy", "tahů")} · ${s} s`,
+  share: (m, s) => `Pexeso: všechny dvojice za ${m} ${pluralCs(m, "tah", "tahy", "tahů")} a ${s} s 🧠 Dáte to líp?`,
+  challenge: "Dáte to líp?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

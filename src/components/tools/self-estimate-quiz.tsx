@@ -7,6 +7,7 @@
 // Вопросы свои (логика и общая эрудиция), с одним бесспорным ответом. Ответы никуда не уходят:
 // ни на сервер, ни в аналитику, ни в localStorage.
 
+import { pluralCs } from "@/lib/plural-cs";
 import { useState } from "react";
 import type { Locale } from "@/lib/i18n";
 import { pluralPl } from "@/lib/plural-pl";
@@ -468,7 +469,42 @@ const TR: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR};
+const CS: Strings = {
+  title: "Vyzkoušejte si to: nejdřív odhadněte své skóre",
+  intro: "Deset krátkých otázek z logiky a všeobecného přehledu. Než začnete, odhadněte, kolik jich zodpovíte správně. Na konci uvidíte rozdíl mezi odhadem a skóre.",
+  start: "Start",
+  estimateQ: "Kolik z 10 otázek podle vás zodpovíte správně?",
+  estimateHint: "Vyberte číslo. Špatný odhad neexistuje.",
+  progress: (i, n) => `Otázka ${i} z ${n}`,
+  resultTitle: "Váš odhad a skóre",
+  guessed: "Odhad",
+  scored: "Výsledek",
+  verdict: {
+    over: (d) => `Odhad byl o ${d} ${pluralCs(d, "odpověď", "odpovědi", "odpovědí")} vyšší než skóre.`,
+    under: (d) => `Odhad byl o ${d} ${pluralCs(d, "odpověď", "odpovědi", "odpovědí")} nižší než skóre.`,
+    close: "Odhad se od skóre lišil nejvýš o jednu odpověď. To je přesné sebehodnocení.",
+  },
+  why: "Jeden kvíz o vás moc neřekne: efekt popisuje průměry mnoha lidí a deset otázek je hrubé měření. Užitečný je zvyk porovnávat pocit jistoty s výsledkem.",
+  review: "Odpovědi",
+  yourAnswer: "Vaše odpověď",
+  correct: "správně",
+  again: "Znovu",
+  privacy: "Vaše odpovědi se nikam neodesílají a neukládají.",
+  questions: [
+    { q: "Sešit a propiska stojí dohromady 11 Kč. Sešit je o 10 Kč dražší než propiska. Kolik stojí propiska?", options: ["1 Kč", "50 haléřů", "10 haléřů", "1,50 Kč"], answer: 1 },
+    { q: "5 tiskáren vytiskne 5 stránek za 5 minut. Za jak dlouho vytiskne 100 tiskáren 100 stránek?", options: ["100 minut", "20 minut", "5 minut", "1 minutu"], answer: 2 },
+    { q: "Řasa na rybníce se každý den zdvojnásobí. 48. den pokryje celý rybník. Kdy pokryla polovinu?", options: ["24. den", "47. den", "36. den", "46. den"], answer: 1 },
+    { q: "Která planeta je nejblíž Slunci?", options: ["Venuše", "Mars", "Merkur", "Země"], answer: 2 },
+    { q: "„Všechny růže jsou květiny. Některé květiny rychle vadnou. Tedy některé růže rychle vadnou.“ Vyplývá závěr z předpokladů?", options: ["Ano, musí platit", "Ne, nevyplývá", "Jen v létě", "Ano, když je růží hodně"], answer: 1 },
+    { q: "Jaké číslo následuje: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Anina maminka má čtyři děti: Jaro, Léto a Podzim. Jak se jmenuje čtvrté?", options: ["Zima", "Ana", "Roční období", "Nelze zjistit"], answer: 1 },
+    { q: "Hodiny ukazují 3:15. Jaký úhel svírá hodinová a minutová ručička?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Spravedlivá mince padla pětkrát po sobě panna. Jaká je pravděpodobnost panny v dalším hodu?", options: ["Méně než 50 %", "Přesně 50 %", "Více než 50 %", "Asi 3 %"], answer: 1 },
+    { q: "Světelný rok je jednotka…", options: ["času", "vzdálenosti", "rychlosti", "jasu"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

@@ -1100,7 +1100,7 @@ const TR_READING: ReadingLocale = {
   strings: TR_STRINGS,
 };
 
-const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING, nl: NL_READING , ja: EN_READING, tr: TR_READING};
+const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING, nl: NL_READING , ja: EN_READING, tr: TR_READING, cs: EN_READING};
 
 const countWords = (p: Passage) => [p.title, ...p.paragraphs].join(" ").split(/\s+/).filter(Boolean).length;
 

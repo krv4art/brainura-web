@@ -7,6 +7,7 @@
 // Длина растёт на 1 после верного ответа. На каждой длине две попытки: вторая
 // ошибка подряд завершает тест. Результат = самая длинная верно повторённая длина.
 
+import { pluralCs } from "@/lib/plural-cs";
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
 import { pluralPl } from "@/lib/plural-pl";
@@ -523,7 +524,44 @@ const TR: Strings = {
     `Her doğru cevap bir ${m === "grid" ? "kare" : "rakam"} ekler. Her uzunlukta iki deneme hakkın var; üst üste iki hatada test biter. En iyi sonucun bu cihazda saklanır.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR};
+const CS: Strings = {
+  modes: { digits: "Číslice", backwards: "Číslice pozpátku", grid: "Pořadí políček" },
+  modeGroup: "Režim testu",
+  best: "Rekord:",
+  length: "Délka",
+  lastTry: " · poslední pokus",
+  unit: (m, n) => `${n} ${m === "grid" ? pluralCs(n, "políčko", "políčka", "políček") : pluralCs(n, "číslice", "číslice", "číslic")}`,
+  unitWord: (m) => (m === "grid" ? "políček" : "číslic"),
+  cell: (n) => `Políčko ${n}`,
+  typeInOrder: "Napište číslice ve stejném pořadí",
+  typeReverse: "Napište číslice v opačném pořadí",
+  check: "Zkontrolovat",
+  tapInOrder: (d, t) => `Klepněte na políčka ve stejném pořadí (${d}/${t})`,
+  intro: {
+    grid: "Políčka se rozsvěcují jedno po druhém. Pak na ně klepněte ve stejném pořadí.",
+    backwards: "Číslice se objevují jedna po druhé. Pak je napište pozpátku: z 4 7 1 je 174.",
+    digits: "Číslice se objevují jedna po druhé. Pak je napište ve stejném pořadí.",
+  },
+  start: "Start",
+  correct: "Správně!",
+  notQuite: "Těsně vedle",
+  next: (w) => `Další: ${w}.`,
+  sequenceWas: "Řada byla",
+  cellsOrder: " (políčka počítána zleva doprava, shora dolů)",
+  oneMore: (w) => `. Ještě jeden pokus s délkou ${w}.`,
+  cont: "Pokračovat",
+  yourSpan: "Váš paměťový rozsah",
+  tryAgain: "Znovu",
+  typical: {
+    digits: "Většina dospělých si zapamatuje 6 až 8 číslic ve správném pořadí.",
+    backwards: "Pozpátku je to těžší: většina dospělých zvládne 4 až 6 číslic.",
+    grid: "V takových úlohách na pořadí zopakuje většina dospělých 5 až 7 políček.",
+  },
+  note: (m) =>
+    `Každá správná odpověď přidá ${m === "grid" ? "jedno políčko" : "jednu číslici"}. Na každou délku máte dva pokusy; po dvou chybách za sebou test skončí. Nejlepší rozsah se uloží v tomto zařízení.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

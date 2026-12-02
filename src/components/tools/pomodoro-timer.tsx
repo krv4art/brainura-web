@@ -7,6 +7,7 @@
 // Время считаем от момента окончания (endAt), а не тиками: фоновая вкладка троттлит таймеры,
 // и счёт тиками отставал бы. Настройки и счётчик — только в localStorage, без сервера.
 
+import { pluralCs } from "@/lib/plural-cs";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
 
@@ -360,7 +361,33 @@ const TR: Strings = {
   note: "Bu sekmede çevrimdışı da çalışır, kayıt gerekmez. Ayarlar ve bugünkü sayaç yalnızca tarayıcında kalır.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR};
+const CS: Strings = {
+  phase: { focus: "Soustředění", short: "Krátká pauza", long: "Dlouhá pauza" },
+  tab: { focus: "Práce", short: "Pauza", long: "Dlouhá pauza" },
+  start: "Start",
+  pause: "Pauza",
+  resume: "Pokračovat",
+  reset: "Resetovat",
+  skip: "Přeskočit",
+  settings: "Nastavení",
+  done: "Hotovo",
+  focusMin: "Práce, minuty",
+  shortMin: "Krátká pauza, minuty",
+  longMin: "Dlouhá pauza, minuty",
+  longEvery: "Dlouhá pauza po",
+  sound: "Zvuk na konci",
+  restore: "Zpět na 25 / 5 / 15",
+  today: (n) => `Dnes ${n} ${pluralCs(n, "pomodoro", "pomodora", "pomodor")}`,
+  cycle: (i, n) => `Pomodoro ${i} z ${n}`,
+  ended: {
+    focus: "Pomodoro hotovo. Čas na pauzu.",
+    short: "Pauza skončila. Pustíte se do dalšího pomodora?",
+    long: "Dlouhá pauza skončila. Novou sadu začněte, kdy budete chtít.",
+  },
+  note: "Funguje v této záložce i offline, bez registrace. Nastavení a dnešní počítadlo zůstávají jen ve vašem prohlížeči.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

@@ -512,6 +512,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Zeka oyunları gerçekten işe yarar mı, beynimizin yalnızca %10'unu mu kullanıyoruz, öğrenme stilleri var mı? Popüler iddialar verilerle karşılaştırılıyor.",
     },
   },
+  cs: {
+    // 02.12.2026: rubriky podle hlavních klíčových slov článků (pracovní paměť, Dunning-Krugerův efekt, pomodoro, rychločtení).
+    memory: {
+      slug: "pamet",
+      name: "Paměť",
+      h1: "Paměť: jak funguje a jak ji lépe využívat",
+      title: "Paměť: články o tom, jak funguje",
+      description: "Pracovní, krátkodobá a dlouhodobá paměť, zapomínání a techniky zapamatování: srozumitelně a s výzkumem u každého tvrzení.",
+    },
+    attention: {
+      slug: "pozornost",
+      name: "Pozornost a soustředění",
+      h1: "Pozornost a soustředění: co opravdu pomáhá",
+      title: "Pozornost a soustředění: články",
+      description: "Jak funguje pozornost, proč multitasking stojí čas a které techniky soustředění podporuje výzkum. Od pomodora po test pozornosti.",
+    },
+    thinking: {
+      slug: "jak-myslime",
+      name: "Jak myslíme",
+      h1: "Jak myslíme: kognitivní zkreslení, zkratky a intuice",
+      title: "Jak myslíme: kognitivní zkreslení",
+      description: "Chyby v myšlení, mentální zkratky a intuice: co o nich ví psychologie, s malými pokusy, které si můžete vyzkoušet sami.",
+    },
+    reading: {
+      slug: "cteni",
+      name: "Čtení a učení",
+      h1: "Čtení a učení: rychlost, porozumění, zapamatování",
+      title: "Čtení, porozumění a učení",
+      description: "Funguje rychločtení, jak se oči pohybují po řádku a jak se učit chytřeji: podle toho, co ví výzkum čtení.",
+    },
+    myths: {
+      slug: "myty-o-mozku",
+      name: "Mýty o mozku",
+      h1: "Mýty o mozku: co říká výzkum",
+      title: "Mýty o mozku ve světle faktů",
+      description: "Pomáhají logické hry, používáme jen 10 % mozku, existují styly učení? Populární tvrzení porovnaná s daty.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

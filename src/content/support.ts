@@ -437,7 +437,41 @@ const TR: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR };
+const CS: Support = {
+  meta: { title: "Podpora", description: "Podpora Brainura: napište nám e-mail nebo najděte odpověď v častých dotazech. Zrušení předplatného, obnovení nákupů, vrácení peněz a smazání dat." },
+  h1: { before: "Rádi vám ", accent: "pomůžeme" },
+  lead: "Většina odpovědí je níže. Pokud tu svou nenajdete, napište nám e-mail: odpovíme do jednoho pracovního dne.",
+  email: { title: "Podpora e-mailem", body: "Napište nám kdykoli na adresu níže: čteme každou zprávu." },
+  faqTitle: "Časté dotazy",
+  items: [
+    {
+      q: "Jak zruším předplatné?",
+      a: "Předplatné se spravuje v App Storu (iOS) a na Google Play (Android). Na iPhonu: Nastavení → vaše jméno → Předplatná → Brainura → Zrušit předplatné. Na Androidu: Google Play → ikona profilu → Platby a předplatná → Předplatná → Brainura → Zrušit předplatné. Premium zůstane aktivní do konce zaplaceného období.",
+    },
+    {
+      q: "Premium mám zaplacené, ale v aplikaci nefunguje.",
+      a: `Otevřete v Brainuře obrazovku Premium a klepněte na „Obnovit nákupy“. Pokud to nepomůže, aplikaci úplně zavřete a znovu otevřete. Stále nic? Napište na ${SUPPORT_EMAIL} a přiložte doklad o nákupu: vyřešíme to do 24 hodin.`,
+    },
+    {
+      q: "Mohu přenést pokrok mezi iPhonem a Androidem?",
+      a: "Zatím ne. Brainura nemá účty, takže pokrok zůstává v zařízení, na kterém vznikl. Předplatné se kupuje přes Apple nebo Google, takže nákup na jedné platformě se na druhou automaticky nepřenese.",
+    },
+    {
+      q: "Co se stane s mými daty, když aplikaci smažu?",
+      a: `Smazáním aplikace se smaže vše, co je uloženo v zařízení. Chcete-li vymazat pokrok bez smazání aplikace, otevřete Nastavení → „Nebezpečná zóna“ → „Resetovat pokrok“. Chcete-li smazat i data synchronizovaná s naším serverem, napište na ${SUPPORT_EMAIL} s předmětem „Data Deletion Request“: smažeme je do 30 dnů. Protože Brainura nemá účty, uveďte prosím přezdívku z aplikace, pokud ji máte nastavenou: pomůže nám vaše data najít.`,
+    },
+    {
+      q: "Jak dostanu peníze zpět?",
+      a: "Vrácení peněz za předplatné vyřizují přímo Apple a Google: reportaproblem.apple.com (iOS) nebo play.google.com/store/account (Android). Obvykle vracejí nevyužitá zúčtovací období. Nákupy přes App Store nebo Google Play sami vrátit nemůžeme.",
+    },
+    {
+      q: "Je Brainura vhodná pro seniory nebo při demenci?",
+      a: "Brainura je aplikace pro trénink a zábavu, ne zdravotnický prostředek. Není určena k odhalování, léčbě ani vyléčení kognitivních poruch. Pokud vás trápí paměť nebo myšlení, poraďte se se svým praktickým lékařem.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

@@ -208,7 +208,22 @@ const TR: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR};
+const CS: Strings = {
+  idle: ["Test reakce", "Klikněte nebo klepněte sem (nebo stiskněte mezerník) a začněte. Počkejte na zelenou a pak klikněte co nejrychleji."],
+  wait: "Počkejte na zelenou…",
+  go: "KLIK!",
+  early: ["Příliš brzy!", "Kliknutí přišlo dřív, než se pole zbarvilo zeleně. Kliknutím kolo zopakujete."],
+  shown: (a, t) => `Pokus ${a} z ${t}. Kliknutím pokračujte.`,
+  doneTitle: (avg) => `Průměr ${avg} ms`,
+  doneSub: "Kliknutím zkusíte znovu.",
+  bestAvg: "Váš nejlepší průměr:",
+  fastest: "Nejrychlejší:",
+  slowest: "nejpomalejší:",
+  deviceNote: "Vaše zařízení přidává vlastní zpoždění. Své časy proto porovnávejte na stejném zařízení, ne s časy ostatních.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

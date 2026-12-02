@@ -7,6 +7,7 @@
 // другая анаграмма-слово (garden/danger, ракета/карета): иначе верный ответ
 // засчитался бы как ошибка. Рекорд — больше слов за раунд.
 
+import { pluralCs } from "@/lib/plural-cs";
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
 import { pluralPl } from "@/lib/plural-pl";
@@ -129,7 +130,18 @@ const WORDS_TR = [
   "maydanoz", "patlıcan", "salatalık", "sincap", "kirpi", "baykuş", "yunus", "kartal", "ördek", "bulut",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR};
+// Čeština (02.12.2026): slova bez diakritiky (dají se psát na každé klávesnici) a bez jiné běžné přesmyčky
+// (vyřazeno mj. sova/vosa, kapr/park, hrad/drah, kino/okin).
+const WORDS_CS = [
+  "telefon", "citron", "jahoda", "malina", "ananas", "kaktus", "kytara", "baterie", "kompas", "knihovna",
+  "okurka", "paprika", "cibule", "mrkev", "brambor", "slunce", "meloun", "broskev", "kokos", "vanilka",
+  "zelenina", "motorka", "autobus", "letadlo", "raketa", "balon", "kamera", "obraz", "hodinky", "batoh",
+  "kufr", "deka", "kalhoty", "rukavice", "klobouk", "kabelka", "zahrada", "kostel", "nemocnice", "divadlo",
+  "muzeum", "lednice", "obchod", "krokodyl", "tygr", "slon", "opice", "zebra", "klokan", "pavouk",
+  "motyl", "jezevec", "veverka", "holub", "drak", "robot", "princezna", "kometa", "planeta", "sopka",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -295,7 +307,19 @@ const TR: Strings = {
   sec: "sn",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR};
+const CS: Strings = {
+  words: (n) => `${n} ${pluralCs(n, "slovo", "slova", "slov")}`,
+  best: "Rekord:",
+  start: "Start · 60 s",
+  result: (n) => `${n} ${pluralCs(n, "slovo", "slova", "slov")} za 60 s – znovu`,
+  skip: "Přeskočit",
+  clear: "Smazat",
+  answerWas: (w) => `Slovo bylo „${w}“`,
+  hint: "Za 60 sekund složte z přeházených písmen co nejvíc slov. Klepejte na písmena v pořadí nebo slovo napište. Když nevíte, přeskočte: čas běží dál, nezdržujte se u jednoho slova.",
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

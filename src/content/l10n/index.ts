@@ -25,6 +25,7 @@ import { PL } from "./pl";
 import { NL } from "./nl";
 import { JA } from "./ja";
 import { TR } from "./tr";
+import { CS } from "./cs";
 
 /** Инструменты в браузере — у каждого свой словарь строк по языкам. */
 export type ToolKey = "memory-test" | "reading-speed-test" | "reaction-time-test" | "schulte-table" | "stroop-test";
@@ -73,5 +74,6 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   nl: NL,
   ja: JA,
   tr: TR,
+  cs: CS,
   qa: QA,
 };
