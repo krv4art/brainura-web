@@ -118,7 +118,19 @@ const IT: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
+const FR: Strings = {
+  grid: "Grille :",
+  find: "Trouvez",
+  errors: (n) => `Erreurs ${n}`,
+  best: (n) => `Record ${n}×${n} :`,
+  result: (secs, e) => `${secs} s · ${e} ${e <= 1 ? "erreur" : "erreurs"} – encore une fois`,
+  start: (n) => `Commencer ${n}×${n}`,
+  hint: (total) =>
+    `Touchez les nombres de 1 à ${total} dans l'ordre. Gardez le regard au centre de la table autant que possible et cherchez le nombre suivant avec la vision périphérique.`,
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -20,6 +20,7 @@ import { DE } from "./de";
 import { ES } from "./es";
 import { PT } from "./pt";
 import { IT } from "./it";
+import { FR } from "./fr";
 
 /** Инструменты в браузере — у каждого свой словарь строк по языкам. */
 export type ToolKey = "memory-test" | "reading-speed-test" | "reaction-time-test" | "schulte-table" | "stroop-test";
@@ -63,5 +64,6 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   es: ES,
   pt: PT,
   it: IT,
+  fr: FR,
   qa: QA,
 };

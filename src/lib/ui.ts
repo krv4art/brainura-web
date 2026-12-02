@@ -512,6 +512,84 @@ const IT: Ui = {
   },
 };
 
+// fr: 02.12.2026 — «vous», как в приложении. «jouer à» + имя игры: у имён-существительных нужен артикль
+// со слиянием (à + les → aux), поэтому для таких имён — готовая форма, остальным — «à » + имя.
+const A_FR: Record<string, string> = {
+  Anagrammes: "aux anagrammes",
+  Sudoku: "au sudoku",
+  Shikaku: "au shikaku",
+  "Paires de cartes": "aux Paires de cartes",
+  "Test de Bourdon": "au test de Bourdon",
+  "Calcul rapide": "au calcul rapide",
+  "Mots croisés mathématiques": "aux mots croisés mathématiques",
+  "Fusion de nombres": "à Fusion de nombres",
+};
+const aFr = (n: string) => A_FR[n] ?? `à ${n}`;
+
+const FR: Ui = {
+  nav: { home: "Accueil", features: "Fonctions", games: "Jeux", tests: "Tests", learn: "Articles", support: "Aide", download: "Télécharger", menu: "Menu" },
+  footer: {
+    brainGames: "Jeux cérébraux",
+    brainTests: "Tests cognitifs",
+    learn: "Articles",
+    privacy: "Politique de confidentialité",
+    terms: "Conditions d'utilisation",
+    support: "Aide",
+    rights: "Tous droits réservés.",
+  },
+  faq: "Questions fréquentes",
+  sources: "Sources",
+  tryNext: "À essayer aussi",
+  store: { play: "Disponible sur Google Play", appStore: "Télécharger dans l'App Store", chrome: "Ajouter à Chrome", note: "Gratuit · sans publicité · sans compte" },
+  article: {
+    team: "L'équipe Brainura",
+    minRead: (n) => `${n} min de lecture`,
+    toc: "Dans cet article",
+    takeaways: "L'essentiel",
+    updated: "Mis à jour le",
+  },
+  blocks: { callout: { tip: "Conseil", note: "Bon à savoir", warning: "Attention" }, myth: "Idée reçue", fact: "Ce que dit la recherche" },
+  hub: {
+    homeTitle: "Jeux cérébraux et tests cognitifs",
+    homeLead: "Des tests en ligne gratuits, de courts jeux de logique et des articles clairs sur la mémoire, la concentration et la lecture.",
+    testsTitle: "Tests cognitifs gratuits en ligne",
+    testsLead: "Des tests rapides fondés sur des tâches classiques de la psychologie cognitive. Sans inscription : votre record reste sur votre appareil.",
+    gamesTitle: "Jeux cérébraux pour adultes",
+    gamesLead: "De courts jeux quotidiens pour la mémoire, la concentration, la rapidité et la logique dans l'application Brainura.",
+    learnTitle: "Articles",
+    learnLead: "Des articles clairs sur la mémoire, la concentration et la lecture, avec les études derrière chaque affirmation.",
+    takeTest: "Faire le test",
+    read: "Lire",
+    about: "En savoir plus",
+  },
+  game: {
+    free: "Gratuit dans l'application",
+    premium: "Jeu Premium",
+    howToPlay: (n) => `Comment jouer ${aFr(n)}`,
+    playIn: (n) => `Jouer ${aFr(n)} dans Brainura`,
+    playInBody: "L'un des 26 courts jeux cérébraux, avec des niveaux qui s'adaptent à vous. Cinq minutes par jour, sans publicité et sans compte.",
+    playHere: (n) => `Jouer ${aFr(n)} en ligne, ici même`,
+  },
+  skills: { Memory: "Mémoire", Attention: "Concentration", Speed: "Rapidité", Logic: "Logique", Language: "Langage", Emotions: "Émotions" },
+  download: {
+    title: "Cinq minutes par jour pour entraîner votre cerveau",
+    body: "Brainura propose 26 courts jeux pour la mémoire, la concentration, la rapidité et la logique, sans publicité et sans promesses miracles.",
+  },
+  promo: {
+    title: "Plus de jeux cérébraux dans l'application",
+    body: "Brainura propose 26 courts jeux pour la mémoire, la concentration, la rapidité et la logique, un programme quotidien et des niveaux qui s'adaptent à vous. 13 jeux sont gratuits.",
+  },
+  notFound: { title: "Page introuvable", body: "Cette page n'existe pas ou a été déplacée.", home: "Retour à l'accueil" },
+  consent: {
+    text: "Nous utilisons les cookies de Google Analytics pour savoir quelles pages sont utiles. Nous ne les utilisons pas pour la publicité.",
+    accept: "Accepter",
+    decline: "Refuser",
+    more: "Politique de confidentialité",
+    settings: "Paramètres des cookies",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -520,5 +598,6 @@ export const UI: Record<Locale, Ui> = {
   es: ES,
   pt: PT,
   it: IT,
+  fr: FR,
   qa: EN,
 };

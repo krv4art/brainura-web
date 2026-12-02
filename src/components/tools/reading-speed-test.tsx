@@ -739,7 +739,98 @@ const IT_READING: ReadingLocale = {
   strings: IT_STRINGS,
 };
 
-const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING };
+// Français (02.12.2026) : 🔒 norme IReST (Trauzettel-Klosinski & Dietz, 2012, IOVS 53(9):5452–5461, Table 2) :
+// français 195 mots/min, 18–35 ans, lecture À VOIX HAUTE — l'échelle le dit explicitement. Textes écrits en français
+// (pas traduits), les mots sont comptés à partir du texte.
+const FR_PASSAGES: Passage[] = [
+  {
+    key: "bees",
+    label: "Abeilles",
+    title: "La danse des abeilles",
+    paragraphs: [
+      "Quand une abeille découvre un pré couvert de fleurs, elle ne garde pas sa trouvaille pour elle. De retour à la ruche, elle exécute sur le rayon vertical une danse qui indique à ses compagnes où aller. C'est le zoologiste autrichien Karl von Frisch qui l'a déchiffrée, ce qui lui a valu en 1973 le prix Nobel de physiologie ou médecine.",
+      "Si les fleurs sont proches de la ruche, l'abeille tourne en rond. Pour une source plus lointaine, elle passe à la danse frétillante : elle parcourt une courte ligne droite en agitant l'abdomen, revient en décrivant un arc, puis recommence.",
+      "L'orientation de la ligne droite indique la direction de la nourriture. Vers le haut, cela veut dire « vole vers le soleil » ; penchée de quarante degrés à droite, « vole à quarante degrés à droite du soleil ». La durée du frétillement indique la distance : plus l'abeille s'agite longtemps, plus les fleurs sont loin.",
+      "Comme le soleil se déplace dans le ciel, les abeilles corrigent sans cesse la direction. La danseuse porte aussi sur elle le parfum des fleurs, ce qui aide les autres à reconnaître le bon pré.",
+    ],
+    questions: [
+      { q: "Qu'indique l'orientation de la ligne droite ?", options: ["À quelle distance se trouve la nourriture", "Dans quelle direction par rapport au soleil se trouve la nourriture", "Combien de nectar contiennent les fleurs", "Combien d'abeilles doivent partir"], answer: 1 },
+      { q: "Comment la danse montre-t-elle que les fleurs sont loin ?", options: ["L'abeille danse plus vite", "L'abeille bourdonne plus fort", "Le frétillement dure plus longtemps", "L'abeille tourne dans les deux sens"], answer: 2 },
+      { q: "En plus de la direction, qu'est-ce qui aide les abeilles à trouver le bon pré ?", options: ["Le parfum des fleurs sur la danseuse", "La couleur de leurs ailes", "Un bruit très fort", "Des traces sur le rayon"], answer: 0 },
+    ],
+  },
+  {
+    key: "leap",
+    label: "Année bissextile",
+    title: "Pourquoi il existe des années bissextiles",
+    paragraphs: [
+      "L'année qui règle le retour des saisons dure environ 365,2422 jours, et non 365 tout rond. Ce quart de jour en trop semble négligeable, mais un calendrier sans correction prendrait du retard sur la nature d'environ un jour tous les quatre ans.",
+      "En 46 avant notre ère, Jules César imposa une règle simple : tous les quatre ans, on ajoute un jour. L'année moyenne durait alors 365,25 jours, soit une dizaine de minutes de trop. Au XVIe siècle, l'équinoxe de printemps s'était décalé de près de dix jours.",
+      "En 1582, le pape Grégoire XIII fit réformer le calendrier : on supprima dix jours d'octobre et on précisa la règle. Les années divisibles par cent ne sont bissextiles que si elles sont aussi divisibles par quatre cents. Voilà pourquoi 1900 n'a pas été bissextile, alors que 2000 l'a été.",
+    ],
+    questions: [
+      { q: "Pourquoi un calendrier de 365 jours se décale-t-il lentement par rapport aux saisons ?", options: ["La Terre tourne plus lentement", "La vraie année dure un peu plus de 365 jours", "Les mois n'ont pas le même nombre de jours", "L'équinoxe recule d'une semaine par an"], answer: 1 },
+      { q: "Laquelle de ces années n'a pas été bissextile ?", options: ["1600", "1900", "2000", "2024"], answer: 1 },
+      { q: "Combien de jours la réforme de 1582 a-t-elle supprimés ?", options: ["Trois", "Sept", "Dix", "Trente"], answer: 2 },
+    ],
+  },
+  {
+    key: "lighthouse",
+    label: "Phares",
+    title: "La lentille qui éclaira les côtes",
+    paragraphs: [
+      "Pendant longtemps, la lumière des phares fut trop faible. Au début, on brûlait du bois et du charbon au sommet des tours, puis des lampes à huile devant des miroirs de métal. Mais une grande partie de la lumière partait vers le ciel ou se perdait dans le métal.",
+      "En 1822, le physicien français Augustin Fresnel proposa une autre solution. Une lentille ordinaire de cette taille aurait été énorme et très lourde, et le verre épais aurait absorbé la lumière. Fresnel comprit que seule la surface courbe d'une lentille dévie la lumière. Il découpa donc la lentille en anneaux minces, disposés en gradins autour d'une petite lentille centrale. L'ensemble agissait comme une lentille géante, mais avec beaucoup moins de verre.",
+      "La première lentille de Fresnel fut installée en 1823 au phare de Cordouan, à l'embouchure de la Gironde. Les navires voyaient désormais la lumière de bien plus loin. Aujourd'hui, l'idée de Fresnel se retrouve dans les feux tricolores, les phares de voiture et les loupes plates en plastique.",
+    ],
+    questions: [
+      { q: "Quelle était l'idée principale de Fresnel ?", options: ["Le métal réfléchit mieux que le verre", "Seule la surface courbe d'une lentille dévie la lumière", "L'huile brûle plus fort que le charbon", "Les phares doivent être plus hauts"], answer: 1 },
+      { q: "Où la première lentille de Fresnel a-t-elle été installée ?", options: ["Dans un port près de Paris", "Sur la côte anglaise", "Au phare de Cordouan, en Gironde", "Dans un phare en Bretagne"], answer: 2 },
+      { q: "Où retrouve-t-on aujourd'hui l'idée de Fresnel ?", options: ["Dans les montres", "Dans les feux tricolores et les phares de voiture", "Dans les boussoles", "Dans les voiles"], answer: 1 },
+    ],
+  },
+];
+
+const FR_STRINGS: Strings = {
+  chooseText: "Choisissez un texte",
+  text: "Texte :",
+  bestLabel: "Record :",
+  best: (w) => `${w} mots/min`,
+  intro: (title, words) =>
+    `« ${title} », ${words} mots. Lisez à votre rythme habituel, comme si vous vouliez retenir ce que vous lisez. Répondez ensuite à trois questions sans regarder le texte.`,
+  start: "Commencer la lecture",
+  done: "J'ai fini",
+  quizHint: "Répondez à trois questions sans regarder le texte.",
+  seeResult: "Voir le résultat",
+  yourSpeed: "Votre vitesse de lecture",
+  wpm: "mots/min",
+  summary: (w, secs) => `${w} mots en ${secs} s · compréhension : `,
+  understanding: (c, n) => `${c} sur ${n}`,
+  average: (n) => `Référence (à voix haute) ${n}`,
+  verdict: {
+    skim: "C'est beaucoup plus rapide qu'une lecture normale : vous avez sans doute survolé le texte.",
+    missed: "Quelques détails vous ont échappé. La vitesse ne compte qu'avec la compréhension : réessayez un peu plus lentement.",
+    slow: "Un rythme plus lent que la fourchette habituelle. C'est normal pour une lecture attentive, et sur des textes faciles la vitesse augmente avec la pratique.",
+    typical: (lo, hi) => `Dans la fourchette habituelle des adultes : environ de ${lo} à ${hi} mots par minute.`,
+    fast: "Plus rapide que la plupart des adultes, avec une bonne compréhension.",
+  },
+  answer: "Réponse :",
+  another: "Autre texte",
+  again: "Relire",
+  note: (skim) =>
+    `Le chrono tourne de « Commencer la lecture » à « J'ai fini ». Votre meilleur résultat est enregistré sur l'appareil si vous répondez juste à au moins deux questions sur trois et ne dépassez pas ${skim} mots par minute (au-delà, c'est du survol). La référence de 195 mots par minute est la norme de lecture à voix haute des adultes de 18 à 35 ans dans l'étude IReST ; en lecture silencieuse, la plupart lisent plus vite.`,
+};
+
+const FR_READING: ReadingLocale = {
+  average: 195,
+  typical: [150, 250],
+  skim: 700,
+  scaleMax: 600,
+  passages: FR_PASSAGES,
+  strings: FR_STRINGS,
+};
+
+const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING };
 
 const countWords = (p: Passage) => [p.title, ...p.paragraphs].join(" ").split(/\s+/).filter(Boolean).length;
 

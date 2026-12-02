@@ -912,7 +912,131 @@ const IT: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
+// fr: 02.12.2026 — «vous», comme dans l'application; noms des jeux d'après exercise_names/fr.dart.
+const FR: Landing = {
+  meta: {
+    title: "Brainura – Entraînez votre cerveau 5 minutes par jour",
+    description:
+      "Entraînez votre cerveau cinq minutes par jour : 26 courts jeux pour la mémoire, la concentration, la rapidité de pensée et la logique. 41 langues, programme quotidien, séries, sans publicité.",
+  },
+  badge: "26 jeux cérébraux · Sans publicité",
+  h1: { before: "Entraînez votre cerveau ", nowrap: "5 minutes", accent: " par jour", after: "." },
+  lead:
+    "Brainura réunit de courts jeux cérébraux qui entraînent la mémoire, la concentration, la rapidité et la logique. Jouez en solo ou défiez vos amis, suivez un programme quotidien et regardez votre série grandir. Sans publicité.",
+  stores: {
+    playTop: "Disponible sur",
+    playName: "Google Play",
+    appleTop: "Télécharger dans",
+    appleName: "l'App Store",
+    chromeTop: "Ajouter à Chrome",
+    chromeName: "Extension Chrome",
+    note: "Installation gratuite · 13 jeux sont gratuits et le resteront",
+  },
+  areas: ["Mémoire", "Concentration", "Rapidité de pensée", "Logique", "Intelligence émotionnelle"],
+  screenshots: {
+    title: "À quoi ça ressemble",
+    lead: "Un aperçu de l'application Android : votre entraînement du jour, l'Arène, le catalogue des jeux et vos récompenses.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Votre entraînement quotidien de 5 minutes" },
+      { src: "/screenshots/shot-2.jpg", caption: "Des duels en direct avec vos amis" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 jeux, un pour chaque capacité" },
+      { src: "/screenshots/shot-4.jpg", caption: "Des niveaux qui progressent avec vous" },
+      { src: "/screenshots/shot-5.jpg", caption: "Gagnez de l'XP, débloquez des succès" },
+    ],
+  },
+  features: {
+    title: "Ce que",
+    accent: "vous y trouverez",
+    lead:
+      "De courts jeux fondés sur des tâches classiques de la psychologie cognitive, classés selon la capacité qu'ils entraînent : mémoire, concentration, rapidité de pensée, logique et intelligence émotionnelle.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 jeux cérébraux",
+        body:
+          "Test de Stroop, tables de Schulte, Matrice mentale, sudoku, anagrammes, Lire les visages et bien d'autres. Chacun entraîne la mémoire, la concentration, la rapidité, la logique ou l'intelligence émotionnelle. 13 jeux sont gratuits et le resteront, les autres font partie de Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Un programme quotidien de cinq minutes",
+        body: "Des séances courtes, un programme pour chaque jour et des rappels que vous réglez vous-même. Construisez votre série sans sacrifier votre soirée.",
+      },
+      {
+        icon: "users",
+        title: "Des duels avec vos amis",
+        body:
+          "Dans le défi du jour de l'Arène, tout le monde résout la même tâche ; en duel en direct, vous affrontez vos amis. Disponible sur Android.",
+      },
+      {
+        icon: "target",
+        title: "Une difficulté qui s'adapte",
+        body:
+          "La plupart des jeux comptent jusqu'à 80 niveaux. Quand ça va bien, le niveau monte ; quand ça coince, il redescend : assez exigeant pour ne pas ennuyer, sans jamais vous bloquer.",
+      },
+      {
+        icon: "trophy",
+        title: "Séries, XP et succès",
+        body: "Plus de 100 succès, des séries quotidiennes et des points d'expérience rendent votre régularité visible.",
+      },
+      {
+        icon: "shield",
+        title: "Sans publicité, 41 langues",
+        body:
+          "Aucune publicité entre deux jeux. L'application existe en 41 langues, de l'anglais et l'espagnol au finnois, à l'hindi et au thaï.",
+      },
+    ],
+  },
+  faq: {
+    title: "Questions fréquentes",
+    lead: "Des réponses courtes. Si quelque chose n'est pas clair, vous en saurez plus sur la {support}.",
+    supportLink: "page d'aide",
+    items: [
+      {
+        q: "Combien de temps faut-il ?",
+        a: "Une séance dure environ cinq minutes : choisissez n'importe quel jeu ou suivez le programme du jour. Si l'envie vous prend, jouez plus longtemps.",
+      },
+      {
+        q: "Est-ce vraiment fondé sur la science ?",
+        a: "Les jeux reposent sur des tâches classiques de la psychologie cognitive : test de Stroop, tables de Schulte, exercices de temps de réaction et de mémoire de travail. Brainura est une application d'entraînement et de loisir, pas un dispositif médical, et nous ne prétendons pas qu'elle détecte, soigne ou prévient une quelconque maladie.",
+      },
+      {
+        q: "Combien coûte l'application ?",
+        a: "L'installation est gratuite. 13 jeux sont gratuits et le resteront. Les autres font partie de Premium, un abonnement que vous pouvez prendre au mois ou à l'année sur Android. Les prix dépendent du pays et sont affichés dans le store (aux États-Unis, par exemple, 5,99 $ par mois ou 21,99 $ par an). L'application iPhone est pour l'instant gratuite.",
+      },
+      {
+        q: "Faut-il créer un compte ?",
+        a: "Non. Il n'y a pas d'inscription : ouvrez l'application et commencez. La plupart des jeux fonctionnent hors ligne ; l'Arène et quelques autres fonctions demandent une connexion internet.",
+      },
+      {
+        q: "La progression se synchronise-t-elle entre iPhone et Android ?",
+        a: "Pas encore. Brainura n'a pas de comptes, donc votre progression reste sur l'appareil où vous l'avez obtenue. Les abonnements s'achètent via Apple ou Google : un achat sur une plateforme ne passe donc pas automatiquement sur l'autre.",
+      },
+      {
+        q: "À qui s'adresse l'application ?",
+        a: "À toute personne qui cherche un court entraînement cérébral quotidien. La difficulté va de facile à très difficile : les débutants comme les amateurs de casse-tête trouvent leur niveau.",
+      },
+      {
+        q: "Qu'est-ce que l'extension Chrome ?",
+        a: "Une extension gratuite avec 6 jeux pour une courte pause cérébrale pendant le travail. Installez-la depuis le Chrome Web Store avec le bouton ci-dessus.",
+      },
+    ],
+  },
+  cta: {
+    title: "Commencez aujourd'hui votre première séance de cinq minutes",
+    body: "L'installation est gratuite. 13 jeux sont gratuits et le resteront.",
+    play: "Disponible sur Google Play",
+    apple: "Télécharger dans l'App Store",
+    chrome: "Ajouter l'extension Chrome",
+    help: "Besoin d'aide ? {link}.",
+    helpLink: "Contactez l'assistance",
+  },
+  catalog: {
+    title: "Tests, jeux et articles",
+    lead: "Essayez l'entraînement cérébral directement dans votre navigateur et découvrez comment il fonctionne.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

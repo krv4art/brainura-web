@@ -85,7 +85,18 @@ const WORDS_IT = [
   "montagna", "ombrello", "cavallo", "tartaruga", "biscotto", "orologio", "telefono", "quaderno",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT };
+// Français (02.12.2026) : mots sans accents (saisie au clavier) et sans autre anagramme courante
+// (exclus : chien/niche, lapin/alpin, cahier/chaire, camion/manioc, maison/aimons, lampe/palme, lion/loin, sucre/sucer).
+const WORDS_FR = [
+  "jardin", "bouteille", "citron", "cheval", "tortue", "girafe", "papillon", "montagne", "chocolat", "fromage",
+  "poisson", "crayon", "bougie", "couteau", "fourchette", "cuisine", "voiture", "avion", "bateau", "parapluie",
+  "chapeau", "manteau", "chaussure", "lunettes", "horloge", "miroir", "tambour", "violon", "guitare", "trompette",
+  "citrouille", "carotte", "oignon", "biscuit", "nuage", "soleil", "hiver", "printemps", "dimanche", "famille",
+  "chemin", "tomate", "banane", "pomme", "tigre", "renard", "abeille", "mouton", "baleine", "dauphin",
+  "pingouin", "escargot", "valise", "boussole", "lanterne", "aventure", "ballon", "coussin", "marteau", "pinceau",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR };
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -203,7 +214,19 @@ const IT: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
+const FR: Strings = {
+  words: (n) => `${n} ${n <= 1 ? "mot" : "mots"}`,
+  best: "Record :",
+  start: "Commencer · 60 s",
+  result: (n) => `${n} ${n <= 1 ? "mot" : "mots"} en 60 s – encore une fois`,
+  skip: "Passer",
+  clear: "Effacer",
+  answerWas: (w) => `Le mot était « ${w} »`,
+  hint: "Formez un maximum de mots à partir des lettres mélangées en 60 secondes. Touchez les lettres dans l'ordre ou tapez le mot au clavier. Si vous bloquez, passez : le temps continue de tourner, alors ne vous attardez pas sur un seul mot.",
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

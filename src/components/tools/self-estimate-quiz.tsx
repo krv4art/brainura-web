@@ -292,7 +292,42 @@ const IT: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
+const FR: Strings = {
+  title: "À vous : estimez d'abord votre score",
+  intro: "Dix courtes questions de logique et de culture générale. Avant de commencer, estimez combien vous en réussirez. À la fin, vous verrez l'écart entre l'estimation et le résultat.",
+  start: "Commencer",
+  estimateQ: "Combien de ces 10 questions pensez-vous réussir ?",
+  estimateHint: "Choisissez un nombre. Il n'y a pas de mauvaise estimation.",
+  progress: (i, n) => `Question ${i} sur ${n}`,
+  resultTitle: "Votre estimation et votre résultat",
+  guessed: "Estimé",
+  scored: "Obtenu",
+  verdict: {
+    over: (d) => `Votre estimation a dépassé le résultat de ${d} ${d <= 1 ? "réponse" : "réponses"}.`,
+    under: (d) => `Votre estimation est restée en dessous du résultat de ${d} ${d <= 1 ? "réponse" : "réponses"}.`,
+    close: "Votre estimation était à une réponse près du résultat, au plus. C'est une autoévaluation précise.",
+  },
+  why: "Un seul quiz en dit peu sur vous : l'effet décrit des moyennes sur beaucoup de personnes, et dix questions restent une mesure grossière. Ce qui est utile, c'est l'habitude de confronter le sentiment d'assurance à un résultat.",
+  review: "Réponses",
+  yourAnswer: "Votre réponse",
+  correct: "bonne réponse",
+  again: "Encore une fois",
+  privacy: "Vos réponses ne sont ni envoyées ni enregistrées.",
+  questions: [
+    { q: "Un cahier et un stylo coûtent ensemble 1,10 €. Le cahier coûte 1,00 € de plus que le stylo. Combien coûte le stylo ?", options: ["10 centimes", "5 centimes", "1 centime", "15 centimes"], answer: 1 },
+    { q: "5 imprimantes impriment 5 pages en 5 minutes. Combien de temps faut-il à 100 imprimantes pour imprimer 100 pages ?", options: ["100 minutes", "20 minutes", "5 minutes", "1 minute"], answer: 2 },
+    { q: "Une tache d'algues sur un étang double chaque jour. Le 48e jour, elle couvre tout l'étang. Quel jour en couvrait-elle la moitié ?", options: ["Le 24e jour", "Le 47e jour", "Le 36e jour", "Le 46e jour"], answer: 1 },
+    { q: "Quelle est la planète la plus proche du Soleil ?", options: ["Vénus", "Mars", "Mercure", "La Terre"], answer: 2 },
+    { q: "« Toutes les roses sont des fleurs. Certaines fleurs fanent vite. Donc certaines roses fanent vite. » La conclusion découle-t-elle des prémisses ?", options: ["Oui, elle est forcément vraie", "Non, elle n'en découle pas", "Seulement en été", "Oui, s'il y a beaucoup de roses"], answer: 1 },
+    { q: "Quel nombre vient ensuite : 2, 6, 12, 20, 30, … ?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "La mère d'Anne a quatre enfants : Printemps, Été et Automne. Comment s'appelle le quatrième ?", options: ["Hiver", "Anne", "Saison", "Impossible à savoir"], answer: 1 },
+    { q: "Une horloge indique 3 h 15. Quel angle forment l'aiguille des heures et celle des minutes ?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Une pièce équilibrée est tombée cinq fois de suite sur pile. Quelle est la probabilité d'obtenir pile au lancer suivant ?", options: ["Moins de 50 %", "Exactement 50 %", "Plus de 50 %", "Environ 3 %"], answer: 1 },
+    { q: "L'année-lumière est une unité de…", options: ["temps", "distance", "vitesse", "luminosité"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

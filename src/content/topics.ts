@@ -322,6 +322,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "I giochi per la mente aiutano davvero, usiamo solo il 10% del cervello, esistono gli stili di apprendimento? Affermazioni popolari messe a confronto con i dati.",
     },
   },
+  fr: {
+    // 02.12.2026 : rubriques d'après les mots-clés principaux des articles (mémoire de travail, Dunning-Kruger, Pomodoro).
+    memory: {
+      slug: "memoire",
+      name: "Mémoire",
+      h1: "Mémoire : comment elle fonctionne et comment mieux s'en servir",
+      title: "Mémoire : articles sur le fonctionnement de la mémoire",
+      description: "Mémoire de travail, à court et à long terme, oubli et techniques de mémorisation, expliqués simplement, avec la source de chaque affirmation.",
+    },
+    attention: {
+      slug: "concentration",
+      name: "Attention et concentration",
+      h1: "Attention et concentration : ce qui aide vraiment à rester concentré",
+      title: "Attention et concentration : articles",
+      description: "Comment fonctionne l'attention, pourquoi le multitâche fait perdre du temps et quelles techniques de concentration la recherche soutient.",
+    },
+    thinking: {
+      slug: "comment-fonctionne-la-pensee",
+      name: "Comment fonctionne la pensée",
+      h1: "Comment fonctionne la pensée : biais cognitifs, heuristiques et intuition",
+      title: "Comment fonctionne la pensée : les biais cognitifs expliqués",
+      description: "Biais cognitifs, raccourcis mentaux et intuition : ce que la psychologie sait de notre façon de penser, avec de petites expériences à faire sur soi.",
+    },
+    reading: {
+      slug: "lecture",
+      name: "Lecture et apprentissage",
+      h1: "Lecture et apprentissage : vitesse, compréhension, mémorisation",
+      title: "Vitesse de lecture, compréhension et apprentissage",
+      description: "Combien de mots par minute lit un adulte, si la lecture rapide fonctionne et comment apprendre plus efficacement, d'après la recherche sur la lecture.",
+    },
+    myths: {
+      slug: "idees-recues-sur-le-cerveau",
+      name: "Idées reçues sur le cerveau",
+      h1: "Idées reçues sur le cerveau : ce que dit la recherche",
+      title: "Idées reçues sur le cerveau à l'épreuve des faits",
+      description: "Les jeux cérébraux aident-ils vraiment, n'utilise-t-on que 10 % du cerveau, les styles d'apprentissage existent-ils ? Des affirmations populaires confrontées aux données.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

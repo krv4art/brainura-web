@@ -180,7 +180,19 @@ const IT: Strings = {
   board: "Griglia di numeri. Sposta le tessere con le frecce.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
+const FR: Strings = {
+  score: "Points",
+  best: "Record",
+  start: "Commencer",
+  newGame: "Nouvelle partie",
+  over: (s) => `Plus aucun coup possible · ${s} points – encore une fois`,
+  won: "Vous avez atteint 2048 !",
+  keepGoing: "Continuer à jouer",
+  hint: "Déplacez toutes les tuiles avec les flèches ou d'un glissement du doigt. Deux tuiles portant le même nombre fusionnent en une seule. Anticipez quelques coups : gardez la plus grande tuile dans un coin et construisez vers elle.",
+  board: "Grille de nombres. Déplacez les tuiles avec les flèches.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

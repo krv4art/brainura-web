@@ -337,7 +337,44 @@ const IT: Strings = {
     `Ogni risposta giusta aggiunge ${m === "grid" ? "una casella" : "una cifra"}. Per ogni lunghezza hai due tentativi; dopo due errori di fila il test finisce. Il tuo span migliore viene salvato su questo dispositivo.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
+const FR: Strings = {
+  modes: { digits: "Chiffres", backwards: "Chiffres à l'envers", grid: "Séquence de cases" },
+  modeGroup: "Mode du test",
+  best: "Record :",
+  length: "Longueur",
+  lastTry: " · dernier essai",
+  unit: (m, n) => `${n} ${m === "grid" ? "cases" : "chiffres"}`,
+  unitWord: (m) => (m === "grid" ? "cases" : "chiffres"),
+  cell: (n) => `Case ${n}`,
+  typeInOrder: "Tapez les chiffres dans le même ordre",
+  typeReverse: "Tapez les chiffres dans l'ordre inverse",
+  check: "Vérifier",
+  tapInOrder: (d, t) => `Touchez les cases dans le même ordre (${d}/${t})`,
+  intro: {
+    grid: "Les cases s'allument l'une après l'autre. Touchez-les ensuite dans le même ordre.",
+    backwards: "Les chiffres apparaissent un par un. Tapez-les ensuite à l'envers : 4 7 1 devient 174.",
+    digits: "Les chiffres apparaissent un par un. Tapez-les ensuite dans le même ordre.",
+  },
+  start: "Commencer",
+  correct: "Exact !",
+  notQuite: "Pas tout à fait",
+  next: (w) => `Suivant : ${w}.`,
+  sequenceWas: "La séquence était",
+  cellsOrder: " (cases numérotées de gauche à droite, de haut en bas)",
+  oneMore: (w) => `. Encore un essai avec ${w}.`,
+  cont: "Continuer",
+  yourSpan: "Votre empan mnésique",
+  tryAgain: "Encore une fois",
+  typical: {
+    digits: "La plupart des adultes retiennent dans l'ordre de 6 à 8 chiffres.",
+    backwards: "À l'envers, c'est plus difficile : la plupart des adultes arrivent à 4 à 6 chiffres.",
+    grid: "Dans ce type de tâche de séquence, la plupart des adultes reproduisent de 5 à 7 cases.",
+  },
+  note: (m) =>
+    `Chaque bonne réponse ajoute ${m === "grid" ? "une case" : "un chiffre"}. Vous avez deux essais par longueur ; après deux erreurs de suite, le test s'arrête. Votre meilleur empan est enregistré sur cet appareil.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

@@ -169,7 +169,24 @@ const IT: Strings = {
   challenge: "Riesci a fare meglio?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT };
+const FR: Strings = {
+  size: "Cartes :",
+  pairs: (n) => `${n} paires`,
+  moves: (n) => `${n} ${n <= 1 ? "coup" : "coups"}`,
+  found: (d, t) => `Paires ${d}/${t}`,
+  best: "Record :",
+  start: "Commencer",
+  result: (m, s) => `${m} ${m <= 1 ? "coup" : "coups"} · ${s} s – encore une fois`,
+  hint: "Retournez deux cartes à la fois. Les paires identiques restent visibles, les autres se retournent. Retenez où se trouve chaque image et videz la grille en un minimum de coups.",
+  card: "Carte",
+  sec: "s",
+  name: "Paires de cartes",
+  stat: (m, s) => `${m} ${m <= 1 ? "coup" : "coups"} · ${s} s`,
+  share: (m, s) => `Paires de cartes : toutes les paires trouvées en ${m} ${m <= 1 ? "coup" : "coups"} et ${s} s 🧠 Saurez-vous faire mieux ?`,
+  challenge: "Saurez-vous faire mieux ?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR };
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
