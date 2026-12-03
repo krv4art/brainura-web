@@ -778,6 +778,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Game trí tuệ có giúp ích không, có thật ta chỉ dùng 10% bộ não, có tồn tại phong cách học tập không? Các quan niệm phổ biến đối chiếu với dữ liệu.",
     },
   },
+  da: {
+    // 03.12.2026: rubrikker efter artiklernes hovedsøgeord (arbejdshukommelse, Dunning-Kruger-effekten, Pomodoro-teknikken, hurtiglæsning).
+    memory: {
+      slug: "hukommelse",
+      name: "Hukommelse",
+      h1: "Hukommelse: hvordan den virker, og hvordan du bruger den bedre",
+      title: "Hukommelse: artikler om, hvordan hukommelsen virker",
+      description: "Arbejdshukommelse, korttids- og langtidshukommelse, glemsel og husketeknikker, letlæst forklaret og med forskning bag hver påstand.",
+    },
+    attention: {
+      slug: "koncentration",
+      name: "Opmærksomhed og koncentration",
+      h1: "Opmærksomhed og koncentration: det, der faktisk hjælper",
+      title: "Opmærksomhed og koncentration: artikler",
+      description: "Hvordan opmærksomhed virker, hvorfor multitasking koster tid, og hvilke koncentrationsteknikker forskningen bakker op om.",
+    },
+    thinking: {
+      slug: "hvordan-vi-taenker",
+      name: "Hvordan vi tænker",
+      h1: "Hvordan vi tænker: tankefejl, tommelfingerregler og intuition",
+      title: "Hvordan vi tænker: kognitive bias forklaret",
+      description: "Tankefejl, mentale genveje og intuition: hvad psykologien ved, med små eksperimenter, du selv kan lave.",
+    },
+    reading: {
+      slug: "laesning",
+      name: "Læsning og læring",
+      h1: "Læsning og læring: tempo, forståelse, hukommelse",
+      title: "Hurtiglæsning, forståelse og læring",
+      description: "Virker hurtiglæsning, hvordan bevæger øjnene sig hen over linjen, og hvordan lærer man smartere, ifølge læseforskningen.",
+    },
+    myths: {
+      slug: "myter-om-hjernen",
+      name: "Myter om hjernen",
+      h1: "Myter om hjernen: hvad forskningen siger",
+      title: "Myter om hjernen holdt op mod fakta",
+      description: "Hjælper hjernetræning, bruger vi kun 10 % af hjernen, findes der læringsstile? Populære påstande holdt op mod data.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

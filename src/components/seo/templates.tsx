@@ -138,7 +138,7 @@ export function ArticlePage(
       }
       ld={[
         articleLd({
-          headline: props.h1,
+          headline: props.h1.replace(/\u00AD/g, ""), // мягкий перенос в H1 — только для вёрстки
           description: props.description,
           path: props.path,
           published: props.published,

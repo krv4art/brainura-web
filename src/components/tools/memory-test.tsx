@@ -784,7 +784,44 @@ const VI: Strings = {
     `Sau mỗi câu trả lời đúng, dãy dài thêm ${m === "grid" ? "một ô" : "một chữ số"}. Mỗi độ dài có hai lần thử; sai hai lần liên tiếp thì test kết thúc. Kết quả tốt nhất được lưu trên thiết bị này.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI};
+const DA: Strings = {
+  modes: { digits: "Cifre", backwards: "Cifre baglæns", grid: "Felter i rækkefølge" },
+  modeGroup: "Testtype",
+  best: "Rekord:",
+  length: "Længde",
+  lastTry: " · sidste forsøg",
+  unit: (m, n) => `${n} ${m === "grid" ? (n === 1 ? "felt" : "felter") : (n === 1 ? "ciffer" : "cifre")}`,
+  unitWord: (m) => (m === "grid" ? "felter" : "cifre"),
+  cell: (n) => `Felt ${n}`,
+  typeInOrder: "Skriv cifrene i samme rækkefølge",
+  typeReverse: "Skriv cifrene i omvendt rækkefølge",
+  check: "Tjek",
+  tapInOrder: (d, t) => `Tryk på felterne i samme rækkefølge (${d}/${t})`,
+  intro: {
+    grid: "Felterne lyser op ét ad gangen. Tryk derefter på dem i samme rækkefølge.",
+    backwards: "Cifrene vises ét ad gangen. Skriv dem derefter baglæns: 4 7 1 bliver til 174.",
+    digits: "Cifrene vises ét ad gangen. Skriv dem derefter i samme rækkefølge.",
+  },
+  start: "Start",
+  correct: "Rigtigt!",
+  notQuite: "Næsten",
+  next: (w) => `Næste: ${w}.`,
+  sequenceWas: "Rækkefølgen var",
+  cellsOrder: " (felterne talt fra venstre mod højre, oppefra og ned)",
+  oneMore: (w) => `. Ét forsøg mere med ${w}.`,
+  cont: "Fortsæt",
+  yourSpan: "Dit hukommelsesspænd",
+  tryAgain: "En gang til",
+  typical: {
+    digits: "De fleste voksne husker 6 til 8 cifre i den rigtige rækkefølge.",
+    backwards: "Baglæns er sværere: de fleste voksne klarer 4 til 6 cifre.",
+    grid: "I den slags rækkefølgeopgaver gentager de fleste voksne 5 til 7 felter.",
+  },
+  note: (m) =>
+    `Hvert rigtigt svar lægger ${m === "grid" ? "et felt" : "et ciffer"} til. Du har to forsøg pr. længde; to fejl i træk afslutter testen. Dit bedste spænd gemmes på denne enhed.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

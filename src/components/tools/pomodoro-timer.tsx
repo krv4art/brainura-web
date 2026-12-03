@@ -544,7 +544,33 @@ const VI: Strings = {
   note: "Chạy trong tab này, kể cả khi không có mạng và không cần đăng ký. Cài đặt và số pomodoro hôm nay chỉ được lưu trong trình duyệt của bạn.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI};
+const DA: Strings = {
+  phase: { focus: "Fokus", short: "Kort pause", long: "Lang pause" },
+  tab: { focus: "Arbejde", short: "Pause", long: "Lang pause" },
+  start: "Start",
+  pause: "Pause",
+  resume: "Fortsæt",
+  reset: "Nulstil",
+  skip: "Spring over",
+  settings: "Indstillinger",
+  done: "Færdig",
+  focusMin: "Arbejde, minutter",
+  shortMin: "Kort pause, minutter",
+  longMin: "Lang pause, minutter",
+  longEvery: "Lang pause efter",
+  sound: "Lyd ved slut",
+  restore: "Tilbage til 25 / 5 / 15",
+  today: (n) => `${n} ${n === 1 ? "pomodoro" : "pomodoroer"} i dag`,
+  cycle: (i, n) => `Pomodoro ${i} af ${n}`,
+  ended: {
+    focus: "Pomodoro færdig. Tid til en pause.",
+    short: "Pausen er slut. Skal vi tage den næste pomodoro?",
+    long: "Den lange pause er slut. Start en ny runde, når du er klar.",
+  },
+  note: "Virker offline i denne fane, uden tilmelding. Indstillingerne og dagens tæller bliver i din browser.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

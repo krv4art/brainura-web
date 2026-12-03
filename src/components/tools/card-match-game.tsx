@@ -376,7 +376,24 @@ const VI: Strings = {
   challenge: "Bạn có vượt qua được không?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI};
+const DA: Strings = {
+  size: "Kort:",
+  pairs: (n) => `${n} par`,
+  moves: (n) => `${n} ${n === 1 ? "træk" : "træk"}`,
+  found: (d, t) => `Par ${d}/${t}`,
+  best: "Rekord:",
+  start: "Start",
+  result: (m, s) => `${m} træk · ${s} sek. – en gang til`,
+  hint: "Vend to kort ad gangen. Ens billeder bliver liggende med billedsiden op, resten vendes om igen. Husk, hvor hvert billede lå, og ryd bordet på så få træk som muligt.",
+  card: "Kort",
+  sec: "sek.",
+  name: "Vendespil",
+  stat: (m, s) => `${m} træk · ${s} sek.`,
+  share: (m, s) => `Vendespil: alle par på ${m} træk og ${s} sek. 🧠 Kan du gøre det bedre?`,
+  challenge: "Kan du gøre det bedre?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

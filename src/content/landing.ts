@@ -2391,7 +2391,130 @@ const VI: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI };
+const DA: Landing = {
+  meta: {
+    title: "Brainura – Træn hjernen 5 minutter om dagen",
+    description:
+      "Træn hjernen fem minutter om dagen: 26 korte spil til hjernetræning for hukommelse, koncentration, tænkehastighed og logik. 41 sprog, dagsplan, streaks, uden reklamer.",
+  },
+  badge: "26 spil til hjernetræning · Uden reklamer",
+  h1: { before: "Træn hjernen ", nowrap: "5 minutter", accent: " om dagen", after: "." },
+  lead:
+    "Brainura er en samling korte spil til hjernetræning, der træner hukommelse, koncentration, hurtighed og logik. Spil selv eller udfordr dine venner, følg en dagsplan, og se din streak vokse. Uden reklamer.",
+  stores: {
+    playTop: "Hent på",
+    playName: "Google Play",
+    appleTop: "Hent i",
+    appleName: "App Store",
+    chromeTop: "Føj til Chrome",
+    chromeName: "Chrome-udvidelse",
+    note: "Gratis at installere · 13 spil er gratis og bliver ved med at være det",
+  },
+  areas: ["Hukommelse", "Koncentration", "Tænkehastighed", "Logik", "Følelsesmæssig intelligens"],
+  screenshots: {
+    title: "Sådan ser det ud",
+    lead: "Et kig ind i Android-appen: daglig træning, Arenaen, spilkataloget og belønninger.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Din daglige træning på 5 minutter" },
+      { src: "/screenshots/shot-2.jpg", caption: "Live-dueller med venner" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 spil, et til hver evne" },
+      { src: "/screenshots/shot-4.jpg", caption: "Niveauer, der vokser med dig" },
+      { src: "/screenshots/shot-5.jpg", caption: "Saml XP, lås præstationer op" },
+    ],
+  },
+  features: {
+    title: "Det her",
+    accent: "finder du i appen",
+    lead:
+      "Korte spil bygget på klassiske opgaver fra kognitiv psykologi, ordnet efter den evne, de træner: hukommelse, koncentration, tænkehastighed, logik og følelsesmæssig intelligens.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 spil til hjernetræning",
+        body:
+          "Stroop-test, Schulte-tavler, Huskegitter, sudoku, anagrammer, Gæt følelsen og mange flere. Hvert spil træner hukommelse, koncentration, hurtighed, logik eller følelsesmæssig intelligens. 13 spil er gratis og bliver ved med at være det; resten hører til Premium.",
+      },
+      {
+        icon: "timer",
+        title: "En dagsplan på fem minutter",
+        body: "Korte sessioner, en plan for hver dag og påmindelser, når du vil have dem. Byg din streak uden at ofre aftenen.",
+      },
+      {
+        icon: "users",
+        title: "Dueller med venner",
+        body:
+          "I Arenaens daglige udfordring løser alle den samme opgave; i en live-duel spiller du direkte mod dine venner. Findes på Android.",
+      },
+      {
+        icon: "target",
+        title: "Sværhedsgrad, der tilpasser sig",
+        body:
+          "De fleste spil har op til 80 niveauer. Går det godt, stiger niveauet; går det trægt, falder det: svært nok til ikke at blive kedeligt, uden blindgyder.",
+      },
+      {
+        icon: "trophy",
+        title: "Streaks, XP og præstationer",
+        body: "Over 100 præstationer, daglige streaks og erfaringspoint gør din regelmæssighed synlig.",
+      },
+      {
+        icon: "shield",
+        title: "Uden reklamer, 41 sprog",
+        body:
+          "Ingen reklamer mellem spillene. Appen findes på 41 sprog, fra engelsk og spansk til finsk, hindi og thai.",
+      },
+    ],
+  },
+  faq: {
+    title: "Ofte stillede spørgsmål",
+    lead: "Korte svar. Finder du ikke dit, så kig på {support}.",
+    supportLink: "hjælpesiden",
+    items: [
+      {
+        q: "Hvor lang tid tager det?",
+        a: "En session tager omkring fem minutter: vælg det spil, du har lyst til, eller følg dagsplanen. Har du mere tid, kan du spille længere.",
+      },
+      {
+        q: "Er det virkelig videnskabeligt?",
+        a: "Spillene bygger på klassiske opgaver fra kognitiv psykologi: Stroop-testen, Schulte-tavler, øvelser for reaktionstid og arbejdshukommelse. Brainura er en app til træning og afslapning, ikke medicinsk udstyr, og vi påstår ikke, at den opdager, behandler eller forebygger nogen sygdom.",
+      },
+      {
+        q: "Hvad koster appen?",
+        a: "Den er gratis at installere. 13 spil er gratis og bliver ved med at være det. Resten hører til Premium, et abonnement, som du på Android kan tage per måned eller per år. Priserne varierer fra land til land og vises i butikken (i USA for eksempel 5,99 USD om måneden eller 21,99 USD om året). iPhone-appen er gratis lige nu.",
+      },
+      {
+        q: "Skal jeg have en konto?",
+        a: "Nej. Ingen tilmelding: åbn appen, og kom i gang. De fleste spil virker offline; Arenaen og et par andre funktioner kræver internet.",
+      },
+      {
+        q: "Bliver fremskridtene synkroniseret mellem iPhone og Android?",
+        a: "Ikke endnu. Brainura har ingen konti, så fremskridtene bliver på den enhed, hvor du har spillet. Abonnementer købes gennem Apple eller Google, så et køb på den ene platform følger ikke automatisk med til den anden.",
+      },
+      {
+        q: "Hvem er appen til?",
+        a: "Alle, der vil have en kort daglig hjernetræning. Sværhedsgraden går fra let til meget svær: både begyndere og garvede gådeløsere finder deres niveau.",
+      },
+      {
+        q: "Hvad er Chrome-udvidelsen?",
+        a: "En gratis udvidelse med 6 spil til en kort hjernepause i løbet af arbejdsdagen. Du installerer den fra Chrome Web Store med knappen ovenfor.",
+      },
+    ],
+  },
+  cta: {
+    title: "Tag din første session på fem minutter i dag",
+    body: "Gratis at installere. 13 spil er gratis og bliver ved med at være det.",
+    play: "Hent på Google Play",
+    apple: "Hent i App Store",
+    chrome: "Føj Chrome-udvidelsen til",
+    help: "Brug for hjælp? {link}.",
+    helpLink: "Kontakt os",
+  },
+  catalog: {
+    title: "Tests, spil og artikler",
+    lead: "Prøv hjernetræning direkte i browseren, og se, hvordan det fungerer.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

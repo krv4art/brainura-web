@@ -265,7 +265,19 @@ const VI: Strings = {
   sec: "giây",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI};
+const DA: Strings = {
+  grid: "Gitter:",
+  find: "Find",
+  errors: (n) => `Fejl ${n}`,
+  best: (n) => `Rekord ${n}×${n}:`,
+  result: (secs, e) => `${secs} sek. · ${e} fejl – en gang til`,
+  start: (n) => `Start ${n}×${n}`,
+  hint: (total) =>
+    `Tryk på tallene fra 1 til ${total} i rækkefølge. Hold blikket så meget som muligt i midten af tabellen, og find det næste tal med dit perifere syn.`,
+  sec: "sek.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

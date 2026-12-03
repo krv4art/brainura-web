@@ -325,7 +325,19 @@ const VI: Strings = {
   board: "Bảng số. Trượt các ô bằng phím mũi tên.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI};
+const DA: Strings = {
+  score: "Point",
+  best: "Rekord",
+  start: "Start",
+  newGame: "Nyt spil",
+  over: (s) => `Ikke flere træk · ${s} point – en gang til`,
+  won: "Du nåede 2048!",
+  keepGoing: "Spil videre",
+  hint: "Skub alle brikker med piletasterne eller ved at swipe. To brikker med samme tal smelter sammen til én. Tænk et par træk frem: hold den største brik i et hjørne, og byg op mod den.",
+  board: "Spilleplade med tal. Skub brikkerne med piletasterne.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

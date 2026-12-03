@@ -519,7 +519,31 @@ const VI: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI};
+// Dansk: Rød / Grøn / Blå / Gul — Grøn og Gul begynder begge med G, derfor tasterne 1–4.
+const DA: Strings = {
+  colors: {
+    red: { label: "Rød", hotkey: "1" },
+    green: { label: "Grøn", hotkey: "2" },
+    blue: { label: "Blå", hotkey: "3" },
+    yellow: { label: "Gul", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Et farveord vises i farvet blæk. Klik på ",
+    "blækkets farve",
+    `, ikke på ordet. ${n} ord, så hurtigt og præcist du kan. Tastatur: ${keys}.`,
+  ],
+  start: "Start Stroop-testen",
+  effect: "Din Stroop-effekt",
+  matching: "Ens",
+  mismatched: "Forskellige",
+  accuracy: "Præcision",
+  again: "En gang til",
+  explain: "Stroop-effekten er, hvor meget langsommere du svarer, når ordet og blækket ikke passer sammen. Kun rigtige svar tæller.",
+  smallest: "Din mindste effekt indtil nu:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
