@@ -988,6 +988,70 @@ const SV: Ui = {
   },
 };
 
+const RO: Ui = {
+  nav: { home: "Acasă", features: "Funcții", games: "Jocuri", tests: "Teste", learn: "Articole", support: "Ajutor", download: "Descarcă", menu: "Meniu" },
+  footer: {
+    brainGames: "Jocuri pentru minte",
+    brainTests: "Teste cognitive",
+    learn: "Articole",
+    privacy: "Politica de confidențialitate",
+    terms: "Termeni de utilizare",
+    support: "Ajutor",
+    rights: "Toate drepturile rezervate.",
+  },
+  faq: "Întrebări frecvente",
+  sources: "Surse",
+  tryNext: "Încercați și",
+  store: { play: "Descărcați de pe Google Play", appStore: "Descărcați din App Store", chrome: "Adăugați în Chrome", note: "Gratuit · fără reclame · fără cont" },
+  article: {
+    team: "Echipa Brainura",
+    minRead: (n) => `${n} min de citit`,
+    toc: "În acest articol",
+    takeaways: "Pe scurt",
+    updated: "Actualizat",
+  },
+  blocks: { callout: { tip: "Sfat", note: "Bine de știut", warning: "Atenție" }, myth: "Mit", fact: "Ce spune cercetarea" },
+  hub: {
+    homeTitle: "Jocuri pentru minte și teste cognitive",
+    homeLead: "Teste online gratuite, jocuri scurte pentru minte și articole clare despre memorie, atenție și citire.",
+    testsTitle: "Teste cognitive online gratuite",
+    testsLead: "Teste scurte bazate pe sarcini clasice din psihologia cognitivă: test de memorie, test de reacție, testul Stroop și tabelul Schulte. Fără înregistrare.",
+    gamesTitle: "Jocuri pentru minte pentru adulți",
+    gamesLead: "Jocuri zilnice scurte pentru memorie, atenție, viteză și logică în aplicația Brainura. Pe unele le jucați direct aici, cu reguli și sfaturi.",
+    learnTitle: "Articole",
+    learnLead: "Articole clare despre memorie, atenție și citire, cu cercetarea din spatele fiecărei afirmații: citire rapidă, memoria de lucru, efectul Dunning-Kruger.",
+    takeTest: "Faceți testul",
+    read: "Citiți",
+    about: "Aflați mai mult",
+  },
+  game: {
+    free: "Gratuit în aplicație",
+    premium: "Joc Premium",
+    howToPlay: (n) => `Cum se joacă: ${n}`,
+    playIn: (n) => `Jucați în Brainura: ${n}`,
+    playInBody: "Unul dintre cele 26 de jocuri scurte pentru minte, cu niveluri care se adaptează la dumneavoastră. Cinci minute pe zi, fără reclame și fără cont.",
+    playHere: (n) => `${n}: jucați online aici`,
+  },
+  skills: { Memory: "Memorie", Attention: "Atenție", Speed: "Viteză", Logic: "Logică", Language: "Limbaj", Emotions: "Emoții" },
+  download: {
+    title: "Cinci minute pe zi pentru creier",
+    body: "Brainura are 26 de jocuri scurte pentru memorie, atenție, viteză și logică, fără reclame și fără promisiuni mari.",
+  },
+  promo: {
+    title: "Mai multe jocuri pentru minte în aplicație",
+    body: "Brainura are 26 de jocuri scurte pentru memorie, atenție, viteză și logică, un plan zilnic și niveluri care se adaptează. 13 jocuri sunt gratuite.",
+  },
+  notFound: { title: "Pagina nu a fost găsită", body: "Această pagină nu există sau a fost mutată.", home: "Înapoi acasă" },
+  consent: {
+    text: "Folosim cookie-uri Google Analytics ca să vedem ce pagini sunt utile. Nu le folosim pentru reclame.",
+    accept: "Accept",
+    decline: "Refuz",
+    more: "Politica de confidențialitate",
+    settings: "Setări cookie-uri",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -1003,5 +1067,6 @@ export const UI: Record<Locale, Ui> = {
   tr: TR,
   cs: CS,
   sv: SV,
+  ro: RO,
   qa: EN,
 };

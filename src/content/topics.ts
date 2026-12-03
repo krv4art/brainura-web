@@ -588,6 +588,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Hjälper hjärngympa, använder vi bara 10 % av hjärnan, finns inlärningsstilar? Populära påståenden jämförda med data.",
     },
   },
+  ro: {
+    // 02.12.2026: rubrici după cuvintele-cheie principale ale articolelor (memoria de lucru, efectul Dunning-Kruger, pomodoro, citire rapidă).
+    memory: {
+      slug: "memorie",
+      name: "Memorie",
+      h1: "Memoria: cum funcționează și cum o folosiți mai bine",
+      title: "Memoria: articole despre cum funcționează",
+      description: "Memoria de lucru, de scurtă și de lungă durată, uitarea și tehnicile de memorare, explicate clar, cu cercetarea din spatele fiecărei afirmații.",
+    },
+    attention: {
+      slug: "atentie",
+      name: "Atenție și concentrare",
+      h1: "Atenție și concentrare: ce ajută cu adevărat",
+      title: "Atenție și concentrare: articole",
+      description: "Cum funcționează atenția, de ce multitaskingul costă timp și ce tehnici de concentrare sunt susținute de cercetare.",
+    },
+    thinking: {
+      slug: "cum-gandim",
+      name: "Cum gândim",
+      h1: "Cum gândim: erori cognitive, scurtături și intuiție",
+      title: "Cum gândim: erorile cognitive explicate",
+      description: "Erori de gândire, scurtături mentale și intuiție: ce știe psihologia, cu mici experimente pe care le puteți încerca acasă.",
+    },
+    reading: {
+      slug: "citire",
+      name: "Citire și învățare",
+      h1: "Citire și învățare: viteză, înțelegere, memorare",
+      title: "Citire rapidă, înțelegere și învățare",
+      description: "Funcționează citirea rapidă, cum se mișcă ochii pe rând și cum să învățați mai inteligent: după cercetarea despre citire.",
+    },
+    myths: {
+      slug: "mituri-despre-creier",
+      name: "Mituri despre creier",
+      h1: "Mituri despre creier: ce spune cercetarea",
+      title: "Mituri despre creier puse față în față cu datele",
+      description: "Ajută jocurile pentru minte, folosim doar 10% din creier, există stiluri de învățare? Afirmații populare comparate cu datele.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

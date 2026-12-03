@@ -7,6 +7,7 @@
 // Длина растёт на 1 после верного ответа. На каждой длине две попытки: вторая
 // ошибка подряд завершает тест. Результат = самая длинная верно повторённая длина.
 
+import { countRo } from "@/lib/plural-ro";
 import { pluralCs } from "@/lib/plural-cs";
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
@@ -598,7 +599,44 @@ const SV: Strings = {
     `Varje rätt svar lägger till ${m === "grid" ? "en ruta" : "en siffra"}. Du har två försök per längd; två fel i rad avslutar testet. Ditt bästa spann sparas på den här enheten.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV};
+const RO: Strings = {
+  modes: { digits: "Cifre", backwards: "Cifre invers", grid: "Șir de pătrate" },
+  modeGroup: "Modul testului",
+  best: "Record:",
+  length: "Lungime",
+  lastTry: " · ultima încercare",
+  unit: (m, n) => (m === "grid" ? countRo(n, "pătrat", "pătrate") : countRo(n, "cifră", "cifre")),
+  unitWord: (m) => (m === "grid" ? "pătrate" : "cifre"),
+  cell: (n) => `Pătratul ${n}`,
+  typeInOrder: "Scrieți cifrele în aceeași ordine",
+  typeReverse: "Scrieți cifrele în ordine inversă",
+  check: "Verificați",
+  tapInOrder: (d, t) => `Atingeți pătratele în aceeași ordine (${d}/${t})`,
+  intro: {
+    grid: "Pătratele se aprind unul câte unul. Apoi atingeți-le în aceeași ordine.",
+    backwards: "Cifrele apar una câte una. Apoi scrieți-le invers: 4 7 1 devine 174.",
+    digits: "Cifrele apar una câte una. Apoi scrieți-le în aceeași ordine.",
+  },
+  start: "Start",
+  correct: "Corect!",
+  notQuite: "Aproape",
+  next: (w) => `Urmează: ${w}.`,
+  sequenceWas: "Șirul era",
+  cellsOrder: " (pătratele numărate de la stânga la dreapta, de sus în jos)",
+  oneMore: (w) => `. Încă o încercare cu ${w}.`,
+  cont: "Continuați",
+  yourSpan: "Capacitatea memoriei",
+  tryAgain: "Încă o dată",
+  typical: {
+    digits: "Majoritatea adulților rețin între 6 și 8 cifre în ordinea corectă.",
+    backwards: "Invers e mai greu: majoritatea adulților ajung la 4–6 cifre.",
+    grid: "În astfel de sarcini de ordine, majoritatea adulților repetă 5–7 pătrate.",
+  },
+  note: (m) =>
+    `Fiecare răspuns corect adaugă ${m === "grid" ? "un pătrat" : "o cifră"}. Aveți două încercări pentru fiecare lungime; două greșeli la rând încheie testul. Cel mai bun rezultat se salvează pe acest dispozitiv.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

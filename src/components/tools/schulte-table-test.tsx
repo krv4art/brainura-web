@@ -4,6 +4,7 @@
 // по «Start», ошибки считаются, но не останавливают. Точка в центре — ориентир
 // для взгляда (держать его в центре и искать периферийным зрением).
 
+import { countRo } from "@/lib/plural-ro";
 import { pluralCs } from "@/lib/plural-cs";
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
@@ -204,7 +205,19 @@ const SV: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV};
+const RO: Strings = {
+  grid: "Tabel:",
+  find: "Găsiți",
+  errors: (n) => `Greșeli ${n}`,
+  best: (n) => `Record ${n}×${n}:`,
+  result: (secs, e) => `${secs} s · ${countRo(e, "greșeală", "greșeli")} – încă o dată`,
+  start: (n) => `Start ${n}×${n}`,
+  hint: (total) =>
+    `Atingeți numerele de la 1 la ${total} în ordine. Țineți privirea cât mai mult în centrul tabelului și căutați următorul număr cu vederea periferică.`,
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

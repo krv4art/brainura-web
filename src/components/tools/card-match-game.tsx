@@ -5,6 +5,7 @@
 // меньшее число ходов. Ход = открытая пара карточек. Рекорд — меньше ходов на
 // каждом размере поля. Раскладка — только по «Начать» (SSR без случайности).
 
+import { countRo } from "@/lib/plural-ro";
 import { pluralCs } from "@/lib/plural-cs";
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
@@ -290,7 +291,24 @@ const SV: Strings = {
   challenge: "Klarar du det bättre?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV};
+const RO: Strings = {
+  size: "Cărți:",
+  pairs: (n) => countRo(n, "pereche", "perechi"),
+  moves: (n) => countRo(n, "mutare", "mutări"),
+  found: (d, t) => `Perechi ${d}/${t}`,
+  best: "Record:",
+  start: "Start",
+  result: (m, s) => `${countRo(m, "mutare", "mutări")} · ${s} s – încă o dată`,
+  hint: "Întoarceți câte două cărți. Imaginile identice rămân descoperite, celelalte se întorc la loc. Țineți minte unde era fiecare imagine și goliți tabla din cât mai puține mutări.",
+  card: "Carte",
+  sec: "s",
+  name: "Perechi de cărți",
+  stat: (m, s) => `${countRo(m, "mutare", "mutări")} · ${s} s`,
+  share: (m, s) => `Perechi de cărți: toate perechile în ${countRo(m, "mutare", "mutări")} și ${s} s 🧠 Puteți mai bine?`,
+  challenge: "Puteți mai bine?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

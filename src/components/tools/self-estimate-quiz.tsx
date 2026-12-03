@@ -7,6 +7,7 @@
 // Вопросы свои (логика и общая эрудиция), с одним бесспорным ответом. Ответы никуда не уходят:
 // ни на сервер, ни в аналитику, ни в localStorage.
 
+import { countRo } from "@/lib/plural-ro";
 import { pluralCs } from "@/lib/plural-cs";
 import { useState } from "react";
 import type { Locale } from "@/lib/i18n";
@@ -539,7 +540,42 @@ const SV: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV};
+const RO: Strings = {
+  title: "Încercați: estimați mai întâi scorul",
+  intro: "Zece întrebări scurte de logică și cultură generală. Înainte să începeți, estimați la câte veți răspunde corect. La final vedeți diferența dintre estimare și scor.",
+  start: "Start",
+  estimateQ: "La câte dintre cele 10 întrebări credeți că veți răspunde corect?",
+  estimateHint: "Alegeți un număr. Nu există estimare greșită.",
+  progress: (i, n) => `Întrebarea ${i} din ${n}`,
+  resultTitle: "Estimarea și scorul dumneavoastră",
+  guessed: "Estimat",
+  scored: "Obținut",
+  verdict: {
+    over: (d) => `Estimarea a fost cu ${countRo(d, "răspuns", "răspunsuri")} peste scor.`,
+    under: (d) => `Estimarea a fost cu ${countRo(d, "răspuns", "răspunsuri")} sub scor.`,
+    close: "Estimarea s-a abătut de la scor cu cel mult un răspuns. Este o autoevaluare precisă.",
+  },
+  why: "Un singur test spune puțin despre dumneavoastră: efectul descrie medii pentru mulți oameni, iar zece întrebări sunt o măsurătoare grosieră. Util este obiceiul de a compara senzația de siguranță cu un rezultat.",
+  review: "Răspunsuri",
+  yourAnswer: "Răspunsul dumneavoastră",
+  correct: "corect",
+  again: "Încă o dată",
+  privacy: "Răspunsurile nu sunt trimise nicăieri și nu sunt salvate.",
+  questions: [
+    { q: "Un caiet și un pix costă împreună 11 lei. Caietul costă cu 10 lei mai mult decât pixul. Cât costă pixul?", options: ["1 leu", "50 de bani", "10 bani", "1,50 lei"], answer: 1 },
+    { q: "5 imprimante tipăresc 5 pagini în 5 minute. În cât timp tipăresc 100 de imprimante 100 de pagini?", options: ["100 de minute", "20 de minute", "5 minute", "1 minut"], answer: 2 },
+    { q: "Algele de pe un lac se dublează în fiecare zi. În ziua 48 acoperă tot lacul. În ce zi acopereau jumătate?", options: ["Ziua 24", "Ziua 47", "Ziua 36", "Ziua 46"], answer: 1 },
+    { q: "Care planetă este cea mai apropiată de Soare?", options: ["Venus", "Marte", "Mercur", "Pământul"], answer: 2 },
+    { q: "„Toți trandafirii sunt flori. Unele flori se ofilesc repede. Deci unii trandafiri se ofilesc repede.” Rezultă concluzia din premise?", options: ["Da, trebuie să fie adevărată", "Nu, nu rezultă", "Doar vara", "Da, dacă sunt mulți trandafiri"], answer: 1 },
+    { q: "Ce număr urmează: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Mama Anei are patru copii: Primăvara, Vara și Toamna. Cum se numește al patrulea?", options: ["Iarna", "Ana", "Anotimp", "Nu se poate ști"], answer: 1 },
+    { q: "Un ceas arată ora 3:15. Ce unghi fac limba orară și cea a minutelor?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "O monedă corectă a căzut de cinci ori la rând cap. Care e probabilitatea de cap la următoarea aruncare?", options: ["Sub 50%", "Exact 50%", "Peste 50%", "Aproximativ 3%"], answer: 1 },
+    { q: "Anul-lumină este o unitate de…", options: ["timp", "distanță", "viteză", "luminozitate"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

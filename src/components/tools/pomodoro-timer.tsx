@@ -7,6 +7,7 @@
 // Время считаем от момента окончания (endAt), а не тиками: фоновая вкладка троттлит таймеры,
 // и счёт тиками отставал бы. Настройки и счётчик — только в localStorage, без сервера.
 
+import { countRo } from "@/lib/plural-ro";
 import { pluralCs } from "@/lib/plural-cs";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
@@ -413,7 +414,33 @@ const SV: Strings = {
   note: "Fungerar offline i den här fliken, utan registrering. Inställningarna och dagens räknare stannar i din webbläsare.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV};
+const RO: Strings = {
+  phase: { focus: "Concentrare", short: "Pauză scurtă", long: "Pauză lungă" },
+  tab: { focus: "Lucru", short: "Pauză", long: "Pauză lungă" },
+  start: "Start",
+  pause: "Pauză",
+  resume: "Continuați",
+  reset: "Resetați",
+  skip: "Săriți",
+  settings: "Setări",
+  done: "Gata",
+  focusMin: "Lucru, minute",
+  shortMin: "Pauză scurtă, minute",
+  longMin: "Pauză lungă, minute",
+  longEvery: "Pauză lungă după",
+  sound: "Sunet la final",
+  restore: "Înapoi la 25 / 5 / 15",
+  today: (n) => `${countRo(n, "pomodoro", "pomodoro")} azi`,
+  cycle: (i, n) => `Pomodoro ${i} din ${n}`,
+  ended: {
+    focus: "Pomodoro încheiat. E timpul pentru o pauză.",
+    short: "Pauza s-a terminat. Treceți la următorul pomodoro?",
+    long: "Pauza lungă s-a terminat. Începeți o nouă rundă când doriți.",
+  },
+  note: "Funcționează offline în această filă, fără înregistrare. Setările și contorul de azi rămân doar în browserul dumneavoastră.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

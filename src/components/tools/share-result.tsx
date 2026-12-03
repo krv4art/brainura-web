@@ -180,7 +180,18 @@ const SV: Strings = {
   copied: "Kopierat!",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV};
+const RO: Strings = {
+  done: "Gata!",
+  record: "Record personal nou! 🏆",
+  nudge: "Credeți că cineva poate mai bine? Provocați-l.",
+  cta: "Provocați",
+  again: "Încă o dată",
+  via: "Trimiteți provocarea:",
+  copy: "Copiați",
+  copied: "Copiat!",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO};
 
 export interface ShareResultProps {
   lang: Locale;

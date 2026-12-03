@@ -1776,7 +1776,130 @@ const SV: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV };
+const RO: Landing = {
+  meta: {
+    title: "Brainura – Antrenați-vă mintea 5 minute pe zi",
+    description:
+      "Antrenați-vă mintea cinci minute pe zi: 26 de jocuri scurte pentru memorie, atenție, viteza gândirii și logică. 41 de limbi, plan zilnic, serii, fără reclame.",
+  },
+  badge: "26 de jocuri pentru minte · Fără reclame",
+  h1: { before: "Antrenați-vă mintea ", nowrap: "5 minute", accent: " pe zi", after: "." },
+  lead:
+    "Brainura este o colecție de jocuri scurte pentru minte care antrenează memoria, atenția, viteza și logica. Jucați în ritmul dumneavoastră sau provocați-vă prietenii, urmați un plan zilnic și vedeți cum crește seria. Fără reclame.",
+  stores: {
+    playTop: "Descărcați de pe",
+    playName: "Google Play",
+    appleTop: "Descărcați din",
+    appleName: "App Store",
+    chromeTop: "Adăugați în Chrome",
+    chromeName: "Extensie Chrome",
+    note: "Instalare gratuită · 13 jocuri sunt gratuite și vor rămâne așa",
+  },
+  areas: ["Memorie", "Atenție", "Viteza gândirii", "Logică", "Inteligență emoțională"],
+  screenshots: {
+    title: "Cum arată",
+    lead: "O privire în aplicația pentru Android: antrenamentul zilnic, Arena, catalogul de jocuri și recompensele.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Antrenamentul zilnic de 5 minute" },
+      { src: "/screenshots/shot-2.jpg", caption: "Dueluri live cu prietenii" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 de jocuri, câte unul pentru fiecare abilitate" },
+      { src: "/screenshots/shot-4.jpg", caption: "Niveluri care cresc odată cu dumneavoastră" },
+      { src: "/screenshots/shot-5.jpg", caption: "Câștigați XP, deblocați realizări" },
+    ],
+  },
+  features: {
+    title: "Ce găsiți",
+    accent: "în aplicație",
+    lead:
+      "Jocuri scurte bazate pe sarcini clasice din psihologia cognitivă, grupate după abilitatea pe care o antrenează: memorie, atenție, viteza gândirii, logică și inteligență emoțională.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 de jocuri pentru minte",
+        body:
+          "Testul Stroop, Tabelele Schulte, Matricea minții, sudoku, anagrame, Ghicește emoția și multe altele. Fiecare joc antrenează memoria, atenția, viteza, logica sau inteligența emoțională. 13 jocuri sunt gratuite și vor rămâne așa; restul fac parte din Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Un plan zilnic de cinci minute",
+        body: "Sesiuni scurte, un plan pentru fiecare zi și mementouri la ora aleasă de dumneavoastră. Construiți-vă seria fără să vă sacrificați seara.",
+      },
+      {
+        icon: "users",
+        title: "Dueluri cu prietenii",
+        body:
+          "În provocarea zilnică din Arenă, toți rezolvă aceeași sarcină; într-un duel live jucați direct cu prietenii. Disponibil pe Android.",
+      },
+      {
+        icon: "target",
+        title: "Dificultate care se adaptează",
+        body:
+          "Majoritatea jocurilor au până la 80 de niveluri. Când merge bine, nivelul urcă; când e greu, coboară: destul de provocator ca să nu vă plictisiți și fără fundături.",
+      },
+      {
+        icon: "trophy",
+        title: "Serii, XP și realizări",
+        body: "Peste 100 de realizări, serii zilnice și puncte de experiență vă fac regularitatea vizibilă.",
+      },
+      {
+        icon: "shield",
+        title: "Fără reclame, 41 de limbi",
+        body:
+          "Nicio reclamă între jocuri. Aplicația este disponibilă în 41 de limbi, de la engleză și spaniolă până la finlandeză, hindi și thailandeză.",
+      },
+    ],
+  },
+  faq: {
+    title: "Întrebări frecvente",
+    lead: "Răspunsuri scurte. Dacă nu găsiți ce căutați, vedeți {support}.",
+    supportLink: "pagina de ajutor",
+    items: [
+      {
+        q: "Cât timp durează?",
+        a: "O sesiune durează în jur de cinci minute: alegeți orice joc sau urmați planul zilnic. Dacă aveți chef, jucați mai mult.",
+      },
+      {
+        q: "Este cu adevărat bazat pe știință?",
+        a: "Jocurile se bazează pe sarcini clasice din psihologia cognitivă: testul Stroop, tabelele Schulte, exerciții pentru timpul de reacție și memoria de lucru. Brainura este o aplicație de antrenament și relaxare, nu un dispozitiv medical, și nu afirmăm că depistează, tratează sau previne vreo boală.",
+      },
+      {
+        q: "Cât costă aplicația?",
+        a: "Instalarea este gratuită. 13 jocuri sunt gratuite și vor rămâne așa. Restul fac parte din Premium, un abonament lunar sau anual pe Android. Prețurile diferă de la o țară la alta și apar în magazin (în SUA, de exemplu, 5,99 USD pe lună sau 21,99 USD pe an). Aplicația pentru iPhone este deocamdată gratuită.",
+      },
+      {
+        q: "Am nevoie de cont?",
+        a: "Nu. Fără înregistrare: deschideți aplicația și începeți. Majoritatea jocurilor funcționează offline; pentru Arenă și alte câteva funcții e nevoie de internet.",
+      },
+      {
+        q: "Progresul se sincronizează între iPhone și Android?",
+        a: "Încă nu. Brainura nu are conturi, așa că progresul rămâne pe dispozitivul pe care l-ați făcut. Abonamentele se cumpără prin Apple sau Google, deci o achiziție pe o platformă nu se transferă automat pe cealaltă.",
+      },
+      {
+        q: "Pentru cine este aplicația?",
+        a: "Pentru oricine vrea un antrenament zilnic scurt pentru creier. Dificultatea merge de la ușor la foarte greu: își găsesc nivelul atât începătorii, cât și pasionații de puzzle-uri.",
+      },
+      {
+        q: "Ce este extensia Chrome?",
+        a: "O extensie gratuită cu 6 jocuri pentru o pauză scurtă pentru minte în timpul lucrului. O instalați din Chrome Web Store cu butonul de mai sus.",
+      },
+    ],
+  },
+  cta: {
+    title: "Începeți astăzi prima sesiune de cinci minute",
+    body: "Instalarea este gratuită. 13 jocuri sunt gratuite și vor rămâne așa.",
+    play: "Descărcați de pe Google Play",
+    apple: "Descărcați din App Store",
+    chrome: "Adăugați extensia Chrome",
+    help: "Aveți nevoie de ajutor? {link}.",
+    helpLink: "Scrieți-ne",
+  },
+  catalog: {
+    title: "Teste, jocuri și articole",
+    lead: "Încercați antrenamentul pentru minte direct în browser și vedeți cum funcționează.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

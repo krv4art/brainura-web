@@ -7,6 +7,7 @@
 // другая анаграмма-слово (garden/danger, ракета/карета): иначе верный ответ
 // засчитался бы как ошибка. Рекорд — больше слов за раунд.
 
+import { countRo } from "@/lib/plural-ro";
 import { pluralCs } from "@/lib/plural-cs";
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
@@ -151,7 +152,17 @@ const WORDS_SV = [
   "snögubbe", "vulkan", "planet", "komet", "slott", "kyrka", "nyckel", "spegel", "fotboll", "sjöstjärna",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV};
+// Română (02.12.2026): cuvinte fără altă anagramă uzuală (excluse între altele lampă/palmă, ardei).
+const WORDS_RO = [
+  "telefon", "umbrelă", "lămâie", "căpșună", "banană", "ananas", "cactus", "chitară", "baterie", "canapea",
+  "pernă", "covor", "ceas", "ochelari", "rucsac", "valiză", "busolă", "bibliotecă", "ciocolată", "clătită",
+  "morcov", "castravete", "cartof", "ceapă", "varză", "elefant", "girafă", "pinguin", "broască", "fluture",
+  "iepure", "zebră", "crocodil", "veveriță", "arici", "bufniță", "avion", "bicicletă", "rachetă", "balon",
+  "cameră", "trompetă", "vioară", "tobă", "mănușă", "fular", "curcubeu", "vulcan", "planetă", "cometă",
+  "castel", "biserică", "cheie", "oglindă", "minge", "pădure", "munte", "zăpadă", "copac", "floare",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -341,7 +352,19 @@ const SV: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV};
+const RO: Strings = {
+  words: (n) => countRo(n, "cuvânt", "cuvinte"),
+  best: "Record:",
+  start: "Start · 60 s",
+  result: (n) => `${countRo(n, "cuvânt", "cuvinte")} în 60 s – încă o dată`,
+  skip: "Sari peste",
+  clear: "Șterge",
+  answerWas: (w) => `Cuvântul era „${w}”`,
+  hint: "Formați cât mai multe cuvinte din literele amestecate în 60 de secunde. Atingeți literele în ordine sau scrieți cuvântul. Dacă vă blocați, săriți peste: timpul curge, nu zăboviți la un singur cuvânt.",
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

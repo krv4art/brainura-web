@@ -6,6 +6,7 @@
 // новая плитка: 2 (90 %) или 4. Счёт = сумма всех слияний. Управление:
 // стрелки/WASD, когда поле в фокусе, и свайпы. Рекорд — лучший счёт.
 
+import { countRo } from "@/lib/plural-ro";
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
 import { loadBest, saveBest } from "./storage";
@@ -264,7 +265,19 @@ const SV: Strings = {
   board: "Spelplan med tal. Skjut brickorna med piltangenterna.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV};
+const RO: Strings = {
+  score: "Puncte",
+  best: "Record",
+  start: "Start",
+  newGame: "Joc nou",
+  over: (s) => `Nu mai sunt mutări · ${countRo(s, "punct", "puncte")} – încă o dată`,
+  won: "Ați ajuns la 2048!",
+  keepGoing: "Continuați",
+  hint: "Mutați toate plăcuțele cu săgețile sau prin glisare. Două plăcuțe cu același număr se unesc într-una. Gândiți câteva mutări înainte: țineți plăcuța cea mai mare într-un colț și construiți spre ea.",
+  board: "Tablă cu numere. Mutați plăcuțele cu săgețile.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

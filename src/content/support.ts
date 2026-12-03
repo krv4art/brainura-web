@@ -505,7 +505,41 @@ const SV: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV };
+const RO: Support = {
+  meta: { title: "Ajutor", description: "Ajutor pentru Brainura: scrieți-ne un e-mail sau găsiți răspunsul la întrebările frecvente. Anularea abonamentului, restabilirea achizițiilor, rambursări." },
+  h1: { before: "Vă ajutăm ", accent: "cu plăcere" },
+  lead: "Majoritatea răspunsurilor sunt mai jos. Dacă nu îl găsiți pe al dumneavoastră, scrieți-ne un e-mail: răspundem într-o zi lucrătoare.",
+  email: { title: "Ajutor prin e-mail", body: "Scrieți-ne oricând la adresa de mai jos: citim fiecare mesaj." },
+  faqTitle: "Întrebări frecvente",
+  items: [
+    {
+      q: "Cum îmi anulez abonamentul?",
+      a: "Abonamentele se gestionează în App Store (iOS) și Google Play (Android). Pe iPhone: Configurări → numele dumneavoastră → Abonamente → Brainura → Anulați abonamentul. Pe Android: Google Play → pictograma profilului → Plăți și abonamente → Abonamente → Brainura → Anulați abonamentul. Premium rămâne activ până la sfârșitul perioadei plătite.",
+    },
+    {
+      q: "Am cumpărat Premium, dar nu funcționează în aplicație.",
+      a: `Deschideți ecranul Premium din Brainura și atingeți „Restabiliți achizițiile”. Dacă nu ajută, închideți complet aplicația și deschideți-o din nou. Tot nimic? Scrieți la ${SUPPORT_EMAIL} și atașați chitanța: rezolvăm în 24 de ore.`,
+    },
+    {
+      q: "Pot muta progresul între iPhone și Android?",
+      a: "Încă nu. Brainura nu are conturi, așa că progresul rămâne pe dispozitivul pe care l-ați făcut. Abonamentele se cumpără prin Apple sau Google, deci o achiziție pe o platformă nu se transferă automat pe cealaltă.",
+    },
+    {
+      q: "Ce se întâmplă cu datele mele dacă șterg aplicația?",
+      a: `Ștergerea aplicației șterge tot ce este salvat pe dispozitiv. Dacă vreți să ștergeți progresul fără să ștergeți aplicația, deschideți Setări → „Zonă periculoasă” → „Resetați progresul”. Dacă vreți să ștergeți și datele sincronizate cu serverul nostru, scrieți la ${SUPPORT_EMAIL} cu subiectul „Data Deletion Request”: le ștergem în 30 de zile. Pentru că Brainura nu are conturi, menționați porecla din aplicație, dacă ați setat una: ne ajută să vă găsim datele.`,
+    },
+    {
+      q: "Cum îmi primesc banii înapoi?",
+      a: "Rambursările pentru abonamente sunt gestionate direct de Apple și Google: reportaproblem.apple.com (iOS) sau play.google.com/store/account (Android). De obicei se rambursează perioadele de facturare nefolosite. Nu putem rambursa noi direct achizițiile din App Store sau Google Play.",
+    },
+    {
+      q: "Este Brainura potrivită pentru vârstnici sau în caz de demență?",
+      a: "Brainura este o aplicație de antrenament și relaxare, nu un dispozitiv medical. Nu este destinată depistării, tratării sau vindecării tulburărilor cognitive. Dacă vă îngrijorează memoria sau gândirea, discutați cu medicul de familie.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

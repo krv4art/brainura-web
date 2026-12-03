@@ -401,7 +401,31 @@ const SV: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV};
+// Română: Roșu / Verde / Albastru / Galben — inițiale diferite, taste R V A G.
+const RO: Strings = {
+  colors: {
+    red: { label: "Roșu", hotkey: "r" },
+    green: { label: "Verde", hotkey: "v" },
+    blue: { label: "Albastru", hotkey: "a" },
+    yellow: { label: "Galben", hotkey: "g" },
+  },
+  intro: (n, keys) => [
+    "Un nume de culoare apare scris cu cerneală colorată. Faceți clic pe ",
+    "culoarea cernelii",
+    `, nu pe cuvânt. ${n} de cuvinte, cât mai repede și mai corect. Tastatură: ${keys}.`,
+  ],
+  start: "Începeți testul Stroop",
+  effect: "Efectul Stroop",
+  matching: "Potrivite",
+  mismatched: "Nepotrivite",
+  accuracy: "Precizie",
+  again: "Încă o dată",
+  explain: "Efectul Stroop arată cu cât răspundeți mai încet când cuvântul și culoarea cernelii nu se potrivesc. Se numără doar răspunsurile corecte.",
+  smallest: "Cel mai mic efect de până acum:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
