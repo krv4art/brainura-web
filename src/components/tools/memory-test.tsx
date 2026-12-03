@@ -747,7 +747,44 @@ const ID: Strings = {
     `Setelah setiap jawaban benar, urutan bertambah ${m === "grid" ? "satu kotak" : "satu angka"}. Di setiap panjang ada dua percobaan; dua kesalahan berturut-turut mengakhiri tes. Hasil terbaik tersimpan di perangkat ini.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
+const VI: Strings = {
+  modes: { digits: "Chữ số", backwards: "Chữ số ngược", grid: "Ô vuông" },
+  modeGroup: "Chế độ test",
+  best: "Kỷ lục:",
+  length: "Độ dài",
+  lastTry: " · lần thử cuối",
+  unit: (m, n) => (m === "grid" ? `${n} ô` : `${n} chữ số`),
+  unitWord: (m) => (m === "grid" ? "ô" : "chữ số"),
+  cell: (n) => `Ô ${n}`,
+  typeInOrder: "Gõ các chữ số theo đúng thứ tự",
+  typeReverse: "Gõ các chữ số theo thứ tự ngược lại",
+  check: "Kiểm tra",
+  tapInOrder: (d, t) => `Chạm các ô theo đúng thứ tự (${d}/${t})`,
+  intro: {
+    grid: "Các ô sáng lên lần lượt. Sau đó chạm lại các ô theo đúng thứ tự.",
+    backwards: "Các chữ số hiện ra lần lượt. Sau đó gõ ngược lại: 4 7 1 thành 174.",
+    digits: "Các chữ số hiện ra lần lượt. Sau đó gõ lại theo đúng thứ tự.",
+  },
+  start: "Bắt đầu",
+  correct: "Đúng rồi!",
+  notQuite: "Chưa đúng",
+  next: (w) => `Tiếp theo: ${w}.`,
+  sequenceWas: "Dãy đúng là:",
+  cellsOrder: " (ô được đánh số từ trái sang phải, từ trên xuống dưới)",
+  oneMore: (w) => `. Thêm một lần thử với ${w}.`,
+  cont: "Tiếp tục",
+  yourSpan: "Độ dài trí nhớ của bạn",
+  tryAgain: "Làm lại",
+  typical: {
+    digits: "Phần lớn người lớn nhớ được 6–8 chữ số theo đúng thứ tự.",
+    backwards: "Đọc ngược khó hơn: phần lớn người lớn đạt 4–6 chữ số.",
+    grid: "Với bài tập trình tự như thế này, phần lớn người lớn lặp lại được 5–7 ô.",
+  },
+  note: (m) =>
+    `Sau mỗi câu trả lời đúng, dãy dài thêm ${m === "grid" ? "một ô" : "một chữ số"}. Mỗi độ dài có hai lần thử; sai hai lần liên tiếp thì test kết thúc. Kết quả tốt nhất được lưu trên thiết bị này.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

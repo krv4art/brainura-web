@@ -518,7 +518,33 @@ const ID: Strings = {
   note: "Berjalan di tab ini, juga tanpa internet dan tanpa pendaftaran. Pengaturan dan hitungan hari ini hanya tersimpan di browser Anda.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
+const VI: Strings = {
+  phase: { focus: "Tập trung", short: "Nghỉ ngắn", long: "Nghỉ dài" },
+  tab: { focus: "Làm việc", short: "Nghỉ", long: "Nghỉ dài" },
+  start: "Bắt đầu",
+  pause: "Tạm dừng",
+  resume: "Tiếp tục",
+  reset: "Đặt lại",
+  skip: "Bỏ qua",
+  settings: "Cài đặt",
+  done: "Xong",
+  focusMin: "Làm việc, phút",
+  shortMin: "Nghỉ ngắn, phút",
+  longMin: "Nghỉ dài, phút",
+  longEvery: "Nghỉ dài sau:",
+  sound: "Âm báo khi hết giờ",
+  restore: "Khôi phục: 25 / 5 / 15",
+  today: (n) => `${n} pomodoro hôm nay`,
+  cycle: (i, n) => `Pomodoro ${i}/${n}`,
+  ended: {
+    focus: "Hết một pomodoro. Đến giờ nghỉ.",
+    short: "Hết giờ nghỉ. Sang pomodoro tiếp theo nhé?",
+    long: "Hết giờ nghỉ dài. Bắt đầu vòng mới khi bạn sẵn sàng.",
+  },
+  note: "Chạy trong tab này, kể cả khi không có mạng và không cần đăng ký. Cài đặt và số pomodoro hôm nay chỉ được lưu trong trình duyệt của bạn.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

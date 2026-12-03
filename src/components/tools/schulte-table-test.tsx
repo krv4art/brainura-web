@@ -253,7 +253,19 @@ const ID: Strings = {
   sec: "dtk",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
+const VI: Strings = {
+  grid: "Bảng:",
+  find: "Tìm:",
+  errors: (n) => `Lỗi: ${n}`,
+  best: (n) => `Kỷ lục ${n}×${n}:`,
+  result: (secs, e) => `${secs} giây · lỗi: ${e} – chơi lại`,
+  start: (n) => `Bắt đầu ${n}×${n}`,
+  hint: (total) =>
+    `Chạm các số từ 1 đến ${total} theo thứ tự. Cố giữ ánh mắt ở giữa bảng và tìm số tiếp theo bằng tầm nhìn ngoại vi.`,
+  sec: "giây",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

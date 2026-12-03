@@ -2268,7 +2268,130 @@ const ID: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID };
+const VI: Landing = {
+  meta: {
+    title: "Brainura – Luyện não 5 phút mỗi ngày",
+    description:
+      "Luyện não năm phút mỗi ngày: 26 trò chơi ngắn cho trí nhớ, sự chú ý, tốc độ tư duy và logic. 41 ngôn ngữ, chương trình mỗi ngày, chuỗi ngày, không quảng cáo.",
+  },
+  badge: "26 game trí tuệ · Không quảng cáo",
+  h1: { before: "Luyện não ", nowrap: "5 phút", accent: " mỗi ngày", after: "." },
+  lead:
+    "Brainura là bộ sưu tập game trí tuệ ngắn để rèn trí nhớ, sự chú ý, tốc độ và tư duy logic. Chơi theo nhịp của riêng bạn hoặc thách đấu bạn bè, theo chương trình mỗi ngày và nhìn chuỗi ngày của bạn dài thêm. Không quảng cáo.",
+  stores: {
+    playTop: "Tải trên",
+    playName: "Google Play",
+    appleTop: "Tải trên",
+    appleName: "App Store",
+    chromeTop: "Thêm vào Chrome",
+    chromeName: "Tiện ích Chrome",
+    note: "Cài đặt miễn phí · 13 trò chơi miễn phí mãi mãi",
+  },
+  areas: ["Trí nhớ", "Sự chú ý", "Tốc độ tư duy", "Logic", "Trí tuệ cảm xúc"],
+  screenshots: {
+    title: "Giao diện",
+    lead: "Lướt qua ứng dụng Android: bài luyện mỗi ngày, Đấu trường, kho trò chơi và phần thưởng.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Bài luyện 5 phút mỗi ngày" },
+      { src: "/screenshots/shot-2.jpg", caption: "Đấu trực tiếp với bạn bè" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 trò chơi cho mọi kỹ năng" },
+      { src: "/screenshots/shot-4.jpg", caption: "Cấp độ tự điều chỉnh theo bạn" },
+      { src: "/screenshots/shot-5.jpg", caption: "Tích XP, mở khóa thành tích" },
+    ],
+  },
+  features: {
+    title: "Có gì",
+    accent: "trong ứng dụng",
+    lead:
+      "Trò chơi ngắn dựa trên các thí nghiệm kinh điển của tâm lý học nhận thức, chia theo kỹ năng được rèn luyện: trí nhớ, sự chú ý, tốc độ tư duy, logic và trí tuệ cảm xúc.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 game trí tuệ",
+        body:
+          "Test Stroop, bảng Schulte, Ma trận trí nhớ, sudoku, đảo chữ, “Đoán cảm xúc” và nhiều trò khác. Mỗi trò rèn trí nhớ, sự chú ý, tốc độ, logic hoặc trí tuệ cảm xúc. 13 trò miễn phí mãi mãi; số còn lại thuộc Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Chương trình 5 phút mỗi ngày",
+        body: "Bài luyện ngắn, chương trình cho từng ngày và lời nhắc vào giờ bạn chọn. Giữ chuỗi ngày mà không phải hy sinh thời gian nghỉ.",
+      },
+      {
+        icon: "users",
+        title: "Thách đấu bạn bè",
+        body:
+          "Trong thử thách mỗi ngày của Đấu trường, mọi người giải cùng một đề; trong trận đấu trực tiếp, bạn chơi với bạn bè. Có trên Android.",
+      },
+      {
+        icon: "target",
+        title: "Độ khó thích ứng",
+        body:
+          "Phần lớn trò chơi có 80 cấp độ. Khi bạn chơi tốt, cấp độ tăng; khi gặp khó, cấp độ giảm: đủ thử thách để không chán, không có ngõ cụt.",
+      },
+      {
+        icon: "trophy",
+        title: "Chuỗi ngày, XP và thành tích",
+        body: "Hơn 100 thành tích, chuỗi ngày và điểm kinh nghiệm giúp bạn thấy rõ sự đều đặn của mình.",
+      },
+      {
+        icon: "shield",
+        title: "Không quảng cáo, 41 ngôn ngữ",
+        body:
+          "Không có quảng cáo giữa các trò chơi. Ứng dụng có 41 ngôn ngữ, từ tiếng Anh, tiếng Tây Ban Nha đến tiếng Phần Lan, tiếng Hindi và tiếng Thái.",
+      },
+    ],
+  },
+  faq: {
+    title: "Câu hỏi thường gặp",
+    lead: "Câu trả lời ngắn gọn. Nếu không thấy điều bạn cần, hãy xem {support}.",
+    supportLink: "trang hỗ trợ",
+    items: [
+      {
+        q: "Mỗi lần mất bao lâu?",
+        a: "Một buổi luyện khoảng năm phút: chọn trò bất kỳ hoặc theo chương trình mỗi ngày. Còn hứng thì cứ chơi tiếp.",
+      },
+      {
+        q: "Có thật sự dựa trên khoa học không?",
+        a: "Các trò chơi dựa trên những thí nghiệm kinh điển của tâm lý học nhận thức: test Stroop, bảng Schulte, đo thời gian phản ứng và trí nhớ làm việc. Brainura là ứng dụng luyện tập và giải trí, không phải thiết bị y tế, và chúng tôi không khẳng định ứng dụng phát hiện, điều trị hay phòng ngừa bệnh nào.",
+      },
+      {
+        q: "Ứng dụng giá bao nhiêu?",
+        a: "Cài đặt miễn phí. 13 trò chơi miễn phí mãi mãi. Số còn lại thuộc Premium, trên Android là gói tháng hoặc gói năm. Giá khác nhau theo quốc gia và hiển thị trong cửa hàng (ví dụ ở Mỹ là 5,99 USD mỗi tháng hoặc 21,99 USD mỗi năm). Ứng dụng iPhone hiện miễn phí.",
+      },
+      {
+        q: "Có cần tài khoản không?",
+        a: "Không. Không cần đăng ký: mở ứng dụng là bắt đầu được ngay. Phần lớn trò chơi chạy cả khi không có mạng; Đấu trường và một vài tính năng khác cần internet.",
+      },
+      {
+        q: "Tiến độ có đồng bộ giữa iPhone và Android không?",
+        a: "Hiện tại thì chưa. Brainura không dùng tài khoản, nên tiến độ được lưu trên thiết bị bạn chơi. Gói đăng ký do Apple hoặc Google quản lý, vì vậy gói mua trên một nền tảng không tự động chuyển sang nền tảng kia.",
+      },
+      {
+        q: "Ứng dụng dành cho ai?",
+        a: "Cho bất kỳ ai muốn luyện não ngắn mỗi ngày. Độ khó trải từ dễ đến rất khó: người mới lẫn người mê câu đố đều tìm được cấp độ của mình.",
+      },
+      {
+        q: "Tiện ích Chrome là gì?",
+        a: "Tiện ích miễn phí với 6 trò chơi để nghỉ ngắn cho đầu óc giữa giờ làm việc. Cài từ Chrome Web Store bằng nút ở trên.",
+      },
+    ],
+  },
+  cta: {
+    title: "Bắt đầu buổi luyện 5 phút đầu tiên ngay hôm nay",
+    body: "Cài đặt miễn phí. 13 trò chơi miễn phí mãi mãi.",
+    play: "Tải trên Google Play",
+    apple: "Tải trên App Store",
+    chrome: "Thêm tiện ích Chrome",
+    help: "Cần giúp đỡ? {link}.",
+    helpLink: "Liên hệ với chúng tôi",
+  },
+  catalog: {
+    title: "Bài test, trò chơi và bài viết",
+    lead: "Thử luyện não ngay trên trình duyệt và xem cách hoạt động.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

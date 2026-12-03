@@ -496,7 +496,30 @@ const ID: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
+const VI: Strings = {
+  colors: {
+    red: { label: "Đỏ", hotkey: "1" },
+    green: { label: "Xanh lá", hotkey: "2" },
+    blue: { label: "Xanh dương", hotkey: "3" },
+    yellow: { label: "Vàng", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Tên một màu hiện ra, được viết bằng mực màu. Hãy nhấp vào ",
+    "màu của mực",
+    `, không phải chữ. ${n} từ, càng nhanh và chính xác càng tốt. Bàn phím: ${keys}.`,
+  ],
+  start: "Bắt đầu test Stroop",
+  effect: "Hiệu ứng Stroop",
+  matching: "Cùng màu",
+  mismatched: "Khác màu",
+  accuracy: "Độ chính xác",
+  again: "Làm lại",
+  explain: "Hiệu ứng Stroop cho thấy bạn trả lời chậm hơn bao nhiêu khi chữ và màu mực không khớp. Chỉ tính câu trả lời đúng.",
+  smallest: "Hiệu ứng nhỏ nhất đến nay:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

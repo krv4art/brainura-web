@@ -740,6 +740,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Apakah game asah otak membantu, benarkah kita hanya memakai 10% otak, adakah gaya belajar? Klaim populer dibandingkan dengan data.",
     },
   },
+  vi: {
+    // 03.12.2026: chuyên mục theo từ khóa chính của bài viết (trí nhớ làm việc, Dunning-Kruger, Pomodoro, đọc nhanh).
+    memory: {
+      slug: "tri-nho",
+      name: "Trí nhớ",
+      h1: "Trí nhớ: cách hoạt động và cách dùng tốt hơn",
+      title: "Trí nhớ: bài viết về cách hoạt động",
+      description: "Trí nhớ làm việc, trí nhớ ngắn hạn và dài hạn, quên và kỹ thuật ghi nhớ, giải thích dễ hiểu, có nghiên cứu cho từng nhận định.",
+    },
+    attention: {
+      slug: "tap-trung",
+      name: "Chú ý và tập trung",
+      h1: "Chú ý và tập trung: điều gì thật sự giúp ích",
+      title: "Chú ý và tập trung: bài viết",
+      description: "Sự chú ý hoạt động ra sao, vì sao làm nhiều việc cùng lúc tốn thời gian, và kỹ thuật tập trung nào được nghiên cứu ủng hộ.",
+    },
+    thinking: {
+      slug: "tu-duy",
+      name: "Cách chúng ta suy nghĩ",
+      h1: "Cách chúng ta suy nghĩ: thiên kiến, lối tắt và trực giác",
+      title: "Cách chúng ta suy nghĩ: thiên kiến nhận thức",
+      description: "Lỗi tư duy, lối tắt trong suy nghĩ và trực giác: tâm lý học biết gì, kèm thí nghiệm nhỏ bạn có thể tự thử ở nhà.",
+    },
+    reading: {
+      slug: "doc",
+      name: "Đọc và học",
+      h1: "Đọc và học: tốc độ, hiểu bài, ghi nhớ",
+      title: "Đọc nhanh, hiểu bài và việc học",
+      description: "Đọc nhanh có hiệu quả không, mắt di chuyển trên dòng chữ ra sao, và cách học thông minh hơn: dựa trên nghiên cứu về việc đọc.",
+    },
+    myths: {
+      slug: "lam-tuong-ve-nao",
+      name: "Lầm tưởng về não bộ",
+      h1: "Lầm tưởng về não bộ: nghiên cứu nói gì",
+      title: "Lầm tưởng về não bộ so với dữ liệu",
+      description: "Game trí tuệ có giúp ích không, có thật ta chỉ dùng 10% bộ não, có tồn tại phong cách học tập không? Các quan niệm phổ biến đối chiếu với dữ liệu.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

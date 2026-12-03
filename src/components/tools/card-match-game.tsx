@@ -359,7 +359,24 @@ const ID: Strings = {
   challenge: "Bisakah Anda mengalahkannya?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
+const VI: Strings = {
+  size: "Số thẻ:",
+  pairs: (n) => `${n} cặp`,
+  moves: (n) => `${n} lượt`,
+  found: (d, t) => `Cặp ${d}/${t}`,
+  best: "Kỷ lục:",
+  start: "Bắt đầu",
+  result: (m, s) => `${m} lượt · ${s} giây – chơi lại`,
+  hint: "Lật hai thẻ mỗi lượt. Hai hình giống nhau sẽ ở lại, các thẻ khác úp xuống. Ghi nhớ vị trí từng hình và dọn sạch bàn với ít lượt nhất.",
+  card: "Thẻ",
+  sec: "giây",
+  name: "Ghép thẻ",
+  stat: (m, s) => `${m} lượt · ${s} giây`,
+  share: (m, s) => `Ghép thẻ: tìm hết các cặp trong ${m} lượt và ${s} giây 🧠 Bạn có làm tốt hơn không?`,
+  challenge: "Bạn có vượt qua được không?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

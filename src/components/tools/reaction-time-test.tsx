@@ -298,7 +298,22 @@ const ID: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
+const VI: Strings = {
+  idle: ["Test phản xạ", "Nhấp hoặc chạm vào đây (hoặc nhấn phím cách) để bắt đầu. Chờ đến khi chuyển xanh rồi nhấp thật nhanh."],
+  wait: "Chờ đến khi chuyển xanh…",
+  go: "NHẤP!",
+  early: ["Sớm quá!", "Bạn nhấp trước khi chuyển xanh. Nhấp để làm lại lượt này."],
+  shown: (a, t) => `Lần ${a}/${t}. Nhấp để tiếp tục.`,
+  doneTitle: (avg) => `Trung bình ${avg} ms`,
+  doneSub: "Nhấp để thử lại.",
+  bestAvg: "Trung bình tốt nhất:",
+  fastest: "Nhanh nhất:",
+  slowest: "chậm nhất:",
+  deviceNote: "Thiết bị tự thêm độ trễ. Hãy so sánh kết quả trên cùng một thiết bị, đừng so với người khác.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

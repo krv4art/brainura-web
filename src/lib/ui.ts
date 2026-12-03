@@ -1244,6 +1244,70 @@ const ID: Ui = {
   },
 };
 
+const VI: Ui = {
+  nav: { home: "Trang chủ", features: "Tính năng", games: "Trò chơi", tests: "Bài test", learn: "Bài viết", support: "Hỗ trợ", download: "Tải về", menu: "Menu" },
+  footer: {
+    brainGames: "Game trí tuệ",
+    brainTests: "Test trí nhớ và khả năng tập trung",
+    learn: "Bài viết",
+    privacy: "Chính sách quyền riêng tư",
+    terms: "Điều khoản sử dụng",
+    support: "Hỗ trợ",
+    rights: "Bảo lưu mọi quyền.",
+  },
+  faq: "Câu hỏi thường gặp",
+  sources: "Nguồn",
+  tryNext: "Thử thêm",
+  store: { play: "Tải trên Google Play", appStore: "Tải trên App Store", chrome: "Thêm vào Chrome", note: "Miễn phí · không quảng cáo · không cần tài khoản" },
+  article: {
+    team: "Đội ngũ Brainura",
+    minRead: (n) => `${n} phút đọc`,
+    toc: "Mục lục",
+    takeaways: "Tóm tắt",
+    updated: "Cập nhật",
+  },
+  blocks: { callout: { tip: "Mẹo", note: "Cần biết", warning: "Lưu ý" }, myth: "Lầm tưởng", fact: "Nghiên cứu nói gì" },
+  hub: {
+    homeTitle: "Game trí tuệ và bài test nhận thức",
+    homeLead: "Bài test online miễn phí, game trí tuệ ngắn và bài viết dễ hiểu về trí nhớ, sự tập trung và việc đọc.",
+    testsTitle: "Bài test nhận thức online miễn phí",
+    testsLead: "Bài test ngắn dựa trên các thí nghiệm kinh điển của tâm lý học nhận thức: test trí nhớ, test phản xạ, test Stroop và bảng Schulte. Không cần đăng ký.",
+    gamesTitle: "Game trí tuệ cho người lớn",
+    gamesLead: "Trò chơi ngắn cho trí nhớ, sự chú ý, tốc độ và tư duy logic trong ứng dụng Brainura. Một số chơi được ngay tại đây, kèm luật chơi và mẹo.",
+    learnTitle: "Bài viết",
+    learnLead: "Bài viết dễ hiểu về trí nhớ, sự chú ý và việc đọc, có nghiên cứu cho từng nhận định: đọc nhanh, trí nhớ làm việc, hiệu ứng Dunning-Kruger.",
+    takeTest: "Làm bài test",
+    read: "Đọc",
+    about: "Tìm hiểu",
+  },
+  game: {
+    free: "Miễn phí trong ứng dụng",
+    premium: "Trò chơi Premium",
+    howToPlay: (n) => `Cách chơi: ${n}`,
+    playIn: (n) => `Chơi trên Brainura: ${n}`,
+    playInBody: "Một trong 26 game trí tuệ ngắn, với cấp độ tự điều chỉnh theo bạn. Năm phút mỗi ngày, không quảng cáo, không cần tài khoản.",
+    playHere: (n) => `${n}: chơi online tại đây`,
+  },
+  skills: { Memory: "Trí nhớ", Attention: "Chú ý", Speed: "Tốc độ", Logic: "Logic", Language: "Ngôn ngữ", Emotions: "Cảm xúc" },
+  download: {
+    title: "Năm phút mỗi ngày cho bộ não",
+    body: "Brainura có 26 trò chơi ngắn cho trí nhớ, sự chú ý, tốc độ và tư duy logic, không quảng cáo và không hứa hẹn viển vông.",
+  },
+  promo: {
+    title: "Thêm nhiều game trí tuệ trong ứng dụng",
+    body: "Brainura có 26 trò chơi ngắn cho trí nhớ, sự chú ý, tốc độ và tư duy logic, với chương trình mỗi ngày và cấp độ tự điều chỉnh theo bạn. 13 trò chơi miễn phí.",
+  },
+  notFound: { title: "Không tìm thấy trang", body: "Trang này không tồn tại hoặc đã được chuyển đi.", home: "Về trang chủ" },
+  consent: {
+    text: "Chúng tôi dùng cookie Google Analytics để biết trang nào hữu ích. Chúng tôi không dùng chúng cho quảng cáo.",
+    accept: "Đồng ý",
+    decline: "Từ chối",
+    more: "Chính sách quyền riêng tư",
+    settings: "Cài đặt cookie",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -1263,5 +1327,6 @@ export const UI: Record<Locale, Ui> = {
   hu: HU,
   el: EL,
   id: ID,
+  vi: VI,
   qa: EN,
 };

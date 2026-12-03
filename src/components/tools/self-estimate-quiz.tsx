@@ -680,7 +680,42 @@ const ID: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
+const VI: Strings = {
+  title: "Thử xem: đoán trước kết quả của bạn",
+  intro: "Mười câu hỏi ngắn về logic và kiến thức chung. Trước khi bắt đầu, hãy đoán bạn sẽ trả lời đúng bao nhiêu câu. Cuối cùng bạn sẽ thấy khoảng cách giữa dự đoán và kết quả.",
+  start: "Bắt đầu",
+  estimateQ: "Bạn nghĩ mình sẽ trả lời đúng bao nhiêu trên 10 câu?",
+  estimateHint: "Chọn một con số. Không có dự đoán nào sai.",
+  progress: (i, n) => `Câu ${i}/${n}`,
+  resultTitle: "Dự đoán và kết quả của bạn",
+  guessed: "Dự đoán",
+  scored: "Kết quả",
+  verdict: {
+    over: (d) => `Dự đoán cao hơn kết quả ${d} câu.`,
+    under: (d) => `Dự đoán thấp hơn kết quả ${d} câu.`,
+    close: "Dự đoán lệch kết quả nhiều nhất một câu. Đó là tự đánh giá chính xác.",
+  },
+  why: "Một bài test duy nhất không nói được nhiều về bạn: hiệu ứng này mô tả mức trung bình của nhiều người, và mười câu hỏi chỉ là thước đo thô. Nhưng so sánh cảm giác chắc chắn với kết quả là một thói quen có ích.",
+  review: "Đáp án",
+  yourAnswer: "Bạn chọn",
+  correct: "đúng",
+  again: "Làm lại",
+  privacy: "Câu trả lời không được gửi đi đâu và không được lưu lại.",
+  questions: [
+    { q: "Một quyển vở và một cây bút giá 11.000 đ. Quyển vở đắt hơn cây bút 10.000 đ. Cây bút giá bao nhiêu?", options: ["1.000 đ", "500 đ", "100 đ", "1.500 đ"], answer: 1 },
+    { q: "5 máy in in 5 trang trong 5 phút. 100 máy in in 100 trang mất bao lâu?", options: ["100 phút", "20 phút", "5 phút", "1 phút"], answer: 2 },
+    { q: "Trên một cái hồ, bèo tăng gấp đôi mỗi ngày. Đến ngày thứ 48 bèo phủ kín cả hồ. Ngày thứ mấy bèo phủ được nửa hồ?", options: ["Ngày 24", "Ngày 47", "Ngày 36", "Ngày 46"], answer: 1 },
+    { q: "Hành tinh nào gần Mặt Trời nhất?", options: ["Sao Kim", "Sao Hỏa", "Sao Thủy", "Trái Đất"], answer: 2 },
+    { q: "“Mọi bông hồng đều là hoa. Một số loài hoa nhanh tàn. Vậy một số bông hồng nhanh tàn.” Kết luận này có suy ra được từ tiền đề không?", options: ["Có, chắc chắn", "Không, không suy ra được", "Chỉ vào mùa khô", "Có, nếu hồng nhiều"], answer: 1 },
+    { q: "Số tiếp theo là gì: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Mẹ của Lan có bốn người con: Xuân, Hạ và Thu. Người con thứ tư tên là gì?", options: ["Đông", "Lan", "Mai", "Không biết được"], answer: 1 },
+    { q: "Đồng hồ chỉ 3 giờ 15. Góc giữa kim giờ và kim phút là bao nhiêu?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Một đồng xu cân đối ra mặt ngửa năm lần liên tiếp. Xác suất lần tung tiếp theo cũng ra mặt ngửa là bao nhiêu?", options: ["Dưới 50%", "Đúng 50%", "Trên 50%", "Khoảng 3%"], answer: 1 },
+    { q: "Năm ánh sáng là đơn vị đo…", options: ["thời gian", "khoảng cách", "tốc độ", "độ sáng"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

@@ -641,7 +641,41 @@ const ID: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID };
+const VI: Support = {
+  meta: { title: "Hỗ trợ", description: "Hỗ trợ Brainura: gửi email cho chúng tôi hoặc tìm câu trả lời trong phần câu hỏi thường gặp. Hủy gói đăng ký, khôi phục giao dịch, hoàn tiền." },
+  h1: { before: "Chúng tôi luôn sẵn sàng ", accent: "giúp bạn" },
+  lead: "Phần lớn câu trả lời nằm ở bên dưới. Nếu không thấy câu trả lời bạn cần, hãy gửi email cho chúng tôi: chúng tôi trả lời trong vòng một ngày làm việc.",
+  email: { title: "Hỗ trợ qua email", body: "Gửi email bất cứ lúc nào đến địa chỉ dưới đây: chúng tôi đọc mọi tin nhắn." },
+  faqTitle: "Câu hỏi thường gặp",
+  items: [
+    {
+      q: "Làm sao để hủy gói đăng ký?",
+      a: "Gói đăng ký do App Store (iOS) và Google Play (Android) quản lý. Trên iPhone: Cài đặt → tên của bạn → Đăng ký → Brainura → Hủy đăng ký. Trên Android: Google Play → biểu tượng hồ sơ → Thanh toán và gói thuê bao → Gói thuê bao → Brainura → Hủy gói thuê bao. Premium vẫn dùng được đến hết kỳ đã thanh toán.",
+    },
+    {
+      q: "Tôi đã mua Premium nhưng trong ứng dụng không thấy kích hoạt.",
+      a: `Mở màn hình Premium trong Brainura và chạm “Khôi phục giao dịch”. Nếu không được, hãy đóng hẳn ứng dụng rồi mở lại. Vẫn chưa được? Gửi email đến ${SUPPORT_EMAIL} kèm biên lai mua hàng: chúng tôi sẽ xử lý trong vòng 24 giờ.`,
+    },
+    {
+      q: "Có thể chuyển tiến độ giữa iPhone và Android không?",
+      a: "Hiện tại thì chưa. Brainura không dùng tài khoản, nên tiến độ được lưu trên thiết bị bạn chơi. Gói đăng ký do Apple hoặc Google quản lý, vì vậy gói mua trên một nền tảng không tự động chuyển sang nền tảng kia.",
+    },
+    {
+      q: "Dữ liệu của tôi sẽ ra sao nếu xóa ứng dụng?",
+      a: `Xóa ứng dụng sẽ xóa mọi thứ được lưu trên thiết bị. Để đặt lại tiến độ mà không xóa ứng dụng, vào Cài đặt → “Vùng nguy hiểm” → “Đặt lại tiến độ trên thiết bị này”. Nếu bạn cũng muốn xóa dữ liệu đã đồng bộ lên máy chủ của chúng tôi, hãy gửi email đến ${SUPPORT_EMAIL} với tiêu đề “Data Deletion Request”: chúng tôi sẽ xóa trong vòng 30 ngày. Brainura không dùng tài khoản, nên hãy ghi biệt danh của bạn trong ứng dụng, nếu đã đặt: nhờ đó chúng tôi tìm được dữ liệu của bạn.`,
+    },
+    {
+      q: "Làm sao để được hoàn tiền?",
+      a: "Việc hoàn tiền gói đăng ký do Apple và Google trực tiếp xử lý: reportaproblem.apple.com (iOS) hoặc play.google.com/store/account (Android). Thường thì phần được hoàn là kỳ thanh toán chưa dùng. Chúng tôi không tự hoàn tiền được cho giao dịch trên App Store hay Google Play.",
+    },
+    {
+      q: "Brainura có phù hợp với người cao tuổi hay người bị sa sút trí tuệ không?",
+      a: "Brainura là ứng dụng luyện tập và giải trí, không phải thiết bị y tế. Ứng dụng không được thiết kế để phát hiện, điều trị hay chữa khỏi các rối loạn nhận thức. Nếu bạn lo lắng về trí nhớ hay khả năng suy nghĩ của mình, hãy nói chuyện với bác sĩ.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

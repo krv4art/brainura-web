@@ -192,7 +192,17 @@ const WORDS_ID = [
   "durian", "nanas", "perahu", "tangga", "dompet", "selimut", "piring", "kalung", "cincin", "pohon",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID};
+// Tiếng Việt (03.12.2026): từ một âm tiết, như ngân hàng từ của ứng dụng (chữ có dấu là một ô).
+const WORDS_VI = [
+  "trời", "nước", "sáng", "biển", "sông", "rừng", "sách", "ngày", "tuần", "tháng",
+  "xuân", "nhạc", "vườn", "trăng", "nắng", "bông", "hồng", "xanh", "trắng", "vàng",
+  "tình", "mộng", "trái", "bình", "phúc", "nhanh", "chậm", "mạnh", "thông", "hoàng",
+  "trường", "thường", "nghiêng", "nghiêm", "khuyên", "thuyền", "chuyện", "nguyên", "thương", "truyền",
+  "khoảng", "nghiệp", "chương", "thưởng", "nguyện", "trưởng", "phường", "thiêng", "nghiệm", "chuyên",
+  "ngưỡng", "nghiên", "khuynh", "nghênh", "khuyến", "chuyến", "phương", "trướng", "nhường", "thượng",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -430,7 +440,19 @@ const ID: Strings = {
   sec: "dtk",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
+const VI: Strings = {
+  words: (n) => `${n} từ`,
+  best: "Kỷ lục:",
+  start: "Bắt đầu · 60 giây",
+  result: (n) => `${n} từ trong 60 giây – chơi lại`,
+  skip: "Bỏ qua",
+  clear: "Xóa",
+  answerWas: (w) => `Từ đúng là “${w}”`,
+  hint: "Ghép càng nhiều từ càng tốt từ các chữ cái bị đảo trong 60 giây. Chạm vào các chữ cái theo đúng thứ tự; chữ có dấu là một ô riêng. Bí quá thì bỏ qua: đồng hồ vẫn chạy.",
+  sec: "giây",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

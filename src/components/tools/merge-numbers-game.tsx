@@ -313,7 +313,19 @@ const ID: Strings = {
   board: "Papan angka. Geser ubin dengan tombol panah.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
+const VI: Strings = {
+  score: "Điểm",
+  best: "Kỷ lục",
+  start: "Bắt đầu",
+  newGame: "Ván mới",
+  over: (s) => `Hết nước đi · ${s} điểm – chơi lại`,
+  won: "Bạn đã đạt 2048!",
+  keepGoing: "Chơi tiếp",
+  hint: "Trượt tất cả các ô bằng phím mũi tên hoặc vuốt. Hai ô cùng số gộp thành một. Hãy tính trước vài nước: giữ ô lớn nhất ở một góc và xây quanh nó.",
+  board: "Bảng số. Trượt các ô bằng phím mũi tên.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",
