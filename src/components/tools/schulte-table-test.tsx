@@ -289,7 +289,19 @@ const NB: Strings = {
   sec: "sek.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB};
+const FI: Strings = {
+  grid: "Ruudukko:",
+  find: "Etsi",
+  errors: (n) => `Virheet ${n}`,
+  best: (n) => `Ennätys ${n}×${n}:`,
+  result: (secs, e) => `${secs} s · ${e} virhettä – uudelleen`,
+  start: (n) => `Aloita ${n}×${n}`,
+  hint: (total) =>
+    `Napauta lukuja 1:stä ${total}:een järjestyksessä. Pidä katse mahdollisimman paljon taulukon keskellä ja etsi seuraava luku ääreisnäöllä.`,
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

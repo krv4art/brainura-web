@@ -343,7 +343,22 @@ const NB: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB};
+const FI: Strings = {
+  idle: ["Reaktiotesti", "Aloita klikkaamalla tai napauttamalla tätä (tai välilyönnillä). Odota vihreää ja klikkaa niin nopeasti kuin voit."],
+  wait: "Odota vihreää …",
+  go: "KLIKKAA!",
+  early: ["Liian aikaisin!", "Klikkasit ennen vihreää. Klikkaa ja aloita kierros uudelleen."],
+  shown: (a, t) => `Yritys ${a}/${t}. Jatka klikkaamalla.`,
+  doneTitle: (avg) => `Keskiarvo ${avg} ms`,
+  doneSub: "Klikkaa ja yritä uudelleen.",
+  bestAvg: "Paras keskiarvosi:",
+  fastest: "Nopein:",
+  slowest: "hitain:",
+  deviceNote: "Laitteesi lisää oman viiveensä. Vertaa siksi aikojasi samalla laitteella, älä muiden tuloksiin.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

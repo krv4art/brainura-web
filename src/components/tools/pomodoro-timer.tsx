@@ -596,7 +596,33 @@ const NB: Strings = {
   note: "Virker uten nett i denne fanen, uten registrering. Innstillingene og dagens teller blir i nettleseren din.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB};
+const FI: Strings = {
+  phase: { focus: "Keskittyminen", short: "Lyhyt tauko", long: "Pitkä tauko" },
+  tab: { focus: "Työ", short: "Tauko", long: "Pitkä tauko" },
+  start: "Aloita",
+  pause: "Tauko",
+  resume: "Jatka",
+  reset: "Nollaa",
+  skip: "Ohita",
+  settings: "Asetukset",
+  done: "Valmis",
+  focusMin: "Työ, minuuttia",
+  shortMin: "Lyhyt tauko, minuuttia",
+  longMin: "Pitkä tauko, minuuttia",
+  longEvery: "Pitkä tauko joka",
+  sound: "Äänimerkki lopussa",
+  restore: "Palauta 25 / 5 / 15",
+  today: (n) => `${n} ${n === 1 ? "pomodoro" : "pomodoroa"} tänään`,
+  cycle: (i, n) => `Pomodoro ${i}/${n}`,
+  ended: {
+    focus: "Pomodoro on valmis. Pidä tauko.",
+    short: "Tauko on ohi. Aloitetaanko seuraava pomodoro?",
+    long: "Pitkä tauko on ohi. Aloita uusi kierros, kun olet valmis.",
+  },
+  note: "Toimii tässä välilehdessä ilman verkkoyhteyttä ja rekisteröitymistä. Asetukset ja päivän laskuri jäävät selaimeesi.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

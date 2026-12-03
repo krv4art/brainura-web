@@ -410,7 +410,24 @@ const NB: Strings = {
   challenge: "Klarer du det bedre?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB};
+const FI: Strings = {
+  size: "Kortit:",
+  pairs: (n) => `${n} paria`,
+  moves: (n) => `${n} ${n === 1 ? "siirto" : "siirtoa"}`,
+  found: (d, t) => `Parit ${d}/${t}`,
+  best: "Ennätys:",
+  start: "Aloita",
+  result: (m, s) => `${m} siirtoa · ${s} s – uudelleen`,
+  hint: "Käännä kaksi korttia kerrallaan. Samanlaiset kuvat jäävät kuvapuoli ylöspäin, muut kääntyvät takaisin. Muista, missä mikin kuva oli, ja tyhjennä pöytä mahdollisimman vähin siirroin.",
+  card: "Kortti",
+  sec: "s",
+  name: "Muistipeli",
+  stat: (m, s) => `${m} siirtoa · ${s} s`,
+  share: (m, s) => `Muistipeli: kaikki parit ${m} siirrolla ja ${s} sekunnissa 🧠 Pystytkö parempaan?`,
+  challenge: "Pystytkö parempaan?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

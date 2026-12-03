@@ -22,7 +22,7 @@
 // `qa` — псевдо-язык для проверки механизма: собирается только при SITE_QA_LOCALE=1,
 // открывается на `qa.localhost:<порт>`; в проде его нет.
 
-export type Locale = "en" | "ru" | "uk" | "de" | "es" | "pt" | "it" | "fr" | "pl" | "nl" | "ja" | "tr" | "cs" | "sv" | "ro" | "hu" | "el" | "id" | "vi" | "da" | "nb" | "qa";
+export type Locale = "en" | "ru" | "uk" | "de" | "es" | "pt" | "it" | "fr" | "pl" | "nl" | "ja" | "tr" | "cs" | "sv" | "ro" | "hu" | "el" | "id" | "vi" | "da" | "nb" | "fi" | "qa";
 
 export interface LocaleInfo {
   /** BCP 47 для hreflang и <html lang>. */
@@ -83,6 +83,8 @@ export const LOCALES: Record<Locale, LocaleInfo> = {
   da: { hreflang: "da", host: "da.brainura.app", nativeName: "Dansk", dateLocale: "da-DK" },
   // nb: 03.12.2026 — bokmål; без теста чтения и статьи о средней скорости (нормы IReST для норвежского нет). STATUS_nb.md.
   nb: { hreflang: "nb", host: "nb.brainura.app", nativeName: "Norsk", dateLocale: "nb-NO" },
+  // fi: 03.12.2026 — полный набор с тестом чтения (IReST fi 161). STATUS_fi.md.
+  fi: { hreflang: "fi", host: "fi.brainura.app", nativeName: "Suomi", dateLocale: "fi-FI" },
   qa: { hreflang: "en-GB", host: "qa.brainura.app", nativeName: "QA", dateLocale: "en-GB", preview: true },
 };
 
@@ -141,13 +143,15 @@ export const SECTION_SLUGS: Record<Locale, Record<SectionName, string>> = {
   da: { tests: "kognitive-tests", games: "hjernetraening", learn: "artikler", compare: "sammenligninger" },
   // nb: 03.12.2026 — по KP Норвегия: «hjernetrim» 880, «kognitiv test» 590, «artikler».
   nb: { tests: "kognitive-tester", games: "hjernetrim", learn: "artikler", compare: "sammenligninger" },
+  // fi: 03.12.2026 — по KP Финляндия: «aivojumppa» 1 300, «kognitiivinen testi» 390, «artikkelit».
+  fi: { tests: "kognitiiviset-testit", games: "aivojumppa", learn: "artikkelit", compare: "vertailut" },
   // qa: другие слаги, чтобы проверить, что нигде не осталось жёстких «/tests»
   qa: { tests: "testy-qa", games: "igry-qa", learn: "stati-qa", compare: "compare-qa" },
 };
 
 // Адрес страницы поддержки на языке (13.11.2026). Снаружи — локализованный, внутри — `[lang]/support`
 // (прокси переписывает, `/support` на поддомене с другим адресом уводит 308 на него).
-export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", pt: "ajuda", qa: "support-qa", it: "assistenza", fr: "aide", pl: "pomoc", nl: "hulp", ja: "support", tr: "destek", cs: "podpora", sv: "hjalp", ro: "ajutor", hu: "segitseg", el: "voitheia", id: "bantuan", vi: "ho-tro", da: "hjaelp", nb: "hjelp" };
+export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", pt: "ajuda", qa: "support-qa", it: "assistenza", fr: "aide", pl: "pomoc", nl: "hulp", ja: "support", tr: "destek", cs: "podpora", sv: "hjalp", ro: "ajutor", hu: "segitseg", el: "voitheia", id: "bantuan", vi: "ho-tro", da: "hjaelp", nb: "hjelp", fi: "tuki" };
 
 /** Путь поддержки на языке: supportPath("ru") → "/podderzhka". */
 export function supportPath(lang: Locale): string {

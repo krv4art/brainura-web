@@ -2637,7 +2637,130 @@ const NB: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB };
+const FI: Landing = {
+  meta: {
+    title: "Brainura – Treenaa aivoja 5 minuuttia päivässä",
+    description:
+      "Treenaa aivoja viisi minuuttia päivässä: 26 lyhyttä aivojumppapeliä muistille, keskittymiselle, ajattelun nopeudelle ja logiikalle. 41 kieltä, päivän suunnitelma, putket, ei mainoksia.",
+  },
+  badge: "26 aivopeliä · Ei mainoksia",
+  h1: { before: "Treenaa aivoja ", nowrap: "5 minuuttia", accent: " päivässä", after: "." },
+  lead:
+    "Brainura on kokoelma lyhyitä aivopelejä, jotka harjoittavat muistia, keskittymistä, nopeutta ja logiikkaa. Pelaa yksin tai haasta ystäväsi, seuraa päivän suunnitelmaa ja katso, kuinka päivittäinen putkesi kasvaa. Ei mainoksia.",
+  stores: {
+    playTop: "Lataa",
+    playName: "Google Playsta",
+    appleTop: "Lataa",
+    appleName: "App Storesta",
+    chromeTop: "Lisää Chromeen",
+    chromeName: "Chrome-laajennus",
+    note: "Ilmainen asentaa · 13 peliä on ilmaisia ja pysyvät ilmaisina",
+  },
+  areas: ["Muisti", "Keskittyminen", "Ajattelun nopeus", "Logiikka", "Tunneäly"],
+  screenshots: {
+    title: "Tältä se näyttää",
+    lead: "Kurkistus Android-sovellukseen: päivän harjoitus, Areena, pelikatalogi ja palkinnot.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Päivän harjoitus viidessä minuutissa" },
+      { src: "/screenshots/shot-2.jpg", caption: "Suorat kaksintaistelut ystävien kanssa" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 peliä, yksi joka taidolle" },
+      { src: "/screenshots/shot-4.jpg", caption: "Tasot, jotka kasvavat kanssasi" },
+      { src: "/screenshots/shot-5.jpg", caption: "Kerää XP:tä ja avaa saavutuksia" },
+    ],
+  },
+  features: {
+    title: "Tätä",
+    accent: "sovelluksessa on",
+    lead:
+      "Lyhyitä pelejä kognitiivisen psykologian klassisista tehtävistä, järjestettynä harjoitettavan taidon mukaan: muisti, keskittyminen, ajattelun nopeus, logiikka ja tunneäly.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 aivopeliä",
+        body:
+          "Stroopin testi, Schulten taulukot, Muistiruudukko, sudoku, anagrammit, Arvaa tunne ja paljon muuta. Jokainen peli harjoittaa muistia, keskittymistä, nopeutta, logiikkaa tai tunneälyä. 13 peliä on ilmaisia ja pysyvät ilmaisina; loput kuuluvat Premiumiin.",
+      },
+      {
+        icon: "timer",
+        title: "Viiden minuutin päiväsuunnitelma",
+        body: "Lyhyitä harjoituskertoja, suunnitelma joka päivälle ja muistutukset, kun haluat niitä. Kasvata päivittäistä putkeasi uhraamatta iltaasi.",
+      },
+      {
+        icon: "users",
+        title: "Kaksintaistelut ystävien kanssa",
+        body:
+          "Areenan päivän haasteessa kaikki ratkaisevat saman tehtävän; suorassa kaksintaistelussa pelaat ystäviäsi vastaan. Saatavilla Androidilla.",
+      },
+      {
+        icon: "target",
+        title: "Mukautuva vaikeustaso",
+        body:
+          "Useimmissa peleissä on jopa 80 tasoa. Kun menee hyvin, taso nousee; kun menee hitaasti, se laskee: tarpeeksi vaikeaa, ettei tylsistytä, mutta ei umpikujia.",
+      },
+      {
+        icon: "trophy",
+        title: "Putket, XP ja saavutukset",
+        body: "Yli 100 saavutusta, päivittäiset putket ja kokemuspisteet tekevät säännöllisyytesi näkyväksi.",
+      },
+      {
+        icon: "shield",
+        title: "Ei mainoksia, 41 kieltä",
+        body:
+          "Pelien välissä ei ole mainoksia. Sovellus on saatavilla 41 kielellä englannista ja espanjasta suomeen, hindiin ja thaihin.",
+      },
+    ],
+  },
+  faq: {
+    title: "Usein kysyttyä",
+    lead: "Lyhyet vastaukset. Jos omaasi ei löydy, katso {support}.",
+    supportLink: "tukisivu",
+    items: [
+      {
+        q: "Kauanko harjoitus kestää?",
+        a: "Yksi harjoituskerta kestää noin viisi minuuttia: valitse peli, josta pidät, tai seuraa päivän suunnitelmaa. Jos aikaa on enemmän, voit pelata pidempään.",
+      },
+      {
+        q: "Onko tämä oikeasti tieteellistä?",
+        a: "Pelit perustuvat kognitiivisen psykologian klassisiin tehtäviin: Stroopin testiin, Schulten taulukoihin sekä reaktioajan ja työmuistin harjoituksiin. Brainura on harjoittelu- ja ajanvietesovellus, ei lääkinnällinen laite, emmekä väitä sen tunnistavan, hoitavan tai ehkäisevän mitään sairautta.",
+      },
+      {
+        q: "Paljonko sovellus maksaa?",
+        a: "Asentaminen on ilmaista. 13 peliä on ilmaisia ja pysyvät ilmaisina. Loput kuuluvat Premiumiin, tilaukseen, jonka Androidilla voi ottaa kuukaudeksi tai vuodeksi. Hinnat vaihtelevat maittain ja näkyvät kaupassa (Yhdysvalloissa esimerkiksi 5,99 USD kuukaudessa tai 21,99 USD vuodessa). iPhone-sovellus on tällä hetkellä ilmainen.",
+      },
+      {
+        q: "Tarvitsenko tilin?",
+        a: "Et. Ei rekisteröitymistä: avaa sovellus ja aloita. Useimmat pelit toimivat ilman verkkoyhteyttä; Areena ja muutama muu toiminto tarvitsevat internetin.",
+      },
+      {
+        q: "Synkronoituuko edistyminen iPhonen ja Androidin välillä?",
+        a: "Ei vielä. Brainurassa ei ole tilejä, joten edistyminen pysyy laitteessa, jolla pelasit. Tilaukset ostetaan Applen tai Googlen kautta, joten toisella alustalla tehty osto ei siirry automaattisesti toiselle.",
+      },
+      {
+        q: "Kenelle sovellus on tarkoitettu?",
+        a: "Kaikille, jotka haluavat vähän päivittäistä aivojumppaa. Vaikeustaso vaihtelee helposta erittäin vaikeaan: sekä aloittelijat että kokeneet pulmanratkojat löytävät oman tasonsa.",
+      },
+      {
+        q: "Mikä on Chrome-laajennus?",
+        a: "Ilmainen laajennus, jossa on 6 peliä lyhyeen aivotaukoon työpäivän aikana. Asennat sen Chrome Web Storesta yllä olevalla painikkeella.",
+      },
+    ],
+  },
+  cta: {
+    title: "Tee ensimmäinen viiden minuutin harjoituksesi jo tänään",
+    body: "Ilmainen asentaa. 13 peliä on ilmaisia ja pysyvät ilmaisina.",
+    play: "Lataa Google Playsta",
+    apple: "Lataa App Storesta",
+    chrome: "Lisää Chrome-laajennus",
+    help: "Tarvitsetko apua? {link}.",
+    helpLink: "Ota yhteyttä",
+  },
+  catalog: {
+    title: "Testit, pelit ja artikkelit",
+    lead: "Kokeile aivojumppaa suoraan selaimessa ja katso, miten se toimii.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

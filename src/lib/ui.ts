@@ -1436,6 +1436,70 @@ const NB: Ui = {
   },
 };
 
+const FI: Ui = {
+  nav: { home: "Etusivu", features: "Ominaisuudet", games: "Pelit", tests: "Testit", learn: "Artikkelit", support: "Tuki", download: "Lataa", menu: "Valikko" },
+  footer: {
+    brainGames: "Aivojumppa",
+    brainTests: "Kognitiiviset testit",
+    learn: "Artikkelit",
+    privacy: "Tietosuojaseloste",
+    terms: "Käyttöehdot",
+    support: "Tuki",
+    rights: "Kaikki oikeudet pidätetään.",
+  },
+  faq: "Usein kysyttyä",
+  sources: "Lähteet",
+  tryNext: "Kokeile myös",
+  store: { play: "Lataa Google Playsta", appStore: "Lataa App Storesta", chrome: "Lisää Chromeen", note: "Ilmainen · ei mainoksia · ei tiliä" },
+  article: {
+    team: "Brainura-tiimi",
+    minRead: (n) => `${n} min lukuaika`,
+    toc: "Tässä artikkelissa",
+    takeaways: "Lyhyesti",
+    updated: "Päivitetty",
+  },
+  blocks: { callout: { tip: "Vinkki", note: "Hyvä tietää", warning: "Huomaa" }, myth: "Myytti", fact: "Mitä tutkimus sanoo" },
+  hub: {
+    homeTitle: "Aivojumppaa ja kognitiivisia testejä",
+    homeLead: "Ilmaisia testejä netissä, lyhyitä aivojumppapelejä ja helppolukuisia artikkeleita muistista, keskittymisestä ja lukemisesta.",
+    testsTitle: "Ilmaiset kognitiiviset testit netissä",
+    testsLead: "Lyhyitä testejä psykologian klassisista tehtävistä: muistitesti, reaktiotesti, Stroopin testi, Schulten taulukko ja lukunopeustesti. Ei rekisteröitymistä.",
+    gamesTitle: "Aivojumppaa aikuisille",
+    gamesLead: "Lyhyitä päivittäisiä aivojumppapelejä muistille, keskittymiselle, nopeudelle ja logiikalle Brainura-sovelluksessa. Osaa voit pelata heti täällä.",
+    learnTitle: "Artikkelit",
+    learnLead: "Helppolukuisia artikkeleita muistista, keskittymisestä ja lukemisesta, jokaisen väitteen takana tutkimus: pikaluku, työmuisti, Dunning–Kruger ja muuta.",
+    takeTest: "Tee testi",
+    read: "Lue",
+    about: "Lue lisää",
+  },
+  game: {
+    free: "Ilmainen sovelluksessa",
+    premium: "Premium-peli",
+    howToPlay: (n) => `Näin pelaat: ${n}`,
+    playIn: (n) => `Pelaa ${n} Brainurassa`,
+    playInBody: "Yksi 26 lyhyestä aivojumppapelistä, ja tasot mukautuvat sinuun. Viisi minuuttia päivässä, ei mainoksia eikä tiliä.",
+    playHere: (n) => `Pelaa ${n} netissä tässä`,
+  },
+  skills: { Memory: "Muisti", Attention: "Keskittyminen", Speed: "Nopeus", Logic: "Logiikka", Language: "Kieli", Emotions: "Tunteet" },
+  download: {
+    title: "Viisi minuuttia päivässä aivoille",
+    body: "Brainurassa on 26 lyhyttä peliä muistille, keskittymiselle, nopeudelle ja logiikalle, ilman mainoksia ja suuria lupauksia.",
+  },
+  promo: {
+    title: "Lisää aivojumppaa sovelluksessa",
+    body: "Brainurassa on 26 lyhyttä peliä muistille, keskittymiselle, nopeudelle ja logiikalle, päivän suunnitelma ja sinuun mukautuvat tasot. 13 peliä on ilmaisia.",
+  },
+  notFound: { title: "Sivua ei löytynyt", body: "Sivua ei ole tai se on siirretty.", home: "Etusivulle" },
+  consent: {
+    text: "Käytämme Google Analyticsin evästeitä nähdäksemme, mitkä sivut ovat hyödyllisiä. Emme käytä niitä mainontaan.",
+    accept: "Hyväksy",
+    decline: "Hylkää",
+    more: "Tietosuojaseloste",
+    settings: "Evästeasetukset",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -1458,5 +1522,6 @@ export const UI: Record<Locale, Ui> = {
   vi: VI,
   da: DA,
   nb: NB,
+  fi: FI,
   qa: EN,
 };

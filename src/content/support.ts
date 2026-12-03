@@ -743,7 +743,41 @@ const NB: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB };
+const FI: Support = {
+  meta: { title: "Tuki", description: "Brainuran tuki: kirjoita meille tai löydä vastaus usein kysytyistä kysymyksistä. Tilauksen peruminen, ostojen palautus, hyvitykset ja tietojen poistaminen." },
+  h1: { before: "Autamme ", accent: "mielellämme" },
+  lead: "Useimmat vastaukset löytyvät alta. Jos omaasi ei löydy, kirjoita meille: vastaamme yhden arkipäivän kuluessa.",
+  email: { title: "Tuki sähköpostitse", body: "Kirjoita alla olevaan osoitteeseen milloin vain: luemme jokaisen viestin." },
+  faqTitle: "Usein kysyttyä",
+  items: [
+    {
+      q: "Miten perun tilauksen?",
+      a: "Tilauksia hallitaan App Storessa (iOS) ja Google Playssa (Android). iPhonessa: Asetukset → oma nimesi → Tilaukset → Brainura → Kumoa tilaus. Androidissa: Google Play → profiilikuvake → Maksut ja tilaukset → Tilaukset → Brainura → Peru tilaus. Premium toimii maksetun jakson loppuun.",
+    },
+    {
+      q: "Ostin Premiumin, mutta se ei toimi sovelluksessa.",
+      a: `Avaa Brainuran Premium-näkymä ja napauta ”Palauta ostot”. Jos se ei auta, sulje sovellus kokonaan ja avaa se uudelleen. Eikö vieläkään? Kirjoita osoitteeseen ${SUPPORT_EMAIL} ja liitä kuitti mukaan: ratkaisemme asian 24 tunnin kuluessa.`,
+    },
+    {
+      q: "Voinko siirtää edistymiseni iPhonen ja Androidin välillä?",
+      a: "Ei vielä. Brainurassa ei ole tilejä, joten edistyminen pysyy laitteessa, jolla pelasit. Tilaukset ostetaan Applen tai Googlen kautta, joten toisella alustalla tehty osto ei siirry automaattisesti toiselle.",
+    },
+    {
+      q: "Mitä tiedoilleni tapahtuu, jos poistan sovelluksen?",
+      a: `Kun poistat sovelluksen, kaikki laitteeseen tallennettu katoaa. Jos haluat nollata edistymisen poistamatta sovellusta, avaa Asetukset → ”Vaaravyöhyke” → ”Nollaa edistyminen”. Jos haluat poistaa myös palvelimellemme synkronoidut tiedot, kirjoita osoitteeseen ${SUPPORT_EMAIL} aiheella ”Data Deletion Request”: poistamme ne 30 päivän kuluessa. Koska Brainurassa ei ole tilejä, kerro mieluiten sovelluksessa käyttämäsi nimimerkki, jos olet valinnut sellaisen: silloin löydämme tietosi.`,
+    },
+    {
+      q: "Miten saan rahani takaisin?",
+      a: "Tilausten hyvitykset hoitavat Apple ja Google: reportaproblem.apple.com (iOS) tai play.google.com/store/account (Android). Yleensä käyttämättömät maksujaksot hyvitetään. App Storen tai Google Playn ostoja emme voi hyvittää itse.",
+    },
+    {
+      q: "Sopiiko Brainura ikäihmisille tai muistisairauteen?",
+      a: "Brainura on harjoittelu- ja ajanvietesovellus, ei lääkinnällinen laite. Sitä ei ole tehty kognitiivisten sairauksien tunnistamiseen, hoitoon tai parantamiseen. Jos olet huolissasi muististasi tai ajattelustasi, keskustele lääkärin kanssa.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

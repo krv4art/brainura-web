@@ -785,7 +785,42 @@ const NB: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB};
+const FI: Strings = {
+  title: "Testaa itsesi: arvaa ensin tuloksesi",
+  intro: "Kymmenen lyhyttä kysymystä logiikasta ja yleistiedosta. Arvaa ennen aloittamista, montako saat oikein. Lopuksi näet arvauksen ja tuloksen eron.",
+  start: "Aloita",
+  estimateQ: "Montako kymmenestä kysymyksestä luulet saavasi oikein?",
+  estimateHint: "Valitse luku. Väärää arvausta ei ole.",
+  progress: (i, n) => `Kysymys ${i}/${n}`,
+  resultTitle: "Arvauksesi ja tuloksesi",
+  guessed: "Arvaus",
+  scored: "Tulos",
+  verdict: {
+    over: (d) => `Arvauksesi oli ${d} ${d === 1 ? "vastauksen" : "vastausta"} tulosta suurempi.`,
+    under: (d) => `Arvauksesi oli ${d} ${d === 1 ? "vastauksen" : "vastausta"} tulosta pienempi.`,
+    close: "Arvaus osui korkeintaan yhden vastauksen päähän tuloksesta. Se on tarkka itsearvio.",
+  },
+  why: "Yksi visa kertoo sinusta vähän: ilmiö kuvaa monen ihmisen keskiarvoja, ja kymmenen kysymystä on karkea mittari. Hyödyllistä on tapa verrata varmuuden tunnetta tulokseen.",
+  review: "Vastaukset",
+  yourAnswer: "Vastauksesi",
+  correct: "oikein",
+  again: "Uudelleen",
+  privacy: "Vastauksiasi ei lähetetä minnekään eikä tallenneta.",
+  questions: [
+    { q: "Vihko ja kynä maksavat yhteensä 1,10 euroa. Vihko maksaa euron enemmän kuin kynä. Paljonko kynä maksaa?", options: ["10 senttiä", "5 senttiä", "1 sentin", "15 senttiä"], answer: 1 },
+    { q: "5 tulostinta tulostaa 5 sivua 5 minuutissa. Kauanko 100 tulostimelta kestää tulostaa 100 sivua?", options: ["100 minuuttia", "20 minuuttia", "5 minuuttia", "1 minuutin"], answer: 2 },
+    { q: "Lammen levät kaksinkertaistuvat joka päivä. Päivänä 48 ne peittävät koko lammen. Minä päivänä ne peittivät puolet?", options: ["Päivänä 24", "Päivänä 47", "Päivänä 36", "Päivänä 46"], answer: 1 },
+    { q: "Mikä planeetta on lähimpänä aurinkoa?", options: ["Venus", "Mars", "Merkurius", "Maa"], answer: 2 },
+    { q: "”Kaikki ruusut ovat kukkia. Jotkin kukat kuihtuvat nopeasti. Siis jotkin ruusut kuihtuvat nopeasti.” Seuraako johtopäätös premisseistä?", options: ["Kyllä, sen on oltava totta", "Ei, se ei seuraa", "Vain kesällä", "Kyllä, jos ruusuja on paljon"], answer: 1 },
+    { q: "Mikä luku tulee seuraavaksi: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Annan äidillä on neljä lasta: Kevät, Kesä ja Syksy. Mikä on neljännen nimi?", options: ["Talvi", "Anna", "Vuodenaika", "Sitä ei voi tietää"], answer: 1 },
+    { q: "Kello on 3.15. Kuinka suuri on tunti- ja minuuttiviisarin välinen kulma?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Reilu kolikko on pudonnut kruunalle viisi kertaa peräkkäin. Mikä on kruunan todennäköisyys seuraavalla kerralla?", options: ["Alle 50 %", "Tasan 50 %", "Yli 50 %", "Noin 3 %"], answer: 1 },
+    { q: "Valovuosi on …", options: ["ajan yksikkö", "pituuden yksikkö", "nopeuden yksikkö", "kirkkauden yksikkö"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

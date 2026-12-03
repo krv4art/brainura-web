@@ -1188,7 +1188,98 @@ const SV_READING: ReadingLocale = {
   strings: SV_STRINGS,
 };
 
-const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING, nl: NL_READING , ja: EN_READING, tr: TR_READING, cs: EN_READING, sv: SV_READING, ro: EN_READING, hu: EN_READING, el: EN_READING, id: EN_READING, vi: EN_READING, da: EN_READING, nb: EN_READING};
+const FI_PASSAGES: Passage[] = [
+  {
+    key: "bees",
+    label: "Mehiläiset",
+    title: "Mehiläisten tanssi",
+    paragraphs: [
+      "Kun tarhamehiläinen löytää niityn täynnä kukkia, se ei pidä löytöä omana tietonaan. Pesään palattuaan se tanssii pystysuoralla vahakennolla ja kertoo sisarilleen, minne lentää. Itävaltalainen tutkija Karl von Frisch selvitti tanssin merkityksen ja sai siitä fysiologian tai lääketieteen Nobelin palkinnon vuonna 1973.",
+      "Jos kukat ovat lähellä pesää, mehiläinen tanssii ympyrää. Kauempana olevasta ruoasta se kertoo heiluntatanssilla: se kulkee lyhyen matkan suoraan eteenpäin ja heiluttaa samalla takaruumistaan, kääntyy kaarella takaisin ja toistaa koko radan.",
+      "Suoran osuuden suunta paljastaa, missä ruoka on. Suoraan ylös tarkoittaa ”lennä kohti aurinkoa”, neljäkymmentä astetta oikealle tarkoittaa ”lennä neljäkymmentä astetta auringosta oikealle”. Heilunnan kesto kertoo etäisyydestä: mitä pidempään heilunta jatkuu, sitä kauempana kukat ovat.",
+      "Koska aurinko liikkuu taivaalla, mehiläiset korjaavat suuntaa koko ajan. Tanssija kantaa lisäksi mukanaan kukkien tuoksua, ja se auttaa muita tunnistamaan oikean niityn.",
+    ],
+    questions: [
+      { q: "Mitä tanssin suoran osuuden suunta kertoo?", options: ["Kuinka kaukana ruoka on", "Mihin suuntaan auringosta ruoka on", "Kuinka paljon mettä kukissa on", "Montako mehiläistä lähtee lentoon"], answer: 1 },
+      { q: "Miten tanssi kertoo, että kukat ovat kaukana?", options: ["Mehiläinen tanssii nopeammin", "Mehiläinen surisee kovempaa", "Heilunta kestää pidempään", "Mehiläinen kääntyy molempiin suuntiin"], answer: 2 },
+      { q: "Mikä suunnan lisäksi auttaa löytämään oikean niityn?", options: ["Kukkien tuoksu tanssijassa", "Siipien väri", "Kova ääni", "Jäljet vahakennossa"], answer: 0 },
+    ],
+  },
+  {
+    key: "leap",
+    label: "Karkausvuosi",
+    title: "Miksi on karkausvuosia",
+    paragraphs: [
+      "Vuosi, jonka kuluessa vuodenajat palaavat, on noin 365,2422 päivää pitkä, ei tasan 365. Ylimääräinen neljännespäivä tuntuu vähäpätöiseltä, mutta ilman korjausta kalenteri jäisi luonnosta noin päivän jälkeen joka neljäs vuosi.",
+      "Vuonna 46 ennen ajanlaskun alkua Julius Caesar otti käyttöön yksinkertaisen säännön: joka neljäs vuosi lisätään yksi päivä. Keskimääräisestä vuodesta tuli 365,25 päivää, siis noin yksitoista minuuttia liian pitkä. 1500-luvulla kevätpäiväntasaus oli siirtynyt jo lähes kymmenen päivää.",
+      "Vuonna 1582 paavi Gregorius XIII uudisti kalenterin: lokakuusta poistettiin kymmenen päivää, ja sääntöä tiukennettiin. Sadalla jaolliset vuodet ovat karkausvuosia vain, jos ne ovat jaollisia myös neljälläsadalla. Siksi vuosi 1900 ei ollut karkausvuosi, mutta vuosi 2000 oli.",
+      "Gregoriaaninen vuosi on keskimäärin 365,2425 päivää. Se poikkeaa todellisesta vain noin 26 sekuntia vuodessa, mikä kertyy yhdeksi päiväksi vasta noin 3 000 vuodessa. Ruotsi, johon Suomi silloin kuului, siirtyi uuteen kalenteriin vasta vuonna 1753.",
+    ],
+    questions: [
+      { q: "Miksi 365 päivän kalenteri jää vähitellen jälkeen vuodenajoista?", options: ["Maa pyörii hitaammin", "Todellinen vuosi on hieman yli 365 päivää", "Kuukausissa on eri määrä päiviä", "Päiväntasaus siirtyy viikon vuodessa"], answer: 1 },
+      { q: "Mikä näistä vuosista ei ollut karkausvuosi?", options: ["1600", "1900", "2000", "2024"], answer: 1 },
+      { q: "Montako päivää poistettiin vuoden 1582 uudistuksessa?", options: ["Kolme", "Seitsemän", "Kymmenen", "Kolmekymmentä"], answer: 2 },
+    ],
+  },
+  {
+    key: "lighthouse",
+    label: "Majakat",
+    title: "Linssi, joka valaisi rannikot",
+    paragraphs: [
+      "Majakoiden valo oli pitkään liian heikkoa. Ensin tornien huipulla poltettiin puuta ja hiiltä, myöhemmin öljylamppuja metallipeilien edessä. Silti suuri osa valosta karkasi taivaalle tai hävisi metalliin.",
+      "Vuonna 1822 ranskalainen fyysikko Augustin Fresnel keksi toisen ratkaisun. Tavallisesta linssistä olisi tullut tarvittavan kokoisena valtava ja raskas, ja paksu lasi olisi niellyt paljon valoa. Fresnel oivalsi, että valoa taittaa vain linssin kaareva pinta. Hän jakoi linssin ohuiksi renkaiksi ja asetti ne porrasmaisesti pienen keskilinssin ympärille. Kokonaisuus toimi kuin jättimäinen linssi, mutta lasia tarvittiin paljon vähemmän.",
+      "Ensimmäinen fresnelinlinssi asennettiin vuonna 1823 Cordouanin majakkaan Ranskassa. Laivat näkivät valon nyt paljon kauempaa. Nykyään Fresnelin ajatus elää liikennevaloissa, auton valoissa ja litteissä muovisissa suurennuslaseissa.",
+    ],
+    questions: [
+      { q: "Mikä oli Fresnelin tärkein oivallus?", options: ["Metalli heijastaa paremmin kuin lasi", "Valoa taittaa vain linssin kaareva pinta", "Öljy palaa kirkkaammin kuin hiili", "Majakoiden pitää olla korkeampia"], answer: 1 },
+      { q: "Mihin ensimmäinen fresnelinlinssi asennettiin?", options: ["Satamaan Pariisin lähellä", "Englannin rannikolle", "Cordouanin majakkaan Ranskassa", "Bengtskärin majakkaan"], answer: 2 },
+      { q: "Missä Fresnelin ajatusta käytetään nykyään?", options: ["Rannekelloissa", "Liikennevaloissa ja auton valoissa", "Kompasseissa", "Purjeissa"], answer: 1 },
+    ],
+  },
+];
+
+const FI_STRINGS: Strings = {
+  chooseText: "Valitse teksti",
+  text: "Teksti:",
+  bestLabel: "Ennätys:",
+  best: (w) => `${w} sanaa/min`,
+  intro: (title, words) =>
+    `”${title}”, ${words} sanaa. Lue tavalliseen tahtiisi, ikään kuin haluaisit muistaa sisällön. Vastaa sitten kolmeen kysymykseen katsomatta tekstiä.`,
+  start: "Aloita lukeminen",
+  done: "Valmis",
+  quizHint: "Vastaa kolmeen kysymykseen katsomatta tekstiä.",
+  seeResult: "Näytä tulos",
+  yourSpeed: "Lukunopeutesi",
+  wpm: "sanaa/min",
+  summary: (w, secs) => `${w} sanaa ${secs} sekunnissa · ymmärrys: `,
+  understanding: (c, n) => `${c}/${n}`,
+  average: (n) => `Vertailu (ääneen) ${n}`,
+  verdict: {
+    skim: "Tämä on paljon nopeampaa kuin tavallinen lukeminen: luultavasti silmäilit tekstin.",
+    missed: "Muutama yksityiskohta jäi huomaamatta. Nopeus merkitsee jotain vain yhdessä ymmärryksen kanssa: kokeile hieman hitaammin.",
+    slow: "Tahti on tavallisen vaihteluvälin alapuolella. Huolellisessa lukemisessa se on normaalia, ja helpoilla teksteillä nopeus kasvaa harjoittelemalla.",
+    typical: (lo, hi) => `Aikuisten tavallisella vaihteluvälillä: noin ${lo}–${hi} sanaa minuutissa.`,
+    fast: "Nopeampi kuin useimmat aikuiset, ja hyvällä ymmärryksellä.",
+  },
+  answer: "Vastaus:",
+  another: "Toinen teksti",
+  again: "Lue uudelleen",
+  note: (skim) =>
+    `Aika kulkee painikkeesta ”Aloita lukeminen” painikkeeseen ”Valmis”. Paras tuloksesi tallentuu laitteeseen, jos vastaat oikein vähintään kahteen kolmesta kysymyksestä etkä lue nopeammin kuin ${skim} sanaa minuutissa (siitä alkaa silmäily). Vertailuluku 161 sanaa minuutissa on IReST-tutkimuksen suomen kielen ääneenlukunormi 18–35-vuotiaille aikuisille; hiljaa luettaessa useimmat ovat nopeampia.`,
+};
+
+// IReST (Trauzettel-Klosinski & Dietz 2012, IOVS 53(9):5452–5461, taulukko 2): suomi 161 sanaa/min ääneen, 18–35 v.
+// Suomen sanat ovat pitkiä (taivutus, yhdyssanat), siksi luku on pienempi kuin ruotsissa tai englannissa.
+const FI_READING: ReadingLocale = {
+  average: 161,
+  typical: [125, 220],
+  skim: 650,
+  scaleMax: 600,
+  passages: FI_PASSAGES,
+  strings: FI_STRINGS,
+};
+
+const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING, nl: NL_READING , ja: EN_READING, tr: TR_READING, cs: EN_READING, sv: SV_READING, ro: EN_READING, hu: EN_READING, el: EN_READING, id: EN_READING, vi: EN_READING, da: EN_READING, nb: EN_READING, fi: FI_READING};
 
 const countWords = (p: Passage) => [p.title, ...p.paragraphs].join(" ").split(/\s+/).filter(Boolean).length;
 

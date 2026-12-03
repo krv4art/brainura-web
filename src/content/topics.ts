@@ -854,6 +854,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Hjelper hjernetrim, bruker vi bare 10 % av hjernen, finnes det læringsstiler? Populære påstander holdt opp mot data.",
     },
   },
+  fi: {
+    // 03.12.2026: rubriikit artikkelien pääavainsanojen mukaan (työmuisti, Dunning–Kruger-efekti, pomodoro-tekniikka, pikaluku).
+    memory: {
+      slug: "muisti",
+      name: "Muisti",
+      h1: "Muisti: miten se toimii ja miten käytät sitä paremmin",
+      title: "Muisti: artikkelit muistin toiminnasta",
+      description: "Työmuisti, lyhyt- ja pitkäkestoinen muisti, unohtaminen ja muistitekniikat selkeästi selitettynä, jokaisen väitteen takana tutkimus.",
+    },
+    attention: {
+      slug: "keskittyminen",
+      name: "Tarkkaavaisuus ja keskittyminen",
+      h1: "Tarkkaavaisuus ja keskittyminen: mikä oikeasti auttaa",
+      title: "Tarkkaavaisuus ja keskittyminen: artikkelit",
+      description: "Miten tarkkaavaisuus toimii, miksi moniajo vie aikaa ja mitkä keskittymiskeinot tutkimus tukee.",
+    },
+    thinking: {
+      slug: "ajattelu",
+      name: "Miten ajattelemme",
+      h1: "Miten ajattelemme: ajatusvinoumat, nyrkkisäännöt ja intuitio",
+      title: "Miten ajattelemme: kognitiiviset vinoumat selitettynä",
+      description: "Ajatusvinoumat, mielen oikopolut ja intuitio: mitä psykologia tietää, ja pieniä kokeita, jotka voit tehdä itse.",
+    },
+    reading: {
+      slug: "lukeminen",
+      name: "Lukeminen ja oppiminen",
+      h1: "Lukeminen ja oppiminen: nopeus, ymmärrys, muisti",
+      title: "Pikaluku, lukunopeus ja oppiminen",
+      description: "Toimiiko pikaluku, mikä on keskimääräinen lukunopeus ja miten oppii fiksummin – lukemisen tutkimuksen mukaan.",
+    },
+    myths: {
+      slug: "aivomyytit",
+      name: "Aivomyytit",
+      h1: "Aivomyytit: mitä tutkimus sanoo",
+      title: "Aivomyytit tutkimuksen valossa",
+      description: "Auttaako aivojumppa, käytämmekö vain 10 % aivoistamme, onko oppimistyylejä? Suositut väitteet tutkimuksen valossa.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

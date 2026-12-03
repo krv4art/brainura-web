@@ -349,7 +349,19 @@ const NB: Strings = {
   board: "Spillebrett med tall. Skyv brikkene med piltastene.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB};
+const FI: Strings = {
+  score: "Pisteet",
+  best: "Ennätys",
+  start: "Aloita",
+  newGame: "Uusi peli",
+  over: (s) => `Siirrot loppuivat · ${s} pistettä – uudelleen`,
+  won: "Pääsit 2048:aan!",
+  keepGoing: "Jatka peliä",
+  hint: "Liu'uta kaikkia laattoja nuolinäppäimillä tai pyyhkäisemällä. Kaksi samaa lukua sulautuu yhdeksi. Mieti pari siirtoa eteenpäin: pidä suurin laatta nurkassa ja kasvata kohti sitä.",
+  board: "Pelilauta, jossa on lukuja. Liu'uta laattoja nuolinäppäimillä.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

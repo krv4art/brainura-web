@@ -858,7 +858,44 @@ const NB: Strings = {
     `Hvert riktige svar legger til ${m === "grid" ? "én rute" : "ett siffer"}. Du har to forsøk per lengde; to feil på rad avslutter testen. Det beste spennet ditt lagres på denne enheten.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB};
+const FI: Strings = {
+  modes: { digits: "Numerot", backwards: "Numerot takaperin", grid: "Ruudut järjestyksessä" },
+  modeGroup: "Testin tyyppi",
+  best: "Ennätys:",
+  length: "Pituus",
+  lastTry: " · viimeinen yritys",
+  unit: (m, n) => `${n} ${m === "grid" ? (n === 1 ? "ruutu" : "ruutua") : (n === 1 ? "numero" : "numeroa")}`,
+  unitWord: (m) => (m === "grid" ? "ruutua" : "numeroa"),
+  cell: (n) => `Ruutu ${n}`,
+  typeInOrder: "Kirjoita numerot samassa järjestyksessä",
+  typeReverse: "Kirjoita numerot käänteisessä järjestyksessä",
+  check: "Tarkista",
+  tapInOrder: (d, t) => `Napauta ruutuja samassa järjestyksessä (${d}/${t})`,
+  intro: {
+    grid: "Ruudut syttyvät yksi kerrallaan. Napauta ne sitten samassa järjestyksessä.",
+    backwards: "Numerot näytetään yksi kerrallaan. Kirjoita ne sitten takaperin: 4 7 1 on 174.",
+    digits: "Numerot näytetään yksi kerrallaan. Kirjoita ne sitten samassa järjestyksessä.",
+  },
+  start: "Aloita",
+  correct: "Oikein!",
+  notQuite: "Melkein",
+  next: (w) => `Seuraavaksi: ${w}.`,
+  sequenceWas: "Järjestys oli",
+  cellsOrder: " (ruudut numeroitu vasemmalta oikealle, ylhäältä alas)",
+  oneMore: (w) => `. Vielä yksi yritys: ${w}.`,
+  cont: "Jatka",
+  yourSpan: "Muistijänteesi",
+  tryAgain: "Uudelleen",
+  typical: {
+    digits: "Useimmat aikuiset muistavat 6–8 numeroa oikeassa järjestyksessä.",
+    backwards: "Takaperin on vaikeampaa: useimmat aikuiset selviävät 4–6 numerosta.",
+    grid: "Tällaisissa järjestystehtävissä useimmat aikuiset toistavat 5–7 ruutua.",
+  },
+  note: (m) =>
+    `Jokainen oikea vastaus lisää ${m === "grid" ? "yhden ruudun" : "yhden numeron"}. Kullakin pituudella on kaksi yritystä; kaksi virhettä peräkkäin päättää testin. Paras muistijänteesi tallentuu tähän laitteeseen.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

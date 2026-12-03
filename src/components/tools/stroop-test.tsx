@@ -567,7 +567,31 @@ const NB: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB};
+// Suomi: Punainen / Vihreä / Sininen / Keltainen — alkukirjaimet P V S K eroavat toisistaan.
+const FI: Strings = {
+  colors: {
+    red: { label: "Punainen", hotkey: "p" },
+    green: { label: "Vihreä", hotkey: "v" },
+    blue: { label: "Sininen", hotkey: "s" },
+    yellow: { label: "Keltainen", hotkey: "k" },
+  },
+  intro: (n, keys) => [
+    "Värin nimi näytetään värillisellä musteella. Klikkaa ",
+    "musteen väriä",
+    `, älä sanaa. ${n} sanaa, niin nopeasti ja tarkasti kuin pystyt. Näppäimet: ${keys}.`,
+  ],
+  start: "Aloita Stroopin testi",
+  effect: "Stroop-ilmiösi",
+  matching: "Sama",
+  mismatched: "Eri",
+  accuracy: "Tarkkuus",
+  again: "Uudelleen",
+  explain: "Stroop-ilmiö kertoo, kuinka paljon hitaammin vastaat, kun sana ja musteen väri eivät täsmää. Vain oikeat vastaukset lasketaan.",
+  smallest: "Pienin ilmiösi tähän mennessä:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

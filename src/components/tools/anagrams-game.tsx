@@ -222,7 +222,17 @@ const WORDS_NB = [
   "utvikle", "læring", "snømann", "himmel", "fotball", "frukost", "tromme", "fiolin", "eventyr", "romskip",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB};
+// Suomi (03.12.2026): sanat sovelluksen sanapankista (helppo + keskitaso); «talo» vaihdettu sanaan «lehti», koska «talo» ↔ «lato».
+const WORDS_FI = [
+  "sydän", "sieni", "leipä", "kivi", "vesi", "valo", "ääni", "hymy", "sukka", "rauha",
+  "kala", "lehti", "metsä", "järvi", "kukka", "lintu", "päivä", "kirja", "kynä", "saari",
+  "tuuli", "pilvi", "talvi", "lumi", "poika", "kukko", "marja", "vene", "kettu", "karhu",
+  "vapaus", "totuus", "kunnia", "rakkaus", "rohkeus", "viisaus", "tanssi", "maailma", "keittiö", "taivas",
+  "iloinen", "muisti", "ajatus", "tehtävä", "kysymys", "vastaus", "tarina", "ystävä", "huomio", "nopeus",
+  "satama", "tunturi", "suklaa", "kahvila", "puhelin", "elokuva", "lapsuus", "osaaja", "kantele", "pihlaja",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -496,7 +506,19 @@ const NB: Strings = {
   sec: "sek.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB};
+const FI: Strings = {
+  words: (n) => `${n} sanaa`,
+  best: "Ennätys:",
+  start: "Aloita · 60 s",
+  result: (n) => `${n} sanaa 60 sekunnissa – uudelleen`,
+  skip: "Ohita",
+  clear: "Tyhjennä",
+  answerWas: (w) => `Sana oli ”${w}”`,
+  hint: "Muodosta sekoitetuista kirjaimista mahdollisimman monta sanaa 60 sekunnissa. Napauta kirjaimia oikeassa järjestyksessä tai kirjoita sana. Jos jäät jumiin, ohita: aika kulkee koko ajan, joten älä jää yhteen sanaan.",
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
