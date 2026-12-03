@@ -337,7 +337,19 @@ const DA: Strings = {
   board: "Spilleplade med tal. Skub brikkerne med piletasterne.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA};
+const NB: Strings = {
+  score: "Poeng",
+  best: "Rekord",
+  start: "Start",
+  newGame: "Nytt spill",
+  over: (s) => `Ingen flere trekk · ${s} poeng – én gang til`,
+  won: "Du nådde 2048!",
+  keepGoing: "Spill videre",
+  hint: "Skyv alle brikkene med piltastene eller ved å sveipe. To brikker med samme tall smelter sammen til én. Tenk et par trekk frem: hold den største brikken i et hjørne og bygg opp mot den.",
+  board: "Spillebrett med tall. Skyv brikkene med piltastene.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

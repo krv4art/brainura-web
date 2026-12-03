@@ -328,7 +328,22 @@ const DA: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA};
+const NB: Strings = {
+  idle: ["Reaksjonstest", "Klikk eller trykk her (eller på mellomrom) for å begynne. Vent på grønt, og klikk så fort du kan."],
+  wait: "Vent på grønt …",
+  go: "KLIKK!",
+  early: ["For tidlig!", "Du klikket før det ble grønt. Klikk for å ta runden på nytt."],
+  shown: (a, t) => `Forsøk ${a} av ${t}. Klikk for å fortsette.`,
+  doneTitle: (avg) => `Snitt ${avg} ms`,
+  doneSub: "Klikk for å prøve igjen.",
+  bestAvg: "Ditt beste snitt:",
+  fastest: "Raskest:",
+  slowest: "tregest:",
+  deviceNote: "Enheten din legger til sin egen forsinkelse. Sammenlign derfor tidene dine på samme enhet, ikke med andres.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

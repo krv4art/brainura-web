@@ -393,7 +393,24 @@ const DA: Strings = {
   challenge: "Kan du gøre det bedre?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA};
+const NB: Strings = {
+  size: "Kort:",
+  pairs: (n) => `${n} par`,
+  moves: (n) => `${n} ${n === 1 ? "trekk" : "trekk"}`,
+  found: (d, t) => `Par ${d}/${t}`,
+  best: "Rekord:",
+  start: "Start",
+  result: (m, s) => `${m} trekk · ${s} sek. – én gang til`,
+  hint: "Snu to kort om gangen. Like bilder blir liggende med bildesiden opp, resten snus tilbake. Husk hvor hvert bilde lå, og rydd bordet på så få trekk som mulig.",
+  card: "Kort",
+  sec: "sek.",
+  name: "Huskespill",
+  stat: (m, s) => `${m} trekk · ${s} sek.`,
+  share: (m, s) => `Huskespill: alle par på ${m} trekk og ${s} sek. 🧠 Klarer du det bedre?`,
+  challenge: "Klarer du det bedre?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -212,7 +212,17 @@ const WORDS_DA = [
   "guitar", "tromme", "maleri", "elefant", "pingvin", "delfin", "jordbær", "morgen", "vindue", "kompas",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA};
+// Norsk (03.12.2026): ordene fra appens ordbank (lett + middels); «stol» er byttet ut med «katt», fordi «stol» har anagrammet «slot».
+const WORDS_NB = [
+  "hage", "skog", "fjell", "brød", "suppe", "kopp", "hjem", "pute", "glede", "drøm",
+  "tanke", "måne", "vind", "skip", "hund", "fugl", "eple", "skole", "bord", "seng",
+  "vegg", "vindu", "buss", "gris", "bjørn", "smil", "kaffe", "hånd", "katt", "snill",
+  "sommer", "vinter", "blomst", "musikk", "frihet", "stjerne", "skygge", "trening", "kjøkken", "morgen",
+  "familie", "sykkel", "løsning", "oppgave", "balanse", "harmoni", "respekt", "tapper", "kultur", "samfunn",
+  "utvikle", "læring", "snømann", "himmel", "fotball", "frukost", "tromme", "fiolin", "eventyr", "romskip",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -474,7 +484,19 @@ const DA: Strings = {
   sec: "sek.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA};
+const NB: Strings = {
+  words: (n) => `${n} ord`,
+  best: "Rekord:",
+  start: "Start · 60 sek.",
+  result: (n) => `${n} ord på 60 sek. – én gang til`,
+  skip: "Hopp over",
+  clear: "Tøm",
+  answerWas: (w) => `Ordet var «${w}»`,
+  hint: "Lag så mange ord som mulig av de blandede bokstavene på 60 sekunder. Trykk på bokstavene i rekkefølge, eller skriv ordet. Står du fast, så hopp over: tiden går videre, så ikke heng deg opp i ett ord.",
+  sec: "sek.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

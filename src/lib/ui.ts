@@ -1372,6 +1372,70 @@ const DA: Ui = {
   },
 };
 
+const NB: Ui = {
+  nav: { home: "Forside", features: "Funksjoner", games: "Spill", tests: "Tester", learn: "Artikler", support: "Hjelp", download: "Last ned", menu: "Meny" },
+  footer: {
+    brainGames: "Hjernetrim",
+    brainTests: "Kognitive tester",
+    learn: "Artikler",
+    privacy: "Personvernerklæring",
+    terms: "Bruksvilkår",
+    support: "Hjelp",
+    rights: "Alle rettigheter forbeholdt.",
+  },
+  faq: "Ofte stilte spørsmål",
+  sources: "Kilder",
+  tryNext: "Prøv også",
+  store: { play: "Last ned på Google Play", appStore: "Last ned i App Store", chrome: "Legg til i Chrome", note: "Gratis · uten reklame · uten konto" },
+  article: {
+    team: "Brainura-teamet",
+    minRead: (n) => `${n} min lesing`,
+    toc: "I denne artikkelen",
+    takeaways: "Kort fortalt",
+    updated: "Oppdatert",
+  },
+  blocks: { callout: { tip: "Tips", note: "Greit å vite", warning: "Merk" }, myth: "Myte", fact: "Hva forskningen sier" },
+  hub: {
+    homeTitle: "Hjernetrim og kognitive tester",
+    homeLead: "Gratis tester på nett, korte hjernetrimspill og lettleste artikler om hukommelse, konsentrasjon og lesing.",
+    testsTitle: "Gratis kognitive tester på nett",
+    testsLead: "Korte tester bygget på klassiske oppgaver fra kognitiv psykologi: hukommelsestest, reaksjonstest, Stroop-test og Schulte-tabell. Ingen registrering.",
+    gamesTitle: "Hjernetrim for voksne",
+    gamesLead: "Korte daglige hjernetrimspill: hukommelse, konsentrasjon, hurtighet og logikk i appen Brainura. Noen kan du spille rett her, med regler og tips.",
+    learnTitle: "Artikler",
+    learnLead: "Lettleste artikler om hukommelse, konsentrasjon og lesing, med forskningen bak hver påstand: hurtiglesing, arbeidsminne, Dunning-Kruger og mer.",
+    takeTest: "Ta testen",
+    read: "Les",
+    about: "Les mer",
+  },
+  game: {
+    free: "Gratis i appen",
+    premium: "Premium-spill",
+    howToPlay: (n) => `Slik spiller du ${n}`,
+    playIn: (n) => `Spill ${n} i Brainura`,
+    playInBody: "Ett av 26 korte hjernetrimspill, med nivåer som tilpasser seg deg. Fem minutter om dagen, uten reklame og uten konto.",
+    playHere: (n) => `Spill ${n} på nett her`,
+  },
+  skills: { Memory: "Hukommelse", Attention: "Konsentrasjon", Speed: "Hurtighet", Logic: "Logikk", Language: "Språk", Emotions: "Følelser" },
+  download: {
+    title: "Fem minutter om dagen for hjernen",
+    body: "Brainura har 26 korte spill for hukommelse, konsentrasjon, hurtighet og logikk, uten reklame og uten store løfter.",
+  },
+  promo: {
+    title: "Mer hjernetrim i appen",
+    body: "Brainura har 26 korte spill for hukommelse, konsentrasjon, hurtighet og logikk, en dagsplan og nivåer som tilpasser seg deg. 13 spill er gratis.",
+  },
+  notFound: { title: "Fant ikke siden", body: "Siden finnes ikke eller er flyttet.", home: "Til forsiden" },
+  consent: {
+    text: "Vi bruker informasjonskapsler fra Google Analytics for å se hvilke sider som er nyttige. Vi bruker dem ikke til reklame.",
+    accept: "Godta",
+    decline: "Avvis",
+    more: "Personvernerklæring",
+    settings: "Innstillinger for informasjonskapsler",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -1393,5 +1457,6 @@ export const UI: Record<Locale, Ui> = {
   id: ID,
   vi: VI,
   da: DA,
+  nb: NB,
   qa: EN,
 };

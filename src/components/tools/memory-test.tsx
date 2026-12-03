@@ -821,7 +821,44 @@ const DA: Strings = {
     `Hvert rigtigt svar lægger ${m === "grid" ? "et felt" : "et ciffer"} til. Du har to forsøg pr. længde; to fejl i træk afslutter testen. Dit bedste spænd gemmes på denne enhed.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA};
+const NB: Strings = {
+  modes: { digits: "Sifre", backwards: "Sifre baklengs", grid: "Ruter i rekkefølge" },
+  modeGroup: "Testtype",
+  best: "Rekord:",
+  length: "Lengde",
+  lastTry: " · siste forsøk",
+  unit: (m, n) => `${n} ${m === "grid" ? (n === 1 ? "rute" : "ruter") : (n === 1 ? "siffer" : "sifre")}`,
+  unitWord: (m) => (m === "grid" ? "ruter" : "sifre"),
+  cell: (n) => `Rute ${n}`,
+  typeInOrder: "Skriv sifrene i samme rekkefølge",
+  typeReverse: "Skriv sifrene i omvendt rekkefølge",
+  check: "Sjekk",
+  tapInOrder: (d, t) => `Trykk på rutene i samme rekkefølge (${d}/${t})`,
+  intro: {
+    grid: "Rutene lyser opp én om gangen. Trykk så på dem i samme rekkefølge.",
+    backwards: "Sifrene vises ett om gangen. Skriv dem så baklengs: 4 7 1 blir 174.",
+    digits: "Sifrene vises ett om gangen. Skriv dem så i samme rekkefølge.",
+  },
+  start: "Start",
+  correct: "Riktig!",
+  notQuite: "Nesten",
+  next: (w) => `Neste: ${w}.`,
+  sequenceWas: "Rekkefølgen var",
+  cellsOrder: " (rutene telt fra venstre mot høyre, ovenfra og ned)",
+  oneMore: (w) => `. Ett forsøk til med ${w}.`,
+  cont: "Fortsett",
+  yourSpan: "Hukommelsesspennet ditt",
+  tryAgain: "Én gang til",
+  typical: {
+    digits: "De fleste voksne husker 6 til 8 sifre i riktig rekkefølge.",
+    backwards: "Baklengs er vanskeligere: de fleste voksne klarer 4 til 6 sifre.",
+    grid: "I slike rekkefølgeoppgaver gjentar de fleste voksne 5 til 7 ruter.",
+  },
+  note: (m) =>
+    `Hvert riktige svar legger til ${m === "grid" ? "én rute" : "ett siffer"}. Du har to forsøk per lengde; to feil på rad avslutter testen. Det beste spennet ditt lagres på denne enheten.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

@@ -816,6 +816,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Hjælper hjernetræning, bruger vi kun 10 % af hjernen, findes der læringsstile? Populære påstande holdt op mod data.",
     },
   },
+  nb: {
+    // 03.12.2026: rubrikker etter artiklenes hovedsøkeord (arbeidsminne, Dunning-Kruger-effekten, Pomodoro-teknikken, hurtiglesing).
+    memory: {
+      slug: "hukommelse",
+      name: "Hukommelse",
+      h1: "Hukommelse: hvordan den virker, og hvordan du bruker den bedre",
+      title: "Hukommelse: artikler om hvordan hukommelsen virker",
+      description: "Arbeidsminne, korttids- og langtidshukommelse, glemsel og husketeknikker, lettlest forklart og med forskning bak hver påstand.",
+    },
+    attention: {
+      slug: "konsentrasjon",
+      name: "Oppmerksomhet og konsentrasjon",
+      h1: "Oppmerksomhet og konsentrasjon: det som faktisk hjelper",
+      title: "Oppmerksomhet og konsentrasjon: artikler",
+      description: "Hvordan oppmerksomheten virker, hvorfor multitasking koster tid, og hvilke konsentrasjonsteknikker forskningen støtter.",
+    },
+    thinking: {
+      slug: "hvordan-vi-tenker",
+      name: "Hvordan vi tenker",
+      h1: "Hvordan vi tenker: tankefeil, tommelfingerregler og intuisjon",
+      title: "Hvordan vi tenker: kognitive skjevheter forklart",
+      description: "Tankefeil, mentale snarveier og intuisjon: hva psykologien vet, med små eksperimenter du kan gjøre selv.",
+    },
+    reading: {
+      slug: "lesing",
+      name: "Lesing og læring",
+      h1: "Lesing og læring: tempo, forståelse, hukommelse",
+      title: "Hurtiglesing, forståelse og læring",
+      description: "Virker hurtiglesing, hvordan beveger øynene seg over linjen, og hvordan lærer man smartere, ifølge leseforskningen.",
+    },
+    myths: {
+      slug: "myter-om-hjernen",
+      name: "Myter om hjernen",
+      h1: "Myter om hjernen: hva forskningen sier",
+      title: "Myter om hjernen holdt opp mot fakta",
+      description: "Hjelper hjernetrim, bruker vi bare 10 % av hjernen, finnes det læringsstiler? Populære påstander holdt opp mot data.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

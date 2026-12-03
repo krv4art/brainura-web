@@ -750,7 +750,42 @@ const DA: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA};
+const NB: Strings = {
+  title: "Test deg selv: gjett resultatet ditt først",
+  intro: "Ti korte spørsmål om logikk og allmennkunnskap. Før du begynner, gjett hvor mange du får riktig. Til slutt ser du forskjellen mellom gjetning og resultat.",
+  start: "Start",
+  estimateQ: "Hvor mange av de 10 spørsmålene tror du at du får riktig?",
+  estimateHint: "Velg et tall. Det finnes ingen feil gjetning.",
+  progress: (i, n) => `Spørsmål ${i} av ${n}`,
+  resultTitle: "Gjetningen din og resultatet ditt",
+  guessed: "Gjettet",
+  scored: "Resultat",
+  verdict: {
+    over: (d) => `Gjetningen din lå ${d} ${d === 1 ? "svar" : "svar"} over resultatet.`,
+    under: (d) => `Gjetningen din lå ${d} ${d === 1 ? "svar" : "svar"} under resultatet.`,
+    close: "Gjetningen lå høyst ett svar fra resultatet. Det er en treffsikker selvvurdering.",
+  },
+  why: "En enkelt quiz sier lite om deg: effekten beskriver gjennomsnitt for mange mennesker, og ti spørsmål er et grovt mål. Det nyttige er vanen med å holde følelsen av sikkerhet opp mot et resultat.",
+  review: "Svar",
+  yourAnswer: "Svaret ditt",
+  correct: "riktig",
+  again: "Én gang til",
+  privacy: "Svarene dine sendes ingen steder og lagres ikke.",
+  questions: [
+    { q: "En blokk og en penn koster til sammen 11 kroner. Blokken koster 10 kroner mer enn pennen. Hva koster pennen?", options: ["1 krone", "50 øre", "10 øre", "1,50 kroner"], answer: 1 },
+    { q: "5 skrivere skriver ut 5 sider på 5 minutter. Hvor lang tid bruker 100 skrivere på å skrive ut 100 sider?", options: ["100 minutter", "20 minutter", "5 minutter", "1 minutt"], answer: 2 },
+    { q: "Algene i en dam dobles hver dag. På dag 48 dekker de hele dammen. Hvilken dag dekket de halvparten?", options: ["Dag 24", "Dag 47", "Dag 36", "Dag 46"], answer: 1 },
+    { q: "Hvilken planet ligger nærmest sola?", options: ["Venus", "Mars", "Merkur", "Jorda"], answer: 2 },
+    { q: "«Alle roser er blomster. Noen blomster visner fort. Altså visner noen roser fort.» Følger konklusjonen av premissene?", options: ["Ja, den må være sann", "Nei, den følger ikke", "Bare om sommeren", "Ja, hvis det er mange roser"], answer: 1 },
+    { q: "Hvilket tall kommer så: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Annas mor har fire barn: Vår, Sommer og Høst. Hva heter det fjerde?", options: ["Vinter", "Anna", "Årstid", "Det kan man ikke vite"], answer: 1 },
+    { q: "En klokke viser 3.15. Hvor stor er vinkelen mellom time- og minuttviseren?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "En ærlig mynt har landet på kron fem ganger på rad. Hvor stor er sjansen for kron neste gang?", options: ["Under 50 %", "Nøyaktig 50 %", "Over 50 %", "Rundt 3 %"], answer: 1 },
+    { q: "Et lysår er en enhet for …", options: ["tid", "avstand", "fart", "lysstyrke"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

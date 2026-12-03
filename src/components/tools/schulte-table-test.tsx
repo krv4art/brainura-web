@@ -277,7 +277,19 @@ const DA: Strings = {
   sec: "sek.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA};
+const NB: Strings = {
+  grid: "Rutenett:",
+  find: "Finn",
+  errors: (n) => `Feil ${n}`,
+  best: (n) => `Rekord ${n}×${n}:`,
+  result: (secs, e) => `${secs} sek. · ${e} feil – én gang til`,
+  start: (n) => `Start ${n}×${n}`,
+  hint: (total) =>
+    `Trykk på tallene fra 1 til ${total} i rekkefølge. Hold blikket mest mulig midt i tabellen, og finn neste tall med det perifere synet.`,
+  sec: "sek.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -709,7 +709,41 @@ const DA: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA };
+const NB: Support = {
+  meta: { title: "Hjelp", description: "Hjelp med Brainura: skriv til oss eller finn svaret blant de vanlige spørsmålene. Si opp abonnement, gjenopprett kjøp, refusjon og sletting av data." },
+  h1: { before: "Vi hjelper ", accent: "gjerne" },
+  lead: "De fleste svarene finner du nedenfor. Finner du ikke ditt, så skriv til oss: vi svarer innen én arbeidsdag.",
+  email: { title: "Hjelp på e-post", body: "Skriv til adressen nedenfor når det passer deg: vi leser hver eneste melding." },
+  faqTitle: "Ofte stilte spørsmål",
+  items: [
+    {
+      q: "Hvordan sier jeg opp abonnementet?",
+      a: "Abonnementer administreres i App Store (iOS) og Google Play (Android). På iPhone: Innstillinger → navnet ditt → Abonnementer → Brainura → Avslutt abonnement. På Android: Google Play → profilikonet → Betalinger og abonnementer → Abonnementer → Brainura → Avslutt abonnement. Premium virker ut den betalte perioden.",
+    },
+    {
+      q: "Jeg har kjøpt Premium, men det virker ikke i appen.",
+      a: `Åpne Premium-skjermen i Brainura, og trykk på «Gjenopprett kjøp». Hjelper ikke det, så lukk appen helt og åpne den igjen. Fortsatt ingenting? Skriv til ${SUPPORT_EMAIL} og legg ved kvitteringen: vi løser det innen 24 timer.`,
+    },
+    {
+      q: "Kan jeg flytte fremgangen min mellom iPhone og Android?",
+      a: "Ikke ennå. Brainura har ingen kontoer, så fremgangen blir værende på enheten der du har spilt. Abonnementer kjøpes gjennom Apple eller Google, så et kjøp på den ene plattformen følger ikke automatisk med til den andre.",
+    },
+    {
+      q: "Hva skjer med dataene mine hvis jeg sletter appen?",
+      a: `Sletter du appen, forsvinner alt som er lagret på enheten. Vil du nullstille fremgangen uten å slette appen, så åpne Innstillinger → «Faresone» → «Tilbakestill fremgang». Vil du også at data som er synkronisert med serveren vår, skal slettes, så skriv til ${SUPPORT_EMAIL} med emnet «Data Deletion Request»: vi sletter dem innen 30 dager. Siden Brainura ikke har kontoer, kan du gjerne oppgi kallenavnet ditt i appen hvis du har valgt et: da finner vi dataene dine.`,
+    },
+    {
+      q: "Hvordan får jeg pengene tilbake?",
+      a: "Refusjon av abonnementer håndteres av Apple og Google: reportaproblem.apple.com (iOS) eller play.google.com/store/account (Android). Som regel refunderes ubrukte betalingsperioder. Kjøp i App Store eller Google Play kan vi ikke refundere selv.",
+    },
+    {
+      q: "Passer Brainura for eldre eller ved demens?",
+      a: "Brainura er en app for trening og avkobling, ikke medisinsk utstyr. Den er ikke laget for å oppdage, behandle eller kurere kognitive lidelser. Er du bekymret for hukommelsen eller tenkningen din, så snakk med legen din.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];
