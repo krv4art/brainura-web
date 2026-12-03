@@ -229,7 +229,19 @@ const HU: Strings = {
   sec: "mp",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
+const EL: Strings = {
+  grid: "Πίνακας:",
+  find: "Βρείτε:",
+  errors: (n) => `Λάθη: ${n}`,
+  best: (n) => `Ρεκόρ ${n}×${n}:`,
+  result: (secs, e) => `${secs} δευτ. · λάθη: ${e} – ξανά`,
+  start: (n) => `Έναρξη ${n}×${n}`,
+  hint: (total) =>
+    `Πατήστε τους αριθμούς από το 1 έως το ${total} με τη σειρά. Κρατήστε το βλέμμα όσο γίνεται στο κέντρο του πίνακα και αναζητήστε τον επόμενο αριθμό με την περιφερειακή όραση.`,
+  sec: "δευτ.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

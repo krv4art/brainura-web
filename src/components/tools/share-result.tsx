@@ -202,7 +202,18 @@ const HU: Strings = {
   copied: "Másolva!",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
+const EL: Strings = {
+  done: "Τέλος!",
+  record: "Νέο προσωπικό ρεκόρ! 🏆",
+  nudge: "Ξέρετε κάποιον που θα τα πήγαινε καλύτερα; Προκαλέστε τον.",
+  cta: "Πρόκληση",
+  again: "Ξανά",
+  via: "Στείλτε την πρόκληση μέσω:",
+  copy: "Αντιγραφή",
+  copied: "Αντιγράφηκε!",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
 
 export interface ShareResultProps {
   lang: Locale;

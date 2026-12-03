@@ -449,7 +449,31 @@ const HU: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
+// Ελληνικά: Κόκκινο και Κίτρινο ξεκινούν με Κ, γι' αυτό πλήκτρα 1–4.
+const EL: Strings = {
+  colors: {
+    red: { label: "Κόκκινο", hotkey: "1" },
+    green: { label: "Πράσινο", hotkey: "2" },
+    blue: { label: "Μπλε", hotkey: "3" },
+    yellow: { label: "Κίτρινο", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Εμφανίζεται το όνομα ενός χρώματος γραμμένο με χρωματιστό μελάνι. Κάντε κλικ στο ",
+    "χρώμα του μελανιού",
+    `, όχι στη λέξη. ${n} λέξεις, όσο πιο γρήγορα και σωστά μπορείτε. Πληκτρολόγιο: ${keys}.`,
+  ],
+  start: "Έναρξη του τεστ Stroop",
+  effect: "Φαινόμενο Stroop",
+  matching: "Ίδιο χρώμα",
+  mismatched: "Άλλο χρώμα",
+  accuracy: "Ακρίβεια",
+  again: "Ξανά",
+  explain: "Το φαινόμενο Stroop δείχνει πόσο πιο αργά απαντάτε όταν η λέξη και το χρώμα του μελανιού δεν ταιριάζουν. Μετρούν μόνο οι σωστές απαντήσεις.",
+  smallest: "Μικρότερο φαινόμενο μέχρι τώρα:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

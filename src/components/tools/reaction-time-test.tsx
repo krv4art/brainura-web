@@ -268,7 +268,22 @@ const HU: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
+const EL: Strings = {
+  idle: ["Τεστ αντανακλαστικών", "Κάντε κλικ ή πατήστε εδώ (ή το πλήκτρο διαστήματος) για να ξεκινήσετε. Περιμένετε το πράσινο και κάντε κλικ όσο πιο γρήγορα μπορείτε."],
+  wait: "Περιμένετε το πράσινο…",
+  go: "ΚΛΙΚ!",
+  early: ["Πολύ νωρίς!", "Το κλικ έγινε πριν από το πράσινο. Κάντε κλικ για να επαναλάβετε τον γύρο."],
+  shown: (a, t) => `Προσπάθεια ${a} από ${t}. Κάντε κλικ για να συνεχίσετε.`,
+  doneTitle: (avg) => `Μέσος όρος ${avg} ms`,
+  doneSub: "Κάντε κλικ για νέα προσπάθεια.",
+  bestAvg: "Καλύτερος μέσος όρος:",
+  fastest: "Ταχύτερος:",
+  slowest: "βραδύτερος:",
+  deviceNote: "Η συσκευή προσθέτει δική της καθυστέρηση. Συγκρίνετε τους χρόνους σας στην ίδια συσκευή, όχι με τους χρόνους άλλων.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

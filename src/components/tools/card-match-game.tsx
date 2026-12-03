@@ -325,7 +325,24 @@ const HU: Strings = {
   challenge: "Meg tudja verni?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
+const EL: Strings = {
+  size: "Κάρτες:",
+  pairs: (n) => `${n} ζευγάρια`,
+  moves: (n) => (n === 1 ? "1 κίνηση" : `${n} κινήσεις`),
+  found: (d, t) => `Ζευγάρια ${d}/${t}`,
+  best: "Ρεκόρ:",
+  start: "Έναρξη",
+  result: (m, s) => `${m} κινήσεις · ${s} δευτ. – ξανά`,
+  hint: "Γυρίστε δύο κάρτες κάθε φορά. Οι ίδιες εικόνες μένουν ανοιχτές, οι άλλες ξαναγυρίζουν. Θυμηθείτε πού ήταν κάθε εικόνα και καθαρίστε το ταμπλό με όσο λιγότερες κινήσεις γίνεται.",
+  card: "Κάρτα",
+  sec: "δευτ.",
+  name: "Ζευγάρια καρτών",
+  stat: (m, s) => `${m} κινήσεις · ${s} δευτ.`,
+  share: (m, s) => `Ζευγάρια καρτών: όλα τα ζευγάρια σε ${m} κινήσεις και ${s} δευτ. 🧠 Μπορείς να με νικήσεις;`,
+  challenge: "Μπορείτε να το νικήσετε;",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

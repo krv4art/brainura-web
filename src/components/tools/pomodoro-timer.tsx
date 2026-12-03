@@ -466,7 +466,33 @@ const HU: Strings = {
   note: "Ebben a lapon internet nélkül is működik, regisztráció nélkül. A beállítások és a mai számláló csak az Ön böngészőjében maradnak.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
+const EL: Strings = {
+  phase: { focus: "Συγκέντρωση", short: "Μικρό διάλειμμα", long: "Μεγάλο διάλειμμα" },
+  tab: { focus: "Δουλειά", short: "Διάλειμμα", long: "Μεγάλο διάλειμμα" },
+  start: "Έναρξη",
+  pause: "Παύση",
+  resume: "Συνέχεια",
+  reset: "Επαναφορά",
+  skip: "Παράλειψη",
+  settings: "Ρυθμίσεις",
+  done: "Τέλος",
+  focusMin: "Δουλειά, λεπτά",
+  shortMin: "Μικρό διάλειμμα, λεπτά",
+  longMin: "Μεγάλο διάλειμμα, λεπτά",
+  longEvery: "Μεγάλο διάλειμμα μετά από:",
+  sound: "Ήχος στο τέλος",
+  restore: "Επαναφορά: 25 / 5 / 15",
+  today: (n) => `${n} pomodoro σήμερα`,
+  cycle: (i, n) => `Pomodoro ${i} από ${n}`,
+  ended: {
+    focus: "Το pomodoro τελείωσε. Ώρα για διάλειμμα.",
+    short: "Το διάλειμμα τελείωσε. Πάμε για το επόμενο pomodoro;",
+    long: "Το μεγάλο διάλειμμα τελείωσε. Ξεκινήστε νέο κύκλο όποτε είστε έτοιμοι.",
+  },
+  note: "Λειτουργεί σε αυτή την καρτέλα και χωρίς ίντερνετ, χωρίς εγγραφή. Οι ρυθμίσεις και ο σημερινός μετρητής μένουν μόνο στον browser σας.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

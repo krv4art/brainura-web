@@ -289,7 +289,19 @@ const HU: Strings = {
   board: "Számtábla. Mozgassa a lapkákat a nyilakkal.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
+const EL: Strings = {
+  score: "Πόντοι",
+  best: "Ρεκόρ",
+  start: "Έναρξη",
+  newGame: "Νέο παιχνίδι",
+  over: (s) => `Δεν υπάρχουν άλλες κινήσεις · ${s} πόντοι – ξανά`,
+  won: "Φτάσατε το 2048!",
+  keepGoing: "Συνέχεια",
+  hint: "Μετακινήστε όλα τα πλακίδια με τα βελάκια ή με σύρσιμο. Δύο πλακίδια με τον ίδιο αριθμό ενώνονται σε ένα. Σκεφτείτε λίγες κινήσεις μπροστά: κρατήστε το μεγαλύτερο πλακίδιο σε μια γωνία και χτίστε γύρω του.",
+  board: "Ταμπλό αριθμών. Μετακινήστε τα πλακίδια με τα βελάκια.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

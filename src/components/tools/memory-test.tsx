@@ -673,7 +673,44 @@ const HU: Strings = {
     `Minden helyes válasz után ${m === "grid" ? "egy négyzettel" : "egy számjeggyel"} hosszabb a sor. Minden hosszra két próbája van; két egymást követő hiba véget vet a tesztnek. A legjobb eredmény ezen az eszközön marad.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
+const EL: Strings = {
+  modes: { digits: "Ψηφία", backwards: "Ψηφία ανάποδα", grid: "Τετράγωνα" },
+  modeGroup: "Λειτουργία τεστ",
+  best: "Ρεκόρ:",
+  length: "Μήκος",
+  lastTry: " · τελευταία προσπάθεια",
+  unit: (m, n) => (m === "grid" ? `${n} τετράγωνα` : `${n} ψηφία`),
+  unitWord: (m) => (m === "grid" ? "τετράγωνα" : "ψηφία"),
+  cell: (n) => `Τετράγωνο ${n}`,
+  typeInOrder: "Πληκτρολογήστε τα ψηφία με την ίδια σειρά",
+  typeReverse: "Πληκτρολογήστε τα ψηφία με αντίστροφη σειρά",
+  check: "Έλεγχος",
+  tapInOrder: (d, t) => `Πατήστε τα τετράγωνα με την ίδια σειρά (${d}/${t})`,
+  intro: {
+    grid: "Τα τετράγωνα ανάβουν ένα ένα. Μετά πατήστε τα με την ίδια σειρά.",
+    backwards: "Τα ψηφία εμφανίζονται ένα ένα. Μετά πληκτρολογήστε τα ανάποδα: το 4 7 1 γίνεται 174.",
+    digits: "Τα ψηφία εμφανίζονται ένα ένα. Μετά πληκτρολογήστε τα με την ίδια σειρά.",
+  },
+  start: "Έναρξη",
+  correct: "Σωστά!",
+  notQuite: "Παραλίγο",
+  next: (w) => `Επόμενο: ${w}.`,
+  sequenceWas: "Η σειρά ήταν:",
+  cellsOrder: " (τα τετράγωνα αριθμημένα από αριστερά προς τα δεξιά, από πάνω προς τα κάτω)",
+  oneMore: (w) => `. Άλλη μία προσπάθεια με ${w}.`,
+  cont: "Συνέχεια",
+  yourSpan: "Το εύρος μνήμης σας",
+  tryAgain: "Ξανά",
+  typical: {
+    digits: "Οι περισσότεροι ενήλικες συγκρατούν 6–8 ψηφία με τη σωστή σειρά.",
+    backwards: "Ανάποδα είναι πιο δύσκολο: οι περισσότεροι ενήλικες φτάνουν τα 4–6 ψηφία.",
+    grid: "Σε τέτοιες ασκήσεις σειράς οι περισσότεροι ενήλικες επαναλαμβάνουν 5–7 τετράγωνα.",
+  },
+  note: (m) =>
+    `Μετά από κάθε σωστή απάντηση η σειρά μεγαλώνει κατά ${m === "grid" ? "ένα τετράγωνο" : "ένα ψηφίο"}. Σε κάθε μήκος έχετε δύο προσπάθειες· δύο λάθη στη σειρά τελειώνουν το τεστ. Το καλύτερο αποτέλεσμα μένει σε αυτή τη συσκευή.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

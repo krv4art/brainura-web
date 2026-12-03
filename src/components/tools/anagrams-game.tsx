@@ -172,7 +172,17 @@ const WORDS_HU = [
   "ceruza", "kenyér", "nyúl", "béka", "sajt", "hegy", "fazék", "vonat", "hajó", "villamos",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU};
+// Ελληνικά (03.12.2026): λέξεις χωρίς άλλον συνηθισμένο αναγραμματισμό· χωρίς λέξεις σε -ς, ώστε το τελικό σίγμα να μη μπερδεύει.
+const WORDS_EL = [
+  "τηλέφωνο", "ομπρέλα", "λεμόνι", "μπανάνα", "κιθάρα", "χαλί", "μαξιλάρι", "γυαλιά", "σακίδιο", "βαλίτσα",
+  "πυξίδα", "βιβλιοθήκη", "σοκολάτα", "τηγανίτα", "καρότο", "αγγούρι", "πατάτα", "κρεμμύδι", "λάχανο", "καμηλοπάρδαλη",
+  "πεταλούδα", "ζέβρα", "κουκουβάγια", "χελώνα", "αεροπλάνο", "ποδήλατο", "μπαλόνι", "κάμερα", "τρομπέτα", "βιολί",
+  "γάντι", "ηφαίστειο", "κάστρο", "εκκλησία", "κλειδί", "μπάλα", "λουλούδι", "παράθυρο", "μολύβι", "ψωμί",
+  "κουνέλι", "τυρί", "βουνό", "κατσαρόλα", "τρένο", "καράβι", "πορτοκάλι", "φράουλα", "καρπούζι", "ντομάτα",
+  "αρκούδα", "καμήλα", "γάτα", "σκυλί", "φεγγάρι", "σύννεφο", "θάλασσα", "καρέκλα", "τραπέζι", "ψαλίδι",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -386,7 +396,19 @@ const HU: Strings = {
   sec: "mp",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
+const EL: Strings = {
+  words: (n) => (n === 1 ? "1 λέξη" : `${n} λέξεις`),
+  best: "Ρεκόρ:",
+  start: "Έναρξη · 60 δευτ.",
+  result: (n) => `${n === 1 ? "1 λέξη" : `${n} λέξεις`} σε 60 δευτ. – ξανά`,
+  skip: "Παράλειψη",
+  clear: "Καθαρισμός",
+  answerWas: (w) => `Η λέξη ήταν «${w}»`,
+  hint: "Φτιάξτε όσο περισσότερες λέξεις μπορείτε από ανακατεμένα γράμματα μέσα σε 60 δευτερόλεπτα. Πατήστε τα γράμματα με τη σειρά ή πληκτρολογήστε τη λέξη. Αν κολλήσετε, προχωρήστε: ο χρόνος τρέχει.",
+  sec: "δευτ.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
