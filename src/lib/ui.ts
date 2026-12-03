@@ -1180,6 +1180,70 @@ const EL: Ui = {
   },
 };
 
+const ID: Ui = {
+  nav: { home: "Beranda", features: "Fitur", games: "Game", tests: "Tes", learn: "Artikel", support: "Bantuan", download: "Unduh", menu: "Menu" },
+  footer: {
+    brainGames: "Game asah otak",
+    brainTests: "Tes daya ingat dan konsentrasi",
+    learn: "Artikel",
+    privacy: "Kebijakan Privasi",
+    terms: "Ketentuan Penggunaan",
+    support: "Bantuan",
+    rights: "Hak cipta dilindungi.",
+  },
+  faq: "Pertanyaan umum",
+  sources: "Sumber",
+  tryNext: "Coba juga",
+  store: { play: "Unduh di Google Play", appStore: "Unduh di App Store", chrome: "Tambahkan ke Chrome", note: "Gratis · tanpa iklan · tanpa akun" },
+  article: {
+    team: "Tim Brainura",
+    minRead: (n) => `${n} menit membaca`,
+    toc: "Daftar isi",
+    takeaways: "Ringkasnya",
+    updated: "Diperbarui",
+  },
+  blocks: { callout: { tip: "Tips", note: "Perlu diketahui", warning: "Perhatian" }, myth: "Mitos", fact: "Kata penelitian" },
+  hub: {
+    homeTitle: "Game asah otak dan tes kognitif",
+    homeLead: "Tes online gratis, game asah otak singkat, dan artikel yang mudah dipahami tentang daya ingat, konsentrasi, dan membaca.",
+    testsTitle: "Tes kognitif online gratis",
+    testsLead: "Tes singkat berdasarkan uji klasik psikologi kognitif: tes daya ingat, tes refleks, tes Stroop, dan tabel Schulte. Tanpa pendaftaran.",
+    gamesTitle: "Game asah otak untuk orang dewasa",
+    gamesLead: "Game singkat untuk daya ingat, perhatian, kecepatan, dan logika di aplikasi Brainura. Beberapa bisa dimainkan di sini, lengkap dengan aturan dan tips.",
+    learnTitle: "Artikel",
+    learnLead: "Artikel mudah dipahami tentang daya ingat, perhatian, dan membaca, dengan penelitian di balik setiap klaim: membaca cepat, memori kerja, efek Dunning-Kruger.",
+    takeTest: "Mulai tes",
+    read: "Baca",
+    about: "Selengkapnya",
+  },
+  game: {
+    free: "Gratis di aplikasi",
+    premium: "Game Premium",
+    howToPlay: (n) => `Cara bermain: ${n}`,
+    playIn: (n) => `Mainkan di Brainura: ${n}`,
+    playInBody: "Salah satu dari 26 game asah otak singkat, dengan level yang menyesuaikan diri dengan Anda. Lima menit sehari, tanpa iklan dan tanpa akun.",
+    playHere: (n) => `${n}: main online di sini`,
+  },
+  skills: { Memory: "Daya ingat", Attention: "Perhatian", Speed: "Kecepatan", Logic: "Logika", Language: "Bahasa", Emotions: "Emosi" },
+  download: {
+    title: "Lima menit sehari untuk otak Anda",
+    body: "Brainura punya 26 game singkat untuk daya ingat, perhatian, kecepatan, dan logika, tanpa iklan dan tanpa janji muluk.",
+  },
+  promo: {
+    title: "Lebih banyak game asah otak di aplikasi",
+    body: "Brainura punya 26 game singkat untuk daya ingat, perhatian, kecepatan, dan logika, dengan program harian dan level yang menyesuaikan diri dengan Anda. 13 game gratis.",
+  },
+  notFound: { title: "Halaman tidak ditemukan", body: "Halaman ini tidak ada atau sudah dipindahkan.", home: "Kembali ke beranda" },
+  consent: {
+    text: "Kami memakai cookie Google Analytics untuk melihat halaman mana yang berguna. Kami tidak memakainya untuk iklan.",
+    accept: "Terima",
+    decline: "Tolak",
+    more: "Kebijakan Privasi",
+    settings: "Pengaturan cookie",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -1198,5 +1262,6 @@ export const UI: Record<Locale, Ui> = {
   ro: RO,
   hu: HU,
   el: EL,
+  id: ID,
   qa: EN,
 };

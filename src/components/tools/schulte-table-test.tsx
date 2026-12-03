@@ -241,7 +241,19 @@ const EL: Strings = {
   sec: "δευτ.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
+const ID: Strings = {
+  grid: "Tabel:",
+  find: "Cari:",
+  errors: (n) => `Salah: ${n}`,
+  best: (n) => `Rekor ${n}×${n}:`,
+  result: (secs, e) => `${secs} dtk · salah: ${e} – lagi`,
+  start: (n) => `Mulai ${n}×${n}`,
+  hint: (total) =>
+    `Ketuk angka dari 1 sampai ${total} secara berurutan. Usahakan pandangan tetap di tengah tabel dan cari angka berikutnya dengan penglihatan tepi.`,
+  sec: "dtk",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

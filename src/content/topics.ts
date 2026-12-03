@@ -702,6 +702,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Βοηθούν τα παιχνίδια λογικής, χρησιμοποιούμε μόνο το 10% του εγκεφάλου, υπάρχουν μαθησιακά στυλ; Δημοφιλείς ισχυρισμοί απέναντι στα δεδομένα.",
     },
   },
+  id: {
+    // 03.12.2026: rubrik menurut kata kunci utama artikel (memori kerja, Dunning-Kruger, Pomodoro, membaca cepat).
+    memory: {
+      slug: "daya-ingat",
+      name: "Daya ingat",
+      h1: "Daya ingat: cara kerjanya dan cara memakainya lebih baik",
+      title: "Daya ingat: artikel tentang cara kerjanya",
+      description: "Memori kerja, memori jangka pendek dan jangka panjang, lupa, dan teknik menghafal, dengan bahasa sederhana dan penelitian di balik setiap klaim.",
+    },
+    attention: {
+      slug: "perhatian",
+      name: "Perhatian dan konsentrasi",
+      h1: "Perhatian dan konsentrasi: apa yang benar-benar membantu",
+      title: "Perhatian dan konsentrasi: artikel",
+      description: "Cara kerja perhatian, mengapa mengerjakan banyak hal sekaligus membuang waktu, dan teknik konsentrasi mana yang didukung penelitian.",
+    },
+    thinking: {
+      slug: "cara-berpikir",
+      name: "Cara kita berpikir",
+      h1: "Cara kita berpikir: bias, jalan pintas, dan intuisi",
+      title: "Cara kita berpikir: bias kognitif",
+      description: "Kesalahan berpikir, jalan pintas mental, dan intuisi: apa yang diketahui psikologi, dengan eksperimen kecil yang bisa Anda coba di rumah.",
+    },
+    reading: {
+      slug: "membaca",
+      name: "Membaca dan belajar",
+      h1: "Membaca dan belajar: kecepatan, pemahaman, mengingat",
+      title: "Membaca cepat, pemahaman, dan belajar",
+      description: "Apakah membaca cepat berhasil, bagaimana mata bergerak di sepanjang baris, dan cara belajar lebih cerdas: berdasarkan penelitian tentang membaca.",
+    },
+    myths: {
+      slug: "mitos-otak",
+      name: "Mitos tentang otak",
+      h1: "Mitos tentang otak: apa kata penelitian",
+      title: "Mitos tentang otak dibandingkan dengan data",
+      description: "Apakah game asah otak membantu, benarkah kita hanya memakai 10% otak, adakah gaya belajar? Klaim populer dibandingkan dengan data.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

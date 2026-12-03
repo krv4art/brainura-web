@@ -492,7 +492,33 @@ const EL: Strings = {
   note: "Λειτουργεί σε αυτή την καρτέλα και χωρίς ίντερνετ, χωρίς εγγραφή. Οι ρυθμίσεις και ο σημερινός μετρητής μένουν μόνο στον browser σας.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
+const ID: Strings = {
+  phase: { focus: "Fokus", short: "Istirahat pendek", long: "Istirahat panjang" },
+  tab: { focus: "Kerja", short: "Istirahat", long: "Istirahat panjang" },
+  start: "Mulai",
+  pause: "Jeda",
+  resume: "Lanjut",
+  reset: "Atur ulang",
+  skip: "Lewati",
+  settings: "Pengaturan",
+  done: "Selesai",
+  focusMin: "Kerja, menit",
+  shortMin: "Istirahat pendek, menit",
+  longMin: "Istirahat panjang, menit",
+  longEvery: "Istirahat panjang setelah:",
+  sound: "Bunyi di akhir",
+  restore: "Kembalikan: 25 / 5 / 15",
+  today: (n) => `${n} pomodoro hari ini`,
+  cycle: (i, n) => `Pomodoro ${i} dari ${n}`,
+  ended: {
+    focus: "Pomodoro selesai. Saatnya istirahat.",
+    short: "Istirahat selesai. Lanjut ke pomodoro berikutnya?",
+    long: "Istirahat panjang selesai. Mulai siklus baru kapan pun Anda siap.",
+  },
+  note: "Berjalan di tab ini, juga tanpa internet dan tanpa pendaftaran. Pengaturan dan hitungan hari ini hanya tersimpan di browser Anda.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

@@ -182,7 +182,17 @@ const WORDS_EL = [
   "αρκούδα", "καμήλα", "γάτα", "σκυλί", "φεγγάρι", "σύννεφο", "θάλασσα", "καρέκλα", "τραπέζι", "ψαλίδι",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL};
+// Bahasa Indonesia (03.12.2026): kata tanpa anagram lain yang umum (tanpa kapal/palka, koper/poker, istana/santai).
+const WORDS_ID = [
+  "telepon", "payung", "jeruk", "pisang", "gitar", "karpet", "bantal", "kacamata", "ransel", "kompas",
+  "cokelat", "wortel", "timun", "kentang", "bawang", "kubis", "jerapah", "zebra", "pesawat", "sepeda",
+  "balon", "kamera", "terompet", "biola", "sarung", "gunung", "kunci", "bunga", "jendela", "pensil",
+  "kelinci", "panci", "kereta", "stroberi", "semangka", "tomat", "beruang", "kucing", "anjing", "lautan",
+  "kursi", "gunting", "sendok", "lemari", "sepatu", "cermin", "harimau", "gajah", "monyet", "mangga",
+  "durian", "nanas", "perahu", "tangga", "dompet", "selimut", "piring", "kalung", "cincin", "pohon",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -408,7 +418,19 @@ const EL: Strings = {
   sec: "δευτ.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
+const ID: Strings = {
+  words: (n) => `${n} kata`,
+  best: "Rekor:",
+  start: "Mulai · 60 dtk",
+  result: (n) => `${n} kata dalam 60 dtk – lagi`,
+  skip: "Lewati",
+  clear: "Hapus",
+  answerWas: (w) => `Katanya adalah «${w}»`,
+  hint: "Susun sebanyak mungkin kata dari huruf acak dalam 60 detik. Ketuk huruf sesuai urutan atau ketik katanya. Jika buntu, lewati saja: waktu terus berjalan.",
+  sec: "dtk",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

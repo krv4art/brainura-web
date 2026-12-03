@@ -342,7 +342,24 @@ const EL: Strings = {
   challenge: "Μπορείτε να το νικήσετε;",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
+const ID: Strings = {
+  size: "Kartu:",
+  pairs: (n) => `${n} pasang`,
+  moves: (n) => `${n} langkah`,
+  found: (d, t) => `Pasangan ${d}/${t}`,
+  best: "Rekor:",
+  start: "Mulai",
+  result: (m, s) => `${m} langkah · ${s} dtk – lagi`,
+  hint: "Buka dua kartu sekaligus. Gambar yang sama tetap terbuka, yang lain tertutup lagi. Ingat letak setiap gambar dan bersihkan papan dengan langkah sesedikit mungkin.",
+  card: "Kartu",
+  sec: "dtk",
+  name: "Cocokkan Kartu",
+  stat: (m, s) => `${m} langkah · ${s} dtk`,
+  share: (m, s) => `Cocokkan Kartu: semua pasangan dalam ${m} langkah dan ${s} dtk 🧠 Bisa kalahkan aku?`,
+  challenge: "Bisakah Anda mengalahkannya?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

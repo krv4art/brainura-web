@@ -645,7 +645,42 @@ const EL: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
+const ID: Strings = {
+  title: "Coba: tebak dulu hasil Anda",
+  intro: "Sepuluh pertanyaan singkat tentang logika dan pengetahuan umum. Sebelum mulai, perkirakan berapa yang akan Anda jawab dengan benar. Di akhir Anda akan melihat selisih antara perkiraan dan hasil.",
+  start: "Mulai",
+  estimateQ: "Berapa dari 10 pertanyaan yang menurut Anda akan dijawab dengan benar?",
+  estimateHint: "Pilih satu angka. Tidak ada perkiraan yang salah.",
+  progress: (i, n) => `Pertanyaan ${i} dari ${n}`,
+  resultTitle: "Perkiraan dan hasil Anda",
+  guessed: "Perkiraan",
+  scored: "Hasil",
+  verdict: {
+    over: (d) => `Perkiraan ${d} jawaban di atas hasil.`,
+    under: (d) => `Perkiraan ${d} jawaban di bawah hasil.`,
+    close: "Perkiraan meleset paling banyak satu jawaban dari hasil. Itu penilaian diri yang tepat.",
+  },
+  why: "Satu tes saja tidak banyak bercerita tentang Anda: efek ini menggambarkan rata-rata banyak orang, dan sepuluh pertanyaan adalah ukuran kasar. Namun membandingkan rasa yakin dengan hasil adalah kebiasaan yang berguna.",
+  review: "Jawaban",
+  yourAnswer: "Jawaban Anda",
+  correct: "benar",
+  again: "Lagi",
+  privacy: "Jawaban tidak dikirim ke mana pun dan tidak disimpan.",
+  questions: [
+    { q: "Buku tulis dan pulpen harganya Rp 11.000. Buku tulis Rp 10.000 lebih mahal daripada pulpen. Berapa harga pulpen?", options: ["Rp 1.000", "Rp 500", "Rp 100", "Rp 1.500"], answer: 1 },
+    { q: "5 printer mencetak 5 halaman dalam 5 menit. Berapa lama 100 printer mencetak 100 halaman?", options: ["100 menit", "20 menit", "5 menit", "1 menit"], answer: 2 },
+    { q: "Di sebuah danau, teratai bertambah dua kali lipat setiap hari. Pada hari ke-48 teratai menutupi seluruh danau. Pada hari ke berapa teratai menutupi setengahnya?", options: ["Hari ke-24", "Hari ke-47", "Hari ke-36", "Hari ke-46"], answer: 1 },
+    { q: "Planet mana yang paling dekat dengan Matahari?", options: ["Venus", "Mars", "Merkurius", "Bumi"], answer: 2 },
+    { q: "«Semua mawar adalah bunga. Sebagian bunga cepat layu. Jadi sebagian mawar cepat layu.» Apakah kesimpulan ini mengikuti dari premisnya?", options: ["Ya, pasti", "Tidak, tidak mengikuti", "Hanya di musim kemarau", "Ya, jika mawarnya banyak"], answer: 1 },
+    { q: "Angka berapa berikutnya: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Ibu Ani punya empat anak: Senin, Selasa, dan Rabu. Siapa nama anak keempat?", options: ["Kamis", "Ani", "Minggu", "Tidak bisa diketahui"], answer: 1 },
+    { q: "Jam menunjukkan pukul 3.15. Berapa sudut antara jarum jam dan jarum menit?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Koin yang adil menunjukkan angka lima kali berturut-turut. Berapa peluang lemparan berikutnya juga menunjukkan angka?", options: ["Di bawah 50%", "Tepat 50%", "Di atas 50%", "Sekitar 3%"], answer: 1 },
+    { q: "Tahun cahaya adalah satuan…", options: ["waktu", "jarak", "kecepatan", "kecerahan"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

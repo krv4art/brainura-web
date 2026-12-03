@@ -213,7 +213,18 @@ const EL: Strings = {
   copied: "Αντιγράφηκε!",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
+const ID: Strings = {
+  done: "Selesai!",
+  record: "Rekor pribadi baru! 🏆",
+  nudge: "Kenal seseorang yang bisa lebih baik? Tantang dia.",
+  cta: "Tantang",
+  again: "Lagi",
+  via: "Kirim tantangan lewat:",
+  copy: "Salin",
+  copied: "Tersalin!",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
 
 export interface ShareResultProps {
   lang: Locale;

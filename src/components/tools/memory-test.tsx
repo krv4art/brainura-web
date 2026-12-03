@@ -710,7 +710,44 @@ const EL: Strings = {
     `Μετά από κάθε σωστή απάντηση η σειρά μεγαλώνει κατά ${m === "grid" ? "ένα τετράγωνο" : "ένα ψηφίο"}. Σε κάθε μήκος έχετε δύο προσπάθειες· δύο λάθη στη σειρά τελειώνουν το τεστ. Το καλύτερο αποτέλεσμα μένει σε αυτή τη συσκευή.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
+const ID: Strings = {
+  modes: { digits: "Angka", backwards: "Angka terbalik", grid: "Kotak" },
+  modeGroup: "Mode tes",
+  best: "Rekor:",
+  length: "Panjang",
+  lastTry: " · percobaan terakhir",
+  unit: (m, n) => (m === "grid" ? `${n} kotak` : `${n} angka`),
+  unitWord: (m) => (m === "grid" ? "kotak" : "angka"),
+  cell: (n) => `Kotak ${n}`,
+  typeInOrder: "Ketik angka dengan urutan yang sama",
+  typeReverse: "Ketik angka dengan urutan terbalik",
+  check: "Periksa",
+  tapInOrder: (d, t) => `Ketuk kotak dengan urutan yang sama (${d}/${t})`,
+  intro: {
+    grid: "Kotak menyala satu per satu. Lalu ketuk kotak-kotak itu dengan urutan yang sama.",
+    backwards: "Angka muncul satu per satu. Lalu ketik secara terbalik: 4 7 1 menjadi 174.",
+    digits: "Angka muncul satu per satu. Lalu ketik dengan urutan yang sama.",
+  },
+  start: "Mulai",
+  correct: "Benar!",
+  notQuite: "Hampir",
+  next: (w) => `Berikutnya: ${w}.`,
+  sequenceWas: "Urutannya adalah:",
+  cellsOrder: " (kotak diberi nomor dari kiri ke kanan, dari atas ke bawah)",
+  oneMore: (w) => `. Satu percobaan lagi dengan ${w}.`,
+  cont: "Lanjut",
+  yourSpan: "Rentang ingatan Anda",
+  tryAgain: "Lagi",
+  typical: {
+    digits: "Sebagian besar orang dewasa bisa mengingat 6–8 angka dengan urutan yang benar.",
+    backwards: "Secara terbalik lebih sulit: sebagian besar orang dewasa mencapai 4–6 angka.",
+    grid: "Dalam latihan urutan seperti ini, sebagian besar orang dewasa bisa mengulang 5–7 kotak.",
+  },
+  note: (m) =>
+    `Setelah setiap jawaban benar, urutan bertambah ${m === "grid" ? "satu kotak" : "satu angka"}. Di setiap panjang ada dua percobaan; dua kesalahan berturut-turut mengakhiri tes. Hasil terbaik tersimpan di perangkat ini.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

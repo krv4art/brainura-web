@@ -2145,7 +2145,130 @@ const EL: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL };
+const ID: Landing = {
+  meta: {
+    title: "Brainura – Latih otak Anda 5 menit sehari",
+    description:
+      "Latih otak Anda lima menit sehari: 26 game singkat untuk daya ingat, perhatian, kecepatan berpikir, dan logika. 41 bahasa, program harian, streak, tanpa iklan.",
+  },
+  badge: "26 game asah otak · Tanpa iklan",
+  h1: { before: "Latih otak Anda ", nowrap: "5 menit", accent: " sehari", after: "." },
+  lead:
+    "Brainura adalah kumpulan game asah otak singkat untuk melatih daya ingat, perhatian, kecepatan, dan logika. Bermain dengan ritme Anda sendiri atau tantang teman, ikuti program harian, dan lihat streak Anda bertambah. Tanpa iklan.",
+  stores: {
+    playTop: "Unduh di",
+    playName: "Google Play",
+    appleTop: "Unduh di",
+    appleName: "App Store",
+    chromeTop: "Tambahkan ke Chrome",
+    chromeName: "Ekstensi Chrome",
+    note: "Gratis dipasang · 13 game gratis selamanya",
+  },
+  areas: ["Daya ingat", "Perhatian", "Kecepatan berpikir", "Logika", "Kecerdasan emosional"],
+  screenshots: {
+    title: "Tampilannya",
+    lead: "Sekilas aplikasi Android: latihan harian, Arena, katalog game, dan hadiah.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Latihan harian 5 menit" },
+      { src: "/screenshots/shot-2.jpg", caption: "Duel langsung dengan teman" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 game untuk setiap kemampuan" },
+      { src: "/screenshots/shot-4.jpg", caption: "Level yang menyesuaikan diri dengan Anda" },
+      { src: "/screenshots/shot-5.jpg", caption: "Kumpulkan XP, buka pencapaian" },
+    ],
+  },
+  features: {
+    title: "Yang ada",
+    accent: "di aplikasi",
+    lead:
+      "Game singkat berdasarkan uji klasik psikologi kognitif, dikelompokkan menurut kemampuan yang dilatih: daya ingat, perhatian, kecepatan berpikir, logika, dan kecerdasan emosional.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 game asah otak",
+        body:
+          "Tes Stroop, tabel Schulte, Matriks Pikiran, sudoku, anagram, «Tebak Emosi», dan banyak lagi. Setiap game melatih daya ingat, perhatian, kecepatan, logika, atau kecerdasan emosional. 13 game gratis selamanya; sisanya termasuk Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Program harian 5 menit",
+        body: "Latihan singkat, program untuk setiap hari, dan pengingat di jam pilihan Anda. Bangun streak tanpa mengorbankan waktu santai.",
+      },
+      {
+        icon: "users",
+        title: "Duel dengan teman",
+        body:
+          "Di tantangan harian Arena semua orang memecahkan soal yang sama; di duel langsung Anda bermain melawan teman. Tersedia di Android.",
+      },
+      {
+        icon: "target",
+        title: "Tingkat kesulitan adaptif",
+        body:
+          "Sebagian besar game punya 80 level. Saat Anda bermain baik, level naik; saat sulit, level turun: cukup menantang agar tidak bosan, tanpa jalan buntu.",
+      },
+      {
+        icon: "trophy",
+        title: "Streak, XP, dan pencapaian",
+        body: "Lebih dari 100 pencapaian, streak harian, dan poin pengalaman membuat konsistensi Anda terlihat.",
+      },
+      {
+        icon: "shield",
+        title: "Tanpa iklan, dalam 41 bahasa",
+        body:
+          "Tidak ada iklan di antara game. Aplikasi tersedia dalam 41 bahasa, dari Inggris dan Spanyol sampai Finlandia, Hindi, dan Thai.",
+      },
+    ],
+  },
+  faq: {
+    title: "Pertanyaan umum",
+    lead: "Jawaban singkat. Jika yang Anda cari tidak ada, lihat {support}.",
+    supportLink: "halaman bantuan",
+    items: [
+      {
+        q: "Berapa lama waktu yang dibutuhkan?",
+        a: "Satu latihan sekitar lima menit: pilih game apa saja atau ikuti program harian. Kalau masih semangat, lanjutkan saja.",
+      },
+      {
+        q: "Apakah benar-benar berbasis ilmu pengetahuan?",
+        a: "Game-gamenya didasarkan pada uji klasik psikologi kognitif: tes Stroop, tabel Schulte, uji waktu reaksi, dan memori kerja. Brainura adalah aplikasi latihan dan hiburan, bukan alat kesehatan, dan kami tidak mengklaim aplikasi ini mendeteksi, mengobati, atau mencegah penyakit apa pun.",
+      },
+      {
+        q: "Berapa harga aplikasinya?",
+        a: "Pemasangannya gratis. 13 game gratis selamanya. Sisanya termasuk Premium, yang di Android berupa langganan bulanan atau tahunan. Harga berbeda di tiap negara dan ditampilkan di toko (di AS, misalnya, 5,99 USD per bulan atau 21,99 USD per tahun). Aplikasi iPhone saat ini gratis.",
+      },
+      {
+        q: "Apakah perlu akun?",
+        a: "Tidak. Tanpa pendaftaran: buka aplikasi dan langsung mulai. Sebagian besar game juga berjalan offline; Arena dan beberapa fitur lain membutuhkan internet.",
+      },
+      {
+        q: "Apakah progres tersinkron antara iPhone dan Android?",
+        a: "Untuk saat ini belum. Brainura tidak memakai akun, jadi progres tersimpan di perangkat tempat Anda bermain. Langganan dikelola oleh Apple atau Google, sehingga langganan yang dibeli di satu platform tidak otomatis berpindah ke platform lain.",
+      },
+      {
+        q: "Untuk siapa aplikasi ini?",
+        a: "Untuk siapa saja yang ingin latihan otak singkat setiap hari. Tingkat kesulitannya dari mudah sampai sangat sulit: pemula maupun penggemar teka-teki akan menemukan levelnya.",
+      },
+      {
+        q: "Apa itu ekstensi Chrome?",
+        a: "Ekstensi gratis dengan 6 game untuk istirahat singkat bagi otak saat bekerja. Pasang dari Chrome Web Store lewat tombol di atas.",
+      },
+    ],
+  },
+  cta: {
+    title: "Mulai latihan 5 menit pertama hari ini",
+    body: "Pemasangannya gratis. 13 game gratis selamanya.",
+    play: "Unduh di Google Play",
+    apple: "Unduh di App Store",
+    chrome: "Tambahkan ekstensi Chrome",
+    help: "Butuh bantuan? {link}.",
+    helpLink: "Hubungi kami",
+  },
+  catalog: {
+    title: "Tes, game, dan artikel",
+    lead: "Coba latihan otak langsung di browser dan lihat cara kerjanya.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

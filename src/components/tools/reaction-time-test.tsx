@@ -283,7 +283,22 @@ const EL: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
+const ID: Strings = {
+  idle: ["Tes refleks", "Klik atau ketuk di sini (atau tekan spasi) untuk mulai. Tunggu sampai hijau, lalu klik secepat mungkin."],
+  wait: "Tunggu sampai hijau…",
+  go: "KLIK!",
+  early: ["Terlalu cepat!", "Anda mengklik sebelum hijau. Klik untuk mengulang putaran ini."],
+  shown: (a, t) => `Percobaan ${a} dari ${t}. Klik untuk lanjut.`,
+  doneTitle: (avg) => `Rata-rata ${avg} ms`,
+  doneSub: "Klik untuk mencoba lagi.",
+  bestAvg: "Rata-rata terbaik:",
+  fastest: "Tercepat:",
+  slowest: "terlambat:",
+  deviceNote: "Perangkat menambahkan jeda sendiri. Bandingkan waktu Anda di perangkat yang sama, bukan dengan waktu orang lain.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -607,7 +607,41 @@ const EL: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL };
+const ID: Support = {
+  meta: { title: "Bantuan", description: "Bantuan Brainura: kirim email kepada kami atau temukan jawaban di pertanyaan umum. Membatalkan langganan, memulihkan pembelian, pengembalian dana." },
+  h1: { before: "Kami siap ", accent: "membantu" },
+  lead: "Sebagian besar jawaban ada di bawah. Jika jawaban Anda tidak ada, kirim email kepada kami: kami membalas dalam satu hari kerja.",
+  email: { title: "Bantuan lewat email", body: "Kirim email kapan saja ke alamat di bawah ini: kami membaca setiap pesan." },
+  faqTitle: "Pertanyaan umum",
+  items: [
+    {
+      q: "Bagaimana cara membatalkan langganan?",
+      a: "Langganan dikelola oleh App Store (iOS) dan Google Play (Android). Di iPhone: Pengaturan → nama Anda → Langganan → Brainura → Batalkan Langganan. Di Android: Google Play → ikon profil → Pembayaran & langganan → Langganan → Brainura → Batalkan langganan. Premium tetap aktif sampai akhir periode yang sudah dibayar.",
+    },
+    {
+      q: "Saya sudah membeli Premium, tetapi tidak aktif di aplikasi.",
+      a: `Buka layar Premium di Brainura dan ketuk «Pulihkan Pembelian». Jika tidak berhasil, tutup aplikasi sepenuhnya lalu buka lagi. Masih belum aktif? Kirim email ke ${SUPPORT_EMAIL} dan lampirkan bukti pembelian: kami akan menyelesaikannya dalam 24 jam.`,
+    },
+    {
+      q: "Bisakah progres dipindahkan antara iPhone dan Android?",
+      a: "Untuk saat ini belum. Brainura tidak memakai akun, jadi progres tersimpan di perangkat tempat Anda bermain. Langganan dikelola oleh Apple atau Google, sehingga langganan yang dibeli di satu platform tidak otomatis berpindah ke platform lain.",
+    },
+    {
+      q: "Apa yang terjadi pada data saya jika aplikasi dihapus?",
+      a: `Menghapus aplikasi akan menghapus semua yang tersimpan di perangkat. Untuk mengatur ulang progres tanpa menghapus aplikasi, buka Pengaturan → «Zona Berbahaya» → «Atur Ulang Progres di Perangkat Ini». Jika data yang tersinkron ke server kami juga ingin dihapus, kirim email ke ${SUPPORT_EMAIL} dengan subjek «Data Deletion Request»: kami akan menghapusnya dalam 30 hari. Brainura tidak memakai akun, jadi sebutkan nama panggilan Anda di aplikasi, jika pernah diatur: dengan begitu kami bisa menemukan data Anda.`,
+    },
+    {
+      q: "Bagaimana cara mendapatkan pengembalian dana?",
+      a: "Pengembalian dana langganan ditangani langsung oleh Apple dan Google: reportaproblem.apple.com (iOS) atau play.google.com/store/account (Android). Biasanya yang dikembalikan adalah periode tagihan yang belum terpakai. Pembelian di App Store atau Google Play tidak bisa kami kembalikan sendiri.",
+    },
+    {
+      q: "Apakah Brainura cocok untuk lansia atau penderita demensia?",
+      a: "Brainura adalah aplikasi latihan dan hiburan, bukan alat kesehatan. Aplikasi ini tidak dirancang untuk mendeteksi, mengobati, atau menyembuhkan gangguan kognitif. Jika Anda khawatir tentang daya ingat atau cara berpikir Anda, bicarakan dengan dokter.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

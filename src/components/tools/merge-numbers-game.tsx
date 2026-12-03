@@ -301,7 +301,19 @@ const EL: Strings = {
   board: "Ταμπλό αριθμών. Μετακινήστε τα πλακίδια με τα βελάκια.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
+const ID: Strings = {
+  score: "Skor",
+  best: "Rekor",
+  start: "Mulai",
+  newGame: "Game baru",
+  over: (s) => `Tidak ada langkah lagi · ${s} poin – lagi`,
+  won: "Anda mencapai 2048!",
+  keepGoing: "Lanjut",
+  hint: "Geser semua ubin dengan tombol panah atau usapan. Dua ubin dengan angka sama bergabung menjadi satu. Pikirkan beberapa langkah ke depan: simpan ubin terbesar di satu sudut dan bangun di sekitarnya.",
+  board: "Papan angka. Geser ubin dengan tombol panah.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

@@ -30,6 +30,7 @@ import { SV } from "./sv";
 import { RO } from "./ro";
 import { HU } from "./hu";
 import { EL } from "./el";
+import { ID } from "./id";
 
 /** Инструменты в браузере — у каждого свой словарь строк по языкам. */
 export type ToolKey = "memory-test" | "reading-speed-test" | "reaction-time-test" | "schulte-table" | "stroop-test";
@@ -83,5 +84,6 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   ro: RO,
   hu: HU,
   el: EL,
+  id: ID,
   qa: QA,
 };

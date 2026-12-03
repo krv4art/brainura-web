@@ -473,7 +473,30 @@ const EL: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL};
+const ID: Strings = {
+  colors: {
+    red: { label: "Merah", hotkey: "m" },
+    green: { label: "Hijau", hotkey: "h" },
+    blue: { label: "Biru", hotkey: "b" },
+    yellow: { label: "Kuning", hotkey: "k" },
+  },
+  intro: (n, keys) => [
+    "Nama sebuah warna muncul, ditulis dengan tinta berwarna. Klik ",
+    "warna tintanya",
+    `, bukan katanya. ${n} kata, secepat dan setepat mungkin. Keyboard: ${keys}.`,
+  ],
+  start: "Mulai tes Stroop",
+  effect: "Efek Stroop",
+  matching: "Warna sama",
+  mismatched: "Warna beda",
+  accuracy: "Ketepatan",
+  again: "Lagi",
+  explain: "Efek Stroop menunjukkan seberapa lambat Anda menjawab ketika kata dan warna tinta tidak cocok. Hanya jawaban benar yang dihitung.",
+  smallest: "Efek terkecil sejauh ini:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
