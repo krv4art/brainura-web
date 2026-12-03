@@ -440,7 +440,33 @@ const RO: Strings = {
   note: "Funcționează offline în această filă, fără înregistrare. Setările și contorul de azi rămân doar în browserul dumneavoastră.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO};
+const HU: Strings = {
+  phase: { focus: "Fókusz", short: "Rövid szünet", long: "Hosszú szünet" },
+  tab: { focus: "Munka", short: "Szünet", long: "Hosszú szünet" },
+  start: "Indítás",
+  pause: "Szünet",
+  resume: "Folytatás",
+  reset: "Visszaállítás",
+  skip: "Kihagyás",
+  settings: "Beállítások",
+  done: "Kész",
+  focusMin: "Munka, perc",
+  shortMin: "Rövid szünet, perc",
+  longMin: "Hosszú szünet, perc",
+  longEvery: "Hosszú szünet ennyi után:",
+  sound: "Hang a végén",
+  restore: "Vissza: 25 / 5 / 15",
+  today: (n) => `${n} pomodoro ma`,
+  cycle: (i, n) => `${i}. pomodoro / ${n}`,
+  ended: {
+    focus: "A pomodoro véget ért. Ideje szünetet tartani.",
+    short: "Vége a szünetnek. Jöhet a következő pomodoro?",
+    long: "Vége a hosszú szünetnek. Kezdjen új kört, amikor készen áll.",
+  },
+  note: "Ebben a lapon internet nélkül is működik, regisztráció nélkül. A beállítások és a mai számláló csak az Ön böngészőjében maradnak.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

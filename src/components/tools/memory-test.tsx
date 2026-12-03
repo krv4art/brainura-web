@@ -636,7 +636,44 @@ const RO: Strings = {
     `Fiecare răspuns corect adaugă ${m === "grid" ? "un pătrat" : "o cifră"}. Aveți două încercări pentru fiecare lungime; două greșeli la rând încheie testul. Cel mai bun rezultat se salvează pe acest dispozitiv.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO};
+const HU: Strings = {
+  modes: { digits: "Számjegyek", backwards: "Számjegyek visszafelé", grid: "Négyzetsor" },
+  modeGroup: "Tesztmód",
+  best: "Rekord:",
+  length: "Hossz",
+  lastTry: " · utolsó próba",
+  unit: (m, n) => (m === "grid" ? `${n} négyzet` : `${n} számjegy`),
+  unitWord: (m) => (m === "grid" ? "négyzet" : "számjegy"),
+  cell: (n) => `${n}. négyzet`,
+  typeInOrder: "Írja be a számjegyeket ugyanabban a sorrendben",
+  typeReverse: "Írja be a számjegyeket fordított sorrendben",
+  check: "Ellenőrzés",
+  tapInOrder: (d, t) => `Koppintson a négyzetekre ugyanabban a sorrendben (${d}/${t})`,
+  intro: {
+    grid: "A négyzetek egyenként felvillannak. Utána koppintson rájuk ugyanabban a sorrendben.",
+    backwards: "A számjegyek egyenként megjelennek. Utána írja be őket visszafelé: a 4 7 1-ből 174 lesz.",
+    digits: "A számjegyek egyenként megjelennek. Utána írja be őket ugyanabban a sorrendben.",
+  },
+  start: "Indítás",
+  correct: "Helyes!",
+  notQuite: "Majdnem",
+  next: (w) => `Következik: ${w}.`,
+  sequenceWas: "A sor ez volt:",
+  cellsOrder: " (a négyzetek balról jobbra, fentről lefelé számozva)",
+  oneMore: (w) => `. Még egy próba ${w} hosszal.`,
+  cont: "Tovább",
+  yourSpan: "Az Ön emlékezeti terjedelme",
+  tryAgain: "Még egyszer",
+  typical: {
+    digits: "A legtöbb felnőtt 6–8 számjegyet tart meg helyes sorrendben.",
+    backwards: "Visszafelé nehezebb: a legtöbb felnőtt 4–6 számjegyig jut.",
+    grid: "Az ilyen sorrendi feladatokban a legtöbb felnőtt 5–7 négyzetet ismétel meg.",
+  },
+  note: (m) =>
+    `Minden helyes válasz után ${m === "grid" ? "egy négyzettel" : "egy számjeggyel"} hosszabb a sor. Minden hosszra két próbája van; két egymást követő hiba véget vet a tesztnek. A legjobb eredmény ezen az eszközön marad.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

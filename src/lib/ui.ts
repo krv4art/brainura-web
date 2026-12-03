@@ -1052,6 +1052,70 @@ const RO: Ui = {
   },
 };
 
+const HU: Ui = {
+  nav: { home: "Főoldal", features: "Funkciók", games: "Játékok", tests: "Tesztek", learn: "Cikkek", support: "Segítség", download: "Letöltés", menu: "Menü" },
+  footer: {
+    brainGames: "Logikai játékok",
+    brainTests: "Kognitív tesztek",
+    learn: "Cikkek",
+    privacy: "Adatvédelmi irányelvek",
+    terms: "Felhasználási feltételek",
+    support: "Segítség",
+    rights: "Minden jog fenntartva.",
+  },
+  faq: "Gyakori kérdések",
+  sources: "Források",
+  tryNext: "Próbálja ki ezt is",
+  store: { play: "Letöltés a Google Playről", appStore: "Letöltés az App Store-ból", chrome: "Hozzáadás a Chrome-hoz", note: "Ingyenes · reklám nélkül · fiók nélkül" },
+  article: {
+    team: "A Brainura csapata",
+    minRead: (n) => `${n} perc olvasás`,
+    toc: "A cikk tartalma",
+    takeaways: "Röviden",
+    updated: "Frissítve",
+  },
+  blocks: { callout: { tip: "Tipp", note: "Jó tudni", warning: "Figyelem" }, myth: "Tévhit", fact: "Amit a kutatás mond" },
+  hub: {
+    homeTitle: "Logikai játékok és kognitív tesztek",
+    homeLead: "Ingyenes online tesztek, rövid logikai játékok és érthető cikkek a memóriáról, a figyelemről és az olvasásról.",
+    testsTitle: "Ingyenes online kognitív tesztek",
+    testsLead: "Rövid tesztek a kognitív pszichológia klasszikus feladatai alapján: memóriateszt, reakcióidő-teszt, Stroop-teszt és Schulte-tábla. Regisztráció nélkül.",
+    gamesTitle: "Logikai játékok felnőtteknek",
+    gamesLead: "Rövid napi játékok a memóriához, a figyelemhez, a gyorsasághoz és a logikához a Brainura alkalmazásban. Néhányat itt is kipróbálhat, szabályokkal és tippekkel.",
+    learnTitle: "Cikkek",
+    learnLead: "Érthető cikkek a memóriáról, a figyelemről és az olvasásról, minden állítás mögött a kutatással: gyorsolvasás, munkamemória, Dunning-Kruger-hatás.",
+    takeTest: "Teszt indítása",
+    read: "Elolvasom",
+    about: "Bővebben",
+  },
+  game: {
+    free: "Ingyenes az alkalmazásban",
+    premium: "Prémium játék",
+    howToPlay: (n) => `Így játsszon: ${n}`,
+    playIn: (n) => `Játsszon a Brainurában: ${n}`,
+    playInBody: "Egy a 26 rövid logikai játék közül, Önhöz igazodó szintekkel. Napi öt perc, reklám és fiók nélkül.",
+    playHere: (n) => `${n}: játsszon online itt`,
+  },
+  skills: { Memory: "Memória", Attention: "Figyelem", Speed: "Gyorsaság", Logic: "Logika", Language: "Nyelv", Emotions: "Érzelmek" },
+  download: {
+    title: "Napi öt perc az agyának",
+    body: "A Brainurában 26 rövid játék van a memóriához, a figyelemhez, a gyorsasághoz és a logikához, reklámok és nagy ígéretek nélkül.",
+  },
+  promo: {
+    title: "További logikai játékok az alkalmazásban",
+    body: "A Brainurában 26 rövid játék van a memóriához, a figyelemhez, a gyorsasághoz és a logikához, napi tervvel és Önhöz igazodó szintekkel. 13 játék ingyenes.",
+  },
+  notFound: { title: "Az oldal nem található", body: "Ez az oldal nem létezik, vagy máshová került.", home: "Vissza a főoldalra" },
+  consent: {
+    text: "Google Analytics sütiket használunk, hogy lássuk, mely oldalak hasznosak. Hirdetésekhez nem használjuk őket.",
+    accept: "Elfogadom",
+    decline: "Elutasítom",
+    more: "Adatvédelmi irányelvek",
+    settings: "Sütibeállítások",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -1068,5 +1132,6 @@ export const UI: Record<Locale, Ui> = {
   cs: CS,
   sv: SV,
   ro: RO,
+  hu: HU,
   qa: EN,
 };

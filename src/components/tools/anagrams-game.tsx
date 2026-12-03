@@ -162,7 +162,17 @@ const WORDS_RO = [
   "castel", "biserică", "cheie", "oglindă", "minge", "pădure", "munte", "zăpadă", "copac", "floare",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO};
+// Magyar (03.12.2026): szavak más gyakori anagramma nélkül (kimaradt pl. erdő/dőre, alma/láma).
+const WORDS_HU = [
+  "telefon", "esernyő", "citrom", "banán", "ananász", "kaktusz", "gitár", "szőnyeg", "párna", "kanapé",
+  "szemüveg", "hátizsák", "bőrönd", "iránytű", "könyvtár", "csokoládé", "palacsinta", "sárgarépa", "uborka", "burgonya",
+  "hagyma", "káposzta", "elefánt", "zsiráf", "pingvin", "pillangó", "zebra", "krokodil", "mókus", "sündisznó",
+  "bagoly", "repülő", "bicikli", "rakéta", "léggömb", "kamera", "trombita", "hegedű", "kesztyű", "szivárvány",
+  "vulkán", "bolygó", "üstökös", "kastély", "templom", "kulcs", "tükör", "labda", "virág", "ablak",
+  "ceruza", "kenyér", "nyúl", "béka", "sajt", "hegy", "fazék", "vonat", "hajó", "villamos",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -364,7 +374,19 @@ const RO: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO};
+const HU: Strings = {
+  words: (n) => `${n} szó`,
+  best: "Rekord:",
+  start: "Indítás · 60 mp",
+  result: (n) => `${n} szó 60 mp alatt – még egyszer`,
+  skip: "Kihagyás",
+  clear: "Törlés",
+  answerWas: (w) => `A szó: „${w}”`,
+  hint: "Rakjon ki minél több szót az összekevert betűkből 60 másodperc alatt. Koppintson a betűkre sorban, vagy gépelje be a szót. Ha elakad, ugorjon tovább: az idő megy, ne ragadjon le egy szónál.",
+  sec: "mp",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

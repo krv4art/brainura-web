@@ -308,7 +308,24 @@ const RO: Strings = {
   challenge: "Puteți mai bine?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO};
+const HU: Strings = {
+  size: "Kártyák:",
+  pairs: (n) => `${n} pár`,
+  moves: (n) => `${n} lépés`,
+  found: (d, t) => `Párok ${d}/${t}`,
+  best: "Rekord:",
+  start: "Indítás",
+  result: (m, s) => `${m} lépés · ${s} mp – még egyszer`,
+  hint: "Fordítson fel egyszerre két kártyát. Az egyforma képek felfordítva maradnak, a többi visszafordul. Jegyezze meg, hol volt melyik kép, és ürítse ki a táblát minél kevesebb lépésből.",
+  card: "Kártya",
+  sec: "mp",
+  name: "Kártyapárosító",
+  stat: (m, s) => `${m} lépés · ${s} mp`,
+  share: (m, s) => `Kártyapárosító: minden pár ${m} lépésből és ${s} mp alatt 🧠 Meg tudod verni?`,
+  challenge: "Meg tudja verni?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

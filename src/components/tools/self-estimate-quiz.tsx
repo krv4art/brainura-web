@@ -575,7 +575,42 @@ const RO: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO};
+const HU: Strings = {
+  title: "Próbálja ki: előbb becsülje meg az eredményét",
+  intro: "Tíz rövid logikai és általános műveltségi kérdés. Mielőtt elkezdi, becsülje meg, hányra válaszol helyesen. A végén látja a becslés és az eredmény közti különbséget.",
+  start: "Indítás",
+  estimateQ: "A 10 kérdésből szerinte hányra válaszol helyesen?",
+  estimateHint: "Válasszon egy számot. Rossz becslés nincs.",
+  progress: (i, n) => `${i}. kérdés / ${n}`,
+  resultTitle: "Az Ön becslése és eredménye",
+  guessed: "Becslés",
+  scored: "Eredmény",
+  verdict: {
+    over: (d) => `A becslés ${d} válasszal az eredmény fölött volt.`,
+    under: (d) => `A becslés ${d} válasszal az eredmény alatt volt.`,
+    close: "A becslés legfeljebb egy válasszal tért el az eredménytől. Ez pontos önértékelés.",
+  },
+  why: "Egyetlen teszt keveset árul el Önről: a hatás sok ember átlagát írja le, tíz kérdés pedig durva mérés. Hasznos szokás viszont a biztonságérzetet egy eredménnyel összevetni.",
+  review: "Válaszok",
+  yourAnswer: "Az Ön válasza",
+  correct: "helyes",
+  again: "Még egyszer",
+  privacy: "A válaszokat sehová nem küldjük el, és nem mentjük.",
+  questions: [
+    { q: "Egy füzet és egy toll együtt 1100 Ft. A füzet 1000 Ft-tal drágább a tollnál. Mennyibe kerül a toll?", options: ["100 Ft", "50 Ft", "10 Ft", "150 Ft"], answer: 1 },
+    { q: "5 nyomtató 5 perc alatt 5 oldalt nyomtat. Mennyi idő alatt nyomtat 100 nyomtató 100 oldalt?", options: ["100 perc", "20 perc", "5 perc", "1 perc"], answer: 2 },
+    { q: "Egy tavon a hínár minden nap megduplázódik. A 48. napon az egész tavat befedi. Melyik napon fedte be a felét?", options: ["A 24. napon", "A 47. napon", "A 36. napon", "A 46. napon"], answer: 1 },
+    { q: "Melyik bolygó van a legközelebb a Naphoz?", options: ["Vénusz", "Mars", "Merkúr", "Föld"], answer: 2 },
+    { q: "„Minden rózsa virág. Néhány virág gyorsan elhervad. Tehát néhány rózsa gyorsan elhervad.” Következik a premisszákból?", options: ["Igen, biztosan igaz", "Nem, nem következik", "Csak nyáron", "Igen, ha sok a rózsa"], answer: 1 },
+    { q: "Melyik szám következik: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Anna anyjának négy gyereke van: Tavasz, Nyár és Ősz. Hogy hívják a negyediket?", options: ["Tél", "Anna", "Évszak", "Nem tudható"], answer: 1 },
+    { q: "Az óra 3:15-öt mutat. Mekkora szöget zár be a kis- és a nagymutató?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Egy szabályos érme ötször egymás után fejre esett. Mekkora a valószínűsége, hogy a következő dobás fej?", options: ["50% alatt", "Pontosan 50%", "50% fölött", "Körülbelül 3%"], answer: 1 },
+    { q: "A fényév mértékegysége a…", options: ["időnek", "távolságnak", "sebességnek", "fényességnek"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

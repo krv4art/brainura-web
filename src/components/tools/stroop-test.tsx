@@ -425,7 +425,31 @@ const RO: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO};
+// Magyar: Piros / Zöld / Kék / Sárga — eltérő kezdőbetűk, billentyűk P Z K S.
+const HU: Strings = {
+  colors: {
+    red: { label: "Piros", hotkey: "p" },
+    green: { label: "Zöld", hotkey: "z" },
+    blue: { label: "Kék", hotkey: "k" },
+    yellow: { label: "Sárga", hotkey: "s" },
+  },
+  intro: (n, keys) => [
+    "Egy szín neve jelenik meg színes tintával. Kattintson a ",
+    "tinta színére",
+    `, ne a szóra. ${n} szó, amilyen gyorsan és pontosan csak tud. Billentyűzet: ${keys}.`,
+  ],
+  start: "Stroop-teszt indítása",
+  effect: "Stroop-hatás",
+  matching: "Egyező",
+  mismatched: "Eltérő",
+  accuracy: "Pontosság",
+  again: "Még egyszer",
+  explain: "A Stroop-hatás megmutatja, mennyivel lassabban válaszol, ha a szó és a tinta színe nem egyezik. Csak a helyes válaszok számítanak.",
+  smallest: "Eddigi legkisebb hatás:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

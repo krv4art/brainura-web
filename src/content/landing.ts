@@ -1899,7 +1899,130 @@ const RO: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO };
+const HU: Landing = {
+  meta: {
+    title: "Brainura – Edzze az agyát napi 5 percben",
+    description:
+      "Edzze az agyát napi öt percben: 26 rövid játék a memóriához, a figyelemhez, a gondolkodás gyorsaságához és a logikához. 41 nyelv, napi terv, sorozatok, reklám nélkül.",
+  },
+  badge: "26 logikai játék · Reklám nélkül",
+  h1: { before: "Edzze az agyát ", nowrap: "napi 5", accent: " percben", after: "." },
+  lead:
+    "A Brainura rövid logikai játékok gyűjteménye, amely a memóriát, a figyelmet, a gyorsaságot és a logikát edzi. Játsszon a saját tempójában, vagy hívja ki a barátait, kövesse a napi tervet, és nézze, ahogy nő a sorozata. Reklámok nélkül.",
+  stores: {
+    playTop: "Letöltés a",
+    playName: "Google Playről",
+    appleTop: "Letöltés az",
+    appleName: "App Store-ból",
+    chromeTop: "Hozzáadás a Chrome-hoz",
+    chromeName: "Chrome-bővítmény",
+    note: "Ingyenes telepítés · 13 játék ingyenes, és az is marad",
+  },
+  areas: ["Memória", "Figyelem", "Gondolkodási sebesség", "Logika", "Érzelmi intelligencia"],
+  screenshots: {
+    title: "Így néz ki",
+    lead: "Bepillantás az androidos alkalmazásba: a napi edzés, az Aréna, a játékkatalógus és a jutalmak.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Napi 5 perces edzés" },
+      { src: "/screenshots/shot-2.jpg", caption: "Élő párbajok a barátokkal" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 játék, minden képességre" },
+      { src: "/screenshots/shot-4.jpg", caption: "Önnel együtt növő szintek" },
+      { src: "/screenshots/shot-5.jpg", caption: "XP-t gyűjt, eredményeket old fel" },
+    ],
+  },
+  features: {
+    title: "Mit talál",
+    accent: "az alkalmazásban",
+    lead:
+      "Rövid játékok a kognitív pszichológia klasszikus feladatai alapján, aszerint csoportosítva, melyik képességet edzik: memória, figyelem, gondolkodási sebesség, logika és érzelmi intelligencia.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 logikai játék",
+        body:
+          "Stroop-teszt, Schulte-táblák, Memóriamátrix, sudoku, anagrammák, Érzelemfelismerés és még sok más. Minden játék a memóriát, a figyelmet, a gyorsaságot, a logikát vagy az érzelmi intelligenciát edzi. 13 játék ingyenes, és az is marad; a többi a Prémium része.",
+      },
+      {
+        icon: "timer",
+        title: "Napi ötperces terv",
+        body: "Rövid edzések, terv minden napra és emlékeztető az Ön által választott időpontban. Építse a sorozatát anélkül, hogy feláldozná az estéjét.",
+      },
+      {
+        icon: "users",
+        title: "Párbaj a barátokkal",
+        body:
+          "Az Aréna napi kihívásában mindenki ugyanazt a feladatot oldja meg; élő párbajban közvetlenül a barátaival játszik. Androidon érhető el.",
+      },
+      {
+        icon: "target",
+        title: "Igazodó nehézség",
+        body:
+          "A legtöbb játékban 80 szint van. Ha jól megy, a szint emelkedik; ha nehéz, csökken: elég kihívás ahhoz, hogy ne unatkozzon, és zsákutca sincs.",
+      },
+      {
+        icon: "trophy",
+        title: "Sorozatok, XP és eredmények",
+        body: "Több mint 100 eredmény, napi sorozatok és tapasztalati pontok teszik láthatóvá a rendszerességét.",
+      },
+      {
+        icon: "shield",
+        title: "Reklám nélkül, 41 nyelven",
+        body:
+          "A játékok között nincs reklám. Az alkalmazás 41 nyelven érhető el, az angoltól és a spanyoltól a finnig, a hindiig és a thaiig.",
+      },
+    ],
+  },
+  faq: {
+    title: "Gyakori kérdések",
+    lead: "Rövid válaszok. Ha nem találja, amit keres, nézze meg a {support}.",
+    supportLink: "súgóoldalt",
+    items: [
+      {
+        q: "Mennyi időt vesz igénybe?",
+        a: "Egy edzés körülbelül öt perc: válasszon bármelyik játékot, vagy kövesse a napi tervet. Ha kedve van, játsszon tovább.",
+      },
+      {
+        q: "Tényleg tudományos alapokon nyugszik?",
+        a: "A játékok a kognitív pszichológia klasszikus feladatain alapulnak: Stroop-teszt, Schulte-táblák, reakcióidő- és munkamemória-feladatok. A Brainura edző- és kikapcsolódó alkalmazás, nem orvostechnikai eszköz, és nem állítjuk, hogy bármilyen betegséget felismerne, kezelne vagy megelőzne.",
+      },
+      {
+        q: "Mennyibe kerül az alkalmazás?",
+        a: "A telepítés ingyenes. 13 játék ingyenes, és az is marad. A többi a Prémium része, amely Androidon havi vagy éves előfizetés. Az árak országonként eltérnek, és a boltban láthatók (az USA-ban például havi 5,99 USD vagy évi 21,99 USD). Az iPhone-os alkalmazás egyelőre ingyenes.",
+      },
+      {
+        q: "Kell hozzá fiók?",
+        a: "Nem. Regisztráció nélkül: megnyitja az alkalmazást, és kezdheti. A legtöbb játék internet nélkül is működik; az Arénához és néhány más funkcióhoz internet kell.",
+      },
+      {
+        q: "Szinkronizálódik a haladás iPhone és Android között?",
+        a: "Egyelőre nem. A Brainurában nincsenek fiókok, ezért a haladás azon az eszközön marad, ahol elérte. Az előfizetést az Apple vagy a Google kezeli, így az egyik platformon vásárolt előfizetés nem kerül át automatikusan a másikra.",
+      },
+      {
+        q: "Kinek szól az alkalmazás?",
+        a: "Mindenkinek, aki rövid napi agytornát szeretne. A nehézség a könnyűtől a nagyon nehézig terjed: a kezdők és a rejtvényrajongók is megtalálják a szintjüket.",
+      },
+      {
+        q: "Mi az a Chrome-bővítmény?",
+        a: "Ingyenes bővítmény 6 játékkal, rövid agyszünethez munka közben. A Chrome Web Store-ból telepítheti a fenti gombbal.",
+      },
+    ],
+  },
+  cta: {
+    title: "Kezdje el ma az első ötperces edzést",
+    body: "A telepítés ingyenes. 13 játék ingyenes, és az is marad.",
+    play: "Letöltés a Google Playről",
+    apple: "Letöltés az App Store-ból",
+    chrome: "Chrome-bővítmény hozzáadása",
+    help: "Segítségre van szüksége? {link}.",
+    helpLink: "Írjon nekünk",
+  },
+  catalog: {
+    title: "Tesztek, játékok és cikkek",
+    lead: "Próbálja ki az agytornát közvetlenül a böngészőben, és nézze meg, hogyan működik.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

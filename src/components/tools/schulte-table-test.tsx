@@ -217,7 +217,19 @@ const RO: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO};
+const HU: Strings = {
+  grid: "Tábla:",
+  find: "Keresse:",
+  errors: (n) => `Hibák: ${n}`,
+  best: (n) => `Rekord ${n}×${n}:`,
+  result: (secs, e) => `${secs} mp · ${e} hiba – még egyszer`,
+  start: (n) => `Indítás ${n}×${n}`,
+  hint: (total) =>
+    `Koppintson a számokra 1-től ${total}-ig sorban. Tartsa a tekintetét minél tovább a tábla közepén, és a következő számot a perifériás látásával keresse.`,
+  sec: "mp",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -539,7 +539,41 @@ const RO: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO };
+const HU: Support = {
+  meta: { title: "Segítség", description: "Segítség a Brainurához: írjon nekünk e-mailt, vagy keresse a választ a gyakori kérdések között. Előfizetés lemondása, vásárlások visszaállítása, visszatérítés." },
+  h1: { before: "Szívesen ", accent: "segítünk" },
+  lead: "A legtöbb választ lent találja. Ha a sajátját nem, írjon nekünk e-mailt: egy munkanapon belül válaszolunk.",
+  email: { title: "Segítség e-mailben", body: "Írjon nekünk bármikor az alábbi címre: minden levelet elolvasunk." },
+  faqTitle: "Gyakori kérdések",
+  items: [
+    {
+      q: "Hogyan mondhatom le az előfizetést?",
+      a: "Az előfizetéseket az App Store (iOS) és a Google Play (Android) kezeli. iPhone-on: Beállítások → az Ön neve → Előfizetések → Brainura → Előfizetés lemondása. Androidon: Google Play → profilikon → Fizetések és előfizetések → Előfizetések → Brainura → Előfizetés lemondása. A Prémium a kifizetett időszak végéig aktív marad.",
+    },
+    {
+      q: "Megvettem a Prémiumot, de nem működik az alkalmazásban.",
+      a: `Nyissa meg a Brainura Prémium képernyőjét, és koppintson a „Vásárlások visszaállítása” gombra. Ha nem segít, zárja be teljesen az alkalmazást, és nyissa meg újra. Még mindig nem működik? Írjon a ${SUPPORT_EMAIL} címre, és csatolja a nyugtát: 24 órán belül megoldjuk.`,
+    },
+    {
+      q: "Átvihetem a haladásomat iPhone és Android között?",
+      a: "Egyelőre nem. A Brainurában nincsenek fiókok, ezért a haladás azon az eszközön marad, ahol elérte. Az előfizetést az Apple vagy a Google kezeli, így az egyik platformon vásárolt előfizetés nem kerül át automatikusan a másikra.",
+    },
+    {
+      q: "Mi lesz az adataimmal, ha törlöm az alkalmazást?",
+      a: `Az alkalmazás törlésével minden törlődik, ami az eszközön van. Ha a haladást az alkalmazás törlése nélkül szeretné törölni, nyissa meg a Beállítások → „Veszélyzóna” → „Haladás visszaállítása” pontot. Ha a szerverünkkel szinkronizált adatokat is törölni szeretné, írjon a ${SUPPORT_EMAIL} címre „Data Deletion Request” tárggyal: 30 napon belül töröljük őket. Mivel a Brainurában nincsenek fiókok, adja meg az alkalmazásban használt becenevét, ha beállított ilyet: így megtaláljuk az adatait.`,
+    },
+    {
+      q: "Hogyan kaphatom vissza a pénzemet?",
+      a: "Az előfizetések visszatérítését közvetlenül az Apple és a Google intézi: reportaproblem.apple.com (iOS) vagy play.google.com/store/account (Android). Általában a fel nem használt számlázási időszakok térülnek vissza. Az App Store-ban vagy a Google Playen történt vásárlást mi magunk nem tudjuk visszatéríteni.",
+    },
+    {
+      q: "Alkalmas a Brainura időseknek vagy demencia esetén?",
+      a: "A Brainura edző- és kikapcsolódó alkalmazás, nem orvostechnikai eszköz. Nem kognitív zavarok felismerésére, kezelésére vagy gyógyítására készült. Ha a memóriája vagy a gondolkodása miatt aggódik, beszéljen a háziorvosával.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

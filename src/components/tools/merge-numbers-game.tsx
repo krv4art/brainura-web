@@ -277,7 +277,19 @@ const RO: Strings = {
   board: "Tablă cu numere. Mutați plăcuțele cu săgețile.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO};
+const HU: Strings = {
+  score: "Pont",
+  best: "Rekord",
+  start: "Indítás",
+  newGame: "Új játék",
+  over: (s) => `Nincs több lépés · ${s} pont – még egyszer`,
+  won: "Elérte a 2048-at!",
+  keepGoing: "Tovább",
+  hint: "Mozgassa az összes lapkát a nyilakkal vagy húzással. Két azonos számú lapka eggyé olvad össze. Gondolkodjon néhány lépéssel előre: tartsa a legnagyobb lapkát az egyik sarokban, és arra építsen.",
+  board: "Számtábla. Mozgassa a lapkákat a nyilakkal.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

@@ -626,6 +626,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Ajută jocurile pentru minte, folosim doar 10% din creier, există stiluri de învățare? Afirmații populare comparate cu datele.",
     },
   },
+  hu: {
+    // 03.12.2026: rovatok a cikkek fő kulcsszavai szerint (munkamemória, Dunning-Kruger-hatás, Pomodoro, gyorsolvasás).
+    memory: {
+      slug: "memoria",
+      name: "Memória",
+      h1: "A memória: hogyan működik, és hogyan használhatja jobban",
+      title: "A memória: cikkek a működéséről",
+      description: "Munkamemória, rövid és hosszú távú memória, felejtés és emlékezeti technikák, érthetően, minden állítás mögött a kutatással.",
+    },
+    attention: {
+      slug: "figyelem",
+      name: "Figyelem és koncentráció",
+      h1: "Figyelem és koncentráció: mi segít valóban",
+      title: "Figyelem és koncentráció: cikkek",
+      description: "Hogyan működik a figyelem, miért kerül időbe a multitasking, és mely koncentrációs technikákat támaszt alá a kutatás.",
+    },
+    thinking: {
+      slug: "hogyan-gondolkodunk",
+      name: "Hogyan gondolkodunk",
+      h1: "Hogyan gondolkodunk: torzítások, gyorsítások és intuíció",
+      title: "Hogyan gondolkodunk: a kognitív torzítások",
+      description: "Gondolkodási hibák, mentális gyorsítások és intuíció: amit a pszichológia tud, kis kísérletekkel, amelyeket otthon is kipróbálhat.",
+    },
+    reading: {
+      slug: "olvasas",
+      name: "Olvasás és tanulás",
+      h1: "Olvasás és tanulás: sebesség, megértés, megjegyzés",
+      title: "Gyorsolvasás, megértés és tanulás",
+      description: "Működik-e a gyorsolvasás, hogyan mozog a szem a sorokon, és hogyan tanulhat okosabban: az olvasáskutatás alapján.",
+    },
+    myths: {
+      slug: "agymitoszok",
+      name: "Agymítoszok",
+      h1: "Agymítoszok: mit mond a kutatás",
+      title: "Agymítoszok az adatokkal szemben",
+      description: "Segítenek a logikai játékok, csak az agyunk 10%-át használjuk, léteznek tanulási stílusok? Népszerű állítások az adatok tükrében.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

@@ -253,7 +253,22 @@ const RO: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO};
+const HU: Strings = {
+  idle: ["Reakcióidő-teszt", "Kattintson vagy koppintson ide (vagy nyomja meg a szóközt) az indításhoz. Várja meg a zöldet, majd kattintson, amilyen gyorsan csak tud."],
+  wait: "Várjon a zöldre…",
+  go: "KATT!",
+  early: ["Túl korán!", "A kattintás a zöld előtt történt. Kattintson a kör megismétléséhez."],
+  shown: (a, t) => `${a}. próba / ${t}. Kattintson a folytatáshoz.`,
+  doneTitle: (avg) => `Átlag ${avg} ms`,
+  doneSub: "Kattintson egy új próbához.",
+  bestAvg: "Legjobb átlag:",
+  fastest: "Leggyorsabb:",
+  slowest: "leglassabb:",
+  deviceNote: "Az eszköz saját késleltetést ad hozzá. Az idejeit ugyanazon az eszközön hasonlítsa össze, ne másokéval.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

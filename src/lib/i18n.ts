@@ -22,7 +22,7 @@
 // `qa` — псевдо-язык для проверки механизма: собирается только при SITE_QA_LOCALE=1,
 // открывается на `qa.localhost:<порт>`; в проде его нет.
 
-export type Locale = "en" | "ru" | "uk" | "de" | "es" | "pt" | "it" | "fr" | "pl" | "nl" | "ja" | "tr" | "cs" | "sv" | "ro" | "qa";
+export type Locale = "en" | "ru" | "uk" | "de" | "es" | "pt" | "it" | "fr" | "pl" | "nl" | "ja" | "tr" | "cs" | "sv" | "ro" | "hu" | "qa";
 
 export interface LocaleInfo {
   /** BCP 47 для hreflang и <html lang>. */
@@ -71,6 +71,8 @@ export const LOCALES: Record<Locale, LocaleInfo> = {
   sv: { hreflang: "sv", host: "sv.brainura.app", nativeName: "Svenska", dateLocale: "sv-SE" },
   // ro: 02.12.2026 — без теста чтения и статьи о средней скорости (нормы IReST для румынского нет). STATUS_ro.md.
   ro: { hreflang: "ro", host: "ro.brainura.app", nativeName: "Română", dateLocale: "ro-RO" },
+  // hu: 03.12.2026 — без теста чтения и статьи о средней скорости (нормы IReST для венгерского нет). STATUS_hu.md.
+  hu: { hreflang: "hu", host: "hu.brainura.app", nativeName: "Magyar", dateLocale: "hu-HU" },
   qa: { hreflang: "en-GB", host: "qa.brainura.app", nativeName: "QA", dateLocale: "en-GB", preview: true },
 };
 
@@ -117,13 +119,15 @@ export const SECTION_SLUGS: Record<Locale, Record<SectionName, string>> = {
   sv: { tests: "kognitiva-tester", games: "hjarngympa", learn: "artiklar", compare: "jamforelser" },
   // ro: 02.12.2026 — по KP Румыния: «jocuri pentru minte» 590, «test de memorie» 70, «articole».
   ro: { tests: "teste-cognitive", games: "jocuri-pentru-minte", learn: "articole", compare: "comparatii" },
+  // hu: 03.12.2026 — по KP Венгрия: «logikai játékok» 4 400 (так ищут игры для ума), «memória teszt» / «figyelem teszt» 170; «cikkek».
+  hu: { tests: "kognitiv-tesztek", games: "logikai-jatekok", learn: "cikkek", compare: "osszehasonlitasok" },
   // qa: другие слаги, чтобы проверить, что нигде не осталось жёстких «/tests»
   qa: { tests: "testy-qa", games: "igry-qa", learn: "stati-qa", compare: "compare-qa" },
 };
 
 // Адрес страницы поддержки на языке (13.11.2026). Снаружи — локализованный, внутри — `[lang]/support`
 // (прокси переписывает, `/support` на поддомене с другим адресом уводит 308 на него).
-export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", pt: "ajuda", qa: "support-qa", it: "assistenza", fr: "aide", pl: "pomoc", nl: "hulp", ja: "support", tr: "destek", cs: "podpora", sv: "hjalp", ro: "ajutor" };
+export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", pt: "ajuda", qa: "support-qa", it: "assistenza", fr: "aide", pl: "pomoc", nl: "hulp", ja: "support", tr: "destek", cs: "podpora", sv: "hjalp", ro: "ajutor", hu: "segitseg" };
 
 /** Путь поддержки на языке: supportPath("ru") → "/podderzhka". */
 export function supportPath(lang: Locale): string {
