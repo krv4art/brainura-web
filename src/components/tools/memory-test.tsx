@@ -7,6 +7,7 @@
 // Длина растёт на 1 после верного ответа. На каждой длине две попытки: вторая
 // ошибка подряд завершает тест. Результат = самая длинная верно повторённая длина.
 
+import { pluralLv } from "@/lib/plural-lv";
 import { pluralLt } from "@/lib/plural-lt";
 import { pluralSl } from "@/lib/plural-sl";
 import { countRo } from "@/lib/plural-ro";
@@ -1114,7 +1115,43 @@ const LT: Strings = {
   note: (m) =>
     `Kiekvienas teisingas atsakymas prideda ${m === "grid" ? "dar vieną langelį" : "dar vieną skaitmenį"}. Kiekvienam ilgiui turite du bandymus; po dviejų klaidų iš eilės testas baigiasi. Geriausias rezultatas išsaugomas šiame įrenginyje.`,
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT};
+const LV: Strings = {
+  modes: { digits: "Cipari", backwards: "Cipari atpakaļgaitā", grid: "Rūtiņu secība" },
+  modeGroup: "Testa veids",
+  best: "Rekords:",
+  length: "Garums",
+  lastTry: " · pēdējais mēģinājums",
+  unit: (m, n) => `${n} ${m === "grid" ? pluralLv(n, "rūtiņa", "rūtiņas") : pluralLv(n, "cipars", "cipari")}`,
+  unitWord: (m, n) => (m === "grid" ? pluralLv(n, "rūtiņa", "rūtiņas") : pluralLv(n, "cipars", "cipari")),
+  cell: (n) => `Rūtiņa ${n}`,
+  typeInOrder: "Ievadiet ciparus tādā pašā secībā",
+  typeReverse: "Ievadiet ciparus pretējā secībā",
+  check: "Pārbaudīt",
+  tapInOrder: (d, t) => `Pieskarieties rūtiņām tādā pašā secībā (${d}/${t})`,
+  intro: {
+    grid: "Rūtiņas iedegas viena pēc otras. Pēc tam pieskarieties tām tādā pašā secībā.",
+    backwards: "Cipari parādās viens pēc otra. Pēc tam ievadiet tos atpakaļgaitā: no 4 7 1 sanāk 174.",
+    digits: "Cipari parādās viens pēc otra. Pēc tam ievadiet tos tādā pašā secībā.",
+  },
+  start: "Sākt",
+  correct: "Pareizi!",
+  notQuite: "Gandrīz",
+  next: (w) => `Tālāk: ${w}.`,
+  sequenceWas: "Virkne bija",
+  cellsOrder: " (rūtiņas numurētas no kreisās uz labo, no augšas uz leju)",
+  oneMore: (w) => `. Vēl viens mēģinājums: ${w}.`,
+  cont: "Turpināt",
+  yourSpan: "Jūsu atmiņas apjoms",
+  tryAgain: "Vēlreiz",
+  typical: {
+    digits: "Lielākā daļa pieaugušo pareizā secībā atceras 6–8 ciparus.",
+    backwards: "Atpakaļgaitā ir grūtāk: lielākā daļa pieaugušo tiek galā ar 4–6 cipariem.",
+    grid: "Šādos secības uzdevumos lielākā daļa pieaugušo atkārto 5–7 rūtiņas.",
+  },
+  note: (m) =>
+    `Katra pareiza atbilde pievieno ${m === "grid" ? "vēl vienu rūtiņu" : "vēl vienu ciparu"}. Katram garumam ir divi mēģinājumi; pēc divām kļūdām pēc kārtas tests beidzas. Labākais rezultāts tiek saglabāts šajā ierīcē.`,
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

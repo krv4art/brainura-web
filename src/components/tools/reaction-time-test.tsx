@@ -443,7 +443,21 @@ const LT: Strings = {
   deviceNote: "Jūsų įrenginys prideda savo vėlavimą. Todėl lyginkite savo laikus tame pačiame įrenginyje, o ne su kitų žmonių rezultatais.",
   ms: "ms",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT};
+const LV: Strings = {
+  idle: ["Reakcijas tests", "Noklikšķiniet vai pieskarieties šeit (vai nospiediet atstarpes taustiņu), lai sāktu. Gaidiet zaļo krāsu un noklikšķiniet pēc iespējas ātrāk."],
+  wait: "Gaidiet zaļo …",
+  go: "SPIEDIET!",
+  early: ["Par agru!", "Jūs noklikšķinājāt, kad lauks vēl nebija zaļš. Noklikšķiniet, lai atkārtotu raundu."],
+  shown: (a, t) => `Mēģinājums ${a} no ${t}. Noklikšķiniet, lai turpinātu.`,
+  doneTitle: (avg) => `Vidēji ${avg} ms`,
+  doneSub: "Noklikšķiniet, lai mēģinātu vēlreiz.",
+  bestAvg: "Jūsu labākais vidējais:",
+  fastest: "Ātrākais:",
+  slowest: "lēnākais:",
+  deviceNote: "Jūsu ierīce pievieno savu aizkavi. Tāpēc salīdziniet savus laikus vienā un tajā pašā ierīcē, nevis ar citu cilvēku rezultātiem.",
+  ms: "ms",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

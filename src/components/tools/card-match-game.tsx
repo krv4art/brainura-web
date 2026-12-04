@@ -5,6 +5,7 @@
 // меньшее число ходов. Ход = открытая пара карточек. Рекорд — меньше ходов на
 // каждом размере поля. Раскладка — только по «Начать» (SSR без случайности).
 
+import { pluralLv } from "@/lib/plural-lv";
 import { pluralLt } from "@/lib/plural-lt";
 import { pluralSl } from "@/lib/plural-sl";
 import { countRo } from "@/lib/plural-ro";
@@ -526,7 +527,23 @@ const LT: Strings = {
   share: (m, s) => `Atminties žaidimas: visos poros per ${m} ${pluralLt(m, "ėjimą", "ėjimus", "ėjimų")} ir ${s} s 🧠 Ar pavyks geriau?`,
   challenge: "Ar pavyks geriau?",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT};
+const LV: Strings = {
+  size: "Kārtis:",
+  pairs: (n) => `${n} ${pluralLv(n, "pāris", "pāri")}`,
+  moves: (n) => `${n} ${pluralLv(n, "gājiens", "gājieni")}`,
+  found: (d, t) => `Pāri ${d}/${t}`,
+  best: "Rekords:",
+  start: "Sākt",
+  result: (m, s) => `${m} ${pluralLv(m, "gājiens", "gājieni")} · ${s} s – vēlreiz`,
+  hint: "Apgrieziet pa divām kārtīm. Vienādi attēli paliek atklāti, pārējie apgriežas atpakaļ. Iegaumējiet, kur kurš attēls, un notīriet galdu ar pēc iespējas mazāk gājieniem.",
+  card: "Kārts",
+  sec: "s",
+  name: "Atmiņas spēle",
+  stat: (m, s) => `${m} ${pluralLv(m, "gājiens", "gājieni")} · ${s} s`,
+  share: (m, s) => `Atmiņas spēle: visi pāri ${m} ${pluralLv(m, "gājienā", "gājienos")} un ${s} s 🧠 Vai izdosies labāk?`,
+  challenge: "Vai izdosies labāk?",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -1884,6 +1884,70 @@ const LT: Ui = {
   },
 };
 
+const LV: Ui = {
+  nav: { home: "Sākums", features: "Iespējas", games: "Spēles", tests: "Testi", learn: "Raksti", support: "Atbalsts", download: "Lejupielādēt", menu: "Izvēlne" },
+  footer: {
+    brainGames: "Prāta spēles",
+    brainTests: "Kognitīvie testi",
+    learn: "Raksti",
+    privacy: "Privātuma politika",
+    terms: "Lietošanas noteikumi",
+    support: "Atbalsts",
+    rights: "Visas tiesības aizsargātas.",
+  },
+  faq: "Biežāk uzdotie jautājumi",
+  sources: "Avoti",
+  tryNext: "Izmēģiniet arī",
+  store: { play: "Iegūt pakalpojumā Google Play", appStore: "Lejupielādēt App Store", chrome: "Pievienot pārlūkam Chrome", note: "Bez maksas · bez reklāmām · bez konta" },
+  article: {
+    team: "Brainura komanda",
+    minRead: (n) => `${n} min lasīšanas`,
+    toc: "Šajā rakstā",
+    takeaways: "Īsumā",
+    updated: "Atjaunināts",
+  },
+  blocks: { callout: { tip: "Padoms", note: "Vērts zināt", warning: "Uzmanību" }, myth: "Mīts", fact: "Ko rāda pētījumi" },
+  hub: {
+    homeTitle: "Prāta spēles un kognitīvie testi",
+    homeLead: "Bezmaksas testi tiešsaistē, īsas prāta spēles un skaidri raksti par atmiņu, uzmanību un lasīšanu.",
+    testsTitle: "Bezmaksas kognitīvie testi tiešsaistē",
+    testsLead: "Īsi testi pēc klasiskiem kognitīvās psiholoģijas uzdevumiem: atmiņa, reakcijas laiks, Stroop tests un Šultes tabula. Bez reģistrācijas.",
+    gamesTitle: "Prāta spēles pieaugušajiem",
+    gamesLead: "Īsas ikdienas prāta spēles atmiņai, uzmanībai, ātrumam un loģikai lietotnē Brainura. Dažas var spēlēt tepat; pie katras – noteikumi.",
+    learnTitle: "Raksti",
+    learnLead: "Skaidri raksti par atmiņu, uzmanību un lasīšanu, katram apgalvojumam – pētījums: ātrlasīšana, darba atmiņa, Daninga-Krīgera efekts u. c.",
+    takeTest: "Sākt testu",
+    read: "Lasīt",
+    about: "Vairāk",
+  },
+  game: {
+    free: "Bez maksas lietotnē",
+    premium: "Premium spēle",
+    howToPlay: (n) => `Kā spēlēt: ${n}`,
+    playIn: (n) => `Spēlējiet lietotnē Brainura: ${n}`,
+    playInBody: "Viena no 26 īsām prāta spēlēm ar līmeņiem, kas pielāgojas jums. Piecas minūtes dienā, bez reklāmām un bez konta.",
+    playHere: (n) => `${n}: spēlējiet tiešsaistē tepat`,
+  },
+  skills: { Memory: "Atmiņa", Attention: "Uzmanība", Speed: "Ātrums", Logic: "Loģika", Language: "Valoda", Emotions: "Emocijas" },
+  download: {
+    title: "Piecas minūtes dienā jūsu smadzenēm",
+    body: "Brainura – tās ir 26 īsas spēles atmiņai, uzmanībai, ātrumam un loģikai, bez reklāmām un bez lieliem solījumiem.",
+  },
+  promo: {
+    title: "Vairāk prāta spēļu lietotnē",
+    body: "Brainura piedāvā 26 īsas spēles atmiņai, uzmanībai, ātrumam un loģikai, dienas plānu un līmeņus, kas pielāgojas jums. 13 spēles ir bezmaksas.",
+  },
+  notFound: { title: "Lapa nav atrasta", body: "Šādas lapas nav, vai tā ir pārvietota.", home: "Uz sākumu" },
+  consent: {
+    text: "Mēs izmantojam Google Analytics sīkdatnes, lai redzētu, kuras lapas ir noderīgas. Reklāmai tās neizmantojam.",
+    accept: "Piekrītu",
+    decline: "Nepiekrītu",
+    more: "Privātuma politika",
+    settings: "Sīkdatņu iestatījumi",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -1913,5 +1977,6 @@ export const UI: Record<Locale, Ui> = {
   sr: SR,
   sl: SL,
   lt: LT,
+  lv: LV,
   qa: EN,
 };

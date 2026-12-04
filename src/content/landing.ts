@@ -3494,7 +3494,129 @@ const LT: Landing = {
     lead: "Išbandykite smegenų treniruotę tiesiog naršyklėje ir pažiūrėkite, kaip ji veikia.",
   },
 };
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT };
+const LV: Landing = {
+  meta: {
+    title: "Brainura – smadzeņu treniņš 5 minūtes dienā",
+    description:
+      "Trenējiet smadzenes piecas minūtes dienā: 26 īsas spēles atmiņai, uzmanībai, domāšanas ātrumam un loģikai. 41 valoda, dienas plāns, sērijas, bez reklāmām.",
+  },
+  badge: "26 prāta spēles · Bez reklāmām",
+  h1: { before: "Trenējiet smadzenes ", nowrap: "5 minūtes", accent: " dienā", after: "." },
+  lead:
+    "Brainura – tā ir īsu prāta spēļu kolekcija atmiņas, uzmanības, ātruma un loģikas attīstīšanai. Spēlējiet vienatnē vai izaiciniet draugus, sekojiet dienas plānam un vērojiet, kā aug jūsu sērija. Bez reklāmām.",
+  stores: {
+    playTop: "Iegūt pakalpojumā",
+    playName: "Google Play",
+    appleTop: "Lejupielādēt",
+    appleName: "App Store",
+    chromeTop: "Pievienot pārlūkam Chrome",
+    chromeName: "Chrome paplašinājums",
+    note: "Instalēšana bez maksas · 13 spēles ir un paliks bezmaksas",
+  },
+  areas: ["Atmiņa", "Uzmanība", "Domāšanas ātrums", "Loģika", "Emocionālā inteliģence"],
+  screenshots: {
+    title: "Kā tas izskatās",
+    lead: "Ieskats Android lietotnē: dienas treniņš, Arēna, spēļu katalogs un apbalvojumi.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Jūsu ikdienas piecu minūšu treniņš" },
+      { src: "/screenshots/shot-2.jpg", caption: "Dzīvi dueļi ar draugiem" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 spēles – katrai prasmei" },
+      { src: "/screenshots/shot-4.jpg", caption: "Līmeņi, kas aug līdz ar jums" },
+      { src: "/screenshots/shot-5.jpg", caption: "Krājiet XP un atbloķējiet sasniegumus" },
+    ],
+  },
+  features: {
+    title: "Ko jūs atradīsiet",
+    accent: "lietotnē",
+    lead:
+      "Īsas spēles pēc klasiskiem kognitīvās psiholoģijas uzdevumiem, sakārtotas pēc trenējamās prasmes: atmiņa, uzmanība, domāšanas ātrums, loģika un emocionālā inteliģence.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 prāta spēles",
+        body:
+          "Strūpa tests, Šultes tabulas, Atmiņas matrica, sudoku, anagrammas, Atmini emociju un daudzas citas. Katra spēle trenē atmiņu, uzmanību, ātrumu, loģiku vai emocionālo inteliģenci. 13 spēles ir un paliks bezmaksas, pārējās ietilpst Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Piecu minūšu dienas plāns",
+        body: "Īsas nodarbības, plāns katrai dienai un atgādinājumi jūsu izvēlētā laikā. Veidojiet sēriju, neupurējot vakarus.",
+      },
+      {
+        icon: "users",
+        title: "Dueļi ar draugiem",
+        body:
+          "Arēnas dienas izaicinājumā visi risina vienu un to pašu uzdevumu; dzīvajā duelī spēlējat tieši pret draugu. Pieejams Android ierīcēs.",
+      },
+      {
+        icon: "target",
+        title: "Pielāgojama grūtība",
+        body:
+          "Lielākajai daļai spēļu ir līdz 80 līmeņiem. Kad veicas, līmenis kāpj; kad neveicas, nolaižas: pietiekami grūti, lai nebūtu garlaicīgi, un bez strupceļiem.",
+      },
+      {
+        icon: "trophy",
+        title: "Sērijas, XP un sasniegumi",
+        body: "Vairāk nekā 100 sasniegumu, dienas sērijas un pieredzes punkti padara jūsu regularitāti redzamu.",
+      },
+      {
+        icon: "shield",
+        title: "Bez reklāmām, 41 valoda",
+        body:
+          "Starp spēlēm nav reklāmu. Lietotne pieejama 41 valodā, arī latviski – no angļu un spāņu līdz somu, hindi un taju valodai.",
+      },
+    ],
+  },
+  faq: {
+    title: "Biežāk uzdotie jautājumi",
+    lead: "Īsas atbildes. Ja kaut kā trūkst, skatiet {support}.",
+    supportLink: "atbalsta lapu",
+    items: [
+      {
+        q: "Cik daudz laika vajag?",
+        a: "Viena nodarbība ilgst apmēram piecas minūtes: izvēlieties jebkuru spēli vai sekojiet dienas plānam. Kad gribas spēlēt, spēlējiet ilgāk.",
+      },
+      {
+        q: "Vai tas tiešām balstīts zinātnē?",
+        a: "Spēles balstās klasiskos kognitīvās psiholoģijas uzdevumos: Strūpa testā, Šultes tabulās, reakcijas laika un darba atmiņas vingrinājumos. Brainura ir lietotne treniņiem un izklaidei, nevis medicīnisks līdzeklis, un mēs neapgalvojam, ka tā diagnosticē, ārstē vai pasargā no kādas slimības.",
+      },
+      {
+        q: "Cik maksā lietotne?",
+        a: "Instalēšana ir bez maksas. 13 spēles ir un paliks bezmaksas. Pārējās ietilpst Premium – abonementā, ko Android ierīcēs var iegādāties uz mēnesi vai gadu. Cenas atšķiras atkarībā no valsts un ir redzamas veikalā (piemēram, ASV – 5,99 USD mēnesī vai 21,99 USD gadā). iPhone lietotne pagaidām ir bez maksas.",
+      },
+      {
+        q: "Vai vajag kontu?",
+        a: "Nē. Bez reģistrācijas: atveriet lietotni un sāciet. Lielākā daļa spēļu darbojas bez interneta; Arēnai un dažām citām funkcijām internets ir vajadzīgs.",
+      },
+      {
+        q: "Vai progress tiek sinhronizēts starp iPhone un Android?",
+        a: "Pagaidām nē. Brainura nav kontu, tāpēc progress paliek ierīcē, kurā tas uzkrāts. Abonements tiek pirkts caur Apple vai Google, tāpēc pirkums vienā platformā automātiski uz otru netiek pārnests.",
+      },
+      {
+        q: "Kam lietotne paredzēta?",
+        a: "Ikvienam, kas meklē īsu ikdienas smadzeņu treniņu. Grūtība – no vieglas līdz ļoti grūtai: savu līmeni atradīs gan iesācēji, gan mīklu cienītāji.",
+      },
+      {
+        q: "Kas ir Chrome paplašinājums?",
+        a: "Bezmaksas paplašinājums ar 6 spēlēm īsam smadzeņu pārtraukumam darba laikā. To instalēsiet no Chrome interneta veikala ar pogu augšā.",
+      },
+    ],
+  },
+  cta: {
+    title: "Sāciet pirmo piecu minūšu nodarbību šodien",
+    body: "Instalēšana bez maksas. 13 spēles ir un paliks bezmaksas.",
+    play: "Iegūt pakalpojumā Google Play",
+    apple: "Lejupielādēt App Store",
+    chrome: "Pievienot Chrome paplašinājumu",
+    help: "Vajadzīga palīdzība? {link}.",
+    helpLink: "Rakstiet mums",
+  },
+  catalog: {
+    title: "Testi, spēles un raksti",
+    lead: "Izmēģiniet smadzeņu treniņu tieši pārlūkā un paskatieties, kā tas darbojas.",
+  },
+};
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

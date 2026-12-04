@@ -977,7 +977,40 @@ const LT: Support = {
     },
   ],
 };
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT };
+const LV: Support = {
+  meta: { title: "Atbalsts", description: "Brainura atbalsts: rakstiet mums e-pastu vai skatiet biežākos jautājumus. Abonementa atcelšana, pirkumu atjaunošana un datu dzēšana." },
+  h1: { before: "Mēs labprāt ", accent: "palīdzēsim" },
+  lead: "Lielākā daļa atbilžu ir zemāk. Ja savu neatrodat, rakstiet mums e-pastu: atbildam vienas darba dienas laikā.",
+  email: { title: "Atbalsts pa e-pastu", body: "Rakstiet mums jebkurā laikā uz zemāk norādīto adresi: mēs izlasām katru vēstuli." },
+  faqTitle: "Biežāk uzdotie jautājumi",
+  items: [
+    {
+      q: "Kā atcelt abonementu?",
+      a: "Abonementu pārvaldāt App Store (iOS) un Google Play (Android). iPhone: Iestatījumi → jūsu vārds → Abonementi → Brainura → Atcelt abonementu. Android: Google Play → profila ikona → Maksājumi un abonementi → Abonementi → Brainura → Atcelt abonementu. Premium paliek aktīvs līdz apmaksātā perioda beigām.",
+    },
+    {
+      q: "Premium ir apmaksāts, bet lietotnē nedarbojas.",
+      a: `Lietotnē Brainura atveriet Premium ekrānu un pieskarieties «Atjaunot pirkumus». Ja tas nepalīdz, pilnībā aizveriet lietotni un atveriet no jauna. Joprojām nekas? Rakstiet uz ${SUPPORT_EMAIL} un pievienojiet pirkuma čeku: problēmu atrisināsim 24 stundu laikā.`,
+    },
+    {
+      q: "Vai progresu var pārnest starp iPhone un Android?",
+      a: "Pagaidām nē. Brainura nav kontu, tāpēc progress paliek ierīcē, kurā tas uzkrāts. Abonements tiek pirkts caur Apple vai Google, tāpēc pirkums vienā platformā automātiski uz otru netiek pārnests.",
+    },
+    {
+      q: "Kas notiek ar maniem datiem, ja izdzēšu lietotni?",
+      a: `Izdzēšot lietotni, tiek izdzēsts viss, kas glabājas ierīcē. Ja vēlaties izdzēst progresu, bet paturēt lietotni, atveriet Iestatījumi → «Bīstamā zona» → «Notīrīt progresu». Ja vēlaties izdzēst arī ar mūsu serveri sinhronizētos datus, rakstiet uz ${SUPPORT_EMAIL} ar tematu «Data Deletion Request»: izdzēsīsim tos 30 dienu laikā. Tā kā Brainura nav kontu, norādiet savu segvārdu lietotnē, ja tāds ir: tā atradīsim jūsu datus.`,
+    },
+    {
+      q: "Kā atgūt naudu?",
+      a: "Par naudas atmaksu par abonementiem lemj tieši Apple un Google: reportaproblem.apple.com (iOS) vai play.google.com/store/account (Android). Parasti atmaksā neizmantotos norēķinu periodus. Pirkumus, kas veikti App Store vai Google Play, mēs paši atmaksāt nevaram.",
+    },
+    {
+      q: "Vai Brainura der vecāka gadagājuma cilvēkiem vai demences gadījumā?",
+      a: "Brainura ir lietotne treniņiem un izklaidei, nevis medicīnisks līdzeklis. Tā nav paredzēta kognitīvo traucējumu diagnosticēšanai, ārstēšanai vai izārstēšanai. Ja jūs uztrauc atmiņa vai domāšana, konsultējieties ar ārstu.",
+    },
+  ],
+};
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

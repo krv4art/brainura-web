@@ -7,6 +7,7 @@
 // другая анаграмма-слово (garden/danger, ракета/карета): иначе верный ответ
 // засчитался бы как ошибка. Рекорд — больше слов за раунд.
 
+import { pluralLv } from "@/lib/plural-lv";
 import { pluralLt } from "@/lib/plural-lt";
 import { pluralSl } from "@/lib/plural-sl";
 import { countRo } from "@/lib/plural-ro";
@@ -289,7 +290,16 @@ const WORDS_LT = [
   "langas", "stalas", "vasara", "naktis", "juokas", "dangus", "pienas", "vanduo", "mokslas", "kultūra",
   "darbas", "laisvė", "tėvynė", "pagarba", "ramybė", "kelionė", "virtuvė", "dėmesys", "logika", "greitis",
 ];
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT};
+// Latviešu (04.12.2026): 60 vārdi no lietotnes bankas (easy + medium); «doma» aizstāta ar «egle» (DOMA ↔ MODA).
+const WORDS_LV = [
+  "sirds", "ūdens", "zeme", "skaņa", "deja", "miers", "dārzs", "mežs", "jūra", "saule",
+  "vējš", "puķe", "koks", "lapa", "suns", "kaķis", "zirgs", "putns", "zivs", "galds",
+  "logs", "gulta", "egle", "ābols", "siers", "piens", "tēja", "skola", "laime", "ozols",
+  "akmens", "gaisma", "smaids", "prieks", "lietus", "sniegs", "sapnis", "draugs", "ģimene", "vasara",
+  "rudens", "skapis", "krēsls", "durvis", "kafija", "grāmata", "dziesma", "virtuve", "brīvība", "vēsture",
+  "kultūra", "mūzika", "māksla", "zinātne", "drosme", "gudrība", "atbilde", "vakars", "teātris", "dāvana",
+];
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -647,7 +657,19 @@ const LT: Strings = {
   hint: "Per 60 sekundžių iš sumaišytų raidžių sudėkite kuo daugiau žodžių. Bakstelėkite raides iš eilės arba įveskite žodį klaviatūra. Jei nesiseka, praleiskite: laikas eina, neužsibūkite prie vieno žodžio.",
   sec: "s",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT};
+// Latviešu: 1 vārds / 2 vārdi / 21 vārds (pluralLv).
+const LV: Strings = {
+  words: (n) => `${n} ${pluralLv(n, "vārds", "vārdi")}`,
+  best: "Rekords:",
+  start: "Sākt · 60 s",
+  result: (n) => `${n} ${pluralLv(n, "vārds", "vārdi")} 60 sekundēs – vēlreiz`,
+  skip: "Izlaist",
+  clear: "Notīrīt",
+  answerWas: (w) => `Vārds bija «${w}»`,
+  hint: "60 sekundēs salieciet no sajauktiem burtiem pēc iespējas vairāk vārdu. Pieskarieties burtiem pēc kārtas vai ierakstiet vārdu ar tastatūru. Ja neveicas, izlaidiet: laiks iet, nekavējieties pie viena vārda.",
+  sec: "s",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

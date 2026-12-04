@@ -7,6 +7,7 @@
 // Время считаем от момента окончания (endAt), а не тиками: фоновая вкладка троттлит таймеры,
 // и счёт тиками отставал бы. Настройки и счётчик — только в localStorage, без сервера.
 
+import { pluralLv } from "@/lib/plural-lv";
 import { pluralLt } from "@/lib/plural-lt";
 import { pluralSl } from "@/lib/plural-sl";
 import { countRo } from "@/lib/plural-ro";
@@ -776,7 +777,32 @@ const LT: Strings = {
   },
   note: "Veikia šiame skirtuke ir be interneto, be registracijos. Nustatymai ir šiandienos skaitiklis lieka tik jūsų naršyklėje.",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT};
+const LV: Strings = {
+  phase: { focus: "Koncentrēšanās", short: "Īss pārtraukums", long: "Garš pārtraukums" },
+  tab: { focus: "Darbs", short: "Pārtraukums", long: "Garš pārtraukums" },
+  start: "Sākt",
+  pause: "Pauze",
+  resume: "Turpināt",
+  reset: "No sākuma",
+  skip: "Izlaist",
+  settings: "Iestatījumi",
+  done: "Gatavs",
+  focusMin: "Darbs, minūtes",
+  shortMin: "Īss pārtraukums, minūtes",
+  longMin: "Garš pārtraukums, minūtes",
+  longEvery: "Garš pārtraukums pēc",
+  sound: "Skaņa beigās",
+  restore: "Atjaunot 25 / 5 / 15",
+  today: (n) => `Šodien pomodoro: ${n}`,
+  cycle: (i, n) => `Pomodoro ${i} no ${n}`,
+  ended: {
+    focus: "Pomodoro beidzies. Laiks pārtraukumam.",
+    short: "Pārtraukums beidzies. Sākam nākamo pomodoro?",
+    long: "Garais pārtraukums beidzies. Jaunu sēriju sāciet, kad vēlaties.",
+  },
+  note: "Darbojas šajā cilnē arī bez interneta, bez reģistrācijas. Iestatījumi un šodienas skaitītājs paliek tikai jūsu pārlūkā.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

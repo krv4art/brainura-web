@@ -1120,6 +1120,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Ar loginiai žaidimai padeda, ar naudojame tik 10 % smegenų, ar yra mokymosi stilių? Populiarūs teiginiai, palyginti su duomenimis.",
     },
   },
+  lv: {
+    // 04.12.2026: rubrikas pēc rakstu galvenajiem atslēgvārdiem (darba atmiņa, Daninga-Krīgera efekts, pomodoro tehnika, ātrlasīšana).
+    memory: {
+      slug: "atmina",
+      name: "Atmiņa",
+      h1: "Atmiņa: kā tā darbojas un kā to labāk izmantot",
+      title: "Atmiņa: raksti par to, kā tā darbojas",
+      description: "Darba, īstermiņa un ilgtermiņa atmiņa, aizmiršana un iegaumēšanas paņēmieni: skaidri un ar pētījumu katram apgalvojumam.",
+    },
+    attention: {
+      slug: "uzmaniba",
+      name: "Uzmanība un koncentrēšanās",
+      h1: "Uzmanība un koncentrēšanās: kas patiešām palīdz",
+      title: "Uzmanība un koncentrēšanās: raksti",
+      description: "Kā darbojas uzmanība, kāpēc vairāki darbi vienlaikus zog laiku un kādus koncentrēšanās paņēmienus atbalsta pētījumi. No pomodoro līdz uzmanības testam.",
+    },
+    thinking: {
+      slug: "ka-mes-domajam",
+      name: "Kā mēs domājam",
+      h1: "Kā mēs domājam: kognitīvās kļūdas, īsceļi un intuīcija",
+      title: "Kā mēs domājam: kognitīvās kļūdas",
+      description: "Domāšanas kļūdas, prāta īsceļi un intuīcija: ko par tiem zina psiholoģija, ar nelieliem eksperimentiem, ko var izmēģināt mājās.",
+    },
+    reading: {
+      slug: "lasisana",
+      name: "Lasīšana un mācīšanās",
+      h1: "Lasīšana un mācīšanās: ātrums, izpratne, atmiņa",
+      title: "Lasīšana, izpratne un mācīšanās",
+      description: "Vai ātrlasīšana darbojas, kā acis kustas pa rindu, cik ātri mēs lasām un kā mācīties gudrāk: pēc lasīšanas pētījumiem.",
+    },
+    myths: {
+      slug: "miti-par-smadzenem",
+      name: "Mīti par smadzenēm",
+      h1: "Mīti par smadzenēm: ko saka pētījumi",
+      title: "Mīti par smadzenēm un fakti",
+      description: "Vai prāta spēles palīdz, vai mēs izmantojam tikai 10 % smadzeņu, vai pastāv mācīšanās stili? Populāri apgalvojumi, salīdzināti ar datiem.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

@@ -4,6 +4,7 @@
 // по «Start», ошибки считаются, но не останавливают. Точка в центре — ориентир
 // для взгляда (держать его в центре и искать периферийным зрением).
 
+import { pluralLv } from "@/lib/plural-lv";
 import { pluralLt } from "@/lib/plural-lt";
 import { pluralSl } from "@/lib/plural-sl";
 import { countRo } from "@/lib/plural-ro";
@@ -370,7 +371,18 @@ const LT: Strings = {
     `Bakstelėkite skaičius nuo 1 iki ${total} iš eilės. Žvilgsnį laikykite kuo arčiau lentelės centro, o kito skaičiaus ieškokite periferiniu matymu.`,
   sec: "s",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT};
+const LV: Strings = {
+  grid: "Tabula:",
+  find: "Atrodiet",
+  errors: (n) => `Kļūdas: ${n}`,
+  best: (n) => `Rekords ${n}×${n}:`,
+  result: (secs, e) => `${secs} s · ${e} ${pluralLv(e, "kļūda", "kļūdas")} – vēlreiz`,
+  start: (n) => `Sākt ${n}×${n}`,
+  hint: (total) =>
+    `Pieskarieties skaitļiem no 1 līdz ${total} pēc kārtas. Skatienu turiet pēc iespējas tuvāk tabulas centram, bet nākamo skaitli meklējiet ar perifēro redzi.`,
+  sec: "s",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

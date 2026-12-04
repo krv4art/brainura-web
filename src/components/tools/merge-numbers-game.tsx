@@ -428,7 +428,18 @@ const LT: Strings = {
   hint: "Rodyklėmis arba perbraukimu pastumkite visas plyteles iš karto. Dvi plytelės su tuo pačiu skaičiumi susilieja į vieną. Galvokite keliais ėjimais į priekį: didžiausią plytelę laikykite kampe ir statykite link jos.",
   board: "Skaičių laukas. Plyteles stumkite rodyklėmis.",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT};
+const LV: Strings = {
+  score: "Punkti",
+  best: "Rekords",
+  start: "Sākt",
+  newGame: "Jauna spēle",
+  over: (s) => `Gājienu vairs nav · ${s} p. – vēlreiz`,
+  won: "Jūs sasniedzāt 2048!",
+  keepGoing: "Spēlēt tālāk",
+  hint: "Ar bultiņām vai vilkšanu pārbīdiet visas plāksnītes uzreiz. Divas plāksnītes ar vienādu skaitli saplūst vienā. Domājiet dažus gājienus uz priekšu: lielāko plāksnīti turiet stūrī un būvējiet uz to.",
+  board: "Skaitļu laukums. Plāksnītes bīdiet ar bultiņām.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

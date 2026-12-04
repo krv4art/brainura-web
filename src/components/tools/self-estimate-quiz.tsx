@@ -1031,7 +1031,42 @@ const LT: Strings = {
     { q: "Šviesmetis – tai … matavimo vienetas.", options: ["laiko", "atstumo", "greičio", "ryškumo"], answer: 1 },
   ],
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT};
+// Latviešu: summas eiro.
+const LV: Strings = {
+  title: "Izmēģiniet: vispirms novērtējiet savu rezultātu",
+  intro: "Desmit īsi loģikas un vispārējās erudīcijas jautājumi. Pirms sākuma novērtējiet, cik pareizu atbilžu sagaidāt. Beigās redzēsiet starpību starp novērtējumu un rezultātu.",
+  start: "Sākt",
+  estimateQ: "Cik pareizu atbilžu no 10 jūs sagaidāt?",
+  estimateHint: "Izvēlieties skaitli. Nepareiza novērtējuma nav.",
+  progress: (i, n) => `Jautājums ${i} no ${n}`,
+  resultTitle: "Jūsu novērtējums un rezultāts",
+  guessed: "Novērtējums",
+  scored: "Rezultāts",
+  verdict: {
+    over: (d) => `Novērtējums pārsniedza rezultātu: starpība – ${d}.`,
+    under: (d) => `Novērtējums bija mazāks par rezultātu: starpība – ${d}.`,
+    close: "Novērtējums no rezultāta atšķīrās ne vairāk kā par vienu atbildi. Tā ir precīza pašvērtēšana.",
+  },
+  why: "Viens tests par jums pasaka maz: efekts apraksta lielu cilvēku grupu vidējos rādītājus, un desmit jautājumi ir rupjš mērs. Noderīgs ieradums – salīdzināt pārliecības sajūtu ar rezultātu.",
+  review: "Atbildes",
+  yourAnswer: "Jūsu atbilde",
+  correct: "pareizi",
+  again: "Vēlreiz",
+  privacy: "Jūsu atbildes netiek nekur sūtītas un netiek saglabātas.",
+  questions: [
+    { q: "Burtnīca un zīmulis kopā maksā 1,10 €. Burtnīca ir par 1 € dārgāka nekā zīmulis. Cik maksā zīmulis?", options: ["10 centi", "5 centi", "1 €", "15 centi"], answer: 1 },
+    { q: "5 printeri 5 minūtēs izdrukā 5 lapas. Cik ilgā laikā 100 printeri izdrukās 100 lapas?", options: ["100 minūtēs", "20 minūtēs", "5 minūtēs", "1 minūtē"], answer: 2 },
+    { q: "Aļģes dīķī katru dienu dubultojas. 48. dienā tās pārklāj visu dīķi. Kurā dienā tās pārklāja pusi dīķa?", options: ["24. dienā", "47. dienā", "36. dienā", "46. dienā"], answer: 1 },
+    { q: "Kura planēta ir vistuvāk Saulei?", options: ["Venēra", "Marss", "Merkurs", "Zeme"], answer: 2 },
+    { q: "«Visas rozes ir puķes. Dažas puķes ātri novīst. Tātad dažas rozes ātri novīst.» Vai secinājums izriet no premisām?", options: ["Jā, noteikti", "Nē, neizriet", "Tikai vasarā", "Jā, ja rožu ir daudz"], answer: 1 },
+    { q: "Kāds skaitlis ir nākamais: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Annas mātei ir četri bērni. Trīs no tiem ir Pavasaris, Vasara un Rudens. Kā sauc ceturto?", options: ["Ziema", "Anna", "Gadalaiks", "Nav iespējams zināt"], answer: 1 },
+    { q: "Pulkstenis rāda 3:15. Kādu leņķi veido stundu un minūšu rādītājs?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Simetriska monēta piecas reizes pēc kārtas uzkritusi ar ģerboni uz augšu. Kāda ir varbūtība, ka nākamreiz uzkritīs ģerbonis?", options: ["Mazāka par 50 %", "Tieši 50 %", "Lielāka par 50 %", "Apmēram 3 %"], answer: 1 },
+    { q: "Gaismas gads ir … mērvienība.", options: ["laika", "attāluma", "ātruma", "spožuma"], answer: 1 },
+  ],
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

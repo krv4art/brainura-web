@@ -5,6 +5,7 @@
 // время верных ответов по каждому типу; разница = эффект Струпа (интерференция).
 // Клавиши: R, G, B, Y. Фон стимула тёмный — все четыре цвета на нём читаются.
 
+import { pluralLv } from "@/lib/plural-lv";
 import { pluralLt } from "@/lib/plural-lt";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
@@ -730,7 +731,30 @@ const LT: Strings = {
   smallest: "Jūsų mažiausias efektas iki šiol:",
   ms: "ms",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT};
+// Latviešu: Sarkans / Zaļš / Zils / Dzeltens — taustiņi 1–4 (Zaļš un Zils sākas ar vienu burtu).
+const LV: Strings = {
+  colors: {
+    red: { label: "Sarkans", hotkey: "1" },
+    green: { label: "Zaļš", hotkey: "2" },
+    blue: { label: "Zils", hotkey: "3" },
+    yellow: { label: "Dzeltens", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Krāsas nosaukums būs uzrakstīts krāsainā tintē. Noklikšķiniet uz ",
+    "tintes krāsas",
+    `, nevis uz vārda. ${n} ${pluralLv(n, "vārds", "vārdi")}, pēc iespējas ātri un precīzi. Tastatūra: ${keys}.`,
+  ],
+  start: "Sākt Stroop testu",
+  effect: "Jūsu Strūpa efekts",
+  matching: "Sakrītošie",
+  mismatched: "Nesakrītošie",
+  accuracy: "Precizitāte",
+  again: "Vēlreiz",
+  explain: "Strūpa efekts parāda, par cik lēnāk jūs atbildat, kad vārds un tintes krāsa nesakrīt. Tiek skaitītas tikai pareizās atbildes.",
+  smallest: "Jūsu mazākais efekts līdz šim:",
+  ms: "ms",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
