@@ -7,6 +7,7 @@
 // Длина растёт на 1 после верного ответа. На каждой длине две попытки: вторая
 // ошибка подряд завершает тест. Результат = самая длинная верно повторённая длина.
 
+import { pluralEt } from "@/lib/plural-et";
 import { pluralLv } from "@/lib/plural-lv";
 import { pluralLt } from "@/lib/plural-lt";
 import { pluralSl } from "@/lib/plural-sl";
@@ -1151,7 +1152,43 @@ const LV: Strings = {
   note: (m) =>
     `Katra pareiza atbilde pievieno ${m === "grid" ? "vēl vienu rūtiņu" : "vēl vienu ciparu"}. Katram garumam ir divi mēģinājumi; pēc divām kļūdām pēc kārtas tests beidzas. Labākais rezultāts tiek saglabāts šajā ierīcē.`,
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
+const ET: Strings = {
+  modes: { digits: "Numbrid", backwards: "Numbrid tagurpidi", grid: "Ruutude järjekord" },
+  modeGroup: "Testi tüüp",
+  best: "Rekord:",
+  length: "Pikkus",
+  lastTry: " · viimane katse",
+  unit: (m, n) => `${n} ${m === "grid" ? pluralEt(n, "ruut", "ruutu") : pluralEt(n, "number", "numbrit")}`,
+  unitWord: (m, n) => (m === "grid" ? pluralEt(n, "ruut", "ruutu") : pluralEt(n, "number", "numbrit")),
+  cell: (n) => `Ruut ${n}`,
+  typeInOrder: "Sisesta numbrid samas järjekorras",
+  typeReverse: "Sisesta numbrid vastupidises järjekorras",
+  check: "Kontrolli",
+  tapInOrder: (d, t) => `Puuduta ruute samas järjekorras (${d}/${t})`,
+  intro: {
+    grid: "Ruudud süttivad üksteise järel. Seejärel puuduta neid samas järjekorras.",
+    backwards: "Numbrid ilmuvad üksteise järel. Seejärel sisesta need tagurpidi: 4 7 1 asemel 174.",
+    digits: "Numbrid ilmuvad üksteise järel. Seejärel sisesta need samas järjekorras.",
+  },
+  start: "Alusta",
+  correct: "Õige!",
+  notQuite: "Peaaegu",
+  next: (w) => `Edasi: ${w}.`,
+  sequenceWas: "Jada oli",
+  cellsOrder: " (ruudud on nummerdatud vasakult paremale, ülevalt alla)",
+  oneMore: (w) => `. Veel üks katse: ${w}.`,
+  cont: "Jätka",
+  yourSpan: "Sinu mälumaht",
+  tryAgain: "Uuesti",
+  typical: {
+    digits: "Enamik täiskasvanuid mäletab õiges järjekorras 6–8 numbrit.",
+    backwards: "Tagurpidi on raskem: enamik täiskasvanuid saab hakkama 4–6 numbriga.",
+    grid: "Sellistes järjekorraülesannetes kordab enamik täiskasvanuid 5–7 ruutu.",
+  },
+  note: (m) =>
+    `Iga õige vastus lisab ${m === "grid" ? "veel ühe ruudu" : "veel ühe numbri"}. Igal pikkusel on kaks katset; pärast kahte järjestikust viga test lõpeb. Parim tulemus salvestatakse selles seadmes.`,
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

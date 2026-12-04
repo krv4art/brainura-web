@@ -382,7 +382,18 @@ const LV: Strings = {
     `Pieskarieties skaitļiem no 1 līdz ${total} pēc kārtas. Skatienu turiet pēc iespējas tuvāk tabulas centram, bet nākamo skaitli meklējiet ar perifēro redzi.`,
   sec: "s",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
+const ET: Strings = {
+  grid: "Tabel:",
+  find: "Leia",
+  errors: (n) => `Vead: ${n}`,
+  best: (n) => `Rekord ${n}×${n}:`,
+  result: (secs, e) => `${secs} s · vead: ${e} – uuesti`,
+  start: (n) => `Alusta ${n}×${n}`,
+  hint: (total) =>
+    `Puuduta arve 1 kuni ${total} järjest. Hoia pilk võimalikult tabeli keskel ja otsi järgmist arvu perifeerse nägemisega.`,
+  sec: "s",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

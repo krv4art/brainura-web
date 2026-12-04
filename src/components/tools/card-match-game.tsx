@@ -5,6 +5,7 @@
 // меньшее число ходов. Ход = открытая пара карточек. Рекорд — меньше ходов на
 // каждом размере поля. Раскладка — только по «Начать» (SSR без случайности).
 
+import { pluralEt } from "@/lib/plural-et";
 import { pluralLv } from "@/lib/plural-lv";
 import { pluralLt } from "@/lib/plural-lt";
 import { pluralSl } from "@/lib/plural-sl";
@@ -543,7 +544,23 @@ const LV: Strings = {
   share: (m, s) => `Atmiņas spēle: visi pāri ${m} ${pluralLv(m, "gājienā", "gājienos")} un ${s} s 🧠 Vai izdosies labāk?`,
   challenge: "Vai izdosies labāk?",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
+const ET: Strings = {
+  size: "Kaarte:",
+  pairs: (n) => `${n} ${pluralEt(n, "paar", "paari")}`,
+  moves: (n) => `${n} ${pluralEt(n, "käik", "käiku")}`,
+  found: (d, t) => `Paarid ${d}/${t}`,
+  best: "Rekord:",
+  start: "Alusta",
+  result: (m, s) => `${m} ${pluralEt(m, "käik", "käiku")} · ${s} s – uuesti`,
+  hint: "Pööra kaarte kahekaupa. Ühesugused pildid jäävad avatuks, teised pöörduvad tagasi. Jäta meelde, kus milline pilt on, ja tühjenda laud võimalikult väheste käikudega.",
+  card: "Kaart",
+  sec: "s",
+  name: "Paaride leidmise mäng",
+  stat: (m, s) => `${m} ${pluralEt(m, "käik", "käiku")} · ${s} s`,
+  share: (m, s) => `Paaride leidmise mäng: kõik paarid ${m} käiguga ja ${s} sekundiga 🧠 Kas saad paremini?`,
+  challenge: "Kas saad paremini?",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

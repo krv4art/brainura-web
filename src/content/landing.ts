@@ -3616,7 +3616,129 @@ const LV: Landing = {
     lead: "Izmēģiniet smadzeņu treniņu tieši pārlūkā un paskatieties, kā tas darbojas.",
   },
 };
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV };
+const ET: Landing = {
+  meta: {
+    title: "Brainura – ajutreening 5 minutit päevas",
+    description:
+      "Treeni aju viis minutit päevas: 26 lühikest mängu mälule, tähelepanule, mõtlemiskiirusele ja loogikale. 41 keelt, päevaplaan, seeriad, reklaamideta.",
+  },
+  badge: "26 loogikamängu · Reklaamideta",
+  h1: { before: "Treeni aju ", nowrap: "5 minutit", accent: " päevas", after: "." },
+  lead:
+    "Brainura on lühikeste loogikamängude kogu mälu, tähelepanu, kiiruse ja loogika arendamiseks. Mängi üksi või esita sõpradele väljakutse, järgi päevaplaani ja vaata, kuidas su seeria kasvab. Reklaamideta.",
+  stores: {
+    playTop: "Hangi see",
+    playName: "Google Playst",
+    appleTop: "Laadi alla",
+    appleName: "App Store'ist",
+    chromeTop: "Lisa Chrome'i",
+    chromeName: "Chrome'i laiendus",
+    note: "Tasuta paigaldus · 13 mängu on ja jäävad tasuta",
+  },
+  areas: ["Mälu", "Tähelepanu", "Mõtlemiskiirus", "Loogika", "Emotsionaalne intelligentsus"],
+  screenshots: {
+    title: "Kuidas see välja näeb",
+    lead: "Pilk Androidi rakendusse: päevatreening, Areen, mängude kataloog ja auhinnad.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Sinu igapäevane viieminutiline treening" },
+      { src: "/screenshots/shot-2.jpg", caption: "Otseduellid sõpradega" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 mängu – igale oskusele" },
+      { src: "/screenshots/shot-4.jpg", caption: "Tasemed, mis kasvavad koos sinuga" },
+      { src: "/screenshots/shot-5.jpg", caption: "Kogu XP-d ja ava saavutusi" },
+    ],
+  },
+  features: {
+    title: "Mida sa leiad",
+    accent: "rakendusest",
+    lead:
+      "Lühikesed mängud kognitiivse psühholoogia klassikaliste ülesannete põhjal, rühmitatud treenitava oskuse järgi: mälu, tähelepanu, mõtlemiskiirus, loogika ja emotsionaalne intelligentsus.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 loogikamängu",
+        body:
+          "Stroopi test, Schulte tabelid, Mälumaatriks, sudoku, anagrammid, Arva emotsioon ja palju muud. Iga mäng treenib mälu, tähelepanu, kiirust, loogikat või emotsionaalset intelligentsust. 13 mängu on ja jäävad tasuta, ülejäänud kuuluvad Premiumi.",
+      },
+      {
+        icon: "timer",
+        title: "Viieminutiline päevaplaan",
+        body: "Lühikesed treeningud, plaan iga päeva jaoks ja meeldetuletused sinu valitud ajal. Kasvata seeriat ilma õhtuid ohverdamata.",
+      },
+      {
+        icon: "users",
+        title: "Duellid sõpradega",
+        body:
+          "Areeni päevaväljakutses lahendavad kõik sama ülesannet; otseduellis mängid otse sõbra vastu. Saadaval Androidi seadmetes.",
+      },
+      {
+        icon: "target",
+        title: "Kohanduv raskus",
+        body:
+          "Enamikul mängudel on kuni 80 taset. Kui läheb hästi, tase tõuseb; kui ei lähe, langeb: piisavalt raske, et poleks igav, ja ilma ummikuteta.",
+      },
+      {
+        icon: "trophy",
+        title: "Seeriad, XP ja saavutused",
+        body: "Üle 100 saavutuse, päevaseeriad ja kogemuspunktid teevad su järjekindluse nähtavaks.",
+      },
+      {
+        icon: "shield",
+        title: "Reklaamideta, 41 keelt",
+        body:
+          "Mängude vahel reklaame pole. Rakendus on saadaval 41 keeles, ka eesti keeles – inglise ja hispaania keelest soome, hindi ja tai keeleni.",
+      },
+    ],
+  },
+  faq: {
+    title: "Korduma kippuvad küsimused",
+    lead: "Lühikesed vastused. Kui midagi jääb puudu, vaata {support}.",
+    supportLink: "tugilehte",
+    items: [
+      {
+        q: "Kui palju aega on vaja?",
+        a: "Üks treening kestab umbes viis minutit: vali ükskõik milline mäng või järgi päevaplaani. Kui tahad mängida, mängi kauem.",
+      },
+      {
+        q: "Kas see põhineb tõesti teadusel?",
+        a: "Mängud põhinevad kognitiivse psühholoogia klassikalistel ülesannetel: Stroopi testil, Schulte tabelitel, reaktsiooniaja ja töömälu harjutustel. Brainura on rakendus treenimiseks ja meelelahutuseks, mitte meditsiiniline vahend, ning me ei väida, et see diagnoosib, ravib või kaitseb mõne haiguse eest.",
+      },
+      {
+        q: "Kui palju rakendus maksab?",
+        a: "Paigaldus on tasuta. 13 mängu on ja jäävad tasuta. Ülejäänud kuuluvad Premiumi – tellimusse, mille saab Androidis osta kuuks või aastaks. Hinnad sõltuvad riigist ja on näha poes (näiteks USA-s 5,99 USD kuus või 21,99 USD aastas). iPhone'i rakendus on praegu tasuta.",
+      },
+      {
+        q: "Kas kontot on vaja?",
+        a: "Ei. Ilma registreerimiseta: ava rakendus ja alusta. Enamik mänge töötab ilma internetita; Areen ja mõni muu funktsioon vajavad internetti.",
+      },
+      {
+        q: "Kas areng sünkroonitakse iPhone'i ja Androidi vahel?",
+        a: "Praegu mitte. Brainuras pole kontosid, seega jääb areng seadmesse, kus see on kogunenud. Tellimus ostetakse Apple'i või Google'i kaudu, nii et ost ühel platvormil ei kandu teisele automaatselt üle.",
+      },
+      {
+        q: "Kellele rakendus on mõeldud?",
+        a: "Kõigile, kes otsivad lühikest igapäevast ajutreeningut. Raskus ulatub lihtsast väga raskeni: oma taseme leiavad nii algajad kui ka mõistatuste austajad.",
+      },
+      {
+        q: "Mis on Chrome'i laiendus?",
+        a: "Tasuta laiendus 6 mänguga lühikeseks ajupausiks tööpäeva keskel. Paigaldad selle Chrome'i veebipoest ülal oleva nupuga.",
+      },
+    ],
+  },
+  cta: {
+    title: "Alusta esimest viieminutilist treeningut juba täna",
+    body: "Tasuta paigaldus. 13 mängu on ja jäävad tasuta.",
+    play: "Hangi see Google Playst",
+    apple: "Laadi alla App Store'ist",
+    chrome: "Lisa Chrome'i laiendus",
+    help: "Vajad abi? {link}.",
+    helpLink: "Kirjuta meile",
+  },
+  catalog: {
+    title: "Testid, mängud ja artiklid",
+    lead: "Proovi ajutreeningut otse brauseris ja vaata, kuidas see töötab.",
+  },
+};
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

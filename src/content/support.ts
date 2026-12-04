@@ -1010,7 +1010,40 @@ const LV: Support = {
     },
   ],
 };
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV };
+const ET: Support = {
+  meta: { title: "Tugi", description: "Brainura tugi: kirjuta meile e-kirja või vaata korduma kippuvaid küsimusi. Tellimuse tühistamine, ostude taastamine ja andmete kustutamine." },
+  h1: { before: "Aitame ", accent: "hea meelega" },
+  lead: "Enamik vastuseid on allpool. Kui oma vastust ei leia, kirjuta meile e-kirja: vastame ühe tööpäeva jooksul.",
+  email: { title: "Tugi e-posti teel", body: "Kirjuta meile igal ajal allolevale aadressile: loeme iga kirja läbi." },
+  faqTitle: "Korduma kippuvad küsimused",
+  items: [
+    {
+      q: "Kuidas tellimust tühistada?",
+      a: "Tellimust haldad App Store'is (iOS) ja Google Plays (Android). iPhone: Seaded → sinu nimi → Tellimused → Brainura → Tühista tellimus. Android: Google Play → profiiliikoon → Maksed ja tellimused → Tellimused → Brainura → Tühista tellimus. Premium jääb aktiivseks makstud perioodi lõpuni.",
+    },
+    {
+      q: "Premium on makstud, aga rakenduses ei tööta.",
+      a: `Ava rakenduses Brainura Premiumi ekraan ja puuduta „Taasta ostud“. Kui see ei aita, sulge rakendus täielikult ja ava uuesti. Ikka ei tööta? Kirjuta aadressile ${SUPPORT_EMAIL} ja lisa ostukviitung: lahendame probleemi 24 tunni jooksul.`,
+    },
+    {
+      q: "Kas arengut saab üle kanda iPhone'i ja Androidi vahel?",
+      a: "Praegu mitte. Brainuras pole kontosid, seega jääb areng seadmesse, kus see on kogunenud. Tellimus ostetakse Apple'i või Google'i kaudu, nii et ost ühel platvormil ei kandu teisele automaatselt üle.",
+    },
+    {
+      q: "Mis saab minu andmetest, kui rakenduse kustutan?",
+      a: `Rakenduse kustutamisel kustub kõik, mis on seadmes salvestatud. Kui tahad kustutada arengu, aga rakenduse alles jätta, ava Seaded → „Ohutsoon“ → „Lähtesta areng“. Kui tahad kustutada ka meie serveriga sünkroonitud andmed, kirjuta aadressile ${SUPPORT_EMAIL} teemaga „Data Deletion Request“: kustutame need 30 päeva jooksul. Kuna Brainuras pole kontosid, lisa oma rakenduses kasutatav hüüdnimi, kui see on olemas: nii leiame sinu andmed.`,
+    },
+    {
+      q: "Kuidas raha tagasi saada?",
+      a: "Tellimuste raha tagastamise üle otsustavad otse Apple ja Google: reportaproblem.apple.com (iOS) või play.google.com/store/account (Android). Tavaliselt tagastatakse kasutamata arveldusperioodid. App Store'is või Google Plays tehtud oste me ise tagastada ei saa.",
+    },
+    {
+      q: "Kas Brainura sobib eakatele või dementsuse korral?",
+      a: "Brainura on rakendus treenimiseks ja meelelahutuseks, mitte meditsiiniline vahend. See ei ole mõeldud kognitiivsete häirete diagnoosimiseks, raviks ega väljaravimiseks. Kui mälu või mõtlemine teeb muret, pea nõu arstiga.",
+    },
+  ],
+};
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

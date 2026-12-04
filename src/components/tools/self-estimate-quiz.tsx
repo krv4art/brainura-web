@@ -1066,7 +1066,42 @@ const LV: Strings = {
     { q: "Gaismas gads ir … mērvienība.", options: ["laika", "attāluma", "ātruma", "spožuma"], answer: 1 },
   ],
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
+// Eesti: summad eurodes.
+const ET: Strings = {
+  title: "Proovi: hinda kõigepealt oma tulemust",
+  intro: "Kümme lühikest loogika- ja üldteadmiste küsimust. Enne algust hinda, mitu õiget vastust ootad. Lõpus näed vahet hinnangu ja tulemuse vahel.",
+  start: "Alusta",
+  estimateQ: "Mitu õiget vastust kümnest sa ootad?",
+  estimateHint: "Vali number. Valet hinnangut ei ole.",
+  progress: (i, n) => `Küsimus ${i}/${n}`,
+  resultTitle: "Sinu hinnang ja tulemus",
+  guessed: "Hinnang",
+  scored: "Tulemus",
+  verdict: {
+    over: (d) => `Hinnang ületas tulemust: vahe ${d}.`,
+    under: (d) => `Hinnang jäi tulemusest väiksemaks: vahe ${d}.`,
+    close: "Hinnang erines tulemusest kõige rohkem ühe vastuse võrra. See on täpne enesehinnang.",
+  },
+  why: "Üks test ütleb sinu kohta vähe: efekt kirjeldab suurte inimrühmade keskmisi ja kümme küsimust on jäme mõõt. Kasulik harjumus on võrrelda kindlustunnet tulemusega.",
+  review: "Vastused",
+  yourAnswer: "Sinu vastus",
+  correct: "õige",
+  again: "Uuesti",
+  privacy: "Sinu vastuseid ei saadeta kuhugi ega salvestata.",
+  questions: [
+    { q: "Vihik ja pliiats maksavad kokku 1,10 €. Vihik on pliiatsist 1 € kallim. Kui palju maksab pliiats?", options: ["10 senti", "5 senti", "1 €", "15 senti"], answer: 1 },
+    { q: "5 printerit prindivad 5 minutiga 5 lehte. Kui kaua kulub 100 printeril 100 lehe printimiseks?", options: ["100 minutit", "20 minutit", "5 minutit", "1 minut"], answer: 2 },
+    { q: "Vetikad tiigis kahekordistuvad iga päev. 48. päeval katavad nad kogu tiigi. Mitmendal päeval katsid nad pool tiiki?", options: ["24. päeval", "47. päeval", "36. päeval", "46. päeval"], answer: 1 },
+    { q: "Milline planeet on Päikesele kõige lähemal?", options: ["Veenus", "Marss", "Merkuur", "Maa"], answer: 2 },
+    { q: "„Kõik roosid on lilled. Mõned lilled närbuvad kiiresti. Järelikult närbuvad mõned roosid kiiresti.“ Kas järeldus tuleneb eeldustest?", options: ["Jah, kindlasti", "Ei, ei tulene", "Ainult suvel", "Jah, kui roose on palju"], answer: 1 },
+    { q: "Milline arv tuleb järgmisena: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Anna emal on neli last. Kolm neist on Kevad, Suvi ja Sügis. Mis on neljanda nimi?", options: ["Talv", "Anna", "Aastaaeg", "Seda ei saa teada"], answer: 1 },
+    { q: "Kell näitab 3:15. Millise nurga moodustavad tunni- ja minutiosuti?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Sümmeetriline münt on viis korda järjest langenud kull üleval. Kui suur on tõenäosus, et järgmisel korral tuleb kull?", options: ["Alla 50%", "Täpselt 50%", "Üle 50%", "Umbes 3%"], answer: 1 },
+    { q: "Valgusaasta on … ühik.", options: ["aja", "kauguse", "kiiruse", "heleduse"], answer: 1 },
+  ],
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

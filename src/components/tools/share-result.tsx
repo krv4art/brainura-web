@@ -339,7 +339,17 @@ const LV: Strings = {
   copy: "Kopēt",
   copied: "Nokopēts!",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
+const ET: Strings = {
+  done: "Valmis!",
+  record: "Uus isiklik rekord! 🏆",
+  nudge: "Arvad, et keegi suudab paremini? Esita väljakutse.",
+  cta: "Esita väljakutse",
+  again: "Uuesti",
+  via: "Saada väljakutse:",
+  copy: "Kopeeri",
+  copied: "Kopeeritud!",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET};
 
 export interface ShareResultProps {
   lang: Locale;

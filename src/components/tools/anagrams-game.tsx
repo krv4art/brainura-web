@@ -299,7 +299,16 @@ const WORDS_LV = [
   "rudens", "skapis", "krēsls", "durvis", "kafija", "grāmata", "dziesma", "virtuve", "brīvība", "vēsture",
   "kultūra", "mūzika", "māksla", "zinātne", "drosme", "gudrība", "atbilde", "vakars", "teātris", "dāvana",
 ];
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV};
+// Eesti (04.12.2026): 60 sõna rakenduse pangast (easy + medium); «kass» → «leht» (KASS ↔ SAKS), «õun» → «õnn» (ÕUN ↔ NÕU).
+const WORDS_ET = [
+  "koer", "leht", "lill", "jõgi", "mets", "leib", "piim", "vesi", "tuba", "laud",
+  "aken", "sõber", "pilv", "täht", "lumi", "õnn", "kala", "lind", "põld", "talv",
+  "kevad", "mäng", "laul", "puder", "juust", "muna", "õhtu", "tuul", "vihm", "sild",
+  "raamat", "hobune", "hommik", "muusika", "õpetaja", "sõprus", "kohvik", "teater", "kartul", "vabadus",
+  "tervis", "julgus", "tarkus", "ajalugu", "loodus", "puhkus", "küünal", "jäätis", "õhupall", "peegel",
+  "lennuk", "suvila", "vanaema", "õpilane", "käsitöö", "jõulud", "küpsis", "kapsas", "kõrvits", "porgand",
+];
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -669,7 +678,19 @@ const LV: Strings = {
   hint: "60 sekundēs salieciet no sajauktiem burtiem pēc iespējas vairāk vārdu. Pieskarieties burtiem pēc kārtas vai ierakstiet vārdu ar tastatūru. Ja neveicas, izlaidiet: laiks iet, nekavējieties pie viena vārda.",
   sec: "s",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
+// Eesti: 1 sõna / 5 sõna (osastav = nimetav).
+const ET: Strings = {
+  words: (n) => `${n} sõna`,
+  best: "Rekord:",
+  start: "Alusta · 60 s",
+  result: (n) => `${n} sõna 60 sekundiga – uuesti`,
+  skip: "Jäta vahele",
+  clear: "Tühjenda",
+  answerWas: (w) => `Sõna oli „${w}“`,
+  hint: "Pane 60 sekundiga segatud tähtedest kokku võimalikult palju sõnu. Puuduta tähti õiges järjekorras või kirjuta sõna klaviatuuril. Kui jääd toppama, jäta vahele: aeg jookseb, ära jää ühe sõna juurde kinni.",
+  sec: "s",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

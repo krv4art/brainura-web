@@ -754,7 +754,30 @@ const LV: Strings = {
   smallest: "Jūsu mazākais efekts līdz šim:",
   ms: "ms",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
+// Eesti: Punane / Roheline / Sinine / Kollane — klahvid 1–4 nagu teistes keeltes.
+const ET: Strings = {
+  colors: {
+    red: { label: "Punane", hotkey: "1" },
+    green: { label: "Roheline", hotkey: "2" },
+    blue: { label: "Sinine", hotkey: "3" },
+    yellow: { label: "Kollane", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Värvi nimi on kirjutatud värvilise tindiga. Klõpsa ",
+    "tindi värvil",
+    `, mitte sõnal. ${n} sõna, nii kiiresti ja täpselt kui suudad. Klaviatuur: ${keys}.`,
+  ],
+  start: "Alusta Stroopi testi",
+  effect: "Sinu Stroopi efekt",
+  matching: "Kokkulangevad",
+  mismatched: "Mittekokkulangevad",
+  accuracy: "Täpsus",
+  again: "Uuesti",
+  explain: "Stroopi efekt näitab, kui palju aeglasemalt vastad, kui sõna ja tindi värv ei lange kokku. Arvesse lähevad ainult õiged vastused.",
+  smallest: "Sinu väikseim efekt seni:",
+  ms: "ms",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

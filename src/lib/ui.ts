@@ -1948,6 +1948,70 @@ const LV: Ui = {
   },
 };
 
+const ET: Ui = {
+  nav: { home: "Avaleht", features: "Võimalused", games: "Mängud", tests: "Testid", learn: "Artiklid", support: "Tugi", download: "Laadi alla", menu: "Menüü" },
+  footer: {
+    brainGames: "Loogikamängud",
+    brainTests: "Kognitiivsed testid",
+    learn: "Artiklid",
+    privacy: "Privaatsuspoliitika",
+    terms: "Kasutustingimused",
+    support: "Tugi",
+    rights: "Kõik õigused kaitstud.",
+  },
+  faq: "Korduma kippuvad küsimused",
+  sources: "Allikad",
+  tryNext: "Proovi ka",
+  store: { play: "Hankige see Google Playst", appStore: "Laadi alla App Store'ist", chrome: "Lisa Chrome'i", note: "Tasuta · reklaamideta · kontota" },
+  article: {
+    team: "Brainura meeskond",
+    minRead: (n) => `${n} min lugemist`,
+    toc: "Selles artiklis",
+    takeaways: "Lühidalt",
+    updated: "Uuendatud",
+  },
+  blocks: { callout: { tip: "Nõuanne", note: "Hea teada", warning: "Tähelepanu" }, myth: "Müüt", fact: "Mida näitavad uuringud" },
+  hub: {
+    homeTitle: "Loogikamängud ja kognitiivsed testid",
+    homeLead: "Tasuta testid veebis, lühikesed loogikamängud ja selged artiklid mälust, tähelepanust ja lugemisest.",
+    testsTitle: "Tasuta kognitiivsed testid veebis",
+    testsLead: "Lühikesed testid kognitiivse psühholoogia klassikaliste ülesannete põhjal: mälu, reaktsiooniaeg, Stroopi test ja Schulte tabel. Ilma registreerimiseta.",
+    gamesTitle: "Loogikamängud täiskasvanutele",
+    gamesLead: "Lühikesed igapäevased mängud mälule, tähelepanule, kiirusele ja loogikale rakenduses Brainura. Mõnda saad mängida kohe siin; iga mängu juures on reeglid.",
+    learnTitle: "Artiklid",
+    learnLead: "Selged artiklid mälust, tähelepanust ja lugemisest, iga väite juures uuring: kiirlugemine, töömälu, Dunningi-Krugeri efekt jm.",
+    takeTest: "Alusta testi",
+    read: "Loe",
+    about: "Lähemalt",
+  },
+  game: {
+    free: "Rakenduses tasuta",
+    premium: "Premium-mäng",
+    howToPlay: (n) => `Kuidas mängida: ${n}`,
+    playIn: (n) => `Mängi rakenduses Brainura: ${n}`,
+    playInBody: "Üks 26 lühikesest mängust, mille tasemed kohanduvad sinuga. Viis minutit päevas, ilma reklaamide ja kontota.",
+    playHere: (n) => `${n}: mängi kohe siin veebis`,
+  },
+  skills: { Memory: "Mälu", Attention: "Tähelepanu", Speed: "Kiirus", Logic: "Loogika", Language: "Keel", Emotions: "Emotsioonid" },
+  download: {
+    title: "Viis minutit päevas sinu ajule",
+    body: "Brainura on 26 lühikest mängu mälule, tähelepanule, kiirusele ja loogikale, ilma reklaamide ja suurte lubadusteta.",
+  },
+  promo: {
+    title: "Rohkem loogikamänge rakenduses",
+    body: "Brainuras on 26 lühikest mängu mälule, tähelepanule, kiirusele ja loogikale, päevaplaan ja tasemed, mis kohanduvad sinuga. 13 mängu on tasuta.",
+  },
+  notFound: { title: "Lehte ei leitud", body: "Sellist lehte pole või see on teisaldatud.", home: "Avalehele" },
+  consent: {
+    text: "Kasutame Google Analyticsi küpsiseid, et näha, millised lehed on kasulikud. Reklaamiks me neid ei kasuta.",
+    accept: "Nõustun",
+    decline: "Keeldun",
+    more: "Privaatsuspoliitika",
+    settings: "Küpsiste seaded",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -1978,5 +2042,6 @@ export const UI: Record<Locale, Ui> = {
   sl: SL,
   lt: LT,
   lv: LV,
+  et: ET,
   qa: EN,
 };

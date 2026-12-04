@@ -1158,6 +1158,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Vai prāta spēles palīdz, vai mēs izmantojam tikai 10 % smadzeņu, vai pastāv mācīšanās stili? Populāri apgalvojumi, salīdzināti ar datiem.",
     },
   },
+  et: {
+    // 04.12.2026: rubriigid artiklite põhimärksõnade järgi (töömälu, Dunningi-Krugeri efekt, pomodoro tehnika, kiirlugemine).
+    memory: {
+      slug: "malu",
+      name: "Mälu",
+      h1: "Mälu: kuidas see töötab ja kuidas seda paremini kasutada",
+      title: "Mälu: artiklid selle kohta, kuidas see töötab",
+      description: "Töömälu, lühi- ja pikaajaline mälu, unustamine ja meeldejätmise võtted: selgelt ja iga väite juures uuring.",
+    },
+    attention: {
+      slug: "tahelepanu",
+      name: "Tähelepanu ja keskendumine",
+      h1: "Tähelepanu ja keskendumine: mis päriselt aitab",
+      title: "Tähelepanu ja keskendumine: artiklid",
+      description: "Kuidas tähelepanu töötab, miks mitu asja korraga varastab aega ja milliseid keskendumisvõtteid uuringud toetavad. Pomodorost tähelepanu testini.",
+    },
+    thinking: {
+      slug: "kuidas-me-motleme",
+      name: "Kuidas me mõtleme",
+      h1: "Kuidas me mõtleme: mõttevead, otseteed ja intuitsioon",
+      title: "Kuidas me mõtleme: mõttevead",
+      description: "Mõttevead, vaimsed otseteed ja intuitsioon: mida psühholoogia neist teab, koos väikeste katsetega, mida saad kodus proovida.",
+    },
+    reading: {
+      slug: "lugemine",
+      name: "Lugemine ja õppimine",
+      h1: "Lugemine ja õppimine: kiirus, mõistmine, mälu",
+      title: "Lugemine, mõistmine ja õppimine",
+      description: "Kas kiirlugemine töötab, kuidas silmad mööda rida liiguvad, kui kiiresti me loeme ja kuidas targemini õppida: lugemisuuringute põhjal.",
+    },
+    myths: {
+      slug: "muudid-ajust",
+      name: "Müüdid ajust",
+      h1: "Müüdid ajust: mida uuringud ütlevad",
+      title: "Müüdid ajust ja faktid",
+      description: "Kas ajutreening aitab, kas me kasutame ainult 10% ajust, kas õpistiilid on olemas? Populaarsed väited, võrreldud andmetega.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

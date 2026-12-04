@@ -457,7 +457,21 @@ const LV: Strings = {
   deviceNote: "Jūsu ierīce pievieno savu aizkavi. Tāpēc salīdziniet savus laikus vienā un tajā pašā ierīcē, nevis ar citu cilvēku rezultātiem.",
   ms: "ms",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
+const ET: Strings = {
+  idle: ["Reaktsioonitest", "Klõpsa või puuduta siin (või vajuta tühikut), et alustada. Oota rohelist värvi ja klõpsa nii kiiresti kui suudad."],
+  wait: "Oota rohelist …",
+  go: "VAJUTA!",
+  early: ["Liiga vara!", "Klõpsasid, kui väli polnud veel roheline. Klõpsa, et vooru korrata."],
+  shown: (a, t) => `Katse ${a}/${t}. Klõpsa, et jätkata.`,
+  doneTitle: (avg) => `Keskmiselt ${avg} ms`,
+  doneSub: "Klõpsa, et uuesti proovida.",
+  bestAvg: "Sinu parim keskmine:",
+  fastest: "Kiireim:",
+  slowest: "aeglaseim:",
+  deviceNote: "Sinu seade lisab oma viivituse. Seepärast võrdle oma aegu samas seadmes, mitte teiste inimeste tulemustega.",
+  ms: "ms",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

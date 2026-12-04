@@ -802,7 +802,32 @@ const LV: Strings = {
   },
   note: "Darbojas šajā cilnē arī bez interneta, bez reģistrācijas. Iestatījumi un šodienas skaitītājs paliek tikai jūsu pārlūkā.",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV};
+const ET: Strings = {
+  phase: { focus: "Keskendumine", short: "Lühike paus", long: "Pikk paus" },
+  tab: { focus: "Töö", short: "Paus", long: "Pikk paus" },
+  start: "Alusta",
+  pause: "Paus",
+  resume: "Jätka",
+  reset: "Algusest",
+  skip: "Jäta vahele",
+  settings: "Seaded",
+  done: "Valmis",
+  focusMin: "Töö, minutid",
+  shortMin: "Lühike paus, minutid",
+  longMin: "Pikk paus, minutid",
+  longEvery: "Pikk paus pärast",
+  sound: "Heli lõpus",
+  restore: "Taasta 25 / 5 / 15",
+  today: (n) => `Täna pomodorosid: ${n}`,
+  cycle: (i, n) => `Pomodoro ${i}/${n}`,
+  ended: {
+    focus: "Pomodoro on läbi. Aeg pausiks.",
+    short: "Paus on läbi. Alustame järgmist pomodorot?",
+    long: "Pikk paus on läbi. Alusta uut seeriat, kui soovid.",
+  },
+  note: "Töötab selles vahekaardis ka ilma internetita ja registreerimiseta. Seaded ja tänane loendur jäävad ainult sinu brauserisse.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));
