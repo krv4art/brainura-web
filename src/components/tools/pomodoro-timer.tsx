@@ -699,7 +699,32 @@ const BG: Strings = {
   },
   note: "Работи в този раздел и без интернет, без регистрация. Настройките и днешният брояч остават само във вашия браузър.",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG};
+const SR: Strings = {
+  phase: { focus: "Фокус", short: "Кратка пауза", long: "Дуга пауза" },
+  tab: { focus: "Рад", short: "Пауза", long: "Дуга пауза" },
+  start: "Старт",
+  pause: "Пауза",
+  resume: "Настави",
+  reset: "Поништи",
+  skip: "Прескочи",
+  settings: "Подешавања",
+  done: "Готово",
+  focusMin: "Рад, минута",
+  shortMin: "Кратка пауза, минута",
+  longMin: "Дуга пауза, минута",
+  longEvery: "Дуга пауза после",
+  sound: "Звук на крају",
+  restore: "Назад на 25 / 5 / 15",
+  today: (n) => `Данас ${n} ${pluralRu(n, "помодоро", "помодора", "помодора")}`,
+  cycle: (i, n) => `Помодоро ${i} од ${n}`,
+  ended: {
+    focus: "Помодоро је готов. Време је за паузу.",
+    short: "Пауза је прошла. Да кренемо у следећи помодоро?",
+    long: "Дуга пауза је прошла. Нову серију почните кад пожелите.",
+  },
+  note: "Ради у овој картици и без интернета, без регистрације. Подешавања и данашњи бројач остају само у вашем прегледачу.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

@@ -476,7 +476,23 @@ const BG: Strings = {
   share: (m, s) => `Игра за памет: всички двойки за ${m} ${m === 1 ? "ход" : "хода"} и ${s} с 🧠 Можете ли по-добре?`,
   challenge: "Можете ли по-добре?",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG};
+const SR: Strings = {
+  size: "Карте:",
+  pairs: (n) => `${n} ${pluralRu(n, "пар", "пара", "парова")}`,
+  moves: (n) => `${n} ${pluralRu(n, "потез", "потеза", "потеза")}`,
+  found: (d, t) => `Парови ${d}/${t}`,
+  best: "Рекорд:",
+  start: "Старт",
+  result: (m, s) => `${m} ${pluralRu(m, "потез", "потеза", "потеза")} · ${s} с – поново`,
+  hint: "Окрећите по две карте. Исте слике остају отворене, остале се поново окрену. Запамтите где је која слика и очистите сто у што мање потеза.",
+  card: "Карта",
+  sec: "с",
+  name: "Игра меморије",
+  stat: (m, s) => `${m} ${pluralRu(m, "потез", "потеза", "потеза")} · ${s} с`,
+  share: (m, s) => `Игра меморије: сви парови у ${m} ${pluralRu(m, "потезу", "потеза", "потеза")} и ${s} с 🧠 Можете ли боље?`,
+  challenge: "Можете ли боље?",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

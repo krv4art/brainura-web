@@ -401,7 +401,21 @@ const BG: Strings = {
   deviceNote: "Устройството ви добавя собствено забавяне. Затова сравнявайте времената си на едно и също устройство, а не с чужди резултати.",
   ms: "ms",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG};
+const SR: Strings = {
+  idle: ["Тест рефлекса", "Кликните или додирните овде (или притисните размак) да почнете. Сачекајте зелено и онда кликните што брже."],
+  wait: "Сачекајте зелено…",
+  go: "КЛИК!",
+  early: ["Прерано!", "Клик је стигао пре него што је поље позеленело. Кликните да поновите круг."],
+  shown: (a, t) => `Покушај ${a} од ${t}. Кликните да наставите.`,
+  doneTitle: (avg) => `Просечно ${avg} ms`,
+  doneSub: "Кликните за нови покушај.",
+  bestAvg: "Ваш најбољи просек:",
+  fastest: "Најбрже:",
+  slowest: "најспорије:",
+  deviceNote: "Ваш уређај додаје сопствено кашњење. Зато поредите своја времена на истом уређају, а не са туђим резултатима.",
+  ms: "ms",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

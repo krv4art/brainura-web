@@ -1004,7 +1004,43 @@ const BG: Strings = {
   note: (m) =>
     `Всеки верен отговор добавя ${m === "grid" ? "още едно поле" : "още една цифра"}. За всяка дължина имате два опита; след две грешки подред тестът приключва. Най-добрият резултат се пази на това устройство.`,
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG};
+const SR: Strings = {
+  modes: { digits: "Цифре", backwards: "Цифре уназад", grid: "Редослед поља" },
+  modeGroup: "Врста теста",
+  best: "Рекорд:",
+  length: "Дужина",
+  lastTry: " · последњи покушај",
+  unit: (m, n) => `${n} ${m === "grid" ? pluralRu(n, "поље", "поља", "поља") : pluralRu(n, "цифра", "цифре", "цифара")}`,
+  unitWord: (m) => (m === "grid" ? "поља" : "цифара"),
+  cell: (n) => `Поље ${n}`,
+  typeInOrder: "Унесите цифре истим редом",
+  typeReverse: "Унесите цифре обрнутим редом",
+  check: "Провери",
+  tapInOrder: (d, t) => `Додирните поља истим редом (${d}/${t})`,
+  intro: {
+    grid: "Поља се пале једно за другим. Затим их додирните истим редом.",
+    backwards: "Цифре се појављују једна за другом. Затим их унесите уназад: од 4 7 1 постаје 174.",
+    digits: "Цифре се појављују једна за другом. Затим их унесите истим редом.",
+  },
+  start: "Старт",
+  correct: "Тачно!",
+  notQuite: "Скоро",
+  next: (w) => `Следеће: ${w}.`,
+  sequenceWas: "Низ је био",
+  cellsOrder: " (поља су нумерисана слева надесно, одозго надоле)",
+  oneMore: (w) => `. Још један покушај са дужином ${w}.`,
+  cont: "Настави",
+  yourSpan: "Ваш распон памћења",
+  tryAgain: "Поново",
+  typical: {
+    digits: "Већина одраслих запамти 6 до 8 цифара тачним редом.",
+    backwards: "Уназад је теже: већина одраслих савлада 4 до 6 цифара.",
+    grid: "У оваквим задацима са редоследом већина одраслих понови 5 до 7 поља.",
+  },
+  note: (m) =>
+    `Сваки тачан одговор додаје ${m === "grid" ? "још једно поље" : "још једну цифру"}. За сваку дужину имате два покушаја; после две грешке заредом тест се завршава. Најбољи резултат се чува на овом уређају.`,
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

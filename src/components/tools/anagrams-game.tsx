@@ -260,7 +260,16 @@ const WORDS_BG = [
   "доверие", "звезда", "слънце", "ябълка", "пролет", "градина", "планина", "училище", "приятел", "радост",
   "знание", "талант", "празник", "подарък", "вечеря", "театър", "хармония", "внимание", "пеперуда", "библиотека",
 ];
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG};
+// Српски (04.12.2026): 60 речи из банке апликације (easy + medium), без речи са другом честом анаграмом.
+const WORDS_SR = [
+  "срце", "мозак", "хлеб", "камен", "цвет", "звук", "дрво", "земља", "срећа", "памет",
+  "мачка", "жаба", "кућа", "песма", "птица", "шума", "глава", "небо", "сунце", "море",
+  "љубав", "облак", "киша", "зима", "јесен", "трава", "њива", "воће", "јаје", "школа",
+  "слобода", "правда", "мудрост", "страст", "култура", "друштво", "образац", "проблем", "планина", "језеро",
+  "музика", "светло", "острво", "јабука", "крушка", "радост", "тишина", "комшија", "природа", "прозор",
+  "свемир", "звезда", "победа", "пролеће", "лептир", "задатак", "одговор", "питање", "учитељ", "трешња",
+];
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -582,7 +591,19 @@ const BG: Strings = {
   hint: "За 60 секунди съставете от разбърканите букви колкото може повече думи. Докосвайте буквите поред или напишете думата. Ако не се сещате, пропуснете: времето тече, не се задържайте на една дума.",
   sec: "с",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG};
+// Српски: облици 1 / 2–4 / 5+ (pluralRu), као у хрватском.
+const SR: Strings = {
+  words: (n) => `${n} ${pluralRu(n, "реч", "речи", "речи")}`,
+  best: "Рекорд:",
+  start: "Старт · 60 с",
+  result: (n) => `${n} ${pluralRu(n, "реч", "речи", "речи")} за 60 с – поново`,
+  skip: "Прескочи",
+  clear: "Обриши",
+  answerWas: (w) => `Реч је била „${w}“`,
+  hint: "За 60 секунди саставите од измешаних слова што више речи. Додирујте слова редом или откуцајте реч. Ако не иде, прескочите: време тече, не задржавајте се на једној речи.",
+  sec: "с",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
