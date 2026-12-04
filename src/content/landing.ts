@@ -3372,7 +3372,129 @@ const SL: Landing = {
     lead: "Preizkusi trening za možgane kar v brskalniku in poglej, kako deluje.",
   },
 };
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL };
+const LT: Landing = {
+  meta: {
+    title: "Brainura – smegenų treniruotė 5 minutes per dieną",
+    description:
+      "Treniruokite smegenis penkias minutes per dieną: 26 trumpi žaidimai atminčiai, dėmesiui, mąstymo greičiui ir logikai. 41 kalba, dienos planas, serijos, be reklamų.",
+  },
+  badge: "26 loginiai žaidimai · Be reklamų",
+  h1: { before: "Treniruokite smegenis ", nowrap: "5 minutes", accent: " per dieną", after: "." },
+  lead:
+    "Brainura – tai trumpų loginių žaidimų rinkinys atminčiai, dėmesiui, greičiui ir logikai lavinti. Žaiskite savarankiškai arba meskite iššūkį draugams, sekite dienos planą ir stebėkite, kaip auga jūsų serija. Be reklamų.",
+  stores: {
+    playTop: "Gaukite",
+    playName: "Google Play",
+    appleTop: "Atsisiųskite iš",
+    appleName: "App Store",
+    chromeTop: "Pridėti prie Chrome",
+    chromeName: "Chrome plėtinys",
+    note: "Įdiegti nemokama · 13 žaidimų nemokami ir tokie liks",
+  },
+  areas: ["Atmintis", "Dėmesys", "Mąstymo greitis", "Logika", "Emocinis intelektas"],
+  screenshots: {
+    title: "Kaip tai atrodo",
+    lead: "Žvilgsnis į „Android“ programėlę: dienos treniruotė, Arena, žaidimų katalogas ir apdovanojimai.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Jūsų kasdienė penkių minučių treniruotė" },
+      { src: "/screenshots/shot-2.jpg", caption: "Gyvos dvikovos su draugais" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 žaidimai – kiekvienam įgūdžiui" },
+      { src: "/screenshots/shot-4.jpg", caption: "Lygiai, kurie auga kartu su jumis" },
+      { src: "/screenshots/shot-5.jpg", caption: "Rinkite XP ir atrakinkite pasiekimus" },
+    ],
+  },
+  features: {
+    title: "Ką rasite",
+    accent: "programėlėje",
+    lead:
+      "Trumpi žaidimai pagal klasikines kognityvinės psichologijos užduotis, suskirstyti pagal lavinamą įgūdį: atmintis, dėmesys, mąstymo greitis, logika ir emocinis intelektas.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 loginiai žaidimai",
+        body:
+          "Stroopo testas, Šultės lentelės, Atminties matrica, sudoku, anagramos, Atspėk emociją ir daug kitų. Kiekvienas žaidimas lavina atmintį, dėmesį, greitį, logiką arba emocinį intelektą. 13 žaidimų nemokami ir tokie liks, kiti priklauso Premium paketui.",
+      },
+      {
+        icon: "timer",
+        title: "Penkių minučių dienos planas",
+        body: "Trumpos pamokos, planas kiekvienai dienai ir priminimai jūsų pasirinktu laiku. Kurkite seriją ir neaukokite tam vakarų.",
+      },
+      {
+        icon: "users",
+        title: "Dvikovos su draugais",
+        body:
+          "Arenos dienos iššūkyje visi sprendžia tą pačią užduotį; gyvoje dvikovoje žaidžiate tiesiogiai prieš draugą. Prieinama „Android“.",
+      },
+      {
+        icon: "target",
+        title: "Prisitaikantis sunkumas",
+        body:
+          "Dauguma žaidimų turi iki 80 lygių. Kai sekasi, lygis kyla; kai nesiseka, nusileidžia: pakankamai sunku, kad nebūtų nuobodu, ir be aklavietių.",
+      },
+      {
+        icon: "trophy",
+        title: "Serijos, XP ir pasiekimai",
+        body: "Daugiau nei 100 pasiekimų, dienos serijos ir patirties taškai daro jūsų reguliarumą matomą.",
+      },
+      {
+        icon: "shield",
+        title: "Be reklamų, 41 kalba",
+        body:
+          "Tarp žaidimų nėra reklamų. Programėlė prieinama 41 kalba – nuo anglų ir ispanų iki suomių, hindi ir tajų.",
+      },
+    ],
+  },
+  faq: {
+    title: "Dažni klausimai",
+    lead: "Trumpi atsakymai. Jei ko trūksta, žr. {support}.",
+    supportLink: "pagalbos puslapį",
+    items: [
+      {
+        q: "Kiek laiko reikia?",
+        a: "Viena pamoka trunka maždaug penkias minutes: pasirinkite bet kurį žaidimą arba sekite dienos planą. Kai norisi žaisti, žaiskite ilgiau.",
+      },
+      {
+        q: "Ar tai tikrai paremta mokslu?",
+        a: "Žaidimai remiasi klasikinėmis kognityvinės psichologijos užduotimis: Stroopo testu, Šultės lentelėmis, reakcijos laiko ir darbinės atminties pratimais. Brainura – programėlė pratyboms ir pramogai, ne medicinos priemonė, ir mes neteigiame, kad ji nustato, gydo ar apsaugo nuo kokios nors ligos.",
+      },
+      {
+        q: "Kiek kainuoja programėlė?",
+        a: "Įdiegti nemokama. 13 žaidimų nemokami ir tokie liks. Kiti priklauso Premium paketui – prenumeratai, kurią „Android“ galima pirkti mėnesiui arba metams. Kainos skiriasi pagal šalį ir rodomos parduotuvėje (pavyzdžiui, JAV – 5,99 USD per mėnesį arba 21,99 USD per metus). „iPhone“ programėlė kol kas nemokama.",
+      },
+      {
+        q: "Ar reikia paskyros?",
+        a: "Ne. Be registracijos: atidarykite programėlę ir pradėkite. Dauguma žaidimų veikia be interneto; Arenai ir keletui kitų funkcijų internetas reikalingas.",
+      },
+      {
+        q: "Ar pažanga sinchronizuojama tarp „iPhone“ ir „Android“?",
+        a: "Kol kas ne. Brainura neturi paskyrų, todėl pažanga lieka tame įrenginyje, kuriame ji sukaupta. Prenumerata perkama per „Apple“ arba „Google“, todėl pirkinys vienoje platformoje automatiškai į kitą neperkeliamas.",
+      },
+      {
+        q: "Kam skirta programėlė?",
+        a: "Visiems, kurie ieško trumpos kasdienės smegenų treniruotės. Sunkumas – nuo lengvo iki labai sunkaus: savo lygį ras ir pradedantieji, ir galvosūkių mėgėjai.",
+      },
+      {
+        q: "Kas yra Chrome plėtinys?",
+        a: "Nemokamas plėtinys su 6 žaidimais trumpai smegenų pertraukėlei darbo metu. Jį įdiegsite iš „Chrome“ internetinės parduotuvės mygtuku viršuje.",
+      },
+    ],
+  },
+  cta: {
+    title: "Pradėkite pirmąją penkių minučių pamoką šiandien",
+    body: "Įdiegti nemokama. 13 žaidimų nemokami ir tokie liks.",
+    play: "Gaukite „Google Play“",
+    apple: "Atsisiųskite iš „App Store“",
+    chrome: "Pridėti Chrome plėtinį",
+    help: "Reikia pagalbos? {link}.",
+    helpLink: "Parašykite mums",
+  },
+  catalog: {
+    title: "Testai, žaidimai ir straipsniai",
+    lead: "Išbandykite smegenų treniruotę tiesiog naršyklėje ir pažiūrėkite, kaip ji veikia.",
+  },
+};
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

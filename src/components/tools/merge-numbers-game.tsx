@@ -417,7 +417,18 @@ const SL: Strings = {
   hint: "S puščicami ali potegom premakneš vse ploščice hkrati. Dve ploščici z enakim številom se združita v eno. Razmišljaj nekaj potez vnaprej: največjo ploščico drži v kotu in gradi proti njej.",
   board: "Polje s števili. Ploščice premikaj s puščicami.",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL};
+const LT: Strings = {
+  score: "Taškai",
+  best: "Rekordas",
+  start: "Pradėti",
+  newGame: "Naujas žaidimas",
+  over: (s) => `Ėjimų nebėra · ${s} tšk. – dar kartą`,
+  won: "Pasiekėte 2048!",
+  keepGoing: "Žaisti toliau",
+  hint: "Rodyklėmis arba perbraukimu pastumkite visas plyteles iš karto. Dvi plytelės su tuo pačiu skaičiumi susilieja į vieną. Galvokite keliais ėjimais į priekį: didžiausią plytelę laikykite kampe ir statykite link jos.",
+  board: "Skaičių laukas. Plyteles stumkite rodyklėmis.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

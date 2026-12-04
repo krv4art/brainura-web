@@ -1820,6 +1820,70 @@ const SL: Ui = {
   },
 };
 
+const LT: Ui = {
+  nav: { home: "Pradžia", features: "Funkcijos", games: "Žaidimai", tests: "Testai", learn: "Straipsniai", support: "Pagalba", download: "Atsisiųsti", menu: "Meniu" },
+  footer: {
+    brainGames: "Loginiai žaidimai",
+    brainTests: "Kognityviniai testai",
+    learn: "Straipsniai",
+    privacy: "Privatumo politika",
+    terms: "Naudojimo sąlygos",
+    support: "Pagalba",
+    rights: "Visos teisės saugomos.",
+  },
+  faq: "Dažni klausimai",
+  sources: "Šaltiniai",
+  tryNext: "Išbandykite ir",
+  store: { play: "Gaukite „Google Play“", appStore: "Atsisiųskite iš „App Store“", chrome: "Pridėti prie „Chrome“", note: "Nemokamai · be reklamų · be paskyros" },
+  article: {
+    team: "Brainura komanda",
+    minRead: (n) => `${n} min. skaitymo`,
+    toc: "Šiame straipsnyje",
+    takeaways: "Trumpai",
+    updated: "Atnaujinta",
+  },
+  blocks: { callout: { tip: "Patarimas", note: "Verta žinoti", warning: "Dėmesio" }, myth: "Mitas", fact: "Ką rodo tyrimai" },
+  hub: {
+    homeTitle: "Loginiai žaidimai ir kognityviniai testai",
+    homeLead: "Nemokami testai internetu, trumpi loginiai žaidimai ir aiškūs straipsniai apie atmintį, dėmesį ir skaitymą.",
+    testsTitle: "Nemokami kognityviniai testai internetu",
+    testsLead: "Trumpi testai pagal klasikines kognityvinės psichologijos užduotis: atmintis, reakcijos laikas, Stroop testas ir Šultės lentelė. Be registracijos.",
+    gamesTitle: "Loginiai žaidimai suaugusiems",
+    gamesLead: "Trumpi kasdieniai loginiai žaidimai atminčiai, dėmesiui, greičiui ir logikai programėlėje Brainura. Kai kuriuos žaiskite čia pat; prie kiekvieno – taisyklės.",
+    learnTitle: "Straipsniai",
+    learnLead: "Aiškūs straipsniai apie atmintį, dėmesį ir skaitymą, kiekvienas teiginys – su tyrimu: greitasis skaitymas, darbinė atmintis, Dunning-Krugerio efektas ir kt.",
+    takeTest: "Pradėti testą",
+    read: "Skaityti",
+    about: "Daugiau",
+  },
+  game: {
+    free: "Nemokamai programėlėje",
+    premium: "Premium žaidimas",
+    howToPlay: (n) => `Kaip žaisti: ${n}`,
+    playIn: (n) => `Žaiskite programėlėje Brainura: ${n}`,
+    playInBody: "Vienas iš 26 trumpų loginių žaidimų su lygiais, kurie prisitaiko prie jūsų. Penkios minutės per dieną, be reklamų ir be paskyros.",
+    playHere: (n) => `${n}: žaiskite internetu čia pat`,
+  },
+  skills: { Memory: "Atmintis", Attention: "Dėmesys", Speed: "Greitis", Logic: "Logika", Language: "Kalba", Emotions: "Emocijos" },
+  download: {
+    title: "Penkios minutės per dieną jūsų smegenims",
+    body: "Brainura – tai 26 trumpi žaidimai atminčiai, dėmesiui, greičiui ir logikai, be reklamų ir be didelių pažadų.",
+  },
+  promo: {
+    title: "Daugiau loginių žaidimų programėlėje",
+    body: "Brainura siūlo 26 trumpus žaidimus atminčiai, dėmesiui, greičiui ir logikai, dienos planą ir lygius, kurie prisitaiko prie jūsų. 13 žaidimų nemokami.",
+  },
+  notFound: { title: "Puslapis nerastas", body: "Tokio puslapio nėra arba jis perkeltas.", home: "Į pradžią" },
+  consent: {
+    text: "Naudojame „Google Analytics“ slapukus, kad matytume, kurie puslapiai naudingi. Reklamai jų nenaudojame.",
+    accept: "Sutinku",
+    decline: "Nesutinku",
+    more: "Privatumo politika",
+    settings: "Slapukų nustatymai",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -1848,5 +1912,6 @@ export const UI: Record<Locale, Ui> = {
   bg: BG,
   sr: SR,
   sl: SL,
+  lt: LT,
   qa: EN,
 };

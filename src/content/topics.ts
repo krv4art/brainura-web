@@ -1082,6 +1082,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Ali miselne igre pomagajo, ali uporabljamo le 10 % možganov, ali obstajajo učni stili? Priljubljene trditve, primerjane s podatki.",
     },
   },
+  lt: {
+    // 04.12.2026: rubrikos pagal pagrindinius straipsnių raktažodžius (darbinė atmintis, Dunning-Krugerio efektas, pomodoro technika, greitasis skaitymas).
+    memory: {
+      slug: "atmintis",
+      name: "Atmintis",
+      h1: "Atmintis: kaip ji veikia ir kaip ja geriau naudotis",
+      title: "Atmintis: straipsniai apie tai, kaip ji veikia",
+      description: "Darbinė, trumpalaikė ir ilgalaikė atmintis, užmiršimas ir įsiminimo būdai: aiškiai ir su tyrimu kiekvienam teiginiui.",
+    },
+    attention: {
+      slug: "demesys",
+      name: "Dėmesys ir koncentracija",
+      h1: "Dėmesys ir koncentracija: kas iš tiesų padeda",
+      title: "Dėmesys ir koncentracija: straipsniai",
+      description: "Kaip veikia dėmesys, kodėl keli darbai vienu metu vagia laiką ir kokius susikaupimo būdus palaiko tyrimai. Nuo pomodoro iki dėmesio testo.",
+    },
+    thinking: {
+      slug: "kaip-mastome",
+      name: "Kaip mąstome",
+      h1: "Kaip mąstome: kognityviniai šališkumai, trumpiniai ir intuicija",
+      title: "Kaip mąstome: kognityviniai šališkumai",
+      description: "Mąstymo klaidos, minčių trumpiniai ir intuicija: ką apie juos žino psichologija, su nedideliais eksperimentais, kuriuos galima atlikti namuose.",
+    },
+    reading: {
+      slug: "skaitymas",
+      name: "Skaitymas ir mokymasis",
+      h1: "Skaitymas ir mokymasis: greitis, supratimas, atmintis",
+      title: "Skaitymas, supratimas ir mokymasis",
+      description: "Ar greitasis skaitymas veikia, kaip akys juda eilute, kokiu greičiu skaitome ir kaip mokytis protingiau: pagal skaitymo tyrimus.",
+    },
+    myths: {
+      slug: "mitai-apie-smegenis",
+      name: "Mitai apie smegenis",
+      h1: "Mitai apie smegenis: ką sako tyrimai",
+      title: "Mitai apie smegenis ir faktai",
+      description: "Ar loginiai žaidimai padeda, ar naudojame tik 10 % smegenų, ar yra mokymosi stilių? Populiarūs teiginiai, palyginti su duomenimis.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

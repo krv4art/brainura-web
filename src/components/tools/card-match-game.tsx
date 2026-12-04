@@ -5,6 +5,7 @@
 // меньшее число ходов. Ход = открытая пара карточек. Рекорд — меньше ходов на
 // каждом размере поля. Раскладка — только по «Начать» (SSR без случайности).
 
+import { pluralLt } from "@/lib/plural-lt";
 import { pluralSl } from "@/lib/plural-sl";
 import { countRo } from "@/lib/plural-ro";
 import { pluralCs } from "@/lib/plural-cs";
@@ -509,7 +510,23 @@ const SL: Strings = {
   share: (m, s) => `Spomin igra: vsi pari v ${m} ${pluralSl(m, "potezi", "potezah", "potezah", "potezah")} in ${s} s 🧠 Zmoreš bolje?`,
   challenge: "Zmoreš bolje?",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL};
+const LT: Strings = {
+  size: "Kortelės:",
+  pairs: (n) => `${n} ${pluralLt(n, "pora", "poros", "porų")}`,
+  moves: (n) => `${n} ${pluralLt(n, "ėjimas", "ėjimai", "ėjimų")}`,
+  found: (d, t) => `Poros ${d}/${t}`,
+  best: "Rekordas:",
+  start: "Pradėti",
+  result: (m, s) => `${m} ${pluralLt(m, "ėjimas", "ėjimai", "ėjimų")} · ${s} s – dar kartą`,
+  hint: "Apverskite po dvi korteles. Vienodi paveikslėliai lieka atversti, kiti vėl apsiverčia. Įsiminkite, kur koks paveikslėlis, ir išvalykite stalą kuo mažiau ėjimų.",
+  card: "Kortelė",
+  sec: "s",
+  name: "Atminties žaidimas",
+  stat: (m, s) => `${m} ${pluralLt(m, "ėjimas", "ėjimai", "ėjimų")} · ${s} s`,
+  share: (m, s) => `Atminties žaidimas: visos poros per ${m} ${pluralLt(m, "ėjimą", "ėjimus", "ėjimų")} ir ${s} s 🧠 Ar pavyks geriau?`,
+  challenge: "Ar pavyks geriau?",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

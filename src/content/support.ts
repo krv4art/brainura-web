@@ -944,7 +944,40 @@ const SL: Support = {
     },
   ],
 };
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL };
+const LT: Support = {
+  meta: { title: "Pagalba", description: "Brainura pagalba: parašykite mums el. paštu arba peržiūrėkite dažnus klausimus. Prenumeratos atšaukimas, pirkinių atkūrimas ir duomenų ištrynimas." },
+  h1: { before: "Mielai jums ", accent: "padėsime" },
+  lead: "Dauguma atsakymų – žemiau. Jei savojo nerandate, parašykite mums el. paštu: atsakome per vieną darbo dieną.",
+  email: { title: "Pagalba el. paštu", body: "Rašykite mums bet kada žemiau nurodytu adresu: perskaitome kiekvieną laišką." },
+  faqTitle: "Dažni klausimai",
+  items: [
+    {
+      q: "Kaip atšaukti prenumeratą?",
+      a: "Prenumeratą valdote „App Store“ (iOS) ir „Google Play“ (Android). „iPhone“: Nustatymai → jūsų vardas → Prenumeratos → Brainura → Atšaukti prenumeratą. „Android“: „Google Play“ → profilio piktograma → Mokėjimai ir prenumeratos → Prenumeratos → Brainura → Atšaukti prenumeratą. Premium lieka aktyvus iki apmokėto laikotarpio pabaigos.",
+    },
+    {
+      q: "Premium apmokėtas, bet programėlėje neveikia.",
+      a: `Programėlėje Brainura atidarykite Premium ekraną ir bakstelėkite „Atkurti pirkinius“. Jei nepadeda, visiškai uždarykite programėlę ir atidarykite iš naujo. Vis tiek nieko? Parašykite adresu ${SUPPORT_EMAIL} ir pridėkite pirkimo kvitą: problemą išspręsime per 24 valandas.`,
+    },
+    {
+      q: "Ar galima perkelti pažangą tarp „iPhone“ ir „Android“?",
+      a: "Kol kas ne. Brainura neturi paskyrų, todėl pažanga lieka tame įrenginyje, kuriame ji sukaupta. Prenumerata perkama per „Apple“ arba „Google“, todėl pirkinys vienoje platformoje automatiškai į kitą neperkeliamas.",
+    },
+    {
+      q: "Kas nutinka mano duomenims, kai ištrinu programėlę?",
+      a: `Ištrynus programėlę, ištrinama viskas, kas saugoma įrenginyje. Jei norite ištrinti pažangą, bet palikti programėlę, atidarykite Nustatymai → „Pavojinga zona“ → „Išvalyti pažangą“. Jei norite ištrinti ir su mūsų serveriu sinchronizuotus duomenis, parašykite adresu ${SUPPORT_EMAIL} su tema „Data Deletion Request“: ištrinsime juos per 30 dienų. Kadangi Brainura neturi paskyrų, nurodykite savo slapyvardį programėlėje, jei jį turite: taip rasime jūsų duomenis.`,
+    },
+    {
+      q: "Kaip susigrąžinti pinigus?",
+      a: "Dėl pinigų už prenumeratas grąžinimo sprendžia tiesiogiai „Apple“ ir „Google“: reportaproblem.apple.com (iOS) arba play.google.com/store/account (Android). Paprastai grąžinami nepanaudoti atsiskaitymo laikotarpiai. Pirkinių per „App Store“ ar „Google Play“ patys grąžinti negalime.",
+    },
+    {
+      q: "Ar Brainura tinka vyresnio amžiaus žmonėms arba sergant demencija?",
+      a: "Brainura – programėlė pratyboms ir pramogai, ne medicinos priemonė. Ji nėra skirta kognityviniams sutrikimams nustatyti, gydyti ar išgydyti. Jei jums kelia nerimą atmintis ar mąstymas, pasitarkite su gydytoju.",
+    },
+  ],
+};
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

@@ -5,6 +5,7 @@
 // время верных ответов по каждому типу; разница = эффект Струпа (интерференция).
 // Клавиши: R, G, B, Y. Фон стимула тёмный — все четыре цвета на нём читаются.
 
+import { pluralLt } from "@/lib/plural-lt";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
 import { loadBest, saveBest } from "./storage";
@@ -706,7 +707,30 @@ const SL: Strings = {
   smallest: "Tvoj najmanjši učinek doslej:",
   ms: "ms",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL};
+// Lietuvių: Raudona / Žalia / Mėlyna / Geltona — klavišai 1–4 (kaip cs/sk/hr/sl).
+const LT: Strings = {
+  colors: {
+    red: { label: "Raudona", hotkey: "1" },
+    green: { label: "Žalia", hotkey: "2" },
+    blue: { label: "Mėlyna", hotkey: "3" },
+    yellow: { label: "Geltona", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Spalvos pavadinimas bus parašytas spalvotu rašalu. Spustelėkite ",
+    "rašalo spalvą",
+    `, o ne žodį. ${n} ${pluralLt(n, "žodis", "žodžiai", "žodžių")}, kuo greičiau ir tiksliau. Klaviatūra: ${keys}.`,
+  ],
+  start: "Pradėti Stroop testą",
+  effect: "Jūsų Stroopo efektas",
+  matching: "Sutampantys",
+  mismatched: "Nesutampantys",
+  accuracy: "Tikslumas",
+  again: "Dar kartą",
+  explain: "Stroopo efektas parodo, kiek lėčiau atsakote, kai žodis ir rašalo spalva nesutampa. Skaičiuojami tik teisingi atsakymai.",
+  smallest: "Jūsų mažiausias efektas iki šiol:",
+  ms: "ms",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

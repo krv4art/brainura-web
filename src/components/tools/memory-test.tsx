@@ -7,6 +7,7 @@
 // Длина растёт на 1 после верного ответа. На каждой длине две попытки: вторая
 // ошибка подряд завершает тест. Результат = самая длинная верно повторённая длина.
 
+import { pluralLt } from "@/lib/plural-lt";
 import { pluralSl } from "@/lib/plural-sl";
 import { countRo } from "@/lib/plural-ro";
 import { pluralCs } from "@/lib/plural-cs";
@@ -1077,7 +1078,43 @@ const SL: Strings = {
   note: (m) =>
     `Vsak pravilen odgovor doda ${m === "grid" ? "še eno polje" : "še eno števko"}. Za vsako dolžino imaš dva poskusa; po dveh napakah zapored se test konča. Najboljši rezultat se shrani v tej napravi.`,
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL};
+const LT: Strings = {
+  modes: { digits: "Skaitmenys", backwards: "Skaitmenys atbulai", grid: "Langelių tvarka" },
+  modeGroup: "Testo tipas",
+  best: "Rekordas:",
+  length: "Ilgis",
+  lastTry: " · paskutinis bandymas",
+  unit: (m, n) => `${n} ${m === "grid" ? pluralLt(n, "langelis", "langeliai", "langelių") : pluralLt(n, "skaitmuo", "skaitmenys", "skaitmenų")}`,
+  unitWord: (m, n) => (m === "grid" ? pluralLt(n, "langelis", "langeliai", "langelių") : pluralLt(n, "skaitmuo", "skaitmenys", "skaitmenų")),
+  cell: (n) => `Langelis ${n}`,
+  typeInOrder: "Įveskite skaitmenis ta pačia tvarka",
+  typeReverse: "Įveskite skaitmenis atvirkštine tvarka",
+  check: "Tikrinti",
+  tapInOrder: (d, t) => `Bakstelėkite langelius ta pačia tvarka (${d}/${t})`,
+  intro: {
+    grid: "Langeliai užsidega vienas po kito. Tada bakstelėkite juos ta pačia tvarka.",
+    backwards: "Skaitmenys rodomi vienas po kito. Tada įveskite juos atbulai: iš 4 7 1 gaunasi 174.",
+    digits: "Skaitmenys rodomi vienas po kito. Tada įveskite juos ta pačia tvarka.",
+  },
+  start: "Pradėti",
+  correct: "Teisingai!",
+  notQuite: "Beveik",
+  next: (w) => `Toliau: ${w}.`,
+  sequenceWas: "Seka buvo",
+  cellsOrder: " (langeliai numeruojami iš kairės į dešinę, iš viršaus į apačią)",
+  oneMore: (w) => `. Dar vienas bandymas: ${w}.`,
+  cont: "Toliau",
+  yourSpan: "Jūsų atminties apimtis",
+  tryAgain: "Dar kartą",
+  typical: {
+    digits: "Dauguma suaugusiųjų teisinga tvarka įsimena 6–8 skaitmenis.",
+    backwards: "Atbulai sunkiau: dauguma suaugusiųjų įveikia 4–6 skaitmenis.",
+    grid: "Tokiose tvarkos užduotyse dauguma suaugusiųjų pakartoja 5–7 langelius.",
+  },
+  note: (m) =>
+    `Kiekvienas teisingas atsakymas prideda ${m === "grid" ? "dar vieną langelį" : "dar vieną skaitmenį"}. Kiekvienam ilgiui turite du bandymus; po dviejų klaidų iš eilės testas baigiasi. Geriausias rezultatas išsaugomas šiame įrenginyje.`,
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

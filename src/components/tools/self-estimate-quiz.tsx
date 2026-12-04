@@ -996,7 +996,42 @@ const SL: Strings = {
     { q: "Svetlobno leto je enota za …", options: ["čas", "razdaljo", "hitrost", "svetlost"], answer: 1 },
   ],
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL};
+// Lietuvių: sumos eurais.
+const LT: Strings = {
+  title: "Išbandykite: pirmiausia įvertinkite savo rezultatą",
+  intro: "Dešimt trumpų logikos ir bendrojo išsilavinimo klausimų. Prieš pradžią įvertinkite, kiek teisingų atsakymų tikitės. Pabaigoje pamatysite skirtumą tarp įvertinimo ir rezultato.",
+  start: "Pradėti",
+  estimateQ: "Kiek teisingų atsakymų iš 10 tikitės?",
+  estimateHint: "Pasirinkite skaičių. Neteisingo įvertinimo nėra.",
+  progress: (i, n) => `Klausimas ${i} iš ${n}`,
+  resultTitle: "Jūsų įvertinimas ir rezultatas",
+  guessed: "Įvertinimas",
+  scored: "Rezultatas",
+  verdict: {
+    over: (d) => `Įvertinimas viršijo rezultatą: skirtumas – ${d}.`,
+    under: (d) => `Įvertinimas buvo mažesnis už rezultatą: skirtumas – ${d}.`,
+    close: "Įvertinimas nuo rezultato skyrėsi ne daugiau kaip vienu atsakymu. Tai tikslus savęs vertinimas.",
+  },
+  why: "Vienas testas apie jus pasako nedaug: efektas aprašo didelių žmonių grupių vidurkius, o dešimt klausimų – grubus matas. Naudingas įprotis – lyginti pasitikėjimo jausmą su rezultatu.",
+  review: "Atsakymai",
+  yourAnswer: "Jūsų atsakymas",
+  correct: "teisingai",
+  again: "Dar kartą",
+  privacy: "Jūsų atsakymai niekur nesiunčiami ir nesaugomi.",
+  questions: [
+    { q: "Sąsiuvinis ir pieštukas kartu kainuoja 1,10 €. Sąsiuvinis 1 € brangesnis už pieštuką. Kiek kainuoja pieštukas?", options: ["10 centų", "5 centai", "1 €", "15 centų"], answer: 1 },
+    { q: "5 spausdintuvai per 5 minutes išspausdina 5 puslapius. Per kiek laiko 100 spausdintuvų išspausdins 100 puslapių?", options: ["100 minučių", "20 minučių", "5 minutės", "1 minutė"], answer: 2 },
+    { q: "Dumbliai tvenkinyje kasdien padvigubėja. 48-ą dieną jie uždengia visą tvenkinį. Kada jie dengė pusę tvenkinio?", options: ["24-ą dieną", "47-ą dieną", "36-ą dieną", "46-ą dieną"], answer: 1 },
+    { q: "Kuri planeta yra arčiausiai Saulės?", options: ["Venera", "Marsas", "Merkurijus", "Žemė"], answer: 2 },
+    { q: "„Visos rožės yra gėlės. Kai kurios gėlės greitai nuvysta. Vadinasi, kai kurios rožės greitai nuvysta.“ Ar išvada išplaukia iš prielaidų?", options: ["Taip, būtinai", "Ne, neišplaukia", "Tik vasarą", "Taip, jei rožių daug"], answer: 1 },
+    { q: "Koks skaičius toliau: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Anos mama turi keturis vaikus. Trys iš jų – Pavasaris, Vasara ir Ruduo. Koks ketvirtojo vardas?", options: ["Žiema", "Ana", "Metų laikas", "Neįmanoma žinoti"], answer: 1 },
+    { q: "Laikrodis rodo 3:15. Kokį kampą sudaro valandinė ir minutinė rodyklės?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Simetriška moneta penkis kartus iš eilės iškrito herbu. Kokia tikimybė, kad kitą kartą iškris herbas?", options: ["Mažiau nei 50 %", "Lygiai 50 %", "Daugiau nei 50 %", "Apie 3 %"], answer: 1 },
+    { q: "Šviesmetis – tai … matavimo vienetas.", options: ["laiko", "atstumo", "greičio", "ryškumo"], answer: 1 },
+  ],
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 
