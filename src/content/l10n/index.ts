@@ -37,6 +37,7 @@ import { NB } from "./nb";
 import { FI } from "./fi";
 import { SK } from "./sk";
 import { HR } from "./hr";
+import { BG } from "./bg";
 
 /** Инструменты в браузере — у каждого свой словарь строк по языкам. */
 export type ToolKey = "memory-test" | "reading-speed-test" | "reaction-time-test" | "schulte-table" | "stroop-test";
@@ -97,5 +98,6 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   fi: FI,
   sk: SK,
   hr: HR,
+  bg: BG,
   qa: QA,
 };

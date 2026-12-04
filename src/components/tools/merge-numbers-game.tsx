@@ -384,7 +384,18 @@ const HR: Strings = {
   hint: "Strelicama ili povlačenjem pomičete sve pločice odjednom. Dvije pločice s istim brojem spajaju se u jednu. Mislite nekoliko poteza unaprijed: najveću pločicu držite u kutu i gradite prema njoj.",
   board: "Ploča s brojevima. Pločice pomičite strelicama.",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR};
+const BG: Strings = {
+  score: "Точки",
+  best: "Рекорд",
+  start: "Старт",
+  newGame: "Нова игра",
+  over: (s) => `Няма повече ходове · ${s} точки – отново`,
+  won: "Имате 2048!",
+  keepGoing: "Играй нататък",
+  hint: "Със стрелките или с плъзгане местите всички плочки наведнъж. Две плочки с едно и също число се сливат в една. Мислете няколко хода напред: дръжте най-голямата плочка в ъгъла и градете към нея.",
+  board: "Поле с числа. Местете плочките със стрелките.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

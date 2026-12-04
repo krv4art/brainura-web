@@ -251,7 +251,16 @@ const WORDS_HR = [
   "osmijeh", "cvijet", "jabuka", "kruška", "vjetar", "snijeg", "rijeka", "vrijeme", "radost", "tišina",
   "susjed", "priroda", "prozor", "svemir", "mjesec", "pobjeda", "hrabrost", "povijest", "zvijezda", "čokolada",
 ];
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR};
+// Български (04.12.2026): 60 думи от банката на приложението (easy + medium + 4 hard), без думи с друга честа анаграма (луна/улан, дума).
+const WORDS_BG = [
+  "сърце", "мозък", "мечта", "хляб", "камък", "вода", "земя", "звук", "танц", "смях",
+  "песен", "река", "есен", "небе", "вятър", "облак", "цвете", "дърво", "книга", "урок",
+  "мисъл", "огън", "сняг", "море", "къща", "утро", "пчела", "птица", "свобода", "баланс",
+  "смелост", "страст", "мъдрост", "история", "култура", "проблем", "здраве", "природа", "музика", "усмивка",
+  "доверие", "звезда", "слънце", "ябълка", "пролет", "градина", "планина", "училище", "приятел", "радост",
+  "знание", "талант", "празник", "подарък", "вечеря", "театър", "хармония", "внимание", "пеперуда", "библиотека",
+];
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -561,7 +570,19 @@ const HR: Strings = {
   hint: "Za 60 sekundi složite od ispremetanih slova što više riječi. Dodirujte slova redom ili riječ upišite. Kad ne znate, preskočite: vrijeme teče dalje, ne zadržavajte se na jednoj riječi.",
   sec: "s",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR};
+// Български: две форми (1 дума · 2+ думи), като в английския.
+const BG: Strings = {
+  words: (n) => `${n} ${n === 1 ? "дума" : "думи"}`,
+  best: "Рекорд:",
+  start: "Старт · 60 с",
+  result: (n) => `${n} ${n === 1 ? "дума" : "думи"} за 60 с – отново`,
+  skip: "Пропусни",
+  clear: "Изчисти",
+  answerWas: (w) => `Думата беше „${w}“`,
+  hint: "За 60 секунди съставете от разбърканите букви колкото може повече думи. Докосвайте буквите поред или напишете думата. Ако не се сещате, пропуснете: времето тече, не се задържайте на една дума.",
+  sec: "с",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

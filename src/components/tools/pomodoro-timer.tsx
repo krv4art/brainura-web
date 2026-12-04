@@ -674,7 +674,32 @@ const HR: Strings = {
   },
   note: "Radi u ovoj kartici i bez interneta, bez registracije. Postavke i današnji brojač ostaju samo u vašem pregledniku.",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR};
+const BG: Strings = {
+  phase: { focus: "Фокус", short: "Кратка почивка", long: "Дълга почивка" },
+  tab: { focus: "Работа", short: "Почивка", long: "Дълга почивка" },
+  start: "Старт",
+  pause: "Пауза",
+  resume: "Продължи",
+  reset: "Нулирай",
+  skip: "Пропусни",
+  settings: "Настройки",
+  done: "Готово",
+  focusMin: "Работа, минути",
+  shortMin: "Кратка почивка, минути",
+  longMin: "Дълга почивка, минути",
+  longEvery: "Дълга почивка след",
+  sound: "Звук накрая",
+  restore: "Обратно на 25 / 5 / 15",
+  today: (n) => `Днес ${n} ${n === 1 ? "помодоро" : "помодори"}`,
+  cycle: (i, n) => `Помодоро ${i} от ${n}`,
+  ended: {
+    focus: "Помодорото приключи. Време е за почивка.",
+    short: "Почивката свърши. Започваме ли следващото помодоро?",
+    long: "Дългата почивка свърши. Нова серия започнете, когато пожелаете.",
+  },
+  note: "Работи в този раздел и без интернет, без регистрация. Настройките и днешният брояч остават само във вашия браузър.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

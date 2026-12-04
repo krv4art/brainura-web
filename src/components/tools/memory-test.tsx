@@ -968,7 +968,43 @@ const HR: Strings = {
   note: (m) =>
     `Svaki točan odgovor dodaje ${m === "grid" ? "jedno polje" : "jednu brojku"}. Za svaku duljinu imate dva pokušaja; nakon dvije pogreške zaredom test završava. Najbolji raspon sprema se na ovom uređaju.`,
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR};
+const BG: Strings = {
+  modes: { digits: "Цифри", backwards: "Цифри наобратно", grid: "Ред на полетата" },
+  modeGroup: "Вид тест",
+  best: "Рекорд:",
+  length: "Дължина",
+  lastTry: " · последен опит",
+  unit: (m, n) => `${n} ${m === "grid" ? (n === 1 ? "поле" : "полета") : (n === 1 ? "цифра" : "цифри")}`,
+  unitWord: (m) => (m === "grid" ? "полета" : "цифри"),
+  cell: (n) => `Поле ${n}`,
+  typeInOrder: "Въведете цифрите в същия ред",
+  typeReverse: "Въведете цифрите в обратен ред",
+  check: "Провери",
+  tapInOrder: (d, t) => `Докоснете полетата в същия ред (${d}/${t})`,
+  intro: {
+    grid: "Полетата светват едно след друго. После ги докоснете в същия ред.",
+    backwards: "Цифрите се появяват една след друга. После ги въведете наобратно: от 4 7 1 става 174.",
+    digits: "Цифрите се появяват една след друга. После ги въведете в същия ред.",
+  },
+  start: "Старт",
+  correct: "Вярно!",
+  notQuite: "Почти",
+  next: (w) => `Следва: ${w}.`,
+  sequenceWas: "Редицата беше",
+  cellsOrder: " (полетата са номерирани отляво надясно, отгоре надолу)",
+  oneMore: (w) => `. Още един опит с дължина ${w}.`,
+  cont: "Продължи",
+  yourSpan: "Вашият обем на паметта",
+  tryAgain: "Отново",
+  typical: {
+    digits: "Повечето възрастни запомнят от 6 до 8 цифри в правилния ред.",
+    backwards: "Наобратно е по-трудно: повечето възрастни се справят с 4 до 6 цифри.",
+    grid: "В такива задачи за ред повечето възрастни повтарят от 5 до 7 полета.",
+  },
+  note: (m) =>
+    `Всеки верен отговор добавя ${m === "grid" ? "още едно поле" : "още една цифра"}. За всяка дължина имате два опита; след две грешки подред тестът приключва. Най-добрият резултат се пази на това устройство.`,
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

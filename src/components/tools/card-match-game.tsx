@@ -460,7 +460,23 @@ const HR: Strings = {
   share: (m, s) => `Igra pamćenja: svi parovi u ${m} ${pluralRu(m, "potezu", "poteza", "poteza")} i ${s} s 🧠 Možete li bolje?`,
   challenge: "Možete li bolje?",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR};
+const BG: Strings = {
+  size: "Карти:",
+  pairs: (n) => `${n} ${n === 1 ? "двойка" : "двойки"}`,
+  moves: (n) => `${n} ${n === 1 ? "ход" : "хода"}`,
+  found: (d, t) => `Двойки ${d}/${t}`,
+  best: "Рекорд:",
+  start: "Старт",
+  result: (m, s) => `${m} ${m === 1 ? "ход" : "хода"} · ${s} с – отново`,
+  hint: "Обръщайте по две карти. Еднаквите картинки остават открити, другите се обръщат обратно. Запомнете къде е всяка картинка и изчистете масата с възможно най-малко ходове.",
+  card: "Карта",
+  sec: "с",
+  name: "Игра за памет",
+  stat: (m, s) => `${m} ${m === 1 ? "ход" : "хода"} · ${s} с`,
+  share: (m, s) => `Игра за памет: всички двойки за ${m} ${m === 1 ? "ход" : "хода"} и ${s} с 🧠 Можете ли по-добре?`,
+  challenge: "Можете ли по-добре?",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

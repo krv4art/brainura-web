@@ -324,7 +324,18 @@ const HR: Strings = {
     `Dodirujte brojeve od 1 do ${total} redom. Pogled držite što više u središtu tablice, a sljedeći broj tražite perifernim vidom.`,
   sec: "s",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR};
+const BG: Strings = {
+  grid: "Таблица:",
+  find: "Намерете",
+  errors: (n) => `Грешки ${n}`,
+  best: (n) => `Рекорд ${n}×${n}:`,
+  result: (secs, e) => `${secs} с · ${e} ${e === 1 ? "грешка" : "грешки"} – отново`,
+  start: (n) => `Старт ${n}×${n}`,
+  hint: (total) =>
+    `Докосвайте числата от 1 до ${total} поред. Дръжте погледа колкото може повече в центъра на таблицата, а следващото число търсете с периферното зрение.`,
+  sec: "с",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -637,7 +637,30 @@ const HR: Strings = {
   smallest: "Vaš dosad najmanji efekt:",
   ms: "ms",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR};
+// Български: Червено / Зелено / Синьо / Жълто — клавиши 1–4 (кирилицата не е на всяка клавиатура).
+const BG: Strings = {
+  colors: {
+    red: { label: "Червено", hotkey: "1" },
+    green: { label: "Зелено", hotkey: "2" },
+    blue: { label: "Синьо", hotkey: "3" },
+    yellow: { label: "Жълто", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Името на цвят ще се появи с цветно мастило. Кликнете ",
+    "цвета на мастилото",
+    `, а не думата. ${n} думи, възможно най-бързо и точно. Клавиатура: ${keys}.`,
+  ],
+  start: "Започни теста на Струп",
+  effect: "Вашият ефект на Струп",
+  matching: "Съвпадащи",
+  mismatched: "Несъвпадащи",
+  accuracy: "Точност",
+  again: "Отново",
+  explain: "Ефектът на Струп показва колко по-бавно отговаряте, когато думата и цветът на мастилото не съвпадат. Броят се само верните отговори.",
+  smallest: "Вашият най-малък ефект досега:",
+  ms: "ms",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
