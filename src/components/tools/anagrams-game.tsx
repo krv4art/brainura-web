@@ -232,7 +232,17 @@ const WORDS_FI = [
   "satama", "tunturi", "suklaa", "kahvila", "puhelin", "elokuva", "lapsuus", "osaaja", "kantele", "pihlaja",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI};
+// Slovenčina (03.12.2026): 60 slov z banky aplikácie (easy + medium), bez slov s inou bežnou prešmyčkou.
+const WORDS_SK = [
+  "srdce", "mozog", "voda", "kameň", "svet", "zvuk", "hudba", "tanec", "úsmev", "zima",
+  "ráno", "kniha", "stôl", "okno", "lopta", "ryba", "mačka", "vták", "lúka", "rieka",
+  "hora", "dážď", "vánok", "cesta", "pero", "mlyn", "nebo", "vlak", "sneh", "strom",
+  "sloboda", "radosť", "odvaha", "pravda", "kultúra", "príroda", "záhrada", "učiteľ", "počasie", "zrkadlo",
+  "telefón", "počítač", "divadlo", "kamarát", "rodina", "príbeh", "hviezda", "jablko", "dedina", "stanica",
+  "zdravie", "spánok", "klavír", "gitara", "kvetina", "obloha", "mesiac", "pieseň", "tabuľa", "pekáreň",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -518,7 +528,19 @@ const FI: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
+const SK: Strings = {
+  words: (n) => `${n} ${pluralCs(n, "slovo", "slová", "slov")}`,
+  best: "Rekord:",
+  start: "Štart · 60 s",
+  result: (n) => `${n} ${pluralCs(n, "slovo", "slová", "slov")} za 60 s – znova`,
+  skip: "Preskočiť",
+  clear: "Vymazať",
+  answerWas: (w) => `Slovo bolo „${w}“`,
+  hint: "Za 60 sekúnd poskladajte z pomiešaných písmen čo najviac slov. Ťukajte na písmená v poradí alebo slovo napíšte. Keď neviete, preskočte: čas beží ďalej, nezdržujte sa pri jednom slove.",
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

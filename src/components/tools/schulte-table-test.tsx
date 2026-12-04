@@ -301,7 +301,19 @@ const FI: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
+const SK: Strings = {
+  grid: "Tabuľka:",
+  find: "Nájdite",
+  errors: (n) => `Chyby ${n}`,
+  best: (n) => `Rekord ${n}×${n}:`,
+  result: (secs, e) => `${secs} s · ${e} ${pluralCs(e, "chyba", "chyby", "chýb")} – znova`,
+  start: (n) => `Štart ${n}×${n}`,
+  hint: (total) =>
+    `Ťukajte na čísla od 1 do ${total} po poradí. Pohľad držte čo najviac v strede tabuľky a ďalšie číslo hľadajte periférnym videním.`,
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

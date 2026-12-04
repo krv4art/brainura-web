@@ -820,7 +820,42 @@ const FI: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
+const SK: Strings = {
+  title: "Vyskúšajte si to: najprv odhadnite svoje skóre",
+  intro: "Desať krátkych otázok z logiky a všeobecného prehľadu. Skôr než začnete, odhadnite, koľko z nich zodpoviete správne. Na konci uvidíte rozdiel medzi odhadom a skóre.",
+  start: "Štart",
+  estimateQ: "Koľko z 10 otázok podľa vás zodpoviete správne?",
+  estimateHint: "Vyberte číslo. Zlý odhad neexistuje.",
+  progress: (i, n) => `Otázka ${i} z ${n}`,
+  resultTitle: "Váš odhad a skóre",
+  guessed: "Odhad",
+  scored: "Výsledok",
+  verdict: {
+    over: (d) => `Odhad bol o ${d} ${pluralCs(d, "odpoveď", "odpovede", "odpovedí")} vyšší než skóre.`,
+    under: (d) => `Odhad bol o ${d} ${pluralCs(d, "odpoveď", "odpovede", "odpovedí")} nižší než skóre.`,
+    close: "Odhad sa od skóre líšil najviac o jednu odpoveď. To je presné sebahodnotenie.",
+  },
+  why: "Jeden kvíz o vás veľa nepovie: efekt opisuje priemery mnohých ľudí a desať otázok je hrubé meranie. Užitočný je zvyk porovnávať pocit istoty s výsledkom.",
+  review: "Odpovede",
+  yourAnswer: "Vaša odpoveď",
+  correct: "správne",
+  again: "Znova",
+  privacy: "Vaše odpovede sa nikam neodosielajú a neukladajú.",
+  questions: [
+    { q: "Zošit a pero stoja spolu 1,10 €. Zošit je o 1 € drahší než pero. Koľko stojí pero?", options: ["10 centov", "5 centov", "1 €", "15 centov"], answer: 1 },
+    { q: "5 tlačiarní vytlačí 5 strán za 5 minút. Za ako dlho vytlačí 100 tlačiarní 100 strán?", options: ["100 minút", "20 minút", "5 minút", "1 minútu"], answer: 2 },
+    { q: "Riasa na rybníku sa každý deň zdvojnásobí. 48. deň pokryje celý rybník. Kedy pokryla polovicu?", options: ["24. deň", "47. deň", "36. deň", "46. deň"], answer: 1 },
+    { q: "Ktorá planéta je najbližšie k Slnku?", options: ["Venuša", "Mars", "Merkúr", "Zem"], answer: 2 },
+    { q: "„Všetky ruže sú kvety. Niektoré kvety rýchlo vädnú. Teda niektoré ruže rýchlo vädnú.“ Vyplýva záver z predpokladov?", options: ["Áno, musí platiť", "Nie, nevyplýva", "Len v lete", "Áno, ak je ruží veľa"], answer: 1 },
+    { q: "Aké číslo nasleduje: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Anina mama má štyri deti: Jar, Leto a Jeseň. Ako sa volá štvrté?", options: ["Zima", "Ana", "Ročné obdobie", "Nedá sa zistiť"], answer: 1 },
+    { q: "Hodiny ukazujú 3:15. Aký uhol zviera hodinová a minútová ručička?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Spravodlivá minca padla päťkrát po sebe na znak. Aká je pravdepodobnosť znaku v ďalšom hode?", options: ["Menej než 50 %", "Presne 50 %", "Viac než 50 %", "Asi 3 %"], answer: 1 },
+    { q: "Svetelný rok je jednotka…", options: ["času", "vzdialenosti", "rýchlosti", "jasu"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

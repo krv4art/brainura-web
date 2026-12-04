@@ -1500,6 +1500,70 @@ const FI: Ui = {
   },
 };
 
+const SK: Ui = {
+  nav: { home: "Domov", features: "Funkcie", games: "Hry", tests: "Testy", learn: "Články", support: "Podpora", download: "Stiahnuť", menu: "Menu" },
+  footer: {
+    brainGames: "Logické hry",
+    brainTests: "Kognitívne testy",
+    learn: "Články",
+    privacy: "Zásady ochrany osobných údajov",
+    terms: "Podmienky používania",
+    support: "Podpora",
+    rights: "Všetky práva vyhradené.",
+  },
+  faq: "Časté otázky",
+  sources: "Zdroje",
+  tryNext: "Vyskúšajte aj",
+  store: { play: "Teraz na Google Play", appStore: "Stiahnuť v App Store", chrome: "Pridať do Chromu", note: "Zadarmo · bez reklám · bez účtu" },
+  article: {
+    team: "Tím Brainura",
+    minRead: (n) => `${n} min čítania`,
+    toc: "V tomto článku",
+    takeaways: "Stručne",
+    updated: "Aktualizované",
+  },
+  blocks: { callout: { tip: "Tip", note: "Dobré vedieť", warning: "Pozor" }, myth: "Mýtus", fact: "Čo hovorí výskum" },
+  hub: {
+    homeTitle: "Logické hry a kognitívne testy",
+    homeLead: "Bezplatné online testy, krátke logické hry a zrozumiteľné články o pamäti, pozornosti a čítaní.",
+    testsTitle: "Bezplatné kognitívne testy online",
+    testsLead: "Krátke testy podľa klasických úloh kognitívnej psychológie: pamäť, reakcia, Stroopov test a Schulteho tabuľka. Bez registrácie, rekord zostane u vás.",
+    gamesTitle: "Logické hry pre dospelých",
+    gamesLead: "Krátke každodenné logické hry na pamäť, pozornosť, rýchlosť a logiku v aplikácii Brainura. Niektoré si zahráte priamo tu; ku každej pravidlá a tipy.",
+    learnTitle: "Články",
+    learnLead: "Zrozumiteľné články o pamäti, pozornosti a čítaní, pri každom tvrdení s výskumom: rýchločítanie, pracovná pamäť, Dunningov-Krugerov efekt a ďalšie.",
+    takeTest: "Spustiť test",
+    read: "Čítať",
+    about: "Viac",
+  },
+  game: {
+    free: "V aplikácii zadarmo",
+    premium: "Hra Premium",
+    howToPlay: (n) => `Ako hrať: ${n}`,
+    playIn: (n) => `Hrajte v Brainure: ${n}`,
+    playInBody: "Jedna z 26 krátkych logických hier s úrovňami, ktoré sa vám prispôsobujú. Päť minút denne, bez reklám a bez účtu.",
+    playHere: (n) => `${n}: hrajte online tu`,
+  },
+  skills: { Memory: "Pamäť", Attention: "Pozornosť", Speed: "Rýchlosť", Logic: "Logika", Language: "Jazyk", Emotions: "Emócie" },
+  download: {
+    title: "Päť minút denne pre váš mozog",
+    body: "Brainura ponúka 26 krátkych hier na pamäť, pozornosť, rýchlosť a logiku, bez reklám a bez veľkých sľubov.",
+  },
+  promo: {
+    title: "Ďalšie logické hry v aplikácii",
+    body: "Brainura ponúka 26 krátkych hier na pamäť, pozornosť, rýchlosť a logiku, denný plán a úrovne, ktoré sa vám prispôsobujú. 13 hier je zadarmo.",
+  },
+  notFound: { title: "Stránka sa nenašla", body: "Táto stránka neexistuje alebo bola presunutá.", home: "Späť na úvod" },
+  consent: {
+    text: "Používame cookies Google Analytics, aby sme videli, ktoré stránky sú užitočné. Na reklamu ich nepoužívame.",
+    accept: "Prijať",
+    decline: "Odmietnuť",
+    more: "Zásady ochrany osobných údajov",
+    settings: "Nastavenia cookies",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -1523,5 +1587,6 @@ export const UI: Record<Locale, Ui> = {
   da: DA,
   nb: NB,
   fi: FI,
+  sk: SK,
   qa: EN,
 };

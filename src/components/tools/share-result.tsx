@@ -268,7 +268,18 @@ const FI: Strings = {
   copied: "Kopioitu!",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
+const SK: Strings = {
+  done: "Hotovo!",
+  record: "Nový osobný rekord! 🏆",
+  nudge: "Myslíte, že to niekto zvládne lepšie? Vyzvite ho.",
+  cta: "Vyzvať",
+  again: "Znova",
+  via: "Poslať výzvu:",
+  copy: "Kopírovať",
+  copied: "Skopírované!",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK};
 
 export interface ShareResultProps {
   lang: Locale;

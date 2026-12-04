@@ -2760,7 +2760,130 @@ const FI: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI };
+const SK: Landing = {
+  meta: {
+    title: "Brainura – Trénujte mozog 5 minút denne",
+    description:
+      "Trénujte mozog päť minút denne: 26 krátkych logických hier na pamäť, pozornosť, rýchlosť myslenia a logiku. 41 jazykov, denný plán, série, bez reklám.",
+  },
+  badge: "26 logických hier · Bez reklám",
+  h1: { before: "Trénujte mozog ", nowrap: "5 minút", accent: " denne", after: "." },
+  lead:
+    "Brainura je zbierka krátkych logických hier, ktoré trénujú pamäť, pozornosť, rýchlosť a logiku. Hrajte sami alebo vyzvite priateľov, držte sa denného plánu a sledujte, ako rastie vaša séria. Bez reklám.",
+  stores: {
+    playTop: "Teraz na",
+    playName: "Google Play",
+    appleTop: "Stiahnuť v",
+    appleName: "App Store",
+    chromeTop: "Pridať do Chromu",
+    chromeName: "Rozšírenie pre Chrome",
+    note: "Inštalácia zadarmo · 13 hier je zadarmo a zadarmo zostane",
+  },
+  areas: ["Pamäť", "Pozornosť", "Rýchlosť myslenia", "Logika", "Emočná inteligencia"],
+  screenshots: {
+    title: "Ako to vyzerá",
+    lead: "Pohľad do aplikácie pre Android: denný tréning, Aréna, katalóg hier a odmeny.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Váš denný päťminútový tréning" },
+      { src: "/screenshots/shot-2.jpg", caption: "Živé súboje s priateľmi" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 hier, na každú zručnosť jedna" },
+      { src: "/screenshots/shot-4.jpg", caption: "Úrovne, ktoré rastú s vami" },
+      { src: "/screenshots/shot-5.jpg", caption: "Získavajte XP a odomykajte úspechy" },
+    ],
+  },
+  features: {
+    title: "Čo v aplikácii",
+    accent: "nájdete",
+    lead:
+      "Krátke hry založené na klasických úlohách kognitívnej psychológie, zoradené podľa zručnosti, ktorú trénujú: pamäť, pozornosť, rýchlosť myslenia, logika a emočná inteligencia.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 logických hier",
+        body:
+          "Stroopov test, Schulteho tabuľky, Pamäťová matica, sudoku, prešmyčky, Uhádni emóciu a mnoho ďalších. Každá hra trénuje pamäť, pozornosť, rýchlosť, logiku alebo emočnú inteligenciu. 13 hier je zadarmo a zadarmo zostane, ostatné patria k Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Päťminútový denný plán",
+        body: "Krátke lekcie, plán na každý deň a pripomienky v čase, ktorý si zvolíte. Budujte sériu bez toho, aby ste obetovali večer.",
+      },
+      {
+        icon: "users",
+        title: "Súboje s priateľmi",
+        body:
+          "V dennej výzve Arény riešia všetci rovnakú úlohu; v živom súboji hráte priamo proti priateľom. K dispozícii na Androide.",
+      },
+      {
+        icon: "target",
+        title: "Náročnosť, ktorá sa prispôsobí",
+        body:
+          "Väčšina hier má až 80 úrovní. Keď sa darí, úroveň stúpa; keď nie, klesá: dosť náročné, aby ste sa nenudili, a bez slepých uličiek.",
+      },
+      {
+        icon: "trophy",
+        title: "Série, XP a úspechy",
+        body: "Viac než 100 úspechov, denné série a body skúseností zviditeľnia vašu pravidelnosť.",
+      },
+      {
+        icon: "shield",
+        title: "Bez reklám, 41 jazykov",
+        body:
+          "Medzi hrami žiadne reklamy. Aplikácia je dostupná v 41 jazykoch, od angličtiny a španielčiny po fínčinu, hindčinu a thajčinu.",
+      },
+    ],
+  },
+  faq: {
+    title: "Časté otázky",
+    lead: "Krátke odpovede. Ak niečo chýba, pozrite si {support}.",
+    supportLink: "stránku podpory",
+    items: [
+      {
+        q: "Koľko času to zaberie?",
+        a: "Jedna lekcia trvá asi päť minút: vyberte si ľubovoľnú hru alebo sa držte denného plánu. Keď budete mať chuť, hrajte dlhšie.",
+      },
+      {
+        q: "Je to naozaj podložené vedou?",
+        a: "Hry vychádzajú z klasických úloh kognitívnej psychológie: Stroopovho testu, Schulteho tabuliek, cvičení na reakčný čas a pracovnú pamäť. Brainura je aplikácia na tréning a zábavu, nie zdravotnícka pomôcka, a netvrdíme, že by odhaľovala, liečila alebo predchádzala akejkoľvek chorobe.",
+      },
+      {
+        q: "Koľko aplikácia stojí?",
+        a: "Inštalácia je zadarmo. 13 hier je zadarmo a zadarmo zostane. Ostatné patria k Premium, predplatnému, ktoré si na Androide môžete kúpiť mesačne alebo ročne. Ceny sa líšia podľa krajiny a zobrazia sa v obchode (v USA napríklad 5,99 USD mesačne alebo 21,99 USD ročne). Aplikácia pre iPhone je zatiaľ zadarmo.",
+      },
+      {
+        q: "Potrebujem účet?",
+        a: "Nie. Žiadna registrácia: otvorte aplikáciu a začnite. Väčšina hier funguje offline; pre Arénu a niekoľko ďalších funkcií potrebujete internet.",
+      },
+      {
+        q: "Synchronizuje sa pokrok medzi iPhonom a Androidom?",
+        a: "Zatiaľ nie. Brainura nemá účty, takže pokrok zostáva v zariadení, na ktorom vznikol. Predplatné sa kupuje cez Apple alebo Google, takže nákup na jednej platforme sa na druhú automaticky neprenesie.",
+      },
+      {
+        q: "Pre koho je aplikácia určená?",
+        a: "Pre každého, kto hľadá krátky každodenný tréning mozgu. Náročnosť siaha od ľahkej po veľmi ťažkú: svoju úroveň nájdu začiatočníci aj milovníci hlavolamov.",
+      },
+      {
+        q: "Čo je rozšírenie pre Chrome?",
+        a: "Bezplatné rozšírenie so 6 hrami na krátku prestávku pre mozog počas práce. Nainštalujete ho z Internetového obchodu Chrome tlačidlom vyššie.",
+      },
+    ],
+  },
+  cta: {
+    title: "Začnite svoju prvú päťminútovú lekciu ešte dnes",
+    body: "Inštalácia je zadarmo. 13 hier je zadarmo a zadarmo zostane.",
+    play: "Teraz na Google Play",
+    apple: "Stiahnuť v App Store",
+    chrome: "Pridať rozšírenie pre Chrome",
+    help: "Potrebujete pomoc? {link}.",
+    helpLink: "Napíšte nám",
+  },
+  catalog: {
+    title: "Testy, hry a články",
+    lead: "Vyskúšajte tréning mozgu priamo v prehliadači a uvidíte, ako funguje.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

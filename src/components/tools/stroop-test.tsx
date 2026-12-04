@@ -591,7 +591,30 @@ const FI: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
+const SK: Strings = {
+  colors: {
+    red: { label: "Červená", hotkey: "1" },
+    green: { label: "Zelená", hotkey: "2" },
+    blue: { label: "Modrá", hotkey: "3" },
+    yellow: { label: "Žltá", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Farebným atramentom sa objaví názov farby. Kliknite na ",
+    "farbu atramentu",
+    `, nie na slovo. ${n} slov, čo najrýchlejšie a najpresnejšie. Klávesnica: ${keys}.`,
+  ],
+  start: "Spustiť Stroopov test",
+  effect: "Váš Stroopov efekt",
+  matching: "Zhodné",
+  mismatched: "Nezhodné",
+  accuracy: "Presnosť",
+  again: "Znova",
+  explain: "Stroopov efekt ukazuje, o koľko pomalšie odpovedáte, keď sa slovo a farba atramentu nezhodujú. Počítajú sa len správne odpovede.",
+  smallest: "Váš doteraz najmenší efekt:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

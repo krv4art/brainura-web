@@ -895,7 +895,44 @@ const FI: Strings = {
     `Jokainen oikea vastaus lisää ${m === "grid" ? "yhden ruudun" : "yhden numeron"}. Kullakin pituudella on kaksi yritystä; kaksi virhettä peräkkäin päättää testin. Paras muistijänteesi tallentuu tähän laitteeseen.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
+const SK: Strings = {
+  modes: { digits: "Číslice", backwards: "Číslice odzadu", grid: "Poradie políčok" },
+  modeGroup: "Režim testu",
+  best: "Rekord:",
+  length: "Dĺžka",
+  lastTry: " · posledný pokus",
+  unit: (m, n) => `${n} ${m === "grid" ? pluralCs(n, "políčko", "políčka", "políčok") : pluralCs(n, "číslica", "číslice", "číslic")}`,
+  unitWord: (m) => (m === "grid" ? "políčok" : "číslic"),
+  cell: (n) => `Políčko ${n}`,
+  typeInOrder: "Napíšte číslice v rovnakom poradí",
+  typeReverse: "Napíšte číslice v opačnom poradí",
+  check: "Skontrolovať",
+  tapInOrder: (d, t) => `Ťuknite na políčka v rovnakom poradí (${d}/${t})`,
+  intro: {
+    grid: "Políčka sa rozsvecujú jedno po druhom. Potom na ne ťuknite v rovnakom poradí.",
+    backwards: "Číslice sa objavujú jedna po druhej. Potom ich napíšte odzadu: zo 4 7 1 je 174.",
+    digits: "Číslice sa objavujú jedna po druhej. Potom ich napíšte v rovnakom poradí.",
+  },
+  start: "Štart",
+  correct: "Správne!",
+  notQuite: "Tesne vedľa",
+  next: (w) => `Ďalej: ${w}.`,
+  sequenceWas: "Rad bol",
+  cellsOrder: " (políčka počítané zľava doprava, zhora nadol)",
+  oneMore: (w) => `. Ešte jeden pokus s dĺžkou ${w}.`,
+  cont: "Pokračovať",
+  yourSpan: "Váš pamäťový rozsah",
+  tryAgain: "Znova",
+  typical: {
+    digits: "Väčšina dospelých si zapamätá 6 až 8 číslic v správnom poradí.",
+    backwards: "Odzadu je to ťažšie: väčšina dospelých zvládne 4 až 6 číslic.",
+    grid: "V takýchto úlohách na poradie zopakuje väčšina dospelých 5 až 7 políčok.",
+  },
+  note: (m) =>
+    `Každá správna odpoveď pridá ${m === "grid" ? "jedno políčko" : "jednu číslicu"}. Na každú dĺžku máte dva pokusy; po dvoch chybách za sebou test skončí. Najlepší rozsah sa uloží v tomto zariadení.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

@@ -622,7 +622,33 @@ const FI: Strings = {
   note: "Toimii tässä välilehdessä ilman verkkoyhteyttä ja rekisteröitymistä. Asetukset ja päivän laskuri jäävät selaimeesi.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
+const SK: Strings = {
+  phase: { focus: "Sústredenie", short: "Krátka prestávka", long: "Dlhá prestávka" },
+  tab: { focus: "Práca", short: "Prestávka", long: "Dlhá prestávka" },
+  start: "Štart",
+  pause: "Pauza",
+  resume: "Pokračovať",
+  reset: "Resetovať",
+  skip: "Preskočiť",
+  settings: "Nastavenia",
+  done: "Hotovo",
+  focusMin: "Práca, minúty",
+  shortMin: "Krátka prestávka, minúty",
+  longMin: "Dlhá prestávka, minúty",
+  longEvery: "Dlhá prestávka po",
+  sound: "Zvuk na konci",
+  restore: "Späť na 25 / 5 / 15",
+  today: (n) => `Dnes ${n} ${pluralCs(n, "pomodoro", "pomodorá", "pomodor")}`,
+  cycle: (i, n) => `Pomodoro ${i} z ${n}`,
+  ended: {
+    focus: "Pomodoro hotové. Čas na prestávku.",
+    short: "Prestávka skončila. Pustíte sa do ďalšieho pomodora?",
+    long: "Dlhá prestávka skončila. Novú sériu začnite, kedy budete chcieť.",
+  },
+  note: "Funguje v tejto karte aj offline, bez registrácie. Nastavenia a dnešné počítadlo zostávajú len vo vašom prehliadači.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

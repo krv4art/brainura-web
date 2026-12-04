@@ -427,7 +427,24 @@ const FI: Strings = {
   challenge: "Pystytkö parempaan?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI};
+const SK: Strings = {
+  size: "Karty:",
+  pairs: (n) => `${n} ${pluralCs(n, "dvojica", "dvojice", "dvojíc")}`,
+  moves: (n) => `${n} ${pluralCs(n, "ťah", "ťahy", "ťahov")}`,
+  found: (d, t) => `Dvojice ${d}/${t}`,
+  best: "Rekord:",
+  start: "Štart",
+  result: (m, s) => `${m} ${pluralCs(m, "ťah", "ťahy", "ťahov")} · ${s} s – znova`,
+  hint: "Otáčajte vždy dve karty. Rovnaké obrázky zostanú odkryté, ostatné sa znova otočia. Zapamätajte si, kde ktorý obrázok leží, a vyčistite stôl na čo najmenej ťahov.",
+  card: "Karta",
+  sec: "s",
+  name: "Pexeso",
+  stat: (m, s) => `${m} ${pluralCs(m, "ťah", "ťahy", "ťahov")} · ${s} s`,
+  share: (m, s) => `Pexeso: všetky dvojice za ${m} ${pluralCs(m, "ťah", "ťahy", "ťahov")} a ${s} s 🧠 Dáte to lepšie?`,
+  challenge: "Dáte to lepšie?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
