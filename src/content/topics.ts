@@ -1196,6 +1196,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Kas ajutreening aitab, kas me kasutame ainult 10% ajust, kas õpistiilid on olemas? Populaarsed väited, võrreldud andmetega.",
     },
   },
+  ms: {
+    // 04.12.2026: rubrik mengikut kata kunci utama artikel (memori kerja, kesan Dunning-Kruger, teknik pomodoro, membaca pantas).
+    memory: {
+      slug: "ingatan",
+      name: "Ingatan",
+      h1: "Ingatan: cara ia berfungsi dan cara menggunakannya dengan lebih baik",
+      title: "Ingatan: artikel tentang cara ia berfungsi",
+      description: "Memori kerja, ingatan jangka pendek dan panjang, lupa dan teknik menghafal: diterangkan dengan jelas, setiap dakwaan dengan kajian.",
+    },
+    attention: {
+      slug: "tumpuan",
+      name: "Perhatian dan tumpuan",
+      h1: "Perhatian dan tumpuan: apa yang benar-benar membantu",
+      title: "Perhatian dan tumpuan: artikel",
+      description: "Cara perhatian berfungsi, kenapa buat banyak kerja serentak mencuri masa dan teknik tumpuan yang disokong kajian. Dari pomodoro hingga ujian tumpuan.",
+    },
+    thinking: {
+      slug: "cara-kita-berfikir",
+      name: "Cara kita berfikir",
+      h1: "Cara kita berfikir: bias, jalan pintas dan gerak hati",
+      title: "Cara kita berfikir: bias kognitif",
+      description: "Bias kognitif, jalan pintas minda dan gerak hati: apa yang psikologi tahu tentangnya, dengan eksperimen kecil yang boleh anda cuba di rumah.",
+    },
+    reading: {
+      slug: "membaca",
+      name: "Membaca dan belajar",
+      h1: "Membaca dan belajar: kelajuan, kefahaman, ingatan",
+      title: "Membaca, kefahaman dan belajar",
+      description: "Adakah membaca pantas berkesan, bagaimana mata bergerak sepanjang baris, berapa laju kita membaca dan cara belajar dengan lebih bijak: berdasarkan kajian.",
+    },
+    myths: {
+      slug: "mitos-otak",
+      name: "Mitos tentang otak",
+      h1: "Mitos tentang otak: apa kata kajian",
+      title: "Mitos tentang otak dan fakta",
+      description: "Adakah latihan otak membantu, adakah kita hanya guna 10% otak, wujudkah gaya pembelajaran? Dakwaan popular dibandingkan dengan data.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

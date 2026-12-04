@@ -777,7 +777,30 @@ const ET: Strings = {
   smallest: "Sinu väikseim efekt seni:",
   ms: "ms",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET};
+// Bahasa Melayu: Merah / Hijau / Biru / Kuning — kekunci 1–4 seperti bahasa lain.
+const MS: Strings = {
+  colors: {
+    red: { label: "Merah", hotkey: "1" },
+    green: { label: "Hijau", hotkey: "2" },
+    blue: { label: "Biru", hotkey: "3" },
+    yellow: { label: "Kuning", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Nama warna ditulis dengan dakwat berwarna. Klik ",
+    "warna dakwat",
+    `, bukan perkataannya. ${n} perkataan, secepat dan setepat mungkin. Papan kekunci: ${keys}.`,
+  ],
+  start: "Mula ujian Stroop",
+  effect: "Kesan Stroop anda",
+  matching: "Sepadan",
+  mismatched: "Tidak sepadan",
+  accuracy: "Ketepatan",
+  again: "Cuba lagi",
+  explain: "Kesan Stroop menunjukkan berapa lebih perlahan anda menjawab apabila perkataan dan warna dakwat tidak sepadan. Hanya jawapan betul dikira.",
+  smallest: "Kesan terkecil anda setakat ini:",
+  ms: "ms",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

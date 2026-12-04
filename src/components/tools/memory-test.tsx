@@ -1188,7 +1188,43 @@ const ET: Strings = {
   note: (m) =>
     `Iga õige vastus lisab ${m === "grid" ? "veel ühe ruudu" : "veel ühe numbri"}. Igal pikkusel on kaks katset; pärast kahte järjestikust viga test lõpeb. Parim tulemus salvestatakse selles seadmes.`,
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET};
+const MS: Strings = {
+  modes: { digits: "Nombor", backwards: "Nombor terbalik", grid: "Urutan petak" },
+  modeGroup: "Jenis ujian",
+  best: "Rekod:",
+  length: "Panjang",
+  lastTry: " · cubaan terakhir",
+  unit: (m, n) => `${n} ${m === "grid" ? "petak" : "nombor"}`,
+  unitWord: (m) => (m === "grid" ? "petak" : "nombor"),
+  cell: (n) => `Petak ${n}`,
+  typeInOrder: "Masukkan nombor mengikut urutan yang sama",
+  typeReverse: "Masukkan nombor mengikut urutan terbalik",
+  check: "Semak",
+  tapInOrder: (d, t) => `Sentuh petak mengikut urutan yang sama (${d}/${t})`,
+  intro: {
+    grid: "Petak menyala satu demi satu. Kemudian sentuh petak itu mengikut urutan yang sama.",
+    backwards: "Nombor muncul satu demi satu. Kemudian masukkan secara terbalik: untuk 4 7 1, taip 174.",
+    digits: "Nombor muncul satu demi satu. Kemudian masukkan mengikut urutan yang sama.",
+  },
+  start: "Mula",
+  correct: "Betul!",
+  notQuite: "Hampir",
+  next: (w) => `Seterusnya: ${w}.`,
+  sequenceWas: "Urutannya ialah",
+  cellsOrder: " (petak dinombor dari kiri ke kanan, atas ke bawah)",
+  oneMore: (w) => `. Satu cubaan lagi: ${w}.`,
+  cont: "Teruskan",
+  yourSpan: "Rentang ingatan anda",
+  tryAgain: "Cuba lagi",
+  typical: {
+    digits: "Kebanyakan orang dewasa mengingat 6–8 nombor mengikut urutan.",
+    backwards: "Secara terbalik lebih sukar: kebanyakan orang dewasa mampu 4–6 nombor.",
+    grid: "Dalam tugasan urutan seperti ini, kebanyakan orang dewasa mengulang 5–7 petak.",
+  },
+  note: (m) =>
+    `Setiap jawapan betul menambah ${m === "grid" ? "satu petak lagi" : "satu nombor lagi"}. Setiap panjang ada dua cubaan; selepas dua kesilapan berturut-turut ujian tamat. Keputusan terbaik disimpan pada peranti ini.`,
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

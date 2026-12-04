@@ -3738,7 +3738,129 @@ const ET: Landing = {
     lead: "Proovi ajutreeningut otse brauseris ja vaata, kuidas see töötab.",
   },
 };
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET };
+const MS: Landing = {
+  meta: {
+    title: "Brainura – latihan otak 5 minit sehari",
+    description:
+      "Latih otak lima minit sehari: 26 permainan pendek untuk ingatan, tumpuan, kelajuan berfikir dan logik. 41 bahasa, pelan harian, rentetan hari, tanpa iklan.",
+  },
+  badge: "26 permainan minda · Tanpa iklan",
+  h1: { before: "Latih otak ", nowrap: "5 minit", accent: " sehari", after: "." },
+  lead:
+    "Brainura ialah koleksi permainan minda yang pendek untuk melatih ingatan, tumpuan, kelajuan dan logik. Main sendiri atau cabar rakan, ikut pelan harian dan lihat rentetan hari anda bertambah. Tanpa iklan.",
+  stores: {
+    playTop: "Dapatkannya di",
+    playName: "Google Play",
+    appleTop: "Muat turun di",
+    appleName: "App Store",
+    chromeTop: "Tambah ke Chrome",
+    chromeName: "Sambungan Chrome",
+    note: "Pemasangan percuma · 13 permainan percuma, selamanya",
+  },
+  areas: ["Ingatan", "Tumpuan", "Kelajuan berfikir", "Logik", "Kecerdasan emosi"],
+  screenshots: {
+    title: "Rupanya",
+    lead: "Sekilas pandang aplikasi Android: latihan harian, Arena, katalog permainan dan ganjaran.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Latihan harian lima minit anda" },
+      { src: "/screenshots/shot-2.jpg", caption: "Duel langsung dengan rakan" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 permainan – untuk setiap kemahiran" },
+      { src: "/screenshots/shot-4.jpg", caption: "Tahap yang berkembang bersama anda" },
+      { src: "/screenshots/shot-5.jpg", caption: "Kumpul XP dan buka pencapaian" },
+    ],
+  },
+  features: {
+    title: "Apa yang ada",
+    accent: "dalam aplikasi",
+    lead:
+      "Permainan pendek berdasarkan tugasan klasik psikologi kognitif, dikumpulkan mengikut kemahiran yang dilatih: ingatan, tumpuan, kelajuan berfikir, logik dan kecerdasan emosi.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 permainan minda",
+        body:
+          "Ujian Stroop, Jadual Schulte, Matriks Minda, sudoku, anagram, Teka Emosi dan banyak lagi. Setiap permainan melatih ingatan, tumpuan, kelajuan, logik atau kecerdasan emosi. 13 permainan percuma selamanya, selebihnya dalam Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Pelan harian lima minit",
+        body: "Latihan pendek, pelan untuk setiap hari dan peringatan pada waktu pilihan anda. Panjangkan rentetan hari tanpa mengorbankan malam anda.",
+      },
+      {
+        icon: "users",
+        title: "Duel dengan rakan",
+        body:
+          "Dalam cabaran harian Arena semua orang menyelesaikan tugasan yang sama; dalam duel langsung anda bermain terus melawan rakan. Tersedia pada peranti Android.",
+      },
+      {
+        icon: "target",
+        title: "Kesukaran yang menyesuaikan diri",
+        body:
+          "Kebanyakan permainan ada sehingga 80 tahap. Jika anda berjaya, tahap naik; jika tidak, ia turun: cukup sukar supaya tidak bosan, dan tanpa jalan buntu.",
+      },
+      {
+        icon: "trophy",
+        title: "Rentetan hari, XP dan pencapaian",
+        body: "Lebih 100 pencapaian, rentetan harian dan mata pengalaman menjadikan konsistensi anda kelihatan.",
+      },
+      {
+        icon: "shield",
+        title: "Tanpa iklan, 41 bahasa",
+        body:
+          "Tiada iklan antara permainan. Aplikasi tersedia dalam 41 bahasa, termasuk Bahasa Melayu – dari bahasa Inggeris dan Sepanyol hingga bahasa Finland, Hindi dan Thai.",
+      },
+    ],
+  },
+  faq: {
+    title: "Soalan lazim",
+    lead: "Jawapan ringkas. Jika ada yang tertinggal, lihat {support}.",
+    supportLink: "halaman sokongan",
+    items: [
+      {
+        q: "Berapa banyak masa diperlukan?",
+        a: "Satu latihan mengambil kira-kira lima minit: pilih mana-mana permainan atau ikut pelan harian. Jika mahu main lagi, teruskan.",
+      },
+      {
+        q: "Adakah ia benar-benar berdasarkan sains?",
+        a: "Permainan berdasarkan tugasan klasik psikologi kognitif: ujian Stroop, jadual Schulte, latihan masa tindak balas dan memori kerja. Brainura ialah aplikasi untuk latihan dan hiburan, bukan alat perubatan, dan kami tidak mendakwa ia mendiagnosis, merawat atau melindungi daripada sebarang penyakit.",
+      },
+      {
+        q: "Berapa harga aplikasi ini?",
+        a: "Pemasangan percuma. 13 permainan percuma selamanya. Selebihnya dalam Premium – langganan yang boleh dibeli di Android secara bulanan atau tahunan. Harga bergantung pada negara dan dipaparkan di kedai (contohnya di AS USD 5.99 sebulan atau USD 21.99 setahun). Aplikasi iPhone kini percuma.",
+      },
+      {
+        q: "Perlukah akaun?",
+        a: "Tidak. Tanpa pendaftaran: buka aplikasi dan mula. Kebanyakan permainan berfungsi tanpa internet; Arena dan beberapa fungsi lain memerlukan internet.",
+      },
+      {
+        q: "Adakah kemajuan disegerakkan antara iPhone dan Android?",
+        a: "Belum lagi. Brainura tiada akaun, jadi kemajuan kekal pada peranti tempat ia dikumpul. Langganan dibeli melalui Apple atau Google, jadi pembelian pada satu platform tidak dipindahkan ke platform lain secara automatik.",
+      },
+      {
+        q: "Untuk siapa aplikasi ini?",
+        a: "Untuk sesiapa yang mencari latihan otak harian yang pendek. Kesukaran bermula dari mudah hingga sangat sukar: pemula dan peminat teka-teki sama-sama akan menemui tahap masing-masing.",
+      },
+      {
+        q: "Apakah sambungan Chrome?",
+        a: "Sambungan percuma dengan 6 permainan untuk rehat otak yang singkat di tengah hari bekerja. Pasang dari Chrome Web Store dengan butang di atas.",
+      },
+    ],
+  },
+  cta: {
+    title: "Mulakan latihan lima minit pertama anda hari ini",
+    body: "Pemasangan percuma. 13 permainan percuma selamanya.",
+    play: "Dapatkannya di Google Play",
+    apple: "Muat turun di App Store",
+    chrome: "Tambah sambungan Chrome",
+    help: "Perlukan bantuan? {link}.",
+    helpLink: "Tulis kepada kami",
+  },
+  catalog: {
+    title: "Ujian, permainan dan artikel",
+    lead: "Cuba latihan otak terus dalam pelayar dan lihat cara ia berfungsi.",
+  },
+};
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

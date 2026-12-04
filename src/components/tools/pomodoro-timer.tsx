@@ -827,7 +827,32 @@ const ET: Strings = {
   },
   note: "Töötab selles vahekaardis ka ilma internetita ja registreerimiseta. Seaded ja tänane loendur jäävad ainult sinu brauserisse.",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET};
+const MS: Strings = {
+  phase: { focus: "Fokus", short: "Rehat pendek", long: "Rehat panjang" },
+  tab: { focus: "Kerja", short: "Rehat", long: "Rehat panjang" },
+  start: "Mula",
+  pause: "Jeda",
+  resume: "Sambung",
+  reset: "Mula semula",
+  skip: "Langkau",
+  settings: "Tetapan",
+  done: "Siap",
+  focusMin: "Kerja, minit",
+  shortMin: "Rehat pendek, minit",
+  longMin: "Rehat panjang, minit",
+  longEvery: "Rehat panjang selepas",
+  sound: "Bunyi di akhir",
+  restore: "Pulihkan 25 / 5 / 15",
+  today: (n) => `Pomodoro hari ini: ${n}`,
+  cycle: (i, n) => `Pomodoro ${i}/${n}`,
+  ended: {
+    focus: "Pomodoro tamat. Masa untuk rehat.",
+    short: "Rehat tamat. Mulakan pomodoro seterusnya?",
+    long: "Rehat panjang tamat. Mulakan siri baharu jika anda mahu.",
+  },
+  note: "Berfungsi dalam tab ini walaupun tanpa internet dan tanpa pendaftaran. Tetapan dan kiraan hari ini kekal dalam pelayar anda sahaja.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

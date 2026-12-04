@@ -471,7 +471,21 @@ const ET: Strings = {
   deviceNote: "Sinu seade lisab oma viivituse. Seepärast võrdle oma aegu samas seadmes, mitte teiste inimeste tulemustega.",
   ms: "ms",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET};
+const MS: Strings = {
+  idle: ["Ujian masa tindak balas", "Klik atau sentuh di sini (atau tekan bar ruang) untuk mula. Tunggu warna hijau dan klik secepat mungkin."],
+  wait: "Tunggu hijau …",
+  go: "TEKAN!",
+  early: ["Terlalu awal!", "Anda klik sebelum ruang bertukar hijau. Klik untuk ulang pusingan ini."],
+  shown: (a, t) => `Cubaan ${a}/${t}. Klik untuk teruskan.`,
+  doneTitle: (avg) => `Purata ${avg} ms`,
+  doneSub: "Klik untuk cuba lagi.",
+  bestAvg: "Purata terbaik anda:",
+  fastest: "Terpantas:",
+  slowest: "terlambat:",
+  deviceNote: "Peranti anda menambah kelewatan sendiri. Jadi bandingkan masa anda pada peranti yang sama, bukan dengan keputusan orang lain.",
+  ms: "ms",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

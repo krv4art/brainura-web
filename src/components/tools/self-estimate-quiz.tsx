@@ -1101,7 +1101,42 @@ const ET: Strings = {
     { q: "Valgusaasta on … ühik.", options: ["aja", "kauguse", "kiiruse", "heleduse"], answer: 1 },
   ],
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET};
+// Bahasa Melayu: jumlah dalam ringgit (RM).
+const MS: Strings = {
+  title: "Cuba: anggarkan dulu keputusan anda",
+  intro: "Sepuluh soalan pendek tentang logik dan pengetahuan am. Sebelum mula, anggarkan berapa jawapan betul yang anda jangka. Di akhir, anda akan nampak beza antara anggaran dan keputusan.",
+  start: "Mula",
+  estimateQ: "Berapa jawapan betul daripada sepuluh yang anda jangka?",
+  estimateHint: "Pilih satu nombor. Tiada anggaran yang salah.",
+  progress: (i, n) => `Soalan ${i}/${n}`,
+  resultTitle: "Anggaran dan keputusan anda",
+  guessed: "Anggaran",
+  scored: "Keputusan",
+  verdict: {
+    over: (d) => `Anggaran melebihi keputusan: beza ${d}.`,
+    under: (d) => `Anggaran lebih rendah daripada keputusan: beza ${d}.`,
+    close: "Anggaran berbeza paling banyak satu jawapan daripada keputusan. Itu penilaian diri yang tepat.",
+  },
+  why: "Satu ujian tidak banyak memberitahu tentang anda: kesan ini menerangkan purata kumpulan besar dan sepuluh soalan ialah ukuran kasar. Tabiat yang berguna ialah membandingkan keyakinan dengan keputusan.",
+  review: "Jawapan",
+  yourAnswer: "Jawapan anda",
+  correct: "betul",
+  again: "Cuba lagi",
+  privacy: "Jawapan anda tidak dihantar ke mana-mana dan tidak disimpan.",
+  questions: [
+    { q: "Buku nota dan pensel berharga RM1.10 bersama. Buku nota RM1 lebih mahal daripada pensel. Berapa harga pensel?", options: ["10 sen", "5 sen", "RM1", "15 sen"], answer: 1 },
+    { q: "5 pencetak mencetak 5 helai dalam 5 minit. Berapa lama 100 pencetak mencetak 100 helai?", options: ["100 minit", "20 minit", "5 minit", "1 minit"], answer: 2 },
+    { q: "Rumpai di kolam berganda setiap hari. Pada hari ke-48 ia menutupi seluruh kolam. Pada hari ke berapa ia menutupi separuh kolam?", options: ["Hari ke-24", "Hari ke-47", "Hari ke-36", "Hari ke-46"], answer: 1 },
+    { q: "Planet manakah paling dekat dengan Matahari?", options: ["Zuhrah", "Marikh", "Utarid", "Bumi"], answer: 2 },
+    { q: "“Semua mawar ialah bunga. Sesetengah bunga cepat layu. Jadi sesetengah mawar cepat layu.” Adakah kesimpulan ini mengikut premis?", options: ["Ya, pasti", "Tidak, tidak mengikut", "Hanya pada musim panas", "Ya, jika mawar banyak"], answer: 1 },
+    { q: "Nombor apakah seterusnya: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Ibu Ana ada empat anak. Tiga daripada mereka bernama Pagi, Petang dan Senja. Siapa nama anak keempat?", options: ["Malam", "Ana", "Subuh", "Tidak dapat diketahui"], answer: 1 },
+    { q: "Jam menunjukkan 3:15. Berapakah sudut antara jarum jam dan jarum minit?", options: ["0°", "7.5°", "15°", "30°"], answer: 1 },
+    { q: "Syiling yang adil jatuh kepala lima kali berturut-turut. Apakah kebarangkalian lambungan seterusnya juga kepala?", options: ["Kurang 50%", "Tepat 50%", "Lebih 50%", "Kira-kira 3%"], answer: 1 },
+    { q: "Tahun cahaya ialah unit …", options: ["masa", "jarak", "kelajuan", "kecerahan"], answer: 1 },
+  ],
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

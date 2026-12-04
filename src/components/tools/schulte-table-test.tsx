@@ -393,7 +393,18 @@ const ET: Strings = {
     `Puuduta arve 1 kuni ${total} järjest. Hoia pilk võimalikult tabeli keskel ja otsi järgmist arvu perifeerse nägemisega.`,
   sec: "s",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET};
+const MS: Strings = {
+  grid: "Jadual:",
+  find: "Cari",
+  errors: (n) => `Kesilapan: ${n}`,
+  best: (n) => `Rekod ${n}×${n}:`,
+  result: (secs, e) => `${secs} s · kesilapan: ${e} – lagi`,
+  start: (n) => `Mula ${n}×${n}`,
+  hint: (total) =>
+    `Sentuh nombor 1 hingga ${total} mengikut urutan. Pastikan pandangan di tengah jadual dan cari nombor seterusnya dengan penglihatan periferi.`,
+  sec: "s",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -560,7 +560,23 @@ const ET: Strings = {
   share: (m, s) => `Paaride leidmise mäng: kõik paarid ${m} käiguga ja ${s} sekundiga 🧠 Kas saad paremini?`,
   challenge: "Kas saad paremini?",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET};
+const MS: Strings = {
+  size: "Kad:",
+  pairs: (n) => `${n} pasangan`,
+  moves: (n) => `${n} langkah`,
+  found: (d, t) => `Pasangan ${d}/${t}`,
+  best: "Rekod:",
+  start: "Mula",
+  result: (m, s) => `${m} langkah · ${s} s – lagi`,
+  hint: "Buka kad dua demi dua. Gambar yang sama kekal terbuka, yang lain tertutup semula. Ingat di mana setiap gambar dan kosongkan papan dengan langkah sesedikit mungkin.",
+  card: "Kad",
+  sec: "s",
+  name: "Permainan cari pasangan",
+  stat: (m, s) => `${m} langkah · ${s} s`,
+  share: (m, s) => `Permainan cari pasangan: semua pasangan dalam ${m} langkah dan ${s} saat 🧠 Boleh buat lebih baik?`,
+  challenge: "Boleh buat lebih baik?",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

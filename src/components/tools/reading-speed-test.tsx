@@ -1370,7 +1370,7 @@ const SL_READING: ReadingLocale = {
   strings: SL_STRINGS,
 };
 
-const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING, nl: NL_READING , ja: EN_READING, tr: TR_READING, cs: EN_READING, sv: SV_READING, ro: EN_READING, hu: EN_READING, el: EN_READING, id: EN_READING, vi: EN_READING, da: EN_READING, nb: EN_READING, fi: FI_READING, sk: EN_READING, hr: EN_READING, bg: EN_READING, sr: EN_READING, sl: SL_READING, lt: EN_READING, lv: EN_READING, et: EN_READING};
+const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING, nl: NL_READING , ja: EN_READING, tr: TR_READING, cs: EN_READING, sv: SV_READING, ro: EN_READING, hu: EN_READING, el: EN_READING, id: EN_READING, vi: EN_READING, da: EN_READING, nb: EN_READING, fi: FI_READING, sk: EN_READING, hr: EN_READING, bg: EN_READING, sr: EN_READING, sl: SL_READING, lt: EN_READING, lv: EN_READING, et: EN_READING, ms: EN_READING};
 
 const countWords = (p: Passage) => [p.title, ...p.paragraphs].join(" ").split(/\s+/).filter(Boolean).length;
 

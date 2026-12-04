@@ -1043,7 +1043,40 @@ const ET: Support = {
     },
   ],
 };
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET };
+const MS: Support = {
+  meta: { title: "Sokongan", description: "Sokongan Brainura: hantar e-mel kepada kami atau lihat soalan lazim. Membatalkan langganan, memulihkan pembelian dan memadam data." },
+  h1: { before: "Kami sedia ", accent: "membantu" },
+  lead: "Kebanyakan jawapan ada di bawah. Jika anda tidak menemui jawapan, hantar e-mel kepada kami: kami membalas dalam satu hari bekerja.",
+  email: { title: "Sokongan melalui e-mel", body: "Tulis kepada kami pada bila-bila masa di alamat di bawah: kami membaca setiap mesej." },
+  faqTitle: "Soalan lazim",
+  items: [
+    {
+      q: "Bagaimana membatalkan langganan?",
+      a: "Langganan diurus dalam App Store (iOS) dan Google Play (Android). iPhone: Tetapan → nama anda → Langganan → Brainura → Batalkan Langganan. Android: Google Play → ikon profil → Pembayaran & langganan → Langganan → Brainura → Batalkan langganan. Premium kekal aktif hingga akhir tempoh yang telah dibayar.",
+    },
+    {
+      q: "Premium sudah dibayar tetapi tidak berfungsi dalam aplikasi.",
+      a: `Buka skrin Premium dalam aplikasi Brainura dan sentuh “Pulihkan pembelian”. Jika tidak berjaya, tutup aplikasi sepenuhnya dan buka semula. Masih tidak berfungsi? Tulis ke ${SUPPORT_EMAIL} dan lampirkan resit pembelian: kami akan selesaikan dalam 24 jam.`,
+    },
+    {
+      q: "Bolehkah kemajuan dipindahkan antara iPhone dan Android?",
+      a: "Belum lagi. Brainura tiada akaun, jadi kemajuan kekal pada peranti tempat ia dikumpul. Langganan dibeli melalui Apple atau Google, jadi pembelian pada satu platform tidak dipindahkan ke platform lain secara automatik.",
+    },
+    {
+      q: "Apa berlaku kepada data saya jika saya memadam aplikasi?",
+      a: `Apabila aplikasi dipadam, semua yang disimpan pada peranti turut dipadam. Jika anda mahu memadam kemajuan tetapi mengekalkan aplikasi, buka Tetapan → “Zon bahaya” → “Tetapkan semula kemajuan”. Jika anda juga mahu memadam data yang disegerakkan dengan pelayan kami, tulis ke ${SUPPORT_EMAIL} dengan subjek “Data Deletion Request”: kami akan memadamnya dalam 30 hari. Oleh kerana Brainura tiada akaun, sertakan nama samaran yang anda guna dalam aplikasi jika ada: dengan itu kami dapat mencari data anda.`,
+    },
+    {
+      q: "Bagaimana mendapatkan bayaran balik?",
+      a: "Bayaran balik langganan diputuskan terus oleh Apple dan Google: reportaproblem.apple.com (iOS) atau play.google.com/store/account (Android). Biasanya tempoh bil yang belum digunakan dikembalikan. Kami sendiri tidak dapat membayar balik pembelian yang dibuat di App Store atau Google Play.",
+    },
+    {
+      q: "Sesuaikah Brainura untuk warga emas atau penghidap demensia?",
+      a: "Brainura ialah aplikasi untuk latihan dan hiburan, bukan alat perubatan. Ia tidak bertujuan untuk mendiagnosis, merawat atau menyembuhkan gangguan kognitif. Jika ingatan atau pemikiran merisaukan anda, berbincanglah dengan doktor.",
+    },
+  ],
+};
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

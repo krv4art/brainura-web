@@ -2012,6 +2012,70 @@ const ET: Ui = {
   },
 };
 
+const MS: Ui = {
+  nav: { home: "Utama", features: "Ciri-ciri", games: "Permainan", tests: "Ujian", learn: "Artikel", support: "Sokongan", download: "Muat turun", menu: "Menu" },
+  footer: {
+    brainGames: "Permainan minda",
+    brainTests: "Ujian kognitif",
+    learn: "Artikel",
+    privacy: "Dasar privasi",
+    terms: "Terma penggunaan",
+    support: "Sokongan",
+    rights: "Hak cipta terpelihara.",
+  },
+  faq: "Soalan lazim",
+  sources: "Sumber",
+  tryNext: "Cuba juga",
+  store: { play: "Dapatkan di Google Play", appStore: "Muat turun di App Store", chrome: "Tambah ke Chrome", note: "Percuma · tanpa iklan · tanpa akaun" },
+  article: {
+    team: "Pasukan Brainura",
+    minRead: (n) => `${n} minit bacaan`,
+    toc: "Dalam artikel ini",
+    takeaways: "Ringkasnya",
+    updated: "Dikemas kini",
+  },
+  blocks: { callout: { tip: "Petua", note: "Perlu tahu", warning: "Perhatian" }, myth: "Mitos", fact: "Apa kata kajian" },
+  hub: {
+    homeTitle: "Permainan minda dan ujian kognitif",
+    homeLead: "Ujian percuma dalam talian, permainan minda yang pendek dan artikel yang jelas tentang ingatan, tumpuan dan membaca.",
+    testsTitle: "Ujian kognitif percuma dalam talian",
+    testsLead: "Ujian pendek berdasarkan tugasan klasik psikologi kognitif: ingatan, masa tindak balas, ujian Stroop dan jadual Schulte. Tanpa pendaftaran.",
+    gamesTitle: "Permainan minda untuk dewasa",
+    gamesLead: "Permainan harian yang pendek untuk ingatan, tumpuan, kelajuan dan logik dalam aplikasi Brainura. Sebahagiannya boleh dimainkan di sini, dengan peraturan.",
+    learnTitle: "Artikel",
+    learnLead: "Artikel yang jelas tentang ingatan, tumpuan dan membaca, setiap dakwaan dengan kajian: membaca pantas, memori kerja, kesan Dunning-Kruger dan banyak lagi.",
+    takeTest: "Mula ujian",
+    read: "Baca",
+    about: "Ketahui lanjut",
+  },
+  game: {
+    free: "Percuma dalam aplikasi",
+    premium: "Permainan Premium",
+    howToPlay: (n) => `Cara bermain: ${n}`,
+    playIn: (n) => `Main ${n} dalam aplikasi Brainura`,
+    playInBody: "Salah satu daripada 26 permainan pendek dengan tahap yang menyesuaikan diri dengan anda. Lima minit sehari, tanpa iklan dan tanpa akaun.",
+    playHere: (n) => `${n}: main terus di sini dalam talian`,
+  },
+  skills: { Memory: "Ingatan", Attention: "Tumpuan", Speed: "Kelajuan", Logic: "Logik", Language: "Bahasa", Emotions: "Emosi" },
+  download: {
+    title: "Lima minit sehari untuk otak anda",
+    body: "Brainura ialah 26 permainan pendek untuk ingatan, tumpuan, kelajuan dan logik, tanpa iklan dan tanpa janji besar.",
+  },
+  promo: {
+    title: "Lebih banyak permainan minda dalam aplikasi",
+    body: "Brainura ada 26 permainan pendek untuk ingatan, tumpuan, kelajuan dan logik, pelan harian dan tahap yang menyesuaikan diri dengan anda. 13 permainan percuma.",
+  },
+  notFound: { title: "Halaman tidak ditemui", body: "Halaman ini tidak wujud atau telah dipindahkan.", home: "Ke halaman utama" },
+  consent: {
+    text: "Kami menggunakan kuki Google Analytics untuk melihat halaman mana yang berguna. Kami tidak menggunakannya untuk iklan.",
+    accept: "Terima",
+    decline: "Tolak",
+    more: "Dasar privasi",
+    settings: "Tetapan kuki",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -2043,5 +2107,6 @@ export const UI: Record<Locale, Ui> = {
   lt: LT,
   lv: LV,
   et: ET,
+  ms: MS,
   qa: EN,
 };
