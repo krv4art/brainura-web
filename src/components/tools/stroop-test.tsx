@@ -683,7 +683,30 @@ const SR: Strings = {
   smallest: "Ваш најмањи ефекат до сада:",
   ms: "ms",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR};
+// Slovenščina: Rdeča / Zelena / Modra / Rumena — tipke 1–4 (kot pri cs/sk/hr).
+const SL: Strings = {
+  colors: {
+    red: { label: "Rdeča", hotkey: "1" },
+    green: { label: "Zelena", hotkey: "2" },
+    blue: { label: "Modra", hotkey: "3" },
+    yellow: { label: "Rumena", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Ime barve se bo izpisalo z barvnim črnilom. Klikni ",
+    "barvo črnila",
+    `, ne besede. ${n} besed, čim hitreje in natančneje. Tipkovnica: ${keys}.`,
+  ],
+  start: "Začni Stroopov test",
+  effect: "Tvoj Stroopov učinek",
+  matching: "Skladne",
+  mismatched: "Neskladne",
+  accuracy: "Natančnost",
+  again: "Znova",
+  explain: "Stroopov učinek pokaže, koliko počasneje odgovarjaš, ko se beseda in barva črnila ne ujemata. Štejejo samo pravilni odgovori.",
+  smallest: "Tvoj najmanjši učinek doslej:",
+  ms: "ms",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

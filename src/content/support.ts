@@ -911,7 +911,40 @@ const SR: Support = {
     },
   ],
 };
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR };
+const SL: Support = {
+  meta: { title: "Podpora", description: "Podpora Brainura: piši nam po e-pošti ali poglej pogosta vprašanja. Preklic naročnine, obnovitev nakupov, vračilo denarja in izbris podatkov." },
+  h1: { before: "Z veseljem ti ", accent: "pomagamo" },
+  lead: "Večina odgovorov je spodaj. Če svojega ne najdeš, nam piši po e-pošti: odgovorimo v enem delovnem dnevu.",
+  email: { title: "Podpora po e-pošti", body: "Piši nam kadar koli na spodnji naslov: preberemo vsako sporočilo." },
+  faqTitle: "Pogosta vprašanja",
+  items: [
+    {
+      q: "Kako prekličem naročnino?",
+      a: "Naročnino upravljaš v trgovini App Store (iOS) in v Google Play (Android). Na iPhonu: Nastavitve → tvoje ime → Naročnine → Brainura → Prekliči naročnino. Na Androidu: Google Play → ikona profila → Plačila in naročnine → Naročnine → Brainura → Prekliči naročnino. Premium ostane aktiven do konca plačanega obdobja.",
+    },
+    {
+      q: "Premium je plačan, a v aplikaciji ne deluje.",
+      a: `V Brainuri odpri zaslon Premium in tapni »Obnovi nakupe«. Če to ne pomaga, aplikacijo popolnoma zapri in jo znova odpri. Še vedno nič? Piši na ${SUPPORT_EMAIL} in priloži potrdilo o nakupu: težavo rešimo v 24 urah.`,
+    },
+    {
+      q: "Ali lahko napredek prenesem med iPhonom in Androidom?",
+      a: "Za zdaj ne. Brainura nima računov, zato napredek ostane v napravi, kjer je nastal. Naročnina se kupi prek Appla ali Googla, zato se nakup na eni platformi ne prenese samodejno na drugo.",
+    },
+    {
+      q: "Kaj se zgodi z mojimi podatki, ko izbrišem aplikacijo?",
+      a: `Z izbrisom aplikacije se izbriše vse, kar je shranjeno v napravi. Če želiš izbrisati napredek in obdržati aplikacijo, odpri Nastavitve → »Nevarno območje« → »Ponastavi napredek«. Če želiš izbrisati tudi podatke, sinhronizirane z našim strežnikom, piši na ${SUPPORT_EMAIL} z zadevo »Data Deletion Request«: izbrišemo jih v 30 dneh. Ker Brainura nima računov, navedi svoj vzdevek iz aplikacije, če ga imaš: tako bomo našli tvoje podatke.`,
+    },
+    {
+      q: "Kako dobim denar nazaj?",
+      a: "O vračilu denarja za naročnine odločata neposredno Apple in Google: reportaproblem.apple.com (iOS) ali play.google.com/store/account (Android). Običajno vrneta neizkoriščena obračunska obdobja. Nakupov prek trgovine App Store ali Google Play sami ne moremo vrniti.",
+    },
+    {
+      q: "Ali je Brainura primerna za starejše ali pri demenci?",
+      a: "Brainura je aplikacija za vadbo in zabavo, ne medicinski pripomoček. Ni namenjena odkrivanju, zdravljenju ali ozdravljenju kognitivnih motenj. Če te skrbita spomin ali razmišljanje, se posvetuj s svojim zdravnikom.",
+    },
+  ],
+};
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

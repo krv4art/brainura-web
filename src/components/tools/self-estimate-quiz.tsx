@@ -7,6 +7,7 @@
 // Вопросы свои (логика и общая эрудиция), с одним бесспорным ответом. Ответы никуда не уходят:
 // ни на сервер, ни в аналитику, ни в localStorage.
 
+import { pluralSl } from "@/lib/plural-sl";
 import { countRo } from "@/lib/plural-ro";
 import { pluralCs } from "@/lib/plural-cs";
 import { pluralRu } from "@/lib/plural-ru";
@@ -960,7 +961,42 @@ const SR: Strings = {
     { q: "Светлосна година је јединица за…", options: ["време", "раздаљину", "брзину", "сјај"], answer: 1 },
   ],
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR};
+// Slovenščina: zneski v evrih.
+const SL: Strings = {
+  title: "Preizkusi: najprej oceni svoj rezultat",
+  intro: "Deset kratkih vprašanj iz logike in splošne razgledanosti. Pred začetkom oceni, koliko pravilnih odgovorov pričakuješ. Na koncu se pokaže razlika med oceno in rezultatom.",
+  start: "Začni",
+  estimateQ: "Koliko pravilnih odgovorov od 10 pričakuješ?",
+  estimateHint: "Izberi število. Napačne ocene ni.",
+  progress: (i, n) => `Vprašanje ${i} od ${n}`,
+  resultTitle: "Tvoja ocena in rezultat",
+  guessed: "Ocena",
+  scored: "Rezultat",
+  verdict: {
+    over: (d) => `Ocena je bila za ${d} ${pluralSl(d, "odgovor", "odgovora", "odgovore", "odgovorov")} višja od rezultata.`,
+    under: (d) => `Ocena je bila za ${d} ${pluralSl(d, "odgovor", "odgovora", "odgovore", "odgovorov")} nižja od rezultata.`,
+    close: "Ocena se je od rezultata razlikovala največ za en odgovor. To je natančna samoocena.",
+  },
+  why: "En test o tebi pove malo: učinek opisuje povprečja velikega števila ljudi, deset vprašanj pa je grobo merilo. Koristna navada je primerjati občutek gotovosti z rezultatom.",
+  review: "Odgovori",
+  yourAnswer: "Tvoj odgovor",
+  correct: "pravilno",
+  again: "Znova",
+  privacy: "Tvoji odgovori se nikamor ne pošiljajo in se ne shranjujejo.",
+  questions: [
+    { q: "Zvezek in svinčnik skupaj staneta 1,10 €. Zvezek je za 1 € dražji od svinčnika. Koliko stane svinčnik?", options: ["10 centov", "5 centov", "1 €", "15 centov"], answer: 1 },
+    { q: "5 tiskalnikov natisne 5 strani v 5 minutah. V kolikšnem času natisne 100 tiskalnikov 100 strani?", options: ["100 minut", "20 minut", "5 minut", "1 minuta"], answer: 2 },
+    { q: "Alge v ribniku se vsak dan podvojijo. 48. dan prekrijejo ves ribnik. Kdaj so prekrivale polovico?", options: ["24. dan", "47. dan", "36. dan", "46. dan"], answer: 1 },
+    { q: "Kateri planet je najbližje Soncu?", options: ["Venera", "Mars", "Merkur", "Zemlja"], answer: 2 },
+    { q: "„Vse vrtnice so rože. Nekatere rože hitro ovenijo. Torej nekatere vrtnice hitro ovenijo.“ Ali sklep sledi iz premis?", options: ["Da, nujno", "Ne, ne sledi", "Samo poleti", "Da, če je vrtnic veliko"], answer: 1 },
+    { q: "Katero število sledi: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Anina mama ima štiri otroke: Pomlad, Poletje in Jesen. Kako je ime četrtemu?", options: ["Zima", "Ana", "Letni čas", "Ni mogoče vedeti"], answer: 1 },
+    { q: "Ura kaže 3.15. Kolikšen kot oklepata mali in veliki kazalec?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Pošten kovanec je petkrat zapored padel na grb. Kolikšna je verjetnost za grb pri naslednjem metu?", options: ["Manj kot 50 %", "Natanko 50 %", "Več kot 50 %", "Okoli 3 %"], answer: 1 },
+    { q: "Svetlobno leto je enota za …", options: ["čas", "razdaljo", "hitrost", "svetlost"], answer: 1 },
+  ],
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

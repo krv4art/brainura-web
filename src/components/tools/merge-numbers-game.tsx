@@ -406,7 +406,18 @@ const SR: Strings = {
   hint: "Стрелицама или превлачењем померате све плочице одједном. Две плочице са истим бројем спајају се у једну. Размишљајте неколико потеза унапред: држите највећу плочицу у углу и градите према њој.",
   board: "Поље са бројевима. Померајте плочице стрелицама.",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR};
+const SL: Strings = {
+  score: "Točke",
+  best: "Rekord",
+  start: "Začni",
+  newGame: "Nova igra",
+  over: (s) => `Ni več potez · ${s} točk – znova`,
+  won: "Imaš 2048!",
+  keepGoing: "Igraj naprej",
+  hint: "S puščicami ali potegom premakneš vse ploščice hkrati. Dve ploščici z enakim številom se združita v eno. Razmišljaj nekaj potez vnaprej: največjo ploščico drži v kotu in gradi proti njej.",
+  board: "Polje s števili. Ploščice premikaj s puščicami.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

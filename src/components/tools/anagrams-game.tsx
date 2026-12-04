@@ -7,6 +7,7 @@
 // другая анаграмма-слово (garden/danger, ракета/карета): иначе верный ответ
 // засчитался бы как ошибка. Рекорд — больше слов за раунд.
 
+import { pluralSl } from "@/lib/plural-sl";
 import { countRo } from "@/lib/plural-ro";
 import { pluralCs } from "@/lib/plural-cs";
 import { useEffect, useRef, useState } from "react";
@@ -269,7 +270,16 @@ const WORDS_SR = [
   "музика", "светло", "острво", "јабука", "крушка", "радост", "тишина", "комшија", "природа", "прозор",
   "свемир", "звезда", "победа", "пролеће", "лептир", "задатак", "одговор", "питање", "учитељ", "трешња",
 ];
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR};
+// Slovenščina (04.12.2026): 60 besed iz banke aplikacije (easy + medium), brez besed z drugim pogostim anagramom.
+const WORDS_SL = [
+  "srce", "hiša", "voda", "kruh", "kamen", "pesem", "juha", "smeh", "sanje", "glava",
+  "nebo", "mleko", "ogenj", "gozd", "reka", "morje", "sonce", "luna", "drevo", "okno",
+  "vrata", "ptič", "riba", "mačka", "volk", "cvet", "trava", "veter", "most", "sreča",
+  "svoboda", "pravica", "strast", "modrost", "kuhinja", "znanost", "kultura", "družba", "vzorec", "problem",
+  "zvezda", "zemlja", "knjiga", "jabolko", "medved", "poletje", "spomin", "glasba", "pomlad", "čebela",
+  "slikar", "zdravje", "veselje", "telefon", "škatla", "okolje", "kosilo", "večerja", "praznik", "dežnik",
+];
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -603,7 +613,19 @@ const SR: Strings = {
   hint: "За 60 секунди саставите од измешаних слова што више речи. Додирујте слова редом или откуцајте реч. Ако не иде, прескочите: време тече, не задржавајте се на једној речи.",
   sec: "с",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR};
+// Slovenščina: ednina / dvojina / 3–4 / 5+ (pluralSl).
+const SL: Strings = {
+  words: (n) => `${n} ${pluralSl(n, "beseda", "besedi", "besede", "besed")}`,
+  best: "Rekord:",
+  start: "Začni · 60 s",
+  result: (n) => `${n} ${pluralSl(n, "beseda", "besedi", "besede", "besed")} v 60 s – znova`,
+  skip: "Preskoči",
+  clear: "Pobriši",
+  answerWas: (w) => `Beseda je bila „${w}“`,
+  hint: "V 60 sekundah iz premešanih črk sestavi čim več besed. Tapkaj črke po vrsti ali besedo natipkaj. Če ne gre, jo preskoči: čas teče, ne obtiči pri eni besedi.",
+  sec: "s",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

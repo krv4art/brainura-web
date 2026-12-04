@@ -309,7 +309,17 @@ const SR: Strings = {
   copy: "Копирај",
   copied: "Копирано!",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR};
+const SL: Strings = {
+  done: "Končano!",
+  record: "Nov osebni rekord! 🏆",
+  nudge: "Misliš, da zmore kdo bolje? Izzovi ga.",
+  cta: "Izzovi",
+  again: "Znova",
+  via: "Pošlji izziv:",
+  copy: "Kopiraj",
+  copied: "Kopirano!",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL};
 
 export interface ShareResultProps {
   lang: Locale;

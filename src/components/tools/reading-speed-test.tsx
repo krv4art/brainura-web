@@ -1279,7 +1279,98 @@ const FI_READING: ReadingLocale = {
   strings: FI_STRINGS,
 };
 
-const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING, nl: NL_READING , ja: EN_READING, tr: TR_READING, cs: EN_READING, sv: SV_READING, ro: EN_READING, hu: EN_READING, el: EN_READING, id: EN_READING, vi: EN_READING, da: EN_READING, nb: EN_READING, fi: FI_READING, sk: EN_READING, hr: EN_READING, bg: EN_READING, sr: EN_READING};
+// Slovenščina (04.12.2026): besedila napisana v slovenščini (ne prevedena), dejstva kot v drugih jezikih.
+const SL_PASSAGES: Passage[] = [
+  {
+    key: "bees",
+    label: "Čebele",
+    title: "Čebelji ples",
+    paragraphs: [
+      "Ko čebela delavka najde travnik, poln cvetov, najdbe ne obdrži zase. Po vrnitvi v panj na navpičnem satju zapleše ples, ki sestram pove, kam naj letijo. Pomen plesa je razvozlal avstrijski raziskovalec Karl von Frisch in zanj leta 1973 prejel Nobelovo nagrado za fiziologijo ali medicino.",
+      "Če cvetovi rastejo blizu panja, čebela pleše v krogu. Za oddaljeno pašo preide na zibajoči ples: preteče kratko ravno pot in pri tem ziblje zadek z ene strani na drugo, nato se v loku vrne na začetek in vse ponovi.",
+      "Smer ravnega dela pove, kje je hrana. Naravnost navzgor po satju pomeni »leti proti soncu«, odklon za štirideset stopinj v desno pa »leti štirideset stopinj desno od sonca«. Trajanje zibanja pove razdaljo: dlje ko čebela ziblje, dlje so cvetovi.",
+      "Ker se sonce po nebu premika, čebele smer ves čas popravljajo. Plesalka na sebi prinese tudi vonj cvetov, ki drugim pomaga prepoznati pravi travnik.",
+    ],
+    questions: [
+      { q: "Kaj sporoča smer ravnega dela plesa?", options: ["Kako daleč je hrana", "V kateri smeri glede na sonce je hrana", "Koliko nektarja je v cvetovih", "Koliko čebel naj odleti"], answer: 1 },
+      { q: "Kako ples pove, da so cvetovi daleč?", options: ["Čebela pleše hitreje", "Čebela glasneje brenči", "Zibanje traja dlje", "Čebela se vrti v obe smeri"], answer: 2 },
+      { q: "Kaj poleg smeri pomaga najti pravi travnik?", options: ["Vonj cvetov na plesalki", "Barva njenih kril", "Glasen zvok", "Sledi na satju"], answer: 0 },
+    ],
+  },
+  {
+    key: "leap",
+    label: "Prestopno leto",
+    title: "Zakaj imamo prestopna leta",
+    paragraphs: [
+      "Leto, v katerem se zvrstijo letni časi, traja približno 365,2422 dneva, ne natanko 365. Odvečna četrtina dneva se zdi malenkost, a koledar brez popravkov bi za naravo zaostal približno za dan vsaka štiri leta.",
+      "Julij Cezar je leta 46 pred našim štetjem uvedel preprosto pravilo: vsako četrto leto se doda en dan. Povprečno leto je tako trajalo 365,25 dneva, približno enajst minut predolgo. Do 16. stoletja se je pomladno enakonočje premaknilo že za skoraj deset dni.",
+      "Leta 1582 je papež Gregor XIII. izvedel reformo: iz oktobra so izpustili deset dni, pravilo pa so zaostrili. Leta, deljiva s sto, so prestopna le, če so deljiva tudi s štiristo. Zato leto 1900 ni bilo prestopno, leto 2000 pa je bilo.",
+      "Gregorijansko leto traja v povprečju 365,2425 dneva. Od pravega se razlikuje le za približno 26 sekund na leto, kar se v cel dan nabere šele v približno 3000 letih.",
+    ],
+    questions: [
+      { q: "Zakaj koledar s 365 dnevi počasi zaostaja za letnimi časi?", options: ["Zemlja se vrti počasneje", "Pravo leto je nekoliko daljše od 365 dni", "Meseci imajo različno število dni", "Enakonočje se vsako leto premakne za teden"], answer: 1 },
+      { q: "Katero od teh let ni bilo prestopno?", options: ["1600", "1900", "2000", "2024"], answer: 1 },
+      { q: "Koliko dni so izpustili pri reformi leta 1582?", options: ["Tri", "Sedem", "Deset", "Trideset"], answer: 2 },
+    ],
+  },
+  {
+    key: "lighthouse",
+    label: "Svetilniki",
+    title: "Leča, ki je razsvetlila obale",
+    paragraphs: [
+      "Svetloba svetilnikov je bila dolgo prešibka. Najprej so na vrhu stolpov kurili les in premog, pozneje so postavili oljne svetilke s kovinskimi zrcali. Kljub temu je velik del svetlobe ušel v nebo ali se izgubil v kovini.",
+      "Leta 1822 je francoski fizik Augustin Jean Fresnel predlagal drugačno rešitev. Navadna leča tolikšne velikosti bi bila ogromna in težka, debelo steklo pa bi pogoltnilo veliko svetlobe. Fresnel je opazil, da svetlobo lomi le ukrivljena površina leče. Lečo je razdelil na tanke obroče in jih stopničasto razvrstil okoli majhne osrednje leče. Celota je delovala kot velikanska leča, a je potrebovala veliko manj stekla.",
+      "Prvo Fresnelovo lečo so leta 1823 namestili v svetilnik Cordouan v Franciji. Ladje so svetlobo zdaj videle veliko dlje. Danes Fresnelova zamisel živi v semaforjih, žarometih in tankih plastičnih povečevalnih steklih.",
+    ],
+    questions: [
+      { q: "Kaj je bilo Fresnelovo ključno spoznanje?", options: ["Kovina odbija bolje kot steklo", "Svetlobo lomi le ukrivljena površina leče", "Olje gori svetleje kot premog", "Svetilniki morajo biti višji"], answer: 1 },
+      { q: "Kam so namestili prvo Fresnelovo lečo?", options: ["V pristanišče blizu Pariza", "Na angleško obalo", "V svetilnik Cordouan v Franciji", "V piranski svetilnik"], answer: 2 },
+      { q: "Kje Fresnelovo zamisel uporabljajo danes?", options: ["V ročnih urah", "V semaforjih in žarometih", "V kompasih", "V jadrih"], answer: 1 },
+    ],
+  },
+];
+
+const SL_STRINGS: Strings = {
+  chooseText: "Izberi besedilo",
+  text: "Besedilo:",
+  bestLabel: "Rekord:",
+  best: (w) => `${w} besed/min`,
+  intro: (title, words) =>
+    `»${title}«, ${words} besed. Beri v običajnem tempu, tako da si zapomniš vsebino. Nato odgovori na tri vprašanja brez gledanja v besedilo.`,
+  start: "Začni brati",
+  done: "Končano",
+  quizHint: "Ne glej v besedilo in odgovori na tri vprašanja.",
+  seeResult: "Pokaži rezultat",
+  yourSpeed: "Tvoja hitrost branja",
+  wpm: "besed/min",
+  summary: (w, secs) => `${w} besed v ${secs} s · razumevanje: `,
+  understanding: (c, n) => `${c} od ${n}`,
+  average: (n) => `primerjava (na glas) ${n}`,
+  verdict: {
+    skim: "To je veliko hitreje od običajnega branja: najverjetneje je šlo za preletavanje besedila.",
+    missed: "Nekaj podrobnosti je ušlo. Hitrost branja nekaj pomeni le skupaj z razumevanjem: poskusi še enkrat, malo počasneje.",
+    slow: "Počasneje od običajnega razpona. Za pozorno branje je to povsem v redu, na lahkih besedilih pa hitrost z vajo raste.",
+    typical: (lo, hi) => `V običajnem razponu za odrasle: približno od ${lo} do ${hi} besed na minuto.`,
+    fast: "Hitreje od večine odraslih, in to z dobrim razumevanjem.",
+  },
+  answer: "Odgovor:",
+  another: "Drugo besedilo",
+  again: "Preberi znova",
+  note: (skim) =>
+    `Čas teče od gumba »Začni brati« do gumba »Končano«. Najboljši rezultat se shrani v tej napravi, če pravilno odgovoriš vsaj na dve od treh vprašanj in ne bereš hitreje od ${skim} besed na minuto (od tam naprej je to preletavanje). Primerjava 180 besed na minuto je norma glasnega branja v slovenščini za odrasle od 18 do 35 let iz raziskave IReST; potiho večina bere hitreje.`,
+};
+
+// IReST (Trauzettel-Klosinski & Dietz 2012, IOVS 53(9):5452–5461, Table 2): slovenščina 180 besed/min na glas, 18–35 let.
+const SL_READING: ReadingLocale = {
+  average: 180,
+  typical: [145, 245],
+  skim: 700,
+  scaleMax: 600,
+  passages: SL_PASSAGES,
+  strings: SL_STRINGS,
+};
+
+const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING, nl: NL_READING , ja: EN_READING, tr: TR_READING, cs: EN_READING, sv: SV_READING, ro: EN_READING, hu: EN_READING, el: EN_READING, id: EN_READING, vi: EN_READING, da: EN_READING, nb: EN_READING, fi: FI_READING, sk: EN_READING, hr: EN_READING, bg: EN_READING, sr: EN_READING, sl: SL_READING};
 
 const countWords = (p: Passage) => [p.title, ...p.paragraphs].join(" ").split(/\s+/).filter(Boolean).length;
 

@@ -7,6 +7,7 @@
 // Длина растёт на 1 после верного ответа. На каждой длине две попытки: вторая
 // ошибка подряд завершает тест. Результат = самая длинная верно повторённая длина.
 
+import { pluralSl } from "@/lib/plural-sl";
 import { countRo } from "@/lib/plural-ro";
 import { pluralCs } from "@/lib/plural-cs";
 import { useEffect, useRef, useState } from "react";
@@ -1040,7 +1041,43 @@ const SR: Strings = {
   note: (m) =>
     `Сваки тачан одговор додаје ${m === "grid" ? "још једно поље" : "још једну цифру"}. За сваку дужину имате два покушаја; после две грешке заредом тест се завршава. Најбољи резултат се чува на овом уређају.`,
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR};
+const SL: Strings = {
+  modes: { digits: "Števke", backwards: "Števke nazaj", grid: "Vrstni red polj" },
+  modeGroup: "Vrsta testa",
+  best: "Rekord:",
+  length: "Dolžina",
+  lastTry: " · zadnji poskus",
+  unit: (m, n) => `${n} ${m === "grid" ? pluralSl(n, "polje", "polji", "polja", "polj") : pluralSl(n, "števka", "števki", "števke", "števk")}`,
+  unitWord: (m) => (m === "grid" ? "polj" : "števk"),
+  cell: (n) => `Polje ${n}`,
+  typeInOrder: "Vpiši števke v istem vrstnem redu",
+  typeReverse: "Vpiši števke v obratnem vrstnem redu",
+  check: "Preveri",
+  tapInOrder: (d, t) => `Tapni polja v istem vrstnem redu (${d}/${t})`,
+  intro: {
+    grid: "Polja zasvetijo eno za drugim. Nato jih tapni v istem vrstnem redu.",
+    backwards: "Števke se prikažejo ena za drugo. Nato jih vpiši nazaj: iz 4 7 1 postane 174.",
+    digits: "Števke se prikažejo ena za drugo. Nato jih vpiši v istem vrstnem redu.",
+  },
+  start: "Začni",
+  correct: "Pravilno!",
+  notQuite: "Skoraj",
+  next: (w) => `Naslednje: ${w}.`,
+  sequenceWas: "Zaporedje je bilo",
+  cellsOrder: " (polja so oštevilčena od leve proti desni, od zgoraj navzdol)",
+  oneMore: (w) => `. Še en poskus z dolžino ${w}.`,
+  cont: "Nadaljuj",
+  yourSpan: "Tvoj obseg spomina",
+  tryAgain: "Znova",
+  typical: {
+    digits: "Večina odraslih si zapomni 6 do 8 števk v pravem vrstnem redu.",
+    backwards: "Nazaj je težje: večina odraslih zmore 4 do 6 števk.",
+    grid: "Pri takih nalogah z vrstnim redom večina odraslih ponovi 5 do 7 polj.",
+  },
+  note: (m) =>
+    `Vsak pravilen odgovor doda ${m === "grid" ? "še eno polje" : "še eno števko"}. Za vsako dolžino imaš dva poskusa; po dveh napakah zapored se test konča. Najboljši rezultat se shrani v tej napravi.`,
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

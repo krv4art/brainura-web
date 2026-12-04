@@ -7,6 +7,7 @@
 // Время считаем от момента окончания (endAt), а не тиками: фоновая вкладка троттлит таймеры,
 // и счёт тиками отставал бы. Настройки и счётчик — только в localStorage, без сервера.
 
+import { pluralSl } from "@/lib/plural-sl";
 import { countRo } from "@/lib/plural-ro";
 import { pluralCs } from "@/lib/plural-cs";
 import { pluralRu } from "@/lib/plural-ru";
@@ -724,7 +725,32 @@ const SR: Strings = {
   },
   note: "Ради у овој картици и без интернета, без регистрације. Подешавања и данашњи бројач остају само у вашем прегледачу.",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR};
+const SL: Strings = {
+  phase: { focus: "Fokus", short: "Kratek odmor", long: "Dolg odmor" },
+  tab: { focus: "Delo", short: "Odmor", long: "Dolg odmor" },
+  start: "Začni",
+  pause: "Premor",
+  resume: "Nadaljuj",
+  reset: "Ponastavi",
+  skip: "Preskoči",
+  settings: "Nastavitve",
+  done: "Končano",
+  focusMin: "Delo, minute",
+  shortMin: "Kratek odmor, minute",
+  longMin: "Dolg odmor, minute",
+  longEvery: "Dolg odmor po",
+  sound: "Zvok ob koncu",
+  restore: "Nazaj na 25 / 5 / 15",
+  today: (n) => `Danes ${n} ${pluralSl(n, "pomodoro", "pomodora", "pomodori", "pomodorov")}`,
+  cycle: (i, n) => `Pomodoro ${i} od ${n}`,
+  ended: {
+    focus: "Pomodoro je končan. Čas je za odmor.",
+    short: "Odmor je mimo. Gremo na naslednji pomodoro?",
+    long: "Dolg odmor je mimo. Novo serijo začni, ko želiš.",
+  },
+  note: "Deluje v tem zavihku tudi brez interneta, brez registracije. Nastavitve in današnji števec ostanejo samo v tvojem brskalniku.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

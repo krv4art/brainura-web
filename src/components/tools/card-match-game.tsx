@@ -5,6 +5,7 @@
 // меньшее число ходов. Ход = открытая пара карточек. Рекорд — меньше ходов на
 // каждом размере поля. Раскладка — только по «Начать» (SSR без случайности).
 
+import { pluralSl } from "@/lib/plural-sl";
 import { countRo } from "@/lib/plural-ro";
 import { pluralCs } from "@/lib/plural-cs";
 import { useEffect, useRef, useState } from "react";
@@ -492,7 +493,23 @@ const SR: Strings = {
   share: (m, s) => `Игра меморије: сви парови у ${m} ${pluralRu(m, "потезу", "потеза", "потеза")} и ${s} с 🧠 Можете ли боље?`,
   challenge: "Можете ли боље?",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR};
+const SL: Strings = {
+  size: "Karte:",
+  pairs: (n) => `${n} ${pluralSl(n, "par", "para", "pari", "parov")}`,
+  moves: (n) => `${n} ${pluralSl(n, "poteza", "potezi", "poteze", "potez")}`,
+  found: (d, t) => `Pari ${d}/${t}`,
+  best: "Rekord:",
+  start: "Začni",
+  result: (m, s) => `${m} ${pluralSl(m, "poteza", "potezi", "poteze", "potez")} · ${s} s – znova`,
+  hint: "Obračaj po dve karti. Enake slike ostanejo odprte, druge se spet obrnejo. Zapomni si, kje je katera slika, in počisti mizo v čim manj potezah.",
+  card: "Karta",
+  sec: "s",
+  name: "Spomin igra",
+  stat: (m, s) => `${m} ${pluralSl(m, "poteza", "potezi", "poteze", "potez")} · ${s} s`,
+  share: (m, s) => `Spomin igra: vsi pari v ${m} ${pluralSl(m, "potezi", "potezah", "potezah", "potezah")} in ${s} s 🧠 Zmoreš bolje?`,
+  challenge: "Zmoreš bolje?",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

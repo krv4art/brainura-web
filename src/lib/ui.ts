@@ -1756,6 +1756,70 @@ const SR: Ui = {
   },
 };
 
+const SL: Ui = {
+  nav: { home: "Domov", features: "Funkcije", games: "Igre", tests: "Testi", learn: "Članki", support: "Podpora", download: "Prenesi", menu: "Meni" },
+  footer: {
+    brainGames: "Miselne igre",
+    brainTests: "Kognitivni testi",
+    learn: "Članki",
+    privacy: "Pravilnik o zasebnosti",
+    terms: "Pogoji uporabe",
+    support: "Podpora",
+    rights: "Vse pravice pridržane.",
+  },
+  faq: "Pogosta vprašanja",
+  sources: "Viri",
+  tryNext: "Preizkusi še",
+  store: { play: "Prenesi z Google Play", appStore: "Prenesi iz trgovine App Store", chrome: "Dodaj v Chrome", note: "Brezplačno · brez oglasov · brez računa" },
+  article: {
+    team: "Ekipa Brainura",
+    minRead: (n) => `${n} min branja`,
+    toc: "V tem članku",
+    takeaways: "Na kratko",
+    updated: "Posodobljeno",
+  },
+  blocks: { callout: { tip: "Nasvet", note: "Dobro je vedeti", warning: "Pozor" }, myth: "Mit", fact: "Kaj pravijo raziskave" },
+  hub: {
+    homeTitle: "Miselne igre in kognitivni testi",
+    homeLead: "Brezplačni spletni testi, kratke miselne igre in razumljivi članki o spominu, pozornosti in branju.",
+    testsTitle: "Brezplačni kognitivni testi na spletu",
+    testsLead: "Kratki testi po klasičnih nalogah kognitivne psihologije: spomin, reakcijski čas, Stroopov test, Schultejeva tabela in hitrost branja. Brez registracije.",
+    gamesTitle: "Miselne igre za odrasle",
+    gamesLead: "Kratke vsakodnevne miselne igre za spomin, pozornost, hitrost in logiko v aplikaciji Brainura. Nekatere lahko igraš kar tukaj; ob vsaki so pravila in nasveti.",
+    learnTitle: "Članki",
+    learnLead: "Razumljivi članki o spominu, pozornosti in branju, z raziskavo za vsako trditvijo: hitro branje, delovni spomin, Dunning-Krugerjev učinek in več.",
+    takeTest: "Začni test",
+    read: "Preberi",
+    about: "Več",
+  },
+  game: {
+    free: "Brezplačno v aplikaciji",
+    premium: "Igra Premium",
+    howToPlay: (n) => `Kako se igra: ${n}`,
+    playIn: (n) => `Igraj v Brainuri: ${n}`,
+    playInBody: "Ena od 26 kratkih miselnih iger z ravnmi, ki se prilagajajo tebi. Pet minut na dan, brez oglasov in brez računa.",
+    playHere: (n) => `${n}: igraj na spletu kar tukaj`,
+  },
+  skills: { Memory: "Spomin", Attention: "Pozornost", Speed: "Hitrost", Logic: "Logika", Language: "Jezik", Emotions: "Čustva" },
+  download: {
+    title: "Pet minut na dan za tvoje možgane",
+    body: "Brainura ponuja 26 kratkih iger za spomin, pozornost, hitrost in logiko, brez oglasov in brez velikih obljub.",
+  },
+  promo: {
+    title: "Več miselnih iger v aplikaciji",
+    body: "Brainura ponuja 26 kratkih iger za spomin, pozornost, hitrost in logiko, dnevni načrt in ravni, ki se prilagajajo tebi. 13 iger je brezplačnih.",
+  },
+  notFound: { title: "Strani ni mogoče najti", body: "Ta stran ne obstaja ali je bila premaknjena.", home: "Na domačo stran" },
+  consent: {
+    text: "Uporabljamo piškotke Google Analytics, da vidimo, katere strani so koristne. Za oglase jih ne uporabljamo.",
+    accept: "Sprejmem",
+    decline: "Zavrnem",
+    more: "Pravilnik o zasebnosti",
+    settings: "Nastavitve piškotkov",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -1783,5 +1847,6 @@ export const UI: Record<Locale, Ui> = {
   hr: HR,
   bg: BG,
   sr: SR,
+  sl: SL,
   qa: EN,
 };

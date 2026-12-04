@@ -4,6 +4,7 @@
 // по «Start», ошибки считаются, но не останавливают. Точка в центре — ориентир
 // для взгляда (держать его в центре и искать периферийным зрением).
 
+import { pluralSl } from "@/lib/plural-sl";
 import { countRo } from "@/lib/plural-ro";
 import { pluralCs } from "@/lib/plural-cs";
 import { useEffect, useRef, useState } from "react";
@@ -346,7 +347,18 @@ const SR: Strings = {
     `Додирујте бројеве од 1 до ${total} редом. Држите поглед што више у средини таблице, а следећи број тражите периферним видом.`,
   sec: "с",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR};
+const SL: Strings = {
+  grid: "Tabela:",
+  find: "Poišči",
+  errors: (n) => `Napake ${n}`,
+  best: (n) => `Rekord ${n}×${n}:`,
+  result: (secs, e) => `${secs} s · ${e} ${pluralSl(e, "napaka", "napaki", "napake", "napak")} – znova`,
+  start: (n) => `Začni ${n}×${n}`,
+  hint: (total) =>
+    `Tapkaj števila od 1 do ${total} po vrsti. Pogled drži čim bolj v sredini tabele, naslednje število pa išči s perifernim vidom.`,
+  sec: "s",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

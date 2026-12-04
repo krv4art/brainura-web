@@ -1044,6 +1044,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Да ли игре за мозак помажу, користимо ли само 10 % мозга, постоје ли стилови учења? Популарне тврдње упоређене са подацима.",
     },
   },
+  sl: {
+    // 04.12.2026: rubrike po glavnih ključnih besedah člankov (delovni spomin, Dunning-Krugerjev učinek, pomodoro tehnika, hitro branje).
+    memory: {
+      slug: "spomin",
+      name: "Spomin",
+      h1: "Spomin: kako deluje in kako ga bolje uporabljati",
+      title: "Spomin: članki o tem, kako deluje",
+      description: "Delovni, kratkoročni in dolgoročni spomin, pozabljanje in tehnike pomnjenja: razumljivo in z raziskavo za vsako trditvijo.",
+    },
+    attention: {
+      slug: "pozornost",
+      name: "Pozornost in koncentracija",
+      h1: "Pozornost in koncentracija: kaj res pomaga",
+      title: "Pozornost in koncentracija: članki",
+      description: "Kako deluje pozornost, zakaj delo na več stvareh hkrati krade čas in katere tehnike koncentracije podpirajo raziskave. Od pomodora do testa pozornosti.",
+    },
+    thinking: {
+      slug: "kako-mislimo",
+      name: "Kako mislimo",
+      h1: "Kako mislimo: kognitivne pristranskosti, bližnjice in intuicija",
+      title: "Kako mislimo: kognitivne pristranskosti",
+      description: "Napake v razmišljanju, miselne bližnjice in intuicija: kaj o njih ve psihologija, z majhnimi poskusi, ki jih lahko narediš doma.",
+    },
+    reading: {
+      slug: "branje",
+      name: "Branje in učenje",
+      h1: "Branje in učenje: hitrost, razumevanje, spomin",
+      title: "Branje, razumevanje in učenje",
+      description: "Ali hitro branje deluje, kako se oči premikajo po vrstici, kako hitro beremo in kako se učiti pametneje: po tem, kar vedo raziskave branja.",
+    },
+    myths: {
+      slug: "miti-o-mozganih",
+      name: "Miti o možganih",
+      h1: "Miti o možganih: kaj pravijo raziskave",
+      title: "Miti o možganih v luči dejstev",
+      description: "Ali miselne igre pomagajo, ali uporabljamo le 10 % možganov, ali obstajajo učni stili? Priljubljene trditve, primerjane s podatki.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",
