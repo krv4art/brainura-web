@@ -930,6 +930,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Pomáhajú logické hry, používame len 10 % mozgu, existujú štýly učenia? Populárne tvrdenia porovnané s dátami.",
     },
   },
+  hr: {
+    // 04.12.2026: rubrike prema glavnim ključnim riječima članaka (radno pamćenje, Dunning-Krugerov efekt, pomodoro, brzo čitanje).
+    memory: {
+      slug: "pamcenje",
+      name: "Pamćenje",
+      h1: "Pamćenje: kako radi i kako ga bolje koristiti",
+      title: "Pamćenje: članci o tome kako radi",
+      description: "Radno, kratkoročno i dugoročno pamćenje, zaboravljanje i tehnike pamćenja: razumljivo i s istraživanjem uz svaku tvrdnju.",
+    },
+    attention: {
+      slug: "paznja",
+      name: "Pažnja i koncentracija",
+      h1: "Pažnja i koncentracija: što stvarno pomaže",
+      title: "Pažnja i koncentracija: članci",
+      description: "Kako radi pažnja, zašto multitasking oduzima vrijeme i koje tehnike koncentracije podupiru istraživanja. Od pomodora do testa pažnje.",
+    },
+    thinking: {
+      slug: "kako-mislimo",
+      name: "Kako mislimo",
+      h1: "Kako mislimo: kognitivne pristranosti, prečaci i intuicija",
+      title: "Kako mislimo: kognitivne pristranosti",
+      description: "Pogreške u razmišljanju, mentalni prečaci i intuicija: što o njima zna psihologija, s malim pokusima koje možete isprobati sami.",
+    },
+    reading: {
+      slug: "citanje",
+      name: "Čitanje i učenje",
+      h1: "Čitanje i učenje: brzina, razumijevanje, pamćenje",
+      title: "Čitanje, razumijevanje i učenje",
+      description: "Funkcionira li brzo čitanje, kako se oči kreću po retku i kako učiti pametnije: prema onome što zna istraživanje čitanja.",
+    },
+    myths: {
+      slug: "mitovi-o-mozgu",
+      name: "Mitovi o mozgu",
+      h1: "Mitovi o mozgu: što kažu istraživanja",
+      title: "Mitovi o mozgu u svjetlu činjenica",
+      description: "Pomažu li logičke igre, koristimo li samo 10 % mozga, postoje li stilovi učenja? Popularne tvrdnje usporedno s podacima.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

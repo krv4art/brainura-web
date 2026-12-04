@@ -932,7 +932,43 @@ const SK: Strings = {
     `Každá správna odpoveď pridá ${m === "grid" ? "jedno políčko" : "jednu číslicu"}. Na každú dĺžku máte dva pokusy; po dvoch chybách za sebou test skončí. Najlepší rozsah sa uloží v tomto zariadení.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK};
+const HR: Strings = {
+  modes: { digits: "Brojke", backwards: "Brojke unatrag", grid: "Redoslijed polja" },
+  modeGroup: "Način testa",
+  best: "Rekord:",
+  length: "Duljina",
+  lastTry: " · zadnji pokušaj",
+  unit: (m, n) => `${n} ${m === "grid" ? pluralRu(n, "polje", "polja", "polja") : pluralRu(n, "brojka", "brojke", "brojki")}`,
+  unitWord: (m) => (m === "grid" ? "polja" : "brojki"),
+  cell: (n) => `Polje ${n}`,
+  typeInOrder: "Upišite brojke istim redoslijedom",
+  typeReverse: "Upišite brojke obrnutim redoslijedom",
+  check: "Provjeri",
+  tapInOrder: (d, t) => `Dodirnite polja istim redoslijedom (${d}/${t})`,
+  intro: {
+    grid: "Polja svijetle jedno za drugim. Zatim ih dodirnite istim redoslijedom.",
+    backwards: "Brojke se pojavljuju jedna za drugom. Zatim ih upišite unatrag: od 4 7 1 nastaje 174.",
+    digits: "Brojke se pojavljuju jedna za drugom. Zatim ih upišite istim redoslijedom.",
+  },
+  start: "Start",
+  correct: "Točno!",
+  notQuite: "Za dlaku",
+  next: (w) => `Dalje: ${w}.`,
+  sequenceWas: "Niz je bio",
+  cellsOrder: " (polja brojena slijeva nadesno, odozgo prema dolje)",
+  oneMore: (w) => `. Još jedan pokušaj s duljinom ${w}.`,
+  cont: "Nastavi",
+  yourSpan: "Vaš raspon pamćenja",
+  tryAgain: "Ponovno",
+  typical: {
+    digits: "Većina odraslih zapamti 6 do 8 brojki točnim redoslijedom.",
+    backwards: "Unatrag je teže: većina odraslih uspije s 4 do 6 brojki.",
+    grid: "U ovakvim zadacima redoslijeda većina odraslih ponovi 5 do 7 polja.",
+  },
+  note: (m) =>
+    `Svaki točan odgovor dodaje ${m === "grid" ? "jedno polje" : "jednu brojku"}. Za svaku duljinu imate dva pokušaja; nakon dvije pogreške zaredom test završava. Najbolji raspon sprema se na ovom uređaju.`,
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

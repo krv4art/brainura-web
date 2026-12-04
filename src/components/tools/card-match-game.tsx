@@ -444,7 +444,23 @@ const SK: Strings = {
   challenge: "Dáte to lepšie?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK};
+const HR: Strings = {
+  size: "Karte:",
+  pairs: (n) => `${n} ${pluralRu(n, "par", "para", "parova")}`,
+  moves: (n) => `${n} ${pluralRu(n, "potez", "poteza", "poteza")}`,
+  found: (d, t) => `Parovi ${d}/${t}`,
+  best: "Rekord:",
+  start: "Start",
+  result: (m, s) => `${m} ${pluralRu(m, "potez", "poteza", "poteza")} · ${s} s – ponovno`,
+  hint: "Okrećite po dvije karte. Jednake slike ostaju otkrivene, ostale se ponovno okrenu. Zapamtite gdje je koja slika i očistite stol u što manje poteza.",
+  card: "Karta",
+  sec: "s",
+  name: "Igra pamćenja",
+  stat: (m, s) => `${m} ${pluralRu(m, "potez", "poteza", "poteza")} · ${s} s`,
+  share: (m, s) => `Igra pamćenja: svi parovi u ${m} ${pluralRu(m, "potezu", "poteza", "poteza")} i ${s} s 🧠 Možete li bolje?`,
+  challenge: "Možete li bolje?",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

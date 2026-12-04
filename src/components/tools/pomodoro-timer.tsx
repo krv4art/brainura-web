@@ -9,6 +9,7 @@
 
 import { countRo } from "@/lib/plural-ro";
 import { pluralCs } from "@/lib/plural-cs";
+import { pluralRu } from "@/lib/plural-ru";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
 
@@ -648,7 +649,32 @@ const SK: Strings = {
   note: "Funguje v tejto karte aj offline, bez registrácie. Nastavenia a dnešné počítadlo zostávajú len vo vašom prehliadači.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK};
+const HR: Strings = {
+  phase: { focus: "Fokus", short: "Kratka pauza", long: "Duga pauza" },
+  tab: { focus: "Rad", short: "Pauza", long: "Duga pauza" },
+  start: "Start",
+  pause: "Pauza",
+  resume: "Nastavi",
+  reset: "Poništi",
+  skip: "Preskoči",
+  settings: "Postavke",
+  done: "Gotovo",
+  focusMin: "Rad, minute",
+  shortMin: "Kratka pauza, minute",
+  longMin: "Duga pauza, minute",
+  longEvery: "Duga pauza nakon",
+  sound: "Zvuk na kraju",
+  restore: "Natrag na 25 / 5 / 15",
+  today: (n) => `Danas ${n} ${pluralRu(n, "pomodoro", "pomodora", "pomodora")}`,
+  cycle: (i, n) => `Pomodoro ${i} od ${n}`,
+  ended: {
+    focus: "Pomodoro gotov. Vrijeme je za pauzu.",
+    short: "Pauza je završila. Idemo na sljedeći pomodoro?",
+    long: "Duga pauza je završila. Novu seriju započnite kad želite.",
+  },
+  note: "Radi u ovoj kartici i bez interneta, bez registracije. Postavke i današnji brojač ostaju samo u vašem pregledniku.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

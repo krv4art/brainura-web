@@ -242,7 +242,16 @@ const WORDS_SK = [
   "zdravie", "spánok", "klavír", "gitara", "kvetina", "obloha", "mesiac", "pieseň", "tabuľa", "pekáreň",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK};
+// Hrvatski (04.12.2026): 60 riječi iz banke aplikacije (easy + medium + 4 hard), bez riječi s drugim uobičajenim anagramom (trava/vatra, list/stil, ruka, stol).
+const WORDS_HR = [
+  "srce", "mozak", "kruh", "kamen", "voda", "zvuk", "ples", "vjera", "sreća", "pamet",
+  "mačka", "žaba", "kuća", "ptica", "šuma", "nebo", "sunce", "more", "otok", "oblak",
+  "kiša", "zima", "jesen", "voće", "jaje", "škola", "sloboda", "pravda", "mudrost", "strast",
+  "znanost", "kultura", "društvo", "uzorak", "problem", "planina", "jezero", "glazba", "pjesma", "svjetlo",
+  "osmijeh", "cvijet", "jabuka", "kruška", "vjetar", "snijeg", "rijeka", "vrijeme", "radost", "tišina",
+  "susjed", "priroda", "prozor", "svemir", "mjesec", "pobjeda", "hrabrost", "povijest", "zvijezda", "čokolada",
+];
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -540,7 +549,19 @@ const SK: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK};
+// Hrvatski: oblici broja kao u ruskom (1, 21 riječ · 2–4 riječi · 5+, 11–14 riječi) — pluralRu.
+const HR: Strings = {
+  words: (n) => `${n} ${pluralRu(n, "riječ", "riječi", "riječi")}`,
+  best: "Rekord:",
+  start: "Start · 60 s",
+  result: (n) => `${n} ${pluralRu(n, "riječ", "riječi", "riječi")} za 60 s – ponovno`,
+  skip: "Preskoči",
+  clear: "Obriši",
+  answerWas: (w) => `Riječ je bila „${w}“`,
+  hint: "Za 60 sekundi složite od ispremetanih slova što više riječi. Dodirujte slova redom ili riječ upišite. Kad ne znate, preskočite: vrijeme teče dalje, ne zadržavajte se na jednoj riječi.",
+  sec: "s",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

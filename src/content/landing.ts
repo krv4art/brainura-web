@@ -2883,7 +2883,130 @@ const SK: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK };
+const HR: Landing = {
+  meta: {
+    title: "Brainura – Vježbajte mozak 5 minuta dnevno",
+    description:
+      "Vježbajte mozak pet minuta dnevno: 26 kratkih logičkih igara za pamćenje, pažnju, brzinu razmišljanja i logiku. 41 jezik, dnevni plan, nizovi, bez oglasa.",
+  },
+  badge: "26 logičkih igara · Bez oglasa",
+  h1: { before: "Vježbajte mozak ", nowrap: "5 minuta", accent: " dnevno", after: "." },
+  lead:
+    "Brainura je zbirka kratkih logičkih igara koje vježbaju pamćenje, pažnju, brzinu i logiku. Igrajte sami ili izazovite prijatelje, držite se dnevnog plana i pratite kako vaš niz raste. Bez oglasa.",
+  stores: {
+    playTop: "Nabavite na",
+    playName: "Google Play",
+    appleTop: "Preuzmite na",
+    appleName: "App Store",
+    chromeTop: "Dodaj u Chrome",
+    chromeName: "Proširenje za Chrome",
+    note: "Besplatna instalacija · 13 igara je besplatno i ostat će besplatno",
+  },
+  areas: ["Pamćenje", "Pažnja", "Brzina razmišljanja", "Logika", "Emocionalna inteligencija"],
+  screenshots: {
+    title: "Kako izgleda",
+    lead: "Pogled u aplikaciju za Android: dnevni trening, Arena, katalog igara i nagrade.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Vaš dnevni petominutni trening" },
+      { src: "/screenshots/shot-2.jpg", caption: "Dvoboji uživo s prijateljima" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 igara, za svaku vještinu po jedna" },
+      { src: "/screenshots/shot-4.jpg", caption: "Razine koje rastu s vama" },
+      { src: "/screenshots/shot-5.jpg", caption: "Skupljajte XP i otključavajte postignuća" },
+    ],
+  },
+  features: {
+    title: "Što ćete pronaći",
+    accent: "u aplikaciji",
+    lead:
+      "Kratke igre temeljene na klasičnim zadacima kognitivne psihologije, razvrstane prema vještini koju vježbaju: pamćenje, pažnja, brzina razmišljanja, logika i emocionalna inteligencija.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 logičkih igara",
+        body:
+          "Stroopov test, Schulteove tablice, Matrica pamćenja, sudoku, anagrami, Pogodi emociju i mnoge druge. Svaka igra vježba pamćenje, pažnju, brzinu, logiku ili emocionalnu inteligenciju. 13 igara je besplatno i ostat će besplatno, ostale su dio Premiuma.",
+      },
+      {
+        icon: "timer",
+        title: "Petominutni dnevni plan",
+        body: "Kratke lekcije, plan za svaki dan i podsjetnici u vrijeme koje odaberete. Gradite niz, a da ne žrtvujete večer.",
+      },
+      {
+        icon: "users",
+        title: "Dvoboji s prijateljima",
+        body:
+          "U dnevnom izazovu Arene svi rješavaju isti zadatak; u dvoboju uživo igrate izravno protiv prijatelja. Dostupno na Androidu.",
+      },
+      {
+        icon: "target",
+        title: "Težina koja se prilagođava",
+        body:
+          "Većina igara ima do 80 razina. Kad ide dobro, razina raste; kad ne ide, pada: dovoljno izazovno da vam ne bude dosadno, a bez slijepih ulica.",
+      },
+      {
+        icon: "trophy",
+        title: "Nizovi, XP i postignuća",
+        body: "Više od 100 postignuća, dnevni nizovi i bodovi iskustva čine vašu redovitost vidljivom.",
+      },
+      {
+        icon: "shield",
+        title: "Bez oglasa, 41 jezik",
+        body:
+          "Između igara nema oglasa. Aplikacija je dostupna na 41 jeziku, od engleskog i španjolskog do finskog, hindskog i tajlandskog.",
+      },
+    ],
+  },
+  faq: {
+    title: "Česta pitanja",
+    lead: "Kratki odgovori. Ako nešto nedostaje, pogledajte {support}.",
+    supportLink: "stranicu podrške",
+    items: [
+      {
+        q: "Koliko vremena treba?",
+        a: "Jedna lekcija traje oko pet minuta: odaberite bilo koju igru ili se držite dnevnog plana. Kad vam se igra, igrajte dulje.",
+      },
+      {
+        q: "Je li to stvarno utemeljeno na znanosti?",
+        a: "Igre se temelje na klasičnim zadacima kognitivne psihologije: Stroopovu testu, Schulteovim tablicama, vježbama vremena reakcije i radnog pamćenja. Brainura je aplikacija za vježbu i zabavu, a ne medicinsko pomagalo, i ne tvrdimo da otkriva, liječi ili sprječava bilo koju bolest.",
+      },
+      {
+        q: "Koliko aplikacija stoji?",
+        a: "Instalacija je besplatna. 13 igara je besplatno i ostat će besplatno. Ostale su dio Premiuma, pretplate koju na Androidu možete kupiti mjesečno ili godišnje. Cijene se razlikuju po zemlji i prikazuju se u trgovini (u SAD-u npr. 5,99 USD mjesečno ili 21,99 USD godišnje). Aplikacija za iPhone zasad je besplatna.",
+      },
+      {
+        q: "Trebam li račun?",
+        a: "Ne. Bez registracije: otvorite aplikaciju i počnite. Većina igara radi bez interneta; za Arenu i nekoliko drugih funkcija potreban je internet.",
+      },
+      {
+        q: "Sinkronizira li se napredak između iPhonea i Androida?",
+        a: "Zasad ne. Brainura nema račune, pa napredak ostaje na uređaju na kojem je nastao. Pretplata se kupuje preko Applea ili Googlea, pa se kupnja na jednoj platformi ne prenosi automatski na drugu.",
+      },
+      {
+        q: "Kome je aplikacija namijenjena?",
+        a: "Svakome tko traži kratak svakodnevni trening mozga. Težina ide od lagane do vrlo teške: svoju razinu pronaći će i početnici i ljubitelji zagonetki.",
+      },
+      {
+        q: "Što je proširenje za Chrome?",
+        a: "Besplatno proširenje sa 6 igara za kratku pauzu za mozak tijekom rada. Instalirate ga iz Chrome web-trgovine gumbom iznad.",
+      },
+    ],
+  },
+  cta: {
+    title: "Započnite svoju prvu petominutnu lekciju već danas",
+    body: "Instalacija je besplatna. 13 igara je besplatno i ostat će besplatno.",
+    play: "Nabavite na Google Playu",
+    apple: "Preuzmite na App Storeu",
+    chrome: "Dodaj proširenje za Chrome",
+    help: "Trebate pomoć? {link}.",
+    helpLink: "Pišite nam",
+  },
+  catalog: {
+    title: "Testovi, igre i članci",
+    lead: "Isprobajte trening mozga izravno u pregledniku i pogledajte kako radi.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

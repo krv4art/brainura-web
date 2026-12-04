@@ -313,7 +313,18 @@ const SK: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK};
+const HR: Strings = {
+  grid: "Tablica:",
+  find: "Pronađite",
+  errors: (n) => `Pogreške ${n}`,
+  best: (n) => `Rekord ${n}×${n}:`,
+  result: (secs, e) => `${secs} s · ${e} ${pluralRu(e, "pogreška", "pogreške", "pogrešaka")} – ponovno`,
+  start: (n) => `Start ${n}×${n}`,
+  hint: (total) =>
+    `Dodirujte brojeve od 1 do ${total} redom. Pogled držite što više u središtu tablice, a sljedeći broj tražite perifernim vidom.`,
+  sec: "s",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

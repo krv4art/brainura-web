@@ -373,7 +373,21 @@ const SK: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK};
+const HR: Strings = {
+  idle: ["Test reakcije", "Kliknite ili dodirnite ovdje (ili pritisnite razmaknicu) za početak. Pričekajte zeleno, a zatim kliknite što brže."],
+  wait: "Pričekajte zeleno…",
+  go: "KLIK!",
+  early: ["Prerano!", "Klik je stigao prije nego što je polje postalo zeleno. Kliknite za ponavljanje kruga."],
+  shown: (a, t) => `Pokušaj ${a} od ${t}. Kliknite za nastavak.`,
+  doneTitle: (avg) => `Prosjek ${avg} ms`,
+  doneSub: "Kliknite za novi pokušaj.",
+  bestAvg: "Vaš najbolji prosjek:",
+  fastest: "Najbrži:",
+  slowest: "najsporiji:",
+  deviceNote: "Vaš uređaj dodaje vlastitu odgodu. Zato svoja vremena uspoređujte na istom uređaju, a ne s vremenima drugih.",
+  ms: "ms",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

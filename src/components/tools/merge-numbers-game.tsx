@@ -373,7 +373,18 @@ const SK: Strings = {
   board: "Hracia doska s číslami. Dlaždice posúvajte šípkami.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK};
+const HR: Strings = {
+  score: "Bodovi",
+  best: "Rekord",
+  start: "Start",
+  newGame: "Nova igra",
+  over: (s) => `Nema više poteza · ${s} bodova – ponovno`,
+  won: "Imate 2048!",
+  keepGoing: "Igraj dalje",
+  hint: "Strelicama ili povlačenjem pomičete sve pločice odjednom. Dvije pločice s istim brojem spajaju se u jednu. Mislite nekoliko poteza unaprijed: najveću pločicu držite u kutu i gradite prema njoj.",
+  board: "Ploča s brojevima. Pločice pomičite strelicama.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

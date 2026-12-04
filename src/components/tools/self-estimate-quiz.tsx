@@ -9,6 +9,7 @@
 
 import { countRo } from "@/lib/plural-ro";
 import { pluralCs } from "@/lib/plural-cs";
+import { pluralRu } from "@/lib/plural-ru";
 import { useState } from "react";
 import type { Locale } from "@/lib/i18n";
 import { pluralPl } from "@/lib/plural-pl";
@@ -855,7 +856,41 @@ const SK: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK};
+const HR: Strings = {
+  title: "Isprobajte: prvo procijenite svoj rezultat",
+  intro: "Deset kratkih pitanja iz logike i opće kulture. Prije početka procijenite koliko ćete ih točno odgovoriti. Na kraju ćete vidjeti razliku između procjene i rezultata.",
+  start: "Start",
+  estimateQ: "Što mislite, na koliko od 10 pitanja ćete točno odgovoriti?",
+  estimateHint: "Odaberite broj. Pogrešne procjene nema.",
+  progress: (i, n) => `Pitanje ${i} od ${n}`,
+  resultTitle: "Vaša procjena i rezultat",
+  guessed: "Procjena",
+  scored: "Rezultat",
+  verdict: {
+    over: (d) => `Procjena je bila za ${d} ${pluralRu(d, "odgovor", "odgovora", "odgovora")} viša od rezultata.`,
+    under: (d) => `Procjena je bila za ${d} ${pluralRu(d, "odgovor", "odgovora", "odgovora")} niža od rezultata.`,
+    close: "Procjena se od rezultata razlikovala najviše za jedan odgovor. To je točna samoprocjena.",
+  },
+  why: "Jedan kviz ne govori mnogo o vama: efekt opisuje prosjeke mnogih ljudi, a deset pitanja grubo je mjerenje. Korisna je navika uspoređivati osjećaj sigurnosti s rezultatom.",
+  review: "Odgovori",
+  yourAnswer: "Vaš odgovor",
+  correct: "točno",
+  again: "Ponovno",
+  privacy: "Vaši se odgovori nikamo ne šalju i ne spremaju.",
+  questions: [
+    { q: "Bilježnica i olovka zajedno stoje 1,10 €. Bilježnica je 1 € skuplja od olovke. Koliko stoji olovka?", options: ["10 centi", "5 centi", "1 €", "15 centi"], answer: 1 },
+    { q: "5 pisača ispiše 5 stranica za 5 minuta. Za koliko će 100 pisača ispisati 100 stranica?", options: ["100 minuta", "20 minuta", "5 minuta", "1 minutu"], answer: 2 },
+    { q: "Alge na jezercu svaki se dan udvostruče. 48. dana prekriju cijelo jezerce. Kada su prekrile pola?", options: ["24. dana", "47. dana", "36. dana", "46. dana"], answer: 1 },
+    { q: "Koji je planet najbliži Suncu?", options: ["Venera", "Mars", "Merkur", "Zemlja"], answer: 2 },
+    { q: "„Sve ruže su cvijeće. Neko cvijeće brzo vene. Dakle, neke ruže brzo venu.“ Slijedi li zaključak iz pretpostavki?", options: ["Da, mora vrijediti", "Ne, ne slijedi", "Samo ljeti", "Da, ako je ruža mnogo"], answer: 1 },
+    { q: "Koji broj slijedi: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Anina mama ima četvero djece: Proljeće, Ljeto i Jesen. Kako se zove četvrto?", options: ["Zima", "Ana", "Godišnje doba", "Ne može se znati"], answer: 1 },
+    { q: "Sat pokazuje 3:15. Koliki kut zatvaraju mala i velika kazaljka?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Ispravan novčić pet je puta zaredom pao na pismo. Kolika je vjerojatnost pisma u sljedećem bacanju?", options: ["Manje od 50 %", "Točno 50 %", "Više od 50 %", "Oko 3 %"], answer: 1 },
+    { q: "Svjetlosna godina jedinica je za…", options: ["vrijeme", "udaljenost", "brzinu", "sjaj"], answer: 1 },
+  ],
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 
