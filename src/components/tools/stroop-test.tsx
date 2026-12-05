@@ -869,7 +869,30 @@ const CA: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA};
+const HE: Strings = {
+  colors: {
+    red: { label: "אדום", hotkey: "1" },
+    green: { label: "ירוק", hotkey: "2" },
+    blue: { label: "כחול", hotkey: "3" },
+    yellow: { label: "צהוב", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "שמות של צבעים כתובים בדיו צבעונית. לוחצים על ",
+    "צבע הדיו",
+    `, לא על המילה. ${n} מילים, הכי מהר ומדויק שאפשר. מקלדת: ${keys}.`,
+  ],
+  start: "התחלת מבחן סטרופ",
+  effect: "אפקט סטרופ שלך",
+  matching: "תואמות",
+  mismatched: "לא תואמות",
+  accuracy: "דיוק",
+  again: "עוד פעם",
+  explain: "אפקט סטרופ מראה בכמה התגובה מאטה כשהמילה וצבע הדיו לא תואמים. נספרות רק תשובות נכונות.",
+  smallest: "האפקט הקטן ביותר שלך עד עכשיו:",
+  ms: "מ\"ש",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

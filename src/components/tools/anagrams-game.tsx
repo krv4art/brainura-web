@@ -335,7 +335,16 @@ const WORDS_CA = [
   "persona", "cartera", "castell", "botiga", "coratge", "amistat", "cultura", "armari", "teclat", "pinzell",
   "vaixell", "martell", "cargol", "espelma", "balena", "gallina", "conill", "tortuga", "campana", "ganivet",
 ];
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA};
+// עברית: מבנק האפליקציה (`anagram_words_service.dart`): אף מילה לא נגמרת באות סופית (ך ם ן ף ץ) — אריח כזה באמצע נקרא כטעות.
+const WORDS_HE = [
+  "אביב", "ילדה", "שמחה", "תפוח", "כוכב", "ברזל", "שמלה", "מיטה", "כיסא", "מזלג",
+  "כפית", "סוכר", "תפוז", "בננה", "אגוז", "חתול", "פרפר", "נמלה", "אריה", "זברה",
+  "סירה", "רכבת", "מטוס", "מחשב", "מפתח", "מטבח", "גינה", "צליל", "שירה", "ציור",
+  "ציפור", "דבורה", "גבינה", "ריקוד", "אמנות", "ספרות", "לימוד", "ידיעה", "מחשבה", "חוכמה",
+  "תקווה", "גאווה", "הצלחה", "החלטה", "בחירה", "תשובה", "מדינה", "שחייה", "חגיגה", "מסיבה",
+  "ארוחה", "גלידה", "פירות", "ירקות", "בקבוק", "כוסות", "כתובת", "חופשה", "שכונה", "תמונה",
+];
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -752,7 +761,18 @@ const CA: Strings = {
   hint: "Ordena les lletres barrejades per formar tantes paraules com puguis en 60 segons. Toca les lletres en ordre o escriu la paraula amb el teclat. Si t'encalles, salta: el temps corre, no et quedis en una sola paraula.",
   sec: "s",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA};
+const HE: Strings = {
+  words: (n) => (n === 1 ? "מילה אחת" : `${n} מילים`),
+  best: "שיא:",
+  start: "התחלה · 60 שנ'",
+  result: (n) => `${n === 1 ? "מילה אחת" : `${n} מילים`} ב-60 שניות – שוב`,
+  skip: "דילוג",
+  clear: "מחיקה",
+  answerWas: (w) => `המילה הייתה "${w}"`,
+  hint: "מסדרים את האותיות המעורבבות כדי לבנות כמה שיותר מילים ב-60 שניות. נוגעים באותיות לפי הסדר או מקלידים את המילה במקלדת. נתקעת? דילוג: הזמן רץ, לא כדאי להיתקע על מילה אחת.",
+  sec: "שנ'",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

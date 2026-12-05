@@ -530,7 +530,22 @@ const CA: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA};
+const HE: Strings = {
+  idle: ["מבחן זמן תגובה", "לחיצה כאן (או על מקש הרווח) מתחילה את המבחן. מחכים לירוק ולוחצים הכי מהר שאפשר."],
+  wait: "מחכים לירוק …",
+  go: "עכשיו!",
+  early: ["מוקדם מדי!", "הלחיצה הייתה לפני שהשטח הפך לירוק. לחיצה נוספת תחזור על הסבב."],
+  shown: (a, t) => `ניסיון ${a}/${t}. לחיצה להמשך.`,
+  doneTitle: (avg) => `ממוצע ${avg} מ"ש`,
+  doneSub: "לחיצה לניסיון נוסף.",
+  bestAvg: "הממוצע הטוב ביותר שלך:",
+  fastest: "המהיר ביותר:",
+  slowest: "האיטי ביותר:",
+  deviceNote: "גם המכשיר מוסיף השהיה משלו. לכן כדאי להשוות זמנים על אותו מכשיר, ולא מול תוצאות של אחרים.",
+  ms: "מ\"ש",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

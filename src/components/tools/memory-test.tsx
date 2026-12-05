@@ -1343,7 +1343,44 @@ const CA: Strings = {
     `Cada resposta correcta afegeix ${m === "grid" ? "una casella més" : "una xifra més"}. Cada longitud té dos intents; després de dos errors seguits, el test s'acaba. El millor resultat es desa en aquest dispositiu.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA};
+const HE: Strings = {
+  modes: { digits: "ספרות", backwards: "ספרות מהסוף", grid: "רצף משבצות" },
+  modeGroup: "סוג המבחן",
+  best: "שיא:",
+  length: "אורך",
+  lastTry: " · ניסיון אחרון",
+  unit: (m, n) => (m === "grid" ? (n === 1 ? "משבצת אחת" : `${n} משבצות`) : (n === 1 ? "ספרה אחת" : `${n} ספרות`)),
+  unitWord: (m) => (m === "grid" ? "משבצות" : "ספרות"),
+  cell: (n) => `משבצת ${n}`,
+  typeInOrder: "להקליד את הספרות באותו סדר",
+  typeReverse: "להקליד את הספרות בסדר הפוך",
+  check: "בדיקה",
+  tapInOrder: (d, t) => `לגעת במשבצות באותו סדר (${d}/${t})`,
+  intro: {
+    grid: "המשבצות נדלקות אחת אחרי השנייה. אחר כך נוגעים בהן באותו סדר.",
+    backwards: "הספרות מופיעות אחת אחרי השנייה. אחר כך מקלידים אותן הפוך: עבור 4 7 1 מקלידים 174.",
+    digits: "הספרות מופיעות אחת אחרי השנייה. אחר כך מקלידים אותן באותו סדר.",
+  },
+  start: "התחלה",
+  correct: "נכון!",
+  notQuite: "כמעט",
+  next: (w) => `הבא: ${w}.`,
+  sequenceWas: "הרצף היה",
+  cellsOrder: " (המשבצות ממוספרות משמאל לימין, מלמעלה למטה)",
+  oneMore: (w) => `. עוד ניסיון: ${w}.`,
+  cont: "המשך",
+  yourSpan: "טווח הזיכרון שלך",
+  tryAgain: "עוד פעם",
+  typical: {
+    digits: "רוב המבוגרים זוכרים 6–8 ספרות לפי הסדר.",
+    backwards: "מהסוף קשה יותר: רוב המבוגרים מצליחים עם 4–6 ספרות.",
+    grid: "במשימות רצף כאלה רוב המבוגרים חוזרים על 5–7 משבצות.",
+  },
+  note: (m) =>
+    `כל תשובה נכונה מוסיפה ${m === "grid" ? "עוד משבצת" : "עוד ספרה"}. לכל אורך יש שני ניסיונות; אחרי שתי טעויות ברצף המבחן נגמר. התוצאה הטובה ביותר נשמרת במכשיר הזה.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

@@ -497,7 +497,19 @@ const CA: Strings = {
   board: "Tauler de números. Mou les fitxes amb les fletxes.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA};
+const HE: Strings = {
+  score: "נקודות",
+  best: "שיא",
+  start: "התחלה",
+  newGame: "משחק חדש",
+  over: (s) => `אין יותר מהלכים · ${s} נקודות – שוב`,
+  won: "הגעת ל-2048!",
+  keepGoing: "להמשיך לשחק",
+  hint: "בעזרת החצים או בהחלקה דוחפים את כל האריחים בבת אחת. שני אריחים עם אותו מספר מתמזגים לאחד. כדאי לחשוב כמה מהלכים קדימה: להשאיר את האריח הגדול ביותר בפינה ולבנות סביבו.",
+  board: "לוח מספרים. מזיזים את האריחים בעזרת החצים.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

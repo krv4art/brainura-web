@@ -1182,7 +1182,42 @@ const CA: Support = {
     },
   ],
 };
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA };
+// עברית (05.12.2026): שמות הכפתורים כמו באפליקציה (premium.json / settings.json): "שחזור רכישות", "אזור מסוכן",
+// "איפוס ההתקדמות". נתיבי החנויות כפי שהם מופיעים בעברית ב-iOS וב-Google Play.
+const HE: Support = {
+  meta: { title: "תמיכה", description: "תמיכה ב-Brainura: אפשר לכתוב לנו במייל או לעיין בשאלות הנפוצות. ביטול מינוי, שחזור רכישות ומחיקת נתונים." },
+  h1: { before: "אנחנו כאן ", accent: "לעזור" },
+  lead: "רוב התשובות נמצאות למטה. אם התשובה שלך לא שם, כתבו לנו במייל: אנחנו עונים תוך יום עבודה.",
+  email: { title: "תמיכה במייל", body: "אפשר לכתוב לנו בכל זמן לכתובת שלמטה: אנחנו קוראים כל הודעה." },
+  faqTitle: "שאלות נפוצות",
+  items: [
+    {
+      q: "איך מבטלים את המינוי?",
+      a: "המינויים מנוהלים ב-App Store (iOS) וב-Google Play (Android). iPhone: הגדרות ← השם שלך ← מינויים ← Brainura ← ביטול המינוי. Android: Google Play ← סמל הפרופיל ← תשלומים ומינויים ← מינויים ← Brainura ← ביטול המינוי. Premium נשאר פעיל עד סוף התקופה ששולמה.",
+    },
+    {
+      q: "שילמתי על Premium אבל הוא לא עובד באפליקציה.",
+      a: `פותחים את מסך Premium באפליקציית Brainura ונוגעים ב"שחזור רכישות". אם זה לא עוזר, סוגרים את האפליקציה לגמרי ופותחים שוב. עדיין לא? כתבו ל-${SUPPORT_EMAIL} וצרפו את הקבלה על הרכישה: נסדר את זה תוך 24 שעות.`,
+    },
+    {
+      q: "אפשר להעביר את ההתקדמות בין iPhone ל-Android?",
+      a: "עדיין לא. ל-Brainura אין חשבונות, כך שההתקדמות נשארת במכשיר שבו נצברה. המינוי נקנה דרך Apple או Google, ולכן רכישה בפלטפורמה אחת לא עוברת אוטומטית לשנייה.",
+    },
+    {
+      q: "מה קורה לנתונים שלי כשמוחקים את האפליקציה?",
+      a: `כשמוחקים את האפליקציה, נמחק גם כל מה שנשמר במכשיר. כדי למחוק את ההתקדמות ולהשאיר את האפליקציה: הגדרות ← "אזור מסוכן" ← "איפוס ההתקדמות". כדי למחוק גם נתונים שסונכרנו לשרת שלנו, כתבו ל-${SUPPORT_EMAIL} עם הנושא "Data Deletion Request": נמחק אותם תוך 30 יום. מכיוון של-Brainura אין חשבונות, כדאי לציין את הכינוי שבו השתמשתם באפליקציה, אם יש: כך נמצא את הנתונים.`,
+    },
+    {
+      q: "איך מקבלים החזר כספי?",
+      a: "על החזרים של מינויים מחליטות Apple ו-Google ישירות: reportaproblem.apple.com (iOS) או play.google.com/store/account (Android). בדרך כלל מוחזרת תקופת החיוב שלא נוצלה. אנחנו עצמנו לא יכולים להחזיר כסף על רכישות ב-App Store או ב-Google Play.",
+    },
+    {
+      q: "האם Brainura מתאימה למבוגרים או לאנשים עם דמנציה?",
+      a: "Brainura היא אפליקציה לאימון ולהנאה, לא מכשיר רפואי. היא לא נועדה לאבחן, לטפל או לרפא הפרעות קוגניטיביות. אם הזיכרון או החשיבה מדאיגים אתכם, כדאי לדבר עם רופא.",
+    },
+  ],
+};
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

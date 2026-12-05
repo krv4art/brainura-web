@@ -629,7 +629,24 @@ const CA: Strings = {
   challenge: "Ho pots fer millor?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA};
+const HE: Strings = {
+  size: "קלפים:",
+  pairs: (n) => `${n} זוגות`,
+  moves: (n) => (n === 1 ? "מהלך אחד" : `${n} מהלכים`),
+  found: (d, t) => `זוגות ${d}/${t}`,
+  best: "שיא:",
+  start: "התחלה",
+  result: (m, s) => `${m} מהלכים · ${s} שנ' – שוב`,
+  hint: "הופכים את הקלפים שניים-שניים. תמונות זהות נשארות פתוחות, השאר נסגרים שוב. כדאי לזכור איפה כל תמונה ולנקות את הלוח בכמה שפחות מהלכים.",
+  card: "קלף",
+  sec: "שנ'",
+  name: "משחק זיכרון",
+  stat: (m, s) => `${m} מהלכים · ${s} שנ'`,
+  share: (m, s) => `משחק זיכרון: כל הזוגות ב-${m} מהלכים וב-${s} שניות 🧠 מישהו יכול יותר טוב?`,
+  challenge: "מישהו יכול יותר טוב?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

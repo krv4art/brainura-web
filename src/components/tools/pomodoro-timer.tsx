@@ -931,7 +931,33 @@ const CA: Strings = {
   note: "Funciona en aquesta pestanya fins i tot sense internet i sense registre. La configuració i el recompte d'avui es queden només al teu navegador.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA};
+const HE: Strings = {
+  phase: { focus: "ריכוז", short: "הפסקה קצרה", long: "הפסקה ארוכה" },
+  tab: { focus: "עבודה", short: "הפסקה", long: "הפסקה ארוכה" },
+  start: "התחלה",
+  pause: "השהיה",
+  resume: "המשך",
+  reset: "איפוס",
+  skip: "דילוג",
+  settings: "הגדרות",
+  done: "סיום",
+  focusMin: "עבודה, דקות",
+  shortMin: "הפסקה קצרה, דקות",
+  longMin: "הפסקה ארוכה, דקות",
+  longEvery: "הפסקה ארוכה אחרי",
+  sound: "צליל בסיום",
+  restore: "חזרה ל-25 / 5 / 15",
+  today: (n) => `פומודורו היום: ${n}`,
+  cycle: (i, n) => `פומודורו ${i}/${n}`,
+  ended: {
+    focus: "הפומודורו הסתיים. זמן להפסקה.",
+    short: "ההפסקה נגמרה. להתחיל את הפומודורו הבא?",
+    long: "ההפסקה הארוכה נגמרה. אפשר להתחיל סדרה חדשה.",
+  },
+  note: "עובד בלשונית הזו גם בלי אינטרנט ובלי הרשמה. ההגדרות והספירה של היום נשמרות רק בדפדפן שלך.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));
