@@ -1252,7 +1252,41 @@ const FA: Support = {
     },
   ],
 };
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA };
+// اردو (05.12.2026): بٹنوں کے نام ایپ کی طرح (premium.json / settings.json): «خریداری بحال کریں»، «خطرناک علاقہ»، «پیش رفت ری سیٹ»۔
+const UR: Support = {
+  meta: { title: "مدد", description: "Brainura کی مدد: ہمیں ای میل کریں یا عام سوالات دیکھیں۔ سبسکرپشن منسوخ کرنا، خریداری بحال کرنا اور ڈیٹا حذف کرنا۔" },
+  h1: { before: "ہم یہاں ہیں ", accent: "مدد کے لیے" },
+  lead: "زیادہ تر جوابات نیچے ہیں۔ اگر جواب نہ ملے تو ہمیں ای میل کریں: ہم ایک کاروباری دن میں جواب دیتے ہیں۔",
+  email: { title: "ای میل سے مدد", body: "جب چاہیں نیچے والے پتے پر لکھیں: ہم ہر پیغام پڑھتے ہیں۔" },
+  faqTitle: "اکثر پوچھے جانے والے سوالات",
+  items: [
+    {
+      q: "سبسکرپشن کیسے منسوخ کریں؟",
+      a: "سبسکرپشنز App Store (iOS) اور Google Play (Android) میں سنبھالی جاتی ہیں۔ iPhone: Settings ← آپ کا نام ← Subscriptions ← Brainura ← Cancel Subscription۔ Android: Google Play ← پروفائل تصویر ← ادائیگیاں اور سبسکرپشنز ← سبسکرپشنز ← Brainura ← سبسکرپشن منسوخ کریں۔ پریمیم ادا شدہ مدت کے آخر تک چلتا رہتا ہے۔",
+    },
+    {
+      q: "پریمیم خریدا لیکن ایپ میں کام نہیں کر رہا۔",
+      a: `Brainura ایپ میں پریمیم کا صفحہ کھولیں اور «خریداری بحال کریں» دبائیں۔ اگر کام نہ بنے تو ایپ پوری طرح بند کر کے دوبارہ کھولیں۔ پھر بھی نہیں؟ ${SUPPORT_EMAIL} پر خریداری کی رسید کے ساتھ لکھیں: ہم 24 گھنٹے میں ٹھیک کر دیں گے۔`,
+    },
+    {
+      q: "کیا iPhone اور Android کے درمیان پیش رفت منتقل ہو سکتی ہے؟",
+      a: "ابھی نہیں۔ Brainura میں اکاؤنٹ نہیں، اس لیے پیش رفت اسی آلے پر رہتی ہے جہاں جمع ہوئی۔ سبسکرپشن Apple یا Google سے خریدی جاتی ہے اور ایک پلیٹ فارم کی خریداری خود بخود دوسرے پر نہیں جاتی۔",
+    },
+    {
+      q: "ایپ ڈیلیٹ کرنے پر میرے ڈیٹا کا کیا ہوتا ہے؟",
+      a: `ایپ ہٹانے سے آلے پر محفوظ سب کچھ بھی مٹ جاتا ہے۔ اگر پیش رفت مٹانی ہے مگر ایپ رکھنی ہے: سیٹنگز ← «خطرناک علاقہ» ← «پیش رفت ری سیٹ»۔ اگر ہمارے سرور سے ہم آہنگ ڈیٹا بھی حذف کروانا ہے تو «Data Deletion Request» کے عنوان سے ${SUPPORT_EMAIL} پر لکھیں: ہم 30 دن میں حذف کر دیں گے۔ چونکہ Brainura میں اکاؤنٹ نہیں، اگر ایپ میں آپ کا کوئی نک نیم تھا تو وہ بھی لکھیں تاکہ ڈیٹا ڈھونڈا جا سکے۔`,
+    },
+    {
+      q: "رقم واپس کیسے ملے گی؟",
+      a: "سبسکرپشن کی رقم واپسی کا فیصلہ براہِ راست Apple اور Google کرتے ہیں: reportaproblem.apple.com (iOS) یا play.google.com/store/account (Android)۔ عام طور پر غیر استعمال شدہ مدت کی رقم واپس ہو جاتی ہے۔ ہم خود App Store یا Google Play کی خریداری واپس نہیں کر سکتے۔",
+    },
+    {
+      q: "کیا Brainura بزرگوں یا ڈیمنشیا کے مریضوں کے لیے موزوں ہے؟",
+      a: "Brainura ورزش اور تفریح کی ایپ ہے، طبی آلہ نہیں۔ یہ ذہنی بیماریوں کی تشخیص، علاج یا بہتری کے لیے نہیں بنی۔ اگر یادداشت یا سوچ کے بارے میں فکر ہے تو ڈاکٹر سے بات کریں۔",
+    },
+  ],
+};
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

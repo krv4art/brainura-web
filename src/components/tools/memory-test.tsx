@@ -1417,7 +1417,44 @@ const FA: Strings = {
     `هر پاسخ درست ${m === "grid" ? "یک خانه" : "یک رقم"} اضافه می‌کند. هر طول دو تلاش دارد؛ بعد از دو خطای پشت‌سرهم تست تمام می‌شود. بهترین نتیجه روی همین دستگاه ذخیره می‌شود.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA};
+const UR: Strings = {
+  modes: { digits: "ہندسے", backwards: "الٹے ہندسے", grid: "خانوں کی ترتیب" },
+  modeGroup: "ٹیسٹ کی قسم",
+  best: "ریکارڈ:",
+  length: "لمبائی",
+  lastTry: " · آخری کوشش",
+  unit: (m, n) => `${n} ${m === "grid" ? "خانے" : "ہندسے"}`,
+  unitWord: (m) => (m === "grid" ? "خانے" : "ہندسے"),
+  cell: (n) => `خانہ ${n}`,
+  typeInOrder: "ہندسے اسی ترتیب سے لکھیں",
+  typeReverse: "ہندسے الٹی ترتیب سے لکھیں",
+  check: "جانچیں",
+  tapInOrder: (d, t) => `خانے اسی ترتیب سے دبائیں (${d}/${t})`,
+  intro: {
+    grid: "خانے ایک ایک کر کے روشن ہوتے ہیں۔ پھر انہیں اسی ترتیب سے دبائیں۔",
+    backwards: "ہندسے ایک ایک کر کے آتے ہیں۔ پھر انہیں الٹا لکھیں: 4 7 1 کے لیے 174 لکھیں۔",
+    digits: "ہندسے ایک ایک کر کے آتے ہیں۔ پھر انہیں اسی ترتیب سے لکھیں۔",
+  },
+  start: "شروع کریں",
+  correct: "درست!",
+  notQuite: "تقریباً",
+  next: (w) => `اگلا: ${w}۔`,
+  sequenceWas: "ترتیب یہ تھی:",
+  cellsOrder: " (خانوں کے نمبر بائیں سے دائیں اور اوپر سے نیچے ہیں)",
+  oneMore: (w) => `۔ ایک اور کوشش: ${w}۔`,
+  cont: "جاری رکھیں",
+  yourSpan: "آپ کی یادداشت کی حد",
+  tryAgain: "دوبارہ کوشش کریں",
+  typical: {
+    digits: "زیادہ تر بالغ افراد 6 سے 8 ہندسے ترتیب سے یاد رکھتے ہیں۔",
+    backwards: "الٹا مشکل ہے: زیادہ تر بالغ افراد 4 سے 6 ہندسے دہراتے ہیں۔",
+    grid: "ایسے کاموں میں زیادہ تر بالغ افراد 5 سے 7 خانے دہراتے ہیں۔",
+  },
+  note: (m) =>
+    `ہر درست جواب ${m === "grid" ? "ایک خانہ" : "ایک ہندسہ"} بڑھاتا ہے۔ ہر لمبائی کی دو کوششیں ہیں؛ لگاتار دو غلطیوں کے بعد ٹیسٹ ختم۔ بہترین نتیجہ اسی آلے پر محفوظ رہتا ہے۔`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

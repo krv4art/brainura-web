@@ -464,7 +464,19 @@ const FA: Strings = {
   sec: "ث",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA};
+const UR: Strings = {
+  grid: "جدول:",
+  find: "تلاش کریں",
+  errors: (n) => `غلطیاں: ${n}`,
+  best: (n) => `ریکارڈ ${n}×${n}:`,
+  result: (secs, e) => `${secs} سیکنڈ · غلطیاں: ${e} – دوبارہ`,
+  start: (n) => `${n}×${n} شروع کریں`,
+  hint: (total) =>
+    `1 سے ${total} تک نمبر ترتیب سے دبائیں۔ نظر جدول کے بیچ میں رکھیں اور اگلا نمبر کنارے کی نظر سے ڈھونڈیں۔`,
+  sec: "سیکنڈ",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

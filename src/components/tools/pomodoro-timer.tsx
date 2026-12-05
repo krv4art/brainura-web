@@ -983,7 +983,33 @@ const FA: Strings = {
   note: "در همین زبانه حتی بدون اینترنت و بدون ثبت‌نام کار می‌کند. تنظیمات و شمارش امروز فقط در مرورگر شما می‌ماند.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA};
+const UR: Strings = {
+  phase: { focus: "ارتکاز", short: "مختصر وقفہ", long: "لمبا وقفہ" },
+  tab: { focus: "کام", short: "وقفہ", long: "لمبا وقفہ" },
+  start: "شروع کریں",
+  pause: "روکیں",
+  resume: "جاری رکھیں",
+  reset: "دوبارہ شروع",
+  skip: "چھوڑیں",
+  settings: "سیٹنگز",
+  done: "مکمل",
+  focusMin: "کام، منٹ",
+  shortMin: "مختصر وقفہ، منٹ",
+  longMin: "لمبا وقفہ، منٹ",
+  longEvery: "لمبا وقفہ اتنے کے بعد",
+  sound: "آخر میں آواز",
+  restore: "25 / 5 / 15 پر واپس",
+  today: (n) => `آج کے پومودورو: ${n}`,
+  cycle: (i, n) => `پومودورو ${i}/${n}`,
+  ended: {
+    focus: "پومودورو مکمل۔ وقفے کا وقت ہے۔",
+    short: "وقفہ ختم۔ اگلا پومودورو شروع کریں؟",
+    long: "لمبا وقفہ ختم۔ چاہیں تو نیا دور شروع کریں۔",
+  },
+  note: "اسی ٹیب میں انٹرنیٹ اور رجسٹریشن کے بغیر بھی چلتا ہے۔ سیٹنگز اور آج کی گنتی صرف آپ کے براؤزر میں رہتی ہیں۔",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

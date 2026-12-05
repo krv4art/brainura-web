@@ -915,7 +915,30 @@ const FA: Strings = {
   ms: "میلی‌ثانیه",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA};
+const UR: Strings = {
+  colors: {
+    red: { label: "لال", hotkey: "1" },
+    green: { label: "ہرا", hotkey: "2" },
+    blue: { label: "نیلا", hotkey: "3" },
+    yellow: { label: "پیلا", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "رنگوں کے نام رنگین سیاہی سے لکھے ہیں۔ ",
+    "سیاہی کے رنگ",
+    ` پر کلک کریں، لفظ پر نہیں۔ ${n} الفاظ، جتنی تیزی اور درستی سے ہو سکے۔ کی بورڈ: ${keys}۔`,
+  ],
+  start: "اسٹروپ ٹیسٹ شروع کریں",
+  effect: "آپ کا اسٹروپ اثر",
+  matching: "ہم آہنگ",
+  mismatched: "غیر ہم آہنگ",
+  accuracy: "درستگی",
+  again: "دوبارہ کوشش کریں",
+  explain: "اسٹروپ اثر بتاتا ہے کہ جب لفظ اور سیاہی کا رنگ میل نہیں کھاتے تو جواب کتنا سست ہو جاتا ہے۔ صرف درست جواب گنے جاتے ہیں۔",
+  smallest: "اب تک آپ کا سب سے چھوٹا اثر:",
+  ms: "ملی سیکنڈ",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -663,7 +663,24 @@ const FA: Strings = {
   challenge: "شما بهتر می‌توانید؟",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA};
+const UR: Strings = {
+  size: "کارڈز:",
+  pairs: (n) => `${n} جوڑیاں`,
+  moves: (n) => `${n} چالیں`,
+  found: (d, t) => `جوڑیاں ${d}/${t}`,
+  best: "ریکارڈ:",
+  start: "شروع کریں",
+  result: (m, s) => `${m} چالیں · ${s} سیکنڈ – دوبارہ`,
+  hint: "کارڈز دو دو کر کے پلٹیں۔ ایک جیسی تصویریں کھلی رہتی ہیں، باقی پھر بند ہو جاتی ہیں۔ ہر تصویر کی جگہ یاد رکھیں اور کم سے کم چالوں میں میز صاف کریں۔",
+  card: "کارڈ",
+  sec: "سیکنڈ",
+  name: "میموری گیم",
+  stat: (m, s) => `${m} چالیں · ${s} سیکنڈ`,
+  share: (m, s) => `میموری گیم: تمام جوڑیاں ${m} چالوں اور ${s} سیکنڈ میں 🧠 کیا آپ اس سے بہتر کر سکتے ہیں؟`,
+  challenge: "کیا آپ اس سے بہتر کر سکتے ہیں؟",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

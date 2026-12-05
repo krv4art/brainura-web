@@ -521,7 +521,19 @@ const FA: Strings = {
   board: "صفحه‌ی اعداد. کاشی‌ها را با کلیدهای جهت‌نما حرکت دهید.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA};
+const UR: Strings = {
+  score: "اسکور",
+  best: "ریکارڈ",
+  start: "شروع کریں",
+  newGame: "نیا گیم",
+  over: (s) => `کوئی چال باقی نہیں · ${s} پوائنٹ – دوبارہ`,
+  won: "2048 بن گیا!",
+  keepGoing: "کھیل جاری رکھیں",
+  hint: "تیر والی کیز یا انگلی سرکا کر تمام ٹائلیں ایک ساتھ دھکیلیں۔ ایک جیسے نمبر والی دو ٹائلیں مل کر ایک ہو جاتی ہیں۔ چند چالیں آگے سوچیں: سب سے بڑی ٹائل کونے میں رکھیں اور اس کے گرد بنائیں۔",
+  board: "نمبروں کا بورڈ۔ ٹائلیں تیر والی کیز سے چلائیں۔",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",
