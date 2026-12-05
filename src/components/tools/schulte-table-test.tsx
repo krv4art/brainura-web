@@ -404,7 +404,19 @@ const MS: Strings = {
     `Sentuh nombor 1 hingga ${total} mengikut urutan. Pastikan pandangan di tengah jadual dan cari nombor seterusnya dengan penglihatan periferi.`,
   sec: "s",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS};
+// العربية (05.12.2026): الاسم كما في التطبيق «جدول شولته»؛ «ث» — اختصار الثانية.
+const AR: Strings = {
+  grid: "الجدول:",
+  find: "ابحث عن",
+  errors: (n) => `الأخطاء: ${n}`,
+  best: (n) => `أفضل نتيجة ${n}×${n}:`,
+  result: (secs, e) => `${secs} ث · الأخطاء: ${e} — العب مجددًا`,
+  start: (n) => `ابدأ ${n}×${n}`,
+  hint: (total) =>
+    `انقر على الأرقام من 1 إلى ${total} بالترتيب. حاول أن تُبقي نظرك في وسط الجدول وأن تجد الرقم التالي بالرؤية المحيطية.`,
+  sec: "ث",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
@@ -474,7 +486,7 @@ export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
             {s}×{s}
           </button>
         ))}
-        <span className="ml-auto text-sm tabular-nums text-[var(--color-text-secondary)]" aria-live="polite">
+        <span className="ms-auto text-sm tabular-nums text-[var(--color-text-secondary)]" aria-live="polite">
           {running ? <>{tx.find} <strong className="text-[var(--color-text)]">{next}</strong> · {secs} {tx.sec} · {tx.errors(errors)}</> : best !== null ? <>{tx.best(size)} <strong className="text-[var(--color-text)]">{best} {tx.sec}</strong></> : null}
         </span>
       </div>

@@ -12,6 +12,7 @@ import { pluralLv } from "@/lib/plural-lv";
 import { pluralLt } from "@/lib/plural-lt";
 import { pluralSl } from "@/lib/plural-sl";
 import { countRo } from "@/lib/plural-ro";
+import { countAr } from "@/lib/plural-ar";
 import { pluralCs } from "@/lib/plural-cs";
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
@@ -1224,7 +1225,51 @@ const MS: Strings = {
   note: (m) =>
     `Setiap jawapan betul menambah ${m === "grid" ? "satu petak lagi" : "satu nombor lagi"}. Setiap panjang ada dua cubaan; selepas dua kesilapan berturut-turut ujian tamat. Keputusan terbaik disimpan pada peranti ini.`,
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS};
+// العربية (05.12.2026): في الصفحة RTL تُرقَّم خلايا الشبكة من اليمين إلى اليسار (الشبكة تنعكس مع اتجاه الصفحة)،
+// والتسلسل في الإجابة يُعرض LTR (dir="ltr" أدناه) ليطابق ما كُتب في الحقل.
+const arUnit = (m: Mode, n: number) =>
+  m === "grid" ? countAr(n, "خانة واحدة", "خانتان", "خانات", "خانة") : countAr(n, "رقم واحد", "رقمان", "أرقام", "رقمًا");
+const AR: Strings = {
+  modes: { digits: "أرقام", backwards: "أرقام بالعكس", grid: "خانات الشبكة" },
+  modeGroup: "نوع الاختبار",
+  best: "أفضل نتيجة:",
+  length: "الطول",
+  lastTry: " · المحاولة الأخيرة",
+  unit: (m, n) => arUnit(m, n),
+  unitWord: (m, n) => {
+    const few = n % 100 >= 3 && n % 100 <= 10;
+    if (m === "grid") return few ? "خانات" : "خانة";
+    return few ? "أرقام" : n >= 11 ? "رقمًا" : "رقم";
+  },
+  cell: (n) => `الخانة ${n}`,
+  typeInOrder: "اكتب الأرقام بالترتيب نفسه",
+  typeReverse: "اكتب الأرقام بالترتيب المعكوس",
+  check: "تحقّق",
+  tapInOrder: (d, t) => `اضغط الخانات بالترتيب نفسه (${d}/${t})`,
+  intro: {
+    grid: "تضيء الخانات واحدة بعد الأخرى. ثم اضغط عليها بالترتيب نفسه.",
+    backwards: "تظهر الأرقام واحدًا تلو الآخر. ثم اكتبها بالعكس: إذا ظهر 4 ثم 7 ثم 1، فاكتب 174.",
+    digits: "تظهر الأرقام واحدًا تلو الآخر. ثم اكتبها بالترتيب نفسه.",
+  },
+  start: "ابدأ",
+  correct: "صحيح!",
+  notQuite: "ليس تمامًا",
+  next: (w) => `التالي: ${w}.`,
+  sequenceWas: "كان التسلسل",
+  cellsOrder: " (الخانات مرقّمة من اليمين إلى اليسار ومن الأعلى إلى الأسفل)",
+  oneMore: (w) => `. محاولة أخرى مع ${w}.`,
+  cont: "متابعة",
+  yourSpan: "مدى ذاكرتك",
+  tryAgain: "حاول مجددًا",
+  typical: {
+    digits: "يتذكّر معظم البالغين من 6 إلى 8 أرقام بالترتيب.",
+    backwards: "التكرار بالعكس أصعب: يتذكّر معظم البالغين من 4 إلى 6 أرقام.",
+    grid: "في مهام التسلسل المشابهة، يكرّر معظم البالغين من 5 إلى 7 خانات.",
+  },
+  note: (m) =>
+    `كل إجابة صحيحة تضيف ${m === "grid" ? "خانة واحدة" : "رقمًا واحدًا"}. لكل طول محاولتان، وينتهي الاختبار بعد خطأين متتاليين. تُحفظ أفضل نتيجة على هذا الجهاز.`,
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];
@@ -1357,7 +1402,7 @@ export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
             {t.modes[m.key]}
           </button>
         ))}
-        <span className="ml-auto text-sm tabular-nums text-[var(--color-text-secondary)]" aria-live="polite">
+        <span className="ms-auto text-sm tabular-nums text-[var(--color-text-secondary)]" aria-live="polite">
           {phase === "idle" || phase === "done"
             ? best !== null && <>{t.best} <strong className="text-[var(--color-text)]">{t.unit(mode, best)}</strong></>
             : <>{t.length} <strong className="text-[var(--color-text)]">{len}</strong>{strike && t.lastTry}</>}
@@ -1447,7 +1492,7 @@ export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
                 <p className="max-w-xs text-sm text-[var(--color-text-secondary)]">
                   {lastOk
                     ? t.next(t.unit(mode, len + 1))
-                    : <>{t.sequenceWas} <strong className="tabular-nums text-[var(--color-text)]">{shownSeq}</strong>{mode === "grid" ? t.cellsOrder : ""}{t.oneMore(t.unit(mode, len))}</>}
+                    : <>{t.sequenceWas} <strong dir="ltr" className="tabular-nums text-[var(--color-text)]">{shownSeq}</strong>{mode === "grid" ? t.cellsOrder : ""}{t.oneMore(t.unit(mode, len))}</>}
                 </p>
                 <button ref={contRef} type="button" onClick={next} className="btn-gradient rounded-full px-8 py-3 font-bold text-white">
                   {t.cont}

@@ -73,7 +73,7 @@ export function SiteHeader({ lang = "en", sections }: { lang?: Locale; sections?
           )}
           <a
             href={landing ? "/#download" : playUrl(`${lang}-header`, "seo", lang)}
-            className="btn-gradient ml-2 inline-flex items-center justify-center rounded-full px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:opacity-90"
+            className="btn-gradient ms-2 inline-flex items-center justify-center rounded-full px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:opacity-90"
           >
             {t.download}
           </a>

@@ -100,3 +100,6 @@ body {
   background-clip: text;
   color: transparent;
 }
+
+/* RTL (ar, дальше fa/ur): разрядка ломает соединение арабских букв — у связного письма её не бывает. */
+html[dir="rtl"] [class*="tracking-"] { letter-spacing: normal; }

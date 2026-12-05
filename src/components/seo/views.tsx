@@ -56,7 +56,7 @@ export function TopicHubView({ topic, t, lang }: { topic: TopicKey; t: TopicText
           >
             <h2 className="text-xl font-bold text-[var(--color-text)]">{a.h1}</h2>
             <p className="mt-2 text-sm text-[var(--color-text-secondary)]">{a.blurb}</p>
-            <ArrowRight className="mt-3 h-4 w-4 text-[var(--color-primary)]" aria-hidden="true" />
+            <ArrowRight className="mt-3 h-4 w-4 text-[var(--color-primary)] rtl:-scale-x-100" aria-hidden="true" />
           </Link>
         ))}
       </div>
@@ -291,7 +291,7 @@ function Cards({ section, lang }: { section: SectionKey; lang: Locale }) {
           <h3 className="text-xl font-bold text-[var(--color-text)]">{p.name}</h3>
           <p className="mt-2 flex-1 text-sm leading-relaxed text-[var(--color-text-secondary)]">{p.blurb}</p>
           <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-[var(--color-primary)]">
-            {cta} <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" aria-hidden="true" />
+            {cta} <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" aria-hidden="true" />
           </span>
         </Link>
       ))}

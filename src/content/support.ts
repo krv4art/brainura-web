@@ -1076,7 +1076,43 @@ const MS: Support = {
     },
   ],
 };
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS };
+// العربية (05.12.2026): أسماء الأزرار كما في واجهة التطبيق بالعربية (settings.json / premium.json):
+// «استعادة المشتريات»، «منطقة الخطر»، «إعادة ضبط التقدم». مسارات المتاجر — كما تظهر بالعربية في iOS وGoogle Play.
+const AR: Support = {
+  meta: { title: "الدعم", description: "دعم Brainura: راسلنا بالبريد الإلكتروني أو اقرأ الأسئلة الشائعة. إلغاء الاشتراك، واستعادة المشتريات، وحذف البيانات." },
+  h1: { before: "نحن هنا ", accent: "لمساعدتك" },
+  lead: "ستجد معظم الإجابات أدناه. وإن لم تجد ما تبحث عنه فراسلنا بالبريد الإلكتروني، ونردّ خلال يوم عمل واحد.",
+  email: { title: "الدعم عبر البريد الإلكتروني", body: "راسلنا في أي وقت على العنوان أدناه، فنحن نقرأ كل رسالة." },
+  faqTitle: "أسئلة شائعة",
+  items: [
+    {
+      q: "كيف ألغي الاشتراك؟",
+      a: "يُدار الاشتراك في App Store (iOS) وGoogle Play (Android). على iPhone: الإعدادات ← اسمك ← الاشتراكات ← Brainura ← إلغاء الاشتراك. على Android: Google Play ← رمز الملف الشخصي ← الدفعات والاشتراكات ← الاشتراكات ← Brainura ← إلغاء الاشتراك. يبقى Premium فعّالًا حتى نهاية الفترة المدفوعة.",
+    },
+    {
+      q: "دفعت مقابل Premium لكنه لا يعمل في التطبيق.",
+      a: `افتح شاشة Premium في تطبيق Brainura واضغط «استعادة المشتريات». إن لم ينجح ذلك فأغلق التطبيق تمامًا وافتحه من جديد. ما زال لا يعمل؟ راسلنا على ${SUPPORT_EMAIL} وأرفق إيصال الشراء، وسنحل المشكلة خلال 24 ساعة.`,
+    },
+    {
+      q: "هل يمكن نقل التقدّم بين iPhone وAndroid؟",
+      a: "ليس بعد. لا توجد حسابات في Brainura، لذلك يبقى التقدّم على الجهاز الذي جمعته عليه. والاشتراك يُشترى عبر Apple أو Google، فلا ينتقل الشراء من منصة إلى أخرى تلقائيًا.",
+    },
+    {
+      q: "ماذا يحدث لبياناتي إذا حذفت التطبيق؟",
+      a: `عند حذف التطبيق يُحذف كل ما حُفظ على الجهاز. وإن أردت مسح التقدّم مع إبقاء التطبيق فافتح الإعدادات ← «منطقة الخطر» ← «إعادة ضبط التقدم». وإن أردت أيضًا حذف البيانات المتزامنة مع خادمنا فراسلنا على ${SUPPORT_EMAIL} بعنوان «Data Deletion Request»، وسنحذفها خلال 30 يومًا. ولأن Brainura بلا حسابات، اذكر الاسم المستعار الذي تستخدمه في التطبيق إن وُجد، فبه نجد بياناتك.`,
+    },
+    {
+      q: "كيف أسترد أموالي؟",
+      a: "تقرّر Apple وGoogle استرداد مبلغ الاشتراك مباشرة: reportaproblem.apple.com (iOS) أو play.google.com/store/account (Android). عادةً يُستردّ مبلغ الفترة غير المستخدمة. لا يمكننا نحن استرداد مشتريات تمت في App Store أو Google Play.",
+    },
+    {
+      q: "هل يناسب Brainura كبار السن أو المصابين بالخرف؟",
+      a: "Brainura تطبيق للتدريب والتسلية، وليس أداة طبية. ولا يهدف إلى تشخيص الاضطرابات المعرفية أو علاجها أو الشفاء منها. إذا كانت ذاكرتك أو تفكيرك يقلقانك فتحدّث مع الطبيب.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

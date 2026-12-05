@@ -485,7 +485,22 @@ const MS: Strings = {
   deviceNote: "Peranti anda menambah kelewatan sendiri. Jadi bandingkan masa anda pada peranti yang sama, bukan dengan keputusan orang lain.",
   ms: "ms",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS};
+// العربية (05.12.2026): «مللي ثانية» كاملة — اختصار مستقر في العربية غير شائع.
+const AR: Strings = {
+  idle: ["اختبار سرعة رد الفعل", "انقر أو المس هنا (أو اضغط مفتاح المسافة) للبدء. انتظر اللون الأخضر، ثم انقر بأسرع ما يمكنك."],
+  wait: "انتظر الأخضر…",
+  go: "انقر!",
+  early: ["مبكر جدًا!", "نقرت قبل أن يتحول اللون إلى الأخضر. انقر لإعادة هذه الجولة."],
+  shown: (a, t) => `المحاولة ${a} من ${t}. انقر للمتابعة.`,
+  doneTitle: (avg) => `المتوسط ${avg} مللي ثانية`,
+  doneSub: "انقر لتحاول مجددًا.",
+  bestAvg: "أفضل متوسط لك:",
+  fastest: "الأسرع:",
+  slowest: "الأبطأ:",
+  deviceNote: "جهازك يضيف تأخيرًا خاصًا به، لذا قارن نتائجك على الجهاز نفسه بدل مقارنتها بنتائج الآخرين.",
+  ms: "مللي ثانية",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
@@ -581,7 +596,7 @@ export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
             {times[i] ? `${times[i]} ${tx.ms}` : `#${i + 1}`}
           </span>
         ))}
-        {best !== null && <span className="ml-auto">{tx.bestAvg} <strong className="text-[var(--color-text)]">{best} {tx.ms}</strong></span>}
+        {best !== null && <span className="ms-auto">{tx.bestAvg} <strong className="text-[var(--color-text)]">{best} {tx.ms}</strong></span>}
       </div>
       {phase === "done" && (
         <p className="mt-3 text-sm text-[var(--color-text-secondary)]">

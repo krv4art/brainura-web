@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Manrope } from "next/font/google";
+import { Cairo, Manrope } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SiteAnalytics } from "@/components/site-analytics";
 import { SiteHeader } from "@/components/site-header";
@@ -18,6 +18,10 @@ const manrope = Manrope({
   variable: "--font-manrope",
   display: "swap",
 });
+
+// RTL-языки (ar; дальше fa, ur): Cairo — тот же шрифт, что в приложении (покрывает арабицу и латиницу).
+// preload: false — файлы шрифта качаются только на страницах, где он реально задан.
+const cairo = Cairo({ subsets: ["arabic", "latin"], variable: "--font-cairo", display: "swap", preload: false });
 
 export const dynamicParams = false;
 
@@ -41,8 +45,14 @@ export default async function LangLayout({ children, params }: { children: React
   const { lang } = await params;
   if (!isLocale(lang) || !subdomainLocales().includes(lang)) notFound();
   const sections = sectionsAvailable(lang);
+  const rtl = LOCALES[lang].dir === "rtl";
   return (
-    <html lang={LOCALES[lang].hreflang} className={`${manrope.variable} h-full antialiased`}>
+    <html
+      lang={LOCALES[lang].hreflang}
+      dir={rtl ? "rtl" : undefined}
+      className={`${manrope.variable} ${rtl ? cairo.variable : ""} h-full antialiased`}
+      style={rtl ? ({ "--font-sans": "var(--font-cairo), system-ui, sans-serif" } as React.CSSProperties) : undefined}
+    >
       <body className="min-h-full flex flex-col">
         <SiteHeader lang={lang} sections={sections} />
         <main className="flex-1">{children}</main>

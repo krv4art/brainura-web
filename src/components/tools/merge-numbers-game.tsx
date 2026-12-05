@@ -461,7 +461,19 @@ const MS: Strings = {
   hint: "Dengan kekunci anak panah atau leretan, anda menolak semua jubin serentak. Dua jubin dengan nombor yang sama bercantum menjadi satu. Fikir beberapa langkah ke depan: simpan jubin terbesar di sudut dan bina di sekelilingnya.",
   board: "Papan nombor. Tolak jubin dengan kekunci anak panah.",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS};
+// العربية (05.12.2026): «نقطة» — كلمة النتيجة في الألعاب؛ بعد الرقم صيغة مختصرة «${s} نقطة» مقبولة في الواجهات.
+const AR: Strings = {
+  score: "النقاط",
+  best: "الأفضل",
+  start: "ابدأ",
+  newGame: "لعبة جديدة",
+  over: (s) => `لا حركات متبقية · النتيجة ${s} — العب مجددًا`,
+  won: "وصلت إلى 2048!",
+  keepGoing: "تابع اللعب",
+  hint: "بأسهم لوحة المفاتيح أو بالسحب تحرّك كل المربعات دفعة واحدة. يندمج مربعان يحملان الرقم نفسه في مربع واحد. خطّط لبضع حركات مقدمًا: أبقِ أكبر مربع في زاوية وابنِ حوله.",
+  board: "لوحة الأرقام. حرّك المربعات بأسهم لوحة المفاتيح.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",
@@ -555,14 +567,15 @@ export function MergeNumbersGame({ lang = "en" }: { lang?: Locale }) {
           <button
             type="button"
             onClick={start}
-            className="ml-auto rounded-full border border-[var(--color-border)] bg-white px-3 py-1 text-sm font-semibold text-[var(--color-text)]"
+            className="ms-auto rounded-full border border-[var(--color-border)] bg-white px-3 py-1 text-sm font-semibold text-[var(--color-text)]"
           >
             {tx.newGame}
           </button>
         )}
       </div>
 
-      <div className="relative mx-auto mt-4 w-full max-w-[440px]">
+      {/* RTL: поле всегда слева направо — иначе стрелки и свайпы двигали бы плитки зеркально. */}
+      <div dir="ltr" className="relative mx-auto mt-4 w-full max-w-[440px]">
         <div
           ref={boardRef}
           tabIndex={0}

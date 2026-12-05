@@ -14,6 +14,7 @@ import { pluralRu } from "@/lib/plural-ru";
 import { useState } from "react";
 import type { Locale } from "@/lib/i18n";
 import { pluralPl } from "@/lib/plural-pl";
+import { countAr } from "@/lib/plural-ar";
 
 interface Question {
   q: string;
@@ -1136,7 +1137,43 @@ const MS: Strings = {
     { q: "Tahun cahaya ialah unit …", options: ["masa", "jarak", "kelajuan", "kecerahan"], answer: 1 },
   ],
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS};
+// العربية (05.12.2026): العملة — الريال والهللة (السوق الأكبر: السعودية)؛ اسم البنت «سارة»، والإخوة «ربيع وصيف وخريف».
+const arAns = (d: number) => countAr(d, "إجابة واحدة", "إجابتين", "إجابات", "إجابة");
+const AR: Strings = {
+  title: "جرّبه على نفسك: خمّن نتيجتك أولًا",
+  intro: "عشرة أسئلة قصيرة في المنطق والثقافة العامة. قبل أن تبدأ، توقّع كم إجابة صحيحة ستحصل عليها. في النهاية سترى الفرق بين توقّعك ونتيجتك.",
+  start: "ابدأ",
+  estimateQ: "كم سؤالًا من الأسئلة العشرة تظن أنك ستجيب عنه إجابة صحيحة؟",
+  estimateHint: "اختر رقمًا. لا يوجد تخمين خاطئ.",
+  progress: (i, n) => `السؤال ${i} من ${n}`,
+  resultTitle: "توقّعك مقابل نتيجتك",
+  guessed: "توقّعت",
+  scored: "حصلت على",
+  verdict: {
+    over: (d) => `بالغت في تقدير نفسك بفارق ${arAns(d)}.`,
+    under: (d) => `قلّلت من تقدير نفسك بفارق ${arAns(d)}.`,
+    close: "كان توقّعك قريبًا من نتيجتك بفارق إجابة واحدة على الأكثر. هذه معايرة جيدة.",
+  },
+  why: "اختبار واحد لا يقول الكثير عنك: التأثير يصف متوسطات لدى عدد كبير من الناس، وعشرة أسئلة مقياس غير دقيق. الفائدة الحقيقية هي عادة مقارنة شعورك بالثقة بالنتيجة الفعلية.",
+  review: "الإجابات",
+  yourAnswer: "إجابتك",
+  correct: "الصحيح",
+  again: "أعد الاختبار",
+  privacy: "لا تُرسَل إجاباتك ولا تُحفظ في أي مكان.",
+  questions: [
+    { q: "ثمن دفتر وقلم معًا 1.10 ريال. الدفتر أغلى من القلم بريال واحد. كم ثمن القلم؟", options: ["10 هللات", "5 هللات", "هللة واحدة", "15 هللة"], answer: 1 },
+    { q: "5 طابعات تطبع 5 صفحات في 5 دقائق. كم تحتاج 100 طابعة لطباعة 100 صفحة؟", options: ["100 دقيقة", "20 دقيقة", "5 دقائق", "دقيقة واحدة"], answer: 2 },
+    { q: "بقعة من الطحالب على بحيرة يتضاعف حجمها كل يوم، وتغطي البحيرة كلها في اليوم 48. في أي يوم غطّت نصف البحيرة؟", options: ["اليوم 24", "اليوم 47", "اليوم 36", "اليوم 46"], answer: 1 },
+    { q: "أي كوكب هو الأقرب إلى الشمس؟", options: ["الزهرة", "المريخ", "عطارد", "الأرض"], answer: 2 },
+    { q: "«كل الورود أزهار. بعض الأزهار تذبل بسرعة. إذن بعض الورود تذبل بسرعة.» هل الاستنتاج صحيح بالضرورة؟", options: ["نعم، صحيح حتمًا", "لا، لا يلزم منه", "في الصيف فقط", "نعم، إذا كانت الورود كثيرة"], answer: 1 },
+    { q: "ما الرقم التالي: 2، 6، 12، 20، 30، …؟", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "أم سارة لديها أربعة أولاد: ربيع وصيف وخريف. ما اسم الرابع؟", options: ["شتاء", "سارة", "موسم", "لا يمكن معرفته"], answer: 1 },
+    { q: "تشير الساعة إلى 3:15. كم الزاوية بين عقرب الساعات وعقرب الدقائق؟", options: ["0°", "7.5°", "15°", "30°"], answer: 1 },
+    { q: "عملة نقدية عادلة وقعت على الوجه («صورة») خمس مرات متتالية. ما احتمال أن تقع على الوجه في الرمية التالية؟", options: ["أقل من 50%", "50% تمامًا", "أكثر من 50%", "نحو 3%"], answer: 1 },
+    { q: "السنة الضوئية وحدة لقياس…", options: ["الزمن", "المسافة", "السرعة", "السطوع"], answer: 1 },
+  ],
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 
@@ -1162,7 +1199,7 @@ export function SelfEstimateQuiz({ lang = "en" }: { lang?: Locale }) {
     setStep("estimate");
   }
 
-  const chip = "rounded-2xl border border-[var(--color-border)] bg-white px-4 py-3 text-left font-semibold text-[var(--color-text)] transition hover:border-[var(--color-primary)]";
+  const chip = "rounded-2xl border border-[var(--color-border)] bg-white px-4 py-3 text-start font-semibold text-[var(--color-text)] transition hover:border-[var(--color-primary)]";
 
   return (
     <div className="rounded-3xl border border-[var(--color-primary)]/20 bg-[var(--color-surface)] p-5 sm:p-6">
@@ -1241,7 +1278,7 @@ export function SelfEstimateQuiz({ lang = "en" }: { lang?: Locale }) {
           <p className="mt-2 text-sm text-[var(--color-text-secondary)]">{t.why}</p>
           <details className="mt-4 rounded-2xl bg-white p-4">
             <summary className="cursor-pointer font-semibold text-[var(--color-text)]">{t.review}</summary>
-            <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm text-[var(--color-text-secondary)]">
+            <ol className="mt-3 list-decimal space-y-2 ps-5 text-sm text-[var(--color-text-secondary)]">
               {qs.map((q, k) => (
                 <li key={k}>
                   {q.q}{" "}

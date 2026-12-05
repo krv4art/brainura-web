@@ -25,7 +25,7 @@ export function SupportView({ lang = "en" }: { lang?: Locale }) {
               <polyline points="22,6 12,13 2,6" />
             </svg>
           </div>
-          <div className="flex-1 text-center sm:text-left">
+          <div className="flex-1 text-center sm:text-start">
             <h2 className="text-xl font-bold text-[var(--color-text)]">{S.email.title}</h2>
             <p className="mt-1 text-sm text-[var(--color-text-secondary)]">{S.email.body}</p>
             <a

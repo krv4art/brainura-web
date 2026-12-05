@@ -15,6 +15,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
 import { loadBest, saveBest } from "./storage";
+import { countAr } from "@/lib/plural-ar";
 
 interface Question {
   q: string;
@@ -1370,7 +1371,100 @@ const SL_READING: ReadingLocale = {
   strings: SL_STRINGS,
 };
 
-const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING, nl: NL_READING , ja: EN_READING, tr: TR_READING, cs: EN_READING, sv: SV_READING, ro: EN_READING, hu: EN_READING, el: EN_READING, id: EN_READING, vi: EN_READING, da: EN_READING, nb: EN_READING, fi: FI_READING, sk: EN_READING, hr: EN_READING, bg: EN_READING, sr: EN_READING, sl: SL_READING, lt: EN_READING, lv: EN_READING, et: EN_READING, ms: EN_READING};
+// العربية (05.12.2026): نصوص مكتوبة بالعربية (لا مترجمة)، والحقائق كما في اللغات الأخرى. الكلمة في العربية أكثف من
+// الإنجليزية (حروف العطف والجر وأداة التعريف تتصل بالكلمة)، لذا عدد الكلمات أقل لنص بالحجم نفسه.
+const AR_PASSAGES: Passage[] = [
+  {
+    key: "bees",
+    label: "النحل",
+    title: "رقصة النحل",
+    paragraphs: [
+      "حين تعثر النحلة العاملة على مرج مليء بالأزهار لا تحتفظ باكتشافها لنفسها. تعود إلى الخلية وترقص على قرص الشمع رقصة تخبر أخواتها إلى أين يطرن. فكّ العالم النمساوي كارل فون فريش معنى هذه الرقصة، ونال عنها جائزة نوبل في الطب عام 1973.",
+      "إذا كانت الأزهار قريبة من الخلية رقصت النحلة في دائرة. أما إذا كان الغذاء بعيدًا فتنتقل إلى الرقصة الاهتزازية: تمشي خطًا مستقيمًا قصيرًا وهي تهز بطنها يمينًا ويسارًا، ثم تعود في قوس إلى نقطة البداية وتكرر ذلك.",
+      "اتجاه الخط المستقيم يدل على مكان الغذاء. الصعود مباشرة إلى أعلى القرص يعني «طيري نحو الشمس»، والميل أربعين درجة إلى اليمين يعني «طيري بزاوية أربعين درجة يمين الشمس». ومدة الاهتزاز تدل على المسافة: كلما طال الاهتزاز كانت الأزهار أبعد.",
+      "ولأن الشمس تتحرك في السماء، تصحّح النحلات الاتجاه باستمرار. وتحمل الراقصة على جسمها رائحة الأزهار أيضًا، فتساعد الأخريات على معرفة المرج الصحيح.",
+    ],
+    questions: [
+      { q: "ماذا يخبر اتجاه الخط المستقيم في الرقصة؟", options: ["كم يبعد الغذاء", "اتجاه الغذاء بالنسبة إلى الشمس", "كمية الرحيق في الأزهار", "عدد النحلات التي يجب أن تطير"], answer: 1 },
+      { q: "كيف تخبر الرقصة أن الأزهار بعيدة؟", options: ["ترقص النحلة أسرع", "يعلو طنين النحلة", "يطول الاهتزاز", "تدور النحلة في الاتجاهين"], answer: 2 },
+      { q: "ما الذي يساعد، إلى جانب الاتجاه، على إيجاد المرج الصحيح؟", options: ["رائحة الأزهار على الراقصة", "لون جناحيها", "صوت عالٍ", "آثار على قرص الشمع"], answer: 0 },
+    ],
+  },
+  {
+    key: "leap",
+    label: "السنة الكبيسة",
+    title: "لماذا توجد سنوات كبيسة",
+    paragraphs: [
+      "تستغرق السنة التي تتعاقب فيها الفصول نحو 365.2422 يومًا، لا 365 يومًا بالضبط. يبدو ربع اليوم الزائد أمرًا صغيرًا، لكن تقويمًا بلا تصحيح كان سيتأخر عن الطبيعة يومًا كاملًا كل أربع سنوات تقريبًا.",
+      "في عام 46 قبل الميلاد وضع يوليوس قيصر قاعدة بسيطة: يُضاف يوم واحد كل أربع سنوات. فصار متوسط السنة 365.25 يومًا، أي أطول من اللازم بنحو إحدى عشرة دقيقة. وبحلول القرن السادس عشر كان الاعتدال الربيعي قد انزاح عشرة أيام تقريبًا.",
+      "في عام 1582 أجرى البابا غريغوريوس الثالث عشر إصلاحًا: حُذفت عشرة أيام من شهر أكتوبر، وشُدّدت القاعدة. فالسنوات التي تقبل القسمة على مئة لا تكون كبيسة إلا إذا قبلت القسمة على أربعمئة أيضًا. لذلك لم تكن سنة 1900 كبيسة، بينما كانت سنة 2000 كبيسة.",
+      "يبلغ متوسط السنة الغريغورية 365.2425 يومًا. ولا يختلف عن السنة الحقيقية إلا بنحو 26 ثانية في العام، وهو فرق لا يتراكم ليصبح يومًا كاملًا إلا بعد نحو ثلاثة آلاف سنة.",
+    ],
+    questions: [
+      { q: "لماذا يتأخر تقويم من 365 يومًا ببطء عن الفصول؟", options: ["لأن الأرض تدور أبطأ", "لأن السنة الحقيقية أطول قليلًا من 365 يومًا", "لأن عدد أيام الشهور مختلف", "لأن الاعتدال ينزاح أسبوعًا كل عام"], answer: 1 },
+      { q: "أي هذه السنوات لم تكن كبيسة؟", options: ["1600", "1900", "2000", "2024"], answer: 1 },
+      { q: "كم يومًا حُذف في إصلاح عام 1582؟", options: ["ثلاثة", "سبعة", "عشرة", "ثلاثون"], answer: 2 },
+    ],
+  },
+  {
+    key: "lighthouse",
+    label: "المنارات",
+    title: "العدسة التي أضاءت السواحل",
+    paragraphs: [
+      "ظل ضوء المنارات ضعيفًا زمنًا طويلًا. في البداية كانوا يشعلون الخشب والفحم في أعلى الأبراج، ثم ركّبوا مصابيح زيت بمرايا معدنية. ومع ذلك كان جزء كبير من الضوء يضيع في السماء أو يمتصه المعدن.",
+      "في عام 1822 اقترح الفيزيائي الفرنسي أوغستان جان فرينل حلًا مختلفًا. فالعدسة العادية بهذا الحجم كانت ستكون ضخمة وثقيلة، والزجاج السميك يبتلع كثيرًا من الضوء. لاحظ فرينل أن الضوء لا ينكسر إلا عند سطح العدسة المنحني، فقسّم العدسة إلى حلقات رفيعة ورتّبها على شكل درجات حول عدسة صغيرة في الوسط. عملت المجموعة كلها كعدسة عملاقة، لكنها احتاجت إلى زجاج أقل بكثير.",
+      "رُكّبت أول عدسة فرينل عام 1823 في منارة كوردوان في فرنسا، فصارت السفن ترى الضوء من مسافة أبعد بكثير. واليوم تعيش فكرة فرينل في إشارات المرور وكشافات السيارات والعدسات المكبّرة البلاستيكية الرقيقة.",
+    ],
+    questions: [
+      { q: "ما الملاحظة الأساسية التي توصّل إليها فرينل؟", options: ["المعدن يعكس أفضل من الزجاج", "الضوء لا ينكسر إلا عند سطح العدسة المنحني", "الزيت يشتعل أسطع من الفحم", "يجب أن تكون المنارات أعلى"], answer: 1 },
+      { q: "أين رُكّبت أول عدسة فرينل؟", options: ["في ميناء قرب باريس", "على الساحل الإنجليزي", "في منارة كوردوان في فرنسا", "في منارة الإسكندرية"], answer: 2 },
+      { q: "أين تُستخدم فكرة فرينل اليوم؟", options: ["في ساعات اليد", "في إشارات المرور وكشافات السيارات", "في البوصلات", "في أشرعة السفن"], answer: 1 },
+    ],
+  },
+];
+
+const AR_STRINGS: Strings = {
+  chooseText: "اختر نصًا",
+  text: "النص:",
+  bestLabel: "أفضل نتيجة:",
+  best: (w) => `${w} كلمة/دقيقة`,
+  intro: (title, words) =>
+    `«${title}»، ${countAr(words, "كلمة واحدة", "كلمتان", "كلمات", "كلمة")}. اقرأ بسرعتك المعتادة، كأنك تريد أن تتذكّر ما قرأت. ثم أجب عن ثلاثة أسئلة دون الرجوع إلى النص.`,
+  start: "ابدأ القراءة",
+  done: "انتهيت من القراءة",
+  quizHint: "دون الرجوع إلى النص، أجب عن ثلاثة أسئلة.",
+  seeResult: "اعرض النتيجة",
+  yourSpeed: "سرعة قراءتك",
+  wpm: "كلمة/دقيقة",
+  summary: (w, secs) => `${countAr(w, "كلمة واحدة", "كلمتان", "كلمات", "كلمة")} في ${secs} ث · الفهم: `,
+  understanding: (c, n) => `${c} من ${n}`,
+  average: (n) => `للمقارنة (بصوت عالٍ) ${n}`,
+  verdict: {
+    skim: "هذا أسرع بكثير من القراءة العادية، فالأرجح أنك تصفّحت النص تصفّحًا.",
+    missed: "فاتتك بعض التفاصيل. سرعة القراءة لا تعني شيئًا دون فهم، فحاول مرة أخرى بتمهّل أكبر.",
+    slow: "أبطأ من النطاق المعتاد. هذا طبيعي تمامًا في القراءة المتأنية، والتمرّن على نصوص سهلة يرفع السرعة.",
+    typical: (lo, hi) => `ضمن النطاق المعتاد لدى البالغين: من ${lo} إلى ${hi} كلمة في الدقيقة تقريبًا.`,
+    fast: "أسرع من معظم البالغين، ومع فهم جيد.",
+  },
+  answer: "الإجابة:",
+  another: "نص آخر",
+  again: "اقرأ مجددًا",
+  note: (skim) =>
+    `يبدأ التوقيت عند «ابدأ القراءة» وينتهي عند «انتهيت من القراءة». تُحفظ أفضل سرعة على هذا الجهاز إذا أجبت إجابة صحيحة عن سؤالين من ثلاثة على الأقل ولم تتجاوز ${skim} كلمة في الدقيقة (ما فوق ذلك تصفّح لا قراءة). رقم المقارنة 138 كلمة في الدقيقة هو معيار القراءة بصوت عالٍ بالعربية لدى البالغين من 18 إلى 35 عامًا من دراسة IReST؛ أما القراءة الصامتة فأسرع لدى معظم الناس.`,
+};
+
+// IReST (Trauzettel-Klosinski & Dietz 2012, IOVS 53(9):5452–5461, Table 2): العربية 138 كلمة/دقيقة بصوت عالٍ، 18–35 عامًا.
+// أدنى رقم بين لغات الدراسة الـ17: الكلمة العربية تحمل حروف العطف والجر وأداة التعريف، فهي «أطول» من الإنجليزية.
+const AR_READING: ReadingLocale = {
+  average: 138,
+  typical: [105, 190],
+  skim: 550,
+  scaleMax: 500,
+  passages: AR_PASSAGES,
+  strings: AR_STRINGS,
+};
+
+const READING: Record<Locale, ReadingLocale> = { en: EN_READING, ru: RU_READING, uk: UK_READING, de: DE_READING, es: ES_READING, pt: PT_READING, qa: EN_READING, it: IT_READING, fr: FR_READING, pl: PL_READING, nl: NL_READING , ja: EN_READING, tr: TR_READING, cs: EN_READING, sv: SV_READING, ro: EN_READING, hu: EN_READING, el: EN_READING, id: EN_READING, vi: EN_READING, da: EN_READING, nb: EN_READING, fi: FI_READING, sk: EN_READING, hr: EN_READING, bg: EN_READING, sr: EN_READING, sl: SL_READING, lt: EN_READING, lv: EN_READING, et: EN_READING, ms: EN_READING, ar: AR_READING};
 
 const countWords = (p: Passage) => [p.title, ...p.paragraphs].join(" ").split(/\s+/).filter(Boolean).length;
 
@@ -1449,7 +1543,7 @@ export function ReadingSpeedTest({ lang = "en" }: { lang?: Locale }) {
             {x.label}
           </button>
         ))}
-        <span className="ml-auto text-sm tabular-nums text-[var(--color-text-secondary)]">
+        <span className="ms-auto text-sm tabular-nums text-[var(--color-text-secondary)]">
           {best !== null && <>{tx.bestLabel} <strong className="text-[var(--color-text)]">{tx.best(best)}</strong></>}
         </span>
       </div>
@@ -1526,21 +1620,21 @@ export function ReadingSpeedTest({ lang = "en" }: { lang?: Locale }) {
               {tx.summary(words, (ms / 1000).toFixed(0))}<strong className="text-[var(--color-text)]">{tx.understanding(correct, p.questions.length)}</strong>
             </p>
 
-            <div className="mx-auto mt-6 max-w-md text-left">
+            <div className="mx-auto mt-6 max-w-md text-start">
               <div className="relative h-3 rounded-full bg-[var(--color-border)]/60">
-                <div className="absolute inset-y-0 left-0 rounded-full bg-[var(--color-primary)]" style={{ width: pct(wpm) }} />
-                <div className="absolute -top-1 h-5 w-0.5 bg-[var(--color-text)]" style={{ left: pct(AVERAGE) }} aria-hidden="true" />
+                <div className="absolute inset-y-0 inset-s-0 rounded-full bg-[var(--color-primary)]" style={{ width: pct(wpm) }} />
+                <div className="absolute -top-1 h-5 w-0.5 bg-[var(--color-text)]" style={{ insetInlineStart: pct(AVERAGE) }} aria-hidden="true" />
               </div>
               <div className="relative mt-1 h-5 text-xs text-[var(--color-text-secondary)]">
-                <span className="absolute left-0">0</span>
-                <span className="absolute -translate-x-1/2 whitespace-nowrap" style={{ left: pct(AVERAGE) }}>{tx.average(AVERAGE)}</span>
-                <span className="absolute right-0">{scaleMax}+</span>
+                <span className="absolute inset-s-0">0</span>
+                <span className="absolute -translate-x-1/2 rtl:translate-x-1/2 whitespace-nowrap" style={{ insetInlineStart: pct(AVERAGE) }}>{tx.average(AVERAGE)}</span>
+                <span className="absolute inset-e-0">{scaleMax}+</span>
               </div>
             </div>
 
             <p className="mt-4 text-[var(--color-text)]">{verdict}</p>
 
-            <ol className="mt-6 space-y-2 text-left text-sm">
+            <ol className="mt-6 space-y-2 text-start text-sm">
               {p.questions.map((q, qi) => {
                 const ok = picks[qi] === q.answer;
                 return (

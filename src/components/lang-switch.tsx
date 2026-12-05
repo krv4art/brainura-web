@@ -38,7 +38,7 @@ export function LangSwitch({ current, options }: { current: string; options: Lan
         <Globe className="h-4 w-4" aria-hidden="true" />
         <span className="uppercase">{current}</span>
       </summary>
-      <ul className="absolute right-0 top-full z-50 mt-2 min-w-40 overflow-hidden rounded-xl border border-[var(--color-border)] bg-white py-1 shadow-lg">
+      <ul className="absolute inset-e-0 top-full z-50 mt-2 min-w-40 overflow-hidden rounded-xl border border-[var(--color-border)] bg-white py-1 shadow-lg">
         {options.map((o) => (
           <li key={o.hreflang}>
             <a

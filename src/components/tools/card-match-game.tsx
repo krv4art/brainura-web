@@ -17,6 +17,7 @@ import { pluralPl } from "@/lib/plural-pl";
 import { pluralRu } from "@/lib/plural-ru";
 import { loadBest, saveBest } from "./storage";
 import { ShareResult } from "./share-result";
+import { countAr } from "@/lib/plural-ar";
 
 // Пиктограммы — эмодзи фруктов: читаются на любом экране и не зависят от языка.
 const FACES = ["🍎", "🍋", "🍇", "🍓", "🥝", "🍒", "🍑", "🍍", "🥥", "🍌", "🍉", "🫐"];
@@ -576,7 +577,25 @@ const MS: Strings = {
   share: (m, s) => `Permainan cari pasangan: semua pasangan dalam ${m} langkah dan ${s} saat 🧠 Boleh buat lebih baik?`,
   challenge: "Boleh buat lebih baik?",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS};
+// العربية (05.12.2026): الاسم كما في التطبيق «مطابقة البطاقات»؛ العدد والمعدود — countAr.
+const mvAr = (n: number) => countAr(n, "حركة واحدة", "حركتان", "حركات", "حركة");
+const AR: Strings = {
+  size: "البطاقات:",
+  pairs: (n) => countAr(n, "زوج واحد", "زوجان", "أزواج", "زوجًا"),
+  moves: mvAr,
+  found: (d, t) => `الأزواج ${d}/${t}`,
+  best: "أفضل نتيجة:",
+  start: "ابدأ",
+  result: (m, s) => `${mvAr(m)} · ${s} ث — العب مجددًا`,
+  hint: "اقلب البطاقات اثنتين اثنتين. الصورتان المتطابقتان تبقيان مكشوفتين، وغيرهما ينقلب من جديد. تذكّر مكان كل صورة وأفرغ اللوحة بأقل عدد من الحركات.",
+  card: "بطاقة",
+  sec: "ث",
+  name: "مطابقة البطاقات",
+  stat: (m, s) => `${mvAr(m)} · ${s} ث`,
+  share: (m, s) => `مطابقة البطاقات: وجدت كل الأزواج في ${mvAr(m)} و${s} ثانية 🧠 هل تستطيع أن تفعل أفضل؟`,
+  challenge: "هل تستطيع أن تفعل أفضل؟",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
@@ -673,7 +692,7 @@ export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
             {tx.pairs(s.pairs)}
           </button>
         ))}
-        <span className="ml-auto text-sm tabular-nums text-[var(--color-text-secondary)]" aria-live="polite">
+        <span className="ms-auto text-sm tabular-nums text-[var(--color-text-secondary)]" aria-live="polite">
           {running ? (
             <>
               {tx.moves(moves)} · {tx.found(matched.size, size.pairs)} · {secs} {tx.sec}

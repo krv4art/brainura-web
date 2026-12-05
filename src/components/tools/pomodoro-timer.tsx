@@ -11,6 +11,7 @@ import { pluralLv } from "@/lib/plural-lv";
 import { pluralLt } from "@/lib/plural-lt";
 import { pluralSl } from "@/lib/plural-sl";
 import { countRo } from "@/lib/plural-ro";
+import { countAr } from "@/lib/plural-ar";
 import { pluralCs } from "@/lib/plural-cs";
 import { pluralRu } from "@/lib/plural-ru";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -852,7 +853,33 @@ const MS: Strings = {
   },
   note: "Berfungsi dalam tab ini walaupun tanpa internet dan tanpa pendaftaran. Tetapan dan kiraan hari ini kekal dalam pelayar anda sahaja.",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS};
+// العربية (05.12.2026): «بومودورو» كما في المقال (تقنية بومودورو)؛ العدد مع «جلسة» عبر countAr.
+const AR: Strings = {
+  phase: { focus: "تركيز", short: "استراحة قصيرة", long: "استراحة طويلة" },
+  tab: { focus: "تركيز", short: "استراحة", long: "استراحة طويلة" },
+  start: "ابدأ",
+  pause: "إيقاف مؤقت",
+  resume: "استئناف",
+  reset: "إعادة ضبط",
+  skip: "تخطَّ",
+  settings: "الإعدادات",
+  done: "تم",
+  focusMin: "التركيز، بالدقائق",
+  shortMin: "الاستراحة القصيرة، بالدقائق",
+  longMin: "الاستراحة الطويلة، بالدقائق",
+  longEvery: "استراحة طويلة بعد",
+  sound: "صوت عند الانتهاء",
+  restore: "العودة إلى 25 / 5 / 15",
+  today: (n) => `اليوم: ${countAr(n, "جلسة بومودورو واحدة", "جلستا بومودورو", "جلسات بومودورو", "جلسة بومودورو")}`,
+  cycle: (i, n) => `بومودورو ${i} من ${n}`,
+  ended: {
+    focus: "انتهت جلسة البومودورو. حان وقت الاستراحة.",
+    short: "انتهت الاستراحة. هل أنت مستعد للبومودورو التالي؟",
+    long: "انتهت الاستراحة الطويلة. ابدأ جولة جديدة متى شئت.",
+  },
+  note: "يعمل في هذه النافذة حتى دون إنترنت ودون تسجيل. تبقى الإعدادات وعدّاد اليوم في متصفحك فقط.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));
@@ -1061,7 +1088,7 @@ export function PomodoroTimer({ lang = "en" }: { lang?: Locale }) {
         max={hi}
         value={value}
         onChange={(e) => update({ [key]: clamp(Number(e.target.value) || lo, lo, hi) } as Partial<Settings>)}
-        className="w-20 rounded-xl border border-[var(--color-border)] bg-white px-3 py-1.5 text-right tabular-nums text-[var(--color-text)] outline-none focus:border-[var(--color-primary)]"
+        className="w-20 rounded-xl border border-[var(--color-border)] bg-white px-3 py-1.5 text-end tabular-nums text-[var(--color-text)] outline-none focus:border-[var(--color-primary)]"
       />
     </label>
   );

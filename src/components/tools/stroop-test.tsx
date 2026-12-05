@@ -800,7 +800,30 @@ const MS: Strings = {
   smallest: "Kesan terkecil anda setakat ini:",
   ms: "ms",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS};
+// العربية (05.12.2026): أحمر / أخضر / أزرق / أصفر — كلها تبدأ بالألف → المفاتيح 1–4.
+const AR: Strings = {
+  colors: {
+    red: { label: "أحمر", hotkey: "1" },
+    green: { label: "أخضر", hotkey: "2" },
+    blue: { label: "أزرق", hotkey: "3" },
+    yellow: { label: "أصفر", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "أسماء الألوان مكتوبة بحبر ملوّن. انقر على ",
+    "لون الحبر",
+    `، لا على الكلمة نفسها. ${n} كلمة، بأسرع ما يمكن وبأقل عدد من الأخطاء. لوحة المفاتيح: ${keys}.`,
+  ],
+  start: "ابدأ اختبار ستروب",
+  effect: "تأثير ستروب لديك",
+  matching: "متطابق",
+  mismatched: "غير متطابق",
+  accuracy: "الدقة",
+  again: "حاول مجددًا",
+  explain: "يبيّن تأثير ستروب كم تتباطأ حين لا تتطابق الكلمة مع لون الحبر. تُحسب الإجابات الصحيحة فقط.",
+  smallest: "أصغر تأثير سجّلته حتى الآن:",
+  ms: "مللي ثانية",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
@@ -927,7 +950,7 @@ export function StroopTest({ lang = "en" }: { lang?: Locale }) {
           >
             <span className="h-4 w-4 rounded-full" style={{ background: c.ink }} aria-hidden="true" />
             {c.label}
-            <kbd className="ml-1 hidden rounded border border-[var(--color-border)] px-1.5 text-xs text-[var(--color-muted)] sm:inline">{c.hotkey.toUpperCase()}</kbd>
+            <kbd className="ms-1 hidden rounded border border-[var(--color-border)] px-1.5 text-xs text-[var(--color-muted)] sm:inline">{c.hotkey.toUpperCase()}</kbd>
           </button>
         ))}
       </div>

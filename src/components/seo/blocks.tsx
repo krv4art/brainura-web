@@ -154,7 +154,7 @@ function BlockView({ b, pagePath, labels, lang }: { b: Block; pagePath: string; 
       );
     case "steps":
       return (
-        <ol className="!mt-6 !list-none !pl-0 space-y-4">
+        <ol className="!mt-6 !list-none !ps-0 space-y-4">
           {b.items.map((s, i) => (
             <li key={i} className="!mt-0 flex gap-4">
               <span className="btn-gradient flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-bold text-white">{i + 1}</span>
@@ -171,7 +171,7 @@ function BlockView({ b, pagePath, labels, lang }: { b: Block; pagePath: string; 
         <figure className="mt-6">
           <div className="overflow-x-auto rounded-2xl border border-[var(--color-border)]/70">
             <table className="!mt-0 min-w-full">
-              {b.caption && <caption className="bg-[var(--color-surface)] px-4 py-2.5 text-left text-sm font-semibold text-[var(--color-text)]">{b.caption}</caption>}
+              {b.caption && <caption className="bg-[var(--color-surface)] px-4 py-2.5 text-start text-sm font-semibold text-[var(--color-text)]">{b.caption}</caption>}
               <thead className="bg-[var(--color-surface)]">
                 <tr>{b.head.map((h, i) => <th key={i} scope="col" className="!px-4 whitespace-nowrap"><Inline text={h} /></th>)}</tr>
               </thead>
@@ -212,7 +212,7 @@ function BlockView({ b, pagePath, labels, lang }: { b: Block; pagePath: string; 
             return (
               <div
                 key={i}
-                className={`rounded-2xl border border-[var(--color-border)]/70 bg-white shadow-sm ${row ? "flex items-center gap-4 px-4 py-3 text-left sm:block sm:p-4 sm:text-center" : "p-4 text-center"}`}
+                className={`rounded-2xl border border-[var(--color-border)]/70 bg-white shadow-sm ${row ? "flex items-center gap-4 px-4 py-3 text-start sm:block sm:p-4 sm:text-center" : "p-4 text-center"}`}
               >
                 <p className={`text-gradient !mt-0 font-extrabold tabular-nums ${row ? "min-w-[6.5rem] shrink-0 text-2xl sm:min-w-0 sm:text-3xl" : "text-3xl"}`}>{s.value}</p>
                 <p className={`text-sm leading-snug ${row ? "!mt-0 sm:!mt-1" : "!mt-1"}`}><Inline text={s.label} /></p>
@@ -275,7 +275,7 @@ function BlockView({ b, pagePath, labels, lang }: { b: Block; pagePath: string; 
           ].map(({ side, Icon, ink, box }, i) => (
             <div key={i} className={`rounded-2xl border p-4 sm:p-5 ${box}`}>
               <p className={`!mt-0 font-bold ${ink}`}>{side.title}</p>
-              <ul className="!mt-3 !list-none !pl-0 space-y-2">
+              <ul className="!mt-3 !list-none !ps-0 space-y-2">
                 {side.items.map((x, j) => (
                   <li key={j} className="!mt-0 flex gap-2">
                     <Icon className={`mt-0.5 h-4 w-4 shrink-0 ${ink}`} aria-hidden="true" />
@@ -289,7 +289,7 @@ function BlockView({ b, pagePath, labels, lang }: { b: Block; pagePath: string; 
       );
     case "quote":
       return (
-        <blockquote className="mt-6 border-l-4 border-[var(--color-primary)] pl-5">
+        <blockquote className="mt-6 border-s-4 border-[var(--color-primary)] ps-5">
           <p className="!mt-0 text-lg italic !text-[var(--color-text)]"><Inline text={b.text} /></p>
           {b.cite && <footer className="mt-2 text-sm text-[var(--color-muted)]">— {b.cite}</footer>}
         </blockquote>
@@ -307,7 +307,7 @@ function BlockView({ b, pagePath, labels, lang }: { b: Block; pagePath: string; 
             <span className="mt-1 block text-sm text-[var(--color-text-secondary)]">{b.text}</span>
           </span>
           <span className="btn-gradient inline-flex shrink-0 items-center justify-center gap-1 rounded-full px-5 py-2.5 text-sm font-semibold text-white">
-            {b.button} <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" aria-hidden="true" />
+            {b.button} <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:-translate-x-0.5" aria-hidden="true" />
           </span>
         </Link>
       );

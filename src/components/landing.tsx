@@ -102,7 +102,7 @@ export function LandingView({ lang = "en" }: { lang?: Locale }) {
                 className="inline-flex items-center justify-center gap-3 rounded-2xl bg-black px-6 py-3 text-white shadow-lg transition hover:scale-[1.02]"
               >
                 <Play className="h-7 w-7" />
-                <span className="flex flex-col text-left leading-tight">
+                <span className="flex flex-col text-start leading-tight">
                   <span className="text-[10px] uppercase tracking-wide opacity-80">{L.stores.playTop}</span>
                   <span className="text-lg font-semibold">{L.stores.playName}</span>
                 </span>
@@ -113,7 +113,7 @@ export function LandingView({ lang = "en" }: { lang?: Locale }) {
                 className="inline-flex items-center justify-center gap-3 rounded-2xl border border-[var(--color-border)] bg-white px-6 py-3 text-[var(--color-text)] shadow-sm transition hover:scale-[1.02]"
               >
                 <AppleStore className="h-7 w-7" />
-                <span className="flex flex-col text-left leading-tight">
+                <span className="flex flex-col text-start leading-tight">
                   <span className="text-[10px] uppercase tracking-wide text-[var(--color-muted)]">{L.stores.appleTop}</span>
                   <span className="text-lg font-semibold">{L.stores.appleName}</span>
                 </span>
@@ -124,7 +124,7 @@ export function LandingView({ lang = "en" }: { lang?: Locale }) {
                 className="inline-flex items-center justify-center gap-3 rounded-2xl border border-[var(--color-border)] bg-white px-6 py-3 text-[var(--color-text)] shadow-sm transition hover:scale-[1.02]"
               >
                 <Puzzle className="h-7 w-7" />
-                <span className="flex flex-col text-left leading-tight">
+                <span className="flex flex-col text-start leading-tight">
                   <span className="text-[10px] uppercase tracking-wide text-[var(--color-muted)]">{L.stores.chromeTop}</span>
                   <span className="text-lg font-semibold">{L.stores.chromeName}</span>
                 </span>

@@ -359,7 +359,18 @@ const MS: Strings = {
   copy: "Salin",
   copied: "Disalin!",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS};
+// العربية (05.12.2026).
+const AR: Strings = {
+  done: "انتهيت!",
+  record: "رقم قياسي شخصي جديد! 🏆",
+  nudge: "تظن أن صديقك يستطيع أن يتفوّق عليك؟ أرسل له التحدي.",
+  cta: "تحدَّ صديقًا",
+  again: "العب مجددًا",
+  via: "أرسل التحدي عبر:",
+  copy: "نسخ",
+  copied: "تم النسخ!",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
 
 export interface ShareResultProps {
   lang: Locale;
@@ -435,6 +446,8 @@ async function renderCard(p: ShareResultProps, mascotSrc: string): Promise<File 
     g.drawImage(img, (S - w) / 2, 120, w, h);
     const font = getComputedStyle(document.body).fontFamily || "sans-serif";
     g.textAlign = "center";
+    // RTL-страница (ar): холст вне документа по умолчанию слева направо — смешанный текст перевернулся бы.
+    if (document.documentElement.dir === "rtl") g.direction = "rtl";
     g.fillStyle = "rgba(255,255,255,0.85)";
     g.font = `700 52px ${font}`;
     g.fillText(p.gameName, S / 2, 600);

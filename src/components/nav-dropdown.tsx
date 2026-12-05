@@ -55,7 +55,7 @@ export function NavDropdown({ group, itemClass }: { group: MenuGroup; itemClass:
           aria-hidden="true"
         />
       </Link>
-      <div className="invisible absolute right-0 top-full z-50 pt-2 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 group-data-[closed=true]:!invisible group-data-[closed=true]:!opacity-0">
+      <div className="invisible absolute inset-e-0 top-full z-50 pt-2 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 group-data-[closed=true]:!invisible group-data-[closed=true]:!opacity-0">
         <ul
           className={`grid gap-1 rounded-2xl border border-[var(--color-border)]/70 bg-white p-3 shadow-xl ${
             group.links.length > 8 ? "w-[640px] grid-cols-3" : "w-[440px] grid-cols-2"

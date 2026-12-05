@@ -30,7 +30,7 @@ export function Breadcrumbs({ crumbs }: { crumbs: Crumb[] }) {
       <ol className="flex flex-wrap items-center gap-1">
         {crumbs.map((c, i) => (
           <li key={c.path} className="flex items-center gap-1">
-            {i > 0 && <ChevronRight className="h-3.5 w-3.5 text-[var(--color-muted)]" aria-hidden="true" />}
+            {i > 0 && <ChevronRight className="h-3.5 w-3.5 text-[var(--color-muted)] rtl:-scale-x-100" aria-hidden="true" />}
             {i < crumbs.length - 1 ? (
               <Link href={c.path} className="hover:text-[var(--color-text)] hover:underline">
                 {c.name}
@@ -83,7 +83,7 @@ export function Sources({ sources, lang = "en" }: { sources: Source[]; lang?: Lo
   return (
     <section className="mt-16 border-t border-[var(--color-border)] pt-8">
       <h2 className="text-lg font-bold text-[var(--color-text)]">{UI[lang].sources}</h2>
-      <ol className="mt-4 list-decimal space-y-2 pl-6 text-sm text-[var(--color-text-secondary)]">
+      <ol className="mt-4 list-decimal space-y-2 ps-6 text-sm text-[var(--color-text-secondary)]">
         {sources.map((s) => (
           <li key={s.text}>
             {s.url ? (
@@ -149,8 +149,8 @@ export function MoreGamesPromo({ campaign, lang = "en", extension = false }: { c
   const play = `${campaign}-promo`;
   return (
     <aside className="relative mt-8 overflow-hidden rounded-2xl border border-[var(--color-primary)]/25 bg-white p-5 shadow-md sm:p-6">
-      <div className="btn-gradient absolute inset-y-0 left-0 w-1.5" aria-hidden="true" />
-      <div className="flex flex-col gap-5 pl-2 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
+      <div className="btn-gradient absolute inset-y-0 inset-s-0 w-1.5" aria-hidden="true" />
+      <div className="flex flex-col gap-5 ps-2 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
         <div className="flex items-start gap-4">
           <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[var(--color-primary)]/10 to-[var(--color-secondary)]/10 text-[var(--color-primary)]">
             <BrainCircuit className="h-6 w-6" aria-hidden="true" />
@@ -224,9 +224,9 @@ export const proseClass =
   "[&_h3]:mt-6 [&_h3]:text-lg [&_h3]:font-semibold [&_h3]:text-[var(--color-text)] " +
   "[&_p]:mt-4 [&_p]:leading-relaxed [&_p]:text-[var(--color-text-secondary)] " +
   "[&_a]:text-[var(--color-primary)] [&_a]:underline " +
-  "[&_ul]:mt-4 [&_ul]:list-disc [&_ul]:pl-6 [&_ol]:mt-4 [&_ol]:list-decimal [&_ol]:pl-6 " +
+  "[&_ul]:mt-4 [&_ul]:list-disc [&_ul]:ps-6 [&_ol]:mt-4 [&_ol]:list-decimal [&_ol]:ps-6 " +
   "[&_li]:mt-1 [&_li]:text-[var(--color-text-secondary)] " +
   "[&_strong]:text-[var(--color-text)] " +
   "[&_table]:mt-6 [&_table]:w-full [&_table]:text-sm [&_th]:border-b [&_th]:border-[var(--color-border)] " +
-  "[&_th]:py-2 [&_th]:text-left [&_th]:text-[var(--color-text)] [&_td]:border-b [&_td]:border-[var(--color-border)]/60 " +
+  "[&_th]:py-2 [&_th]:text-start [&_th]:text-[var(--color-text)] [&_td]:border-b [&_td]:border-[var(--color-border)]/60 " +
   "[&_td]:py-2 [&_td]:text-[var(--color-text-secondary)]";
