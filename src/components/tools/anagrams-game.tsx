@@ -317,7 +317,16 @@ const WORDS_MS = [
   "senyum", "gembira", "harapan", "impian", "cabaran", "jawapan", "soalan", "masalah", "sejarah", "budaya",
   "lukisan", "permata", "harimau", "kucing", "telinga", "kereta", "percaya", "maruah", "hormat", "angkasa",
 ];
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN};
+// Filipino: mula sa bangko ng app (`anagram_words_service.dart`, abakada lang; inalis ang may pangalawang anagram).
+const WORDS_FIL = [
+  "araw", "plato", "buwan", "puso", "isda", "bigas", "tubig", "bulak", "puno", "dahon",
+  "pusa", "kamay", "buhok", "bahay", "itlog", "palay", "lapis", "bukid", "mesa", "pinto",
+  "gubat", "dagat", "sayaw", "tawa", "ginto", "pilak", "kahon", "libro", "sabon", "kanin",
+  "bundok", "langit", "bituin", "hangin", "suklay", "mangga", "bintana", "kusina", "salamin", "pamilya",
+  "orasan", "tinapay", "prutas", "kalsada", "kabayo", "kalabaw", "payong", "sapatos", "dyaryo", "lamesa",
+  "kuwarto", "kandila", "gitara", "musika", "laruan", "pagkain", "hardin", "tahanan", "kamatis", "liwanag",
+];
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -711,7 +720,19 @@ const MS: Strings = {
   hint: "Susun huruf yang bercampur menjadi seberapa banyak perkataan dalam 60 saat. Sentuh huruf mengikut urutan atau taip perkataan pada papan kekunci. Jika buntu, langkau: masa terus berjalan, jangan tersangkut pada satu perkataan.",
   sec: "s",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN};
+// Filipino: walang anyong maramihan pagkatapos ng numero.
+const FIL: Strings = {
+  words: (n) => `${n} salita`,
+  best: "Rekord:",
+  start: "Simulan · 60 s",
+  result: (n) => `${n} salita sa 60 segundo – ulit`,
+  skip: "Laktawan",
+  clear: "Burahin",
+  answerWas: (w) => `Ang salita ay “${w}”`,
+  hint: "Ayusin ang magkakahalong letra para makabuo ng pinakamaraming salita sa loob ng 60 segundo. Pindutin ang mga letra nang sunod-sunod o i-type ang salita sa keyboard. Kapag naipit, laktawan: tuloy ang oras, huwag magtagal sa iisang salita.",
+  sec: "s",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

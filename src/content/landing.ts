@@ -3985,7 +3985,131 @@ const AR: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR };
+// Filipino (05.12.2026): 26 na laro sa app, 13 libre. Mga pangalan ng laro mula sa exercise_names/fil.dart.
+// Ingles pa ang mga screenshot (public/screenshots/shot-*.jpg) — Filipino na kuha mamaya (capture_web.py --lang fil).
+const FIL: Landing = {
+  meta: {
+    title: "Brainura – brain training 5 minuto sa isang araw",
+    description:
+      "Sanayin ang utak limang minuto sa isang araw: 26 na maiikling laro para sa memorya, focus, bilis ng pag-iisip at lohika. 41 wika, daily plan, streak, walang ads.",
+  },
+  badge: "26 na brain games · Walang ads",
+  h1: { before: "Sanayin ang utak ", nowrap: "5 minuto", accent: " sa isang araw", after: "." },
+  lead:
+    "Ang Brainura ay koleksyon ng maiikling brain games para sanayin ang memorya, focus, bilis at lohika. Maglaro nang mag-isa o hamunin ang kaibigan, sundan ang daily plan at panoorin ang paghaba ng streak mo. Walang ads.",
+  stores: {
+    playTop: "Kunin ito sa",
+    playName: "Google Play",
+    appleTop: "I-download sa",
+    appleName: "App Store",
+    chromeTop: "Idagdag sa Chrome",
+    chromeName: "Chrome extension",
+    note: "Libreng i-install · 13 larong libre habambuhay",
+  },
+  areas: ["Memorya", "Focus", "Bilis ng pag-iisip", "Lohika", "Emotional intelligence"],
+  screenshots: {
+    title: "Ganito ang itsura",
+    lead: "Silip sa Android app: daily workout, Arena, katalogo ng mga laro at mga gantimpala.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "Ang limang minutong daily workout mo" },
+      { src: "/screenshots/shot-2.jpg", caption: "Live na duel kasama ang kaibigan" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 na laro – para sa bawat kakayahan" },
+      { src: "/screenshots/shot-4.jpg", caption: "Mga level na sumasabay sa iyo" },
+      { src: "/screenshots/shot-5.jpg", caption: "Mag-ipon ng XP at mag-unlock ng achievements" },
+    ],
+  },
+  features: {
+    title: "Ano ang nasa",
+    accent: "app",
+    lead:
+      "Maiikling laro batay sa mga klasikong gawain ng cognitive psychology, nakagrupo ayon sa kakayahang sinasanay: memorya, focus, bilis ng pag-iisip, lohika at emotional intelligence.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 na brain games",
+        body:
+          "Stroop Test, Schulte Table, Matrix ng Memorya, sudoku, anagram, Hulaan ang Emosyon at marami pa. Bawat laro ay nagsasanay ng memorya, focus, bilis, lohika o emotional intelligence. 13 laro ang libre habambuhay, ang iba ay nasa Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Limang minutong daily plan",
+        body: "Maiikling workout, plano para sa bawat araw at paalala sa oras na pipiliin mo. Pahabain ang streak nang hindi isinasakripisyo ang gabi mo.",
+      },
+      {
+        icon: "users",
+        title: "Duel kasama ang kaibigan",
+        body:
+          "Sa daily challenge ng Arena, iisang gawain ang nilulutas ng lahat; sa live na duel, direkta kang naglalaro laban sa kaibigan. Available sa mga Android device.",
+      },
+      {
+        icon: "target",
+        title: "Hirap na umaangkop",
+        body:
+          "Karamihan sa mga laro ay may hanggang 80 level. Kapag kaya mo, tataas ang level; kapag hindi, bababa: sapat na hirap para hindi mainip, at walang dead end.",
+      },
+      {
+        icon: "trophy",
+        title: "Streak, XP at achievements",
+        body: "Mahigit 100 achievement, daily streak at experience points ang nagpapakita ng tiyaga mo.",
+      },
+      {
+        icon: "shield",
+        title: "Walang ads, 41 wika",
+        body:
+          "Walang ads sa pagitan ng mga laro. Available ang app sa 41 wika, kasama ang Filipino – mula Ingles at Espanyol hanggang Finnish, Hindi at Thai.",
+      },
+    ],
+  },
+  faq: {
+    title: "Mga madalas itanong",
+    lead: "Maiikling sagot. Kung may kulang, tingnan ang {support}.",
+    supportLink: "page ng tulong",
+    items: [
+      {
+        q: "Gaano katagal ito kailangan?",
+        a: "Mga limang minuto ang isang workout: pumili ng kahit anong laro o sundan ang daily plan. Kung gusto mo pang maglaro, ituloy mo lang.",
+      },
+      {
+        q: "Batay ba talaga ito sa siyensya?",
+        a: "Nakabatay ang mga laro sa mga klasikong gawain ng cognitive psychology: Stroop test, Schulte table, mga ehersisyo sa reaction time at working memory. Ang Brainura ay app para sa pagsasanay at libangan, hindi medical device, at hindi namin sinasabing nagda-diagnose, gumagamot o nagpoprotekta ito laban sa anumang sakit.",
+      },
+      {
+        q: "Magkano ang app?",
+        a: "Libre ang pag-install. 13 laro ang libre habambuhay. Ang iba ay nasa Premium – subscription na mabibili sa Android buwanan o taunan. Nakadepende sa bansa ang presyo at makikita ito sa store (halimbawa, sa US ay USD 5.99 kada buwan o USD 21.99 kada taon). Libre sa ngayon ang iPhone app.",
+      },
+      {
+        q: "Kailangan ba ng account?",
+        a: "Hindi. Walang sign-up: buksan ang app at magsimula. Gumagana ang karamihan sa mga laro kahit walang internet; kailangan ng internet ang Arena at ilang ibang feature.",
+      },
+      {
+        q: "Naka-sync ba ang progress sa pagitan ng iPhone at Android?",
+        a: "Hindi pa. Walang account ang Brainura, kaya nananatili ang progress sa device kung saan ito naipon. Binibili ang subscription sa Apple o Google, kaya hindi awtomatikong lumilipat sa kabilang platform ang biniling subscription.",
+      },
+      {
+        q: "Para kanino ang app?",
+        a: "Para sa sinumang naghahanap ng maikling pang-araw-araw na brain training. Mula madali hanggang napakahirap ang antas: makakahanap ng sariling level ang baguhan at ang mahilig sa puzzle.",
+      },
+      {
+        q: "Ano ang Chrome extension?",
+        a: "Libreng extension na may 6 na laro para sa maikling pahinga ng utak sa gitna ng araw ng trabaho. I-install mula sa Chrome Web Store gamit ang button sa itaas.",
+      },
+    ],
+  },
+  cta: {
+    title: "Simulan ngayon ang una mong limang minutong workout",
+    body: "Libreng i-install. 13 larong libre habambuhay.",
+    play: "Kunin ito sa Google Play",
+    apple: "I-download sa App Store",
+    chrome: "Idagdag ang Chrome extension",
+    help: "Kailangan ng tulong? {link}.",
+    helpLink: "Sumulat sa amin",
+  },
+  catalog: {
+    title: "Mga test, laro at artikulo",
+    lead: "Subukan ang brain training mismo sa browser at tingnan kung paano ito gumagana.",
+  },
+};
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

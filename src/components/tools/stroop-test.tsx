@@ -823,7 +823,30 @@ const AR: Strings = {
   smallest: "أصغر تأثير سجّلته حتى الآن:",
   ms: "مللي ثانية",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
+const FIL: Strings = {
+  colors: {
+    red: { label: "Pula", hotkey: "1" },
+    green: { label: "Berde", hotkey: "2" },
+    blue: { label: "Asul", hotkey: "3" },
+    yellow: { label: "Dilaw", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Nakasulat ang pangalan ng kulay sa may-kulay na tinta. I-click ang ",
+    "kulay ng tinta",
+    `, hindi ang salita. ${n} salita, nang pinakamabilis at pinakatumpak. Keyboard: ${keys}.`,
+  ],
+  start: "Simulan ang Stroop test",
+  effect: "Ang Stroop effect mo",
+  matching: "Magkatugma",
+  mismatched: "Hindi magkatugma",
+  accuracy: "Katumpakan",
+  again: "Subukan ulit",
+  explain: "Ipinapakita ng Stroop effect kung gaano ka bumabagal kapag hindi magkatugma ang salita at kulay ng tinta. Tamang sagot lang ang binibilang.",
+  smallest: "Pinakamaliit mong effect sa ngayon:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

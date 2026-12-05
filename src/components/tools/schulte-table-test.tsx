@@ -416,7 +416,19 @@ const AR: Strings = {
     `انقر على الأرقام من 1 إلى ${total} بالترتيب. حاول أن تُبقي نظرك في وسط الجدول وأن تجد الرقم التالي بالرؤية المحيطية.`,
   sec: "ث",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
+const FIL: Strings = {
+  grid: "Table:",
+  find: "Hanapin",
+  errors: (n) => `Mali: ${n}`,
+  best: (n) => `Rekord ${n}×${n}:`,
+  result: (secs, e) => `${secs} s · mali: ${e} – ulit`,
+  start: (n) => `Simulan ${n}×${n}`,
+  hint: (total) =>
+    `Pindutin ang mga numero mula 1 hanggang ${total} nang sunod-sunod. Panatilihin ang tingin sa gitna ng table at hanapin ang susunod na numero gamit ang peripheral vision.`,
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

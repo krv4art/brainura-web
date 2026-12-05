@@ -2077,6 +2077,73 @@ const MS: Ui = {
   },
 };
 
+// Filipino (fil.brainura.app), 05.12.2026. Tono ng app: «ikaw/mo», maikling pandiwa sa mga button (Simulan, Laruin).
+// Natural na Taglish kung saan ganoon talaga nagsasalita at naghahanap ang tao (test, app, online, level).
+// 26 na laro sa app, 13 libre — parehong bilang ng EN.
+const FIL: Ui = {
+  nav: { home: "Home", features: "Mga feature", games: "Mga laro", tests: "Mga test", learn: "Mga artikulo", support: "Tulong", download: "I-download", menu: "Menu" },
+  footer: {
+    brainGames: "Brain games",
+    brainTests: "Mga cognitive test",
+    learn: "Mga artikulo",
+    privacy: "Patakaran sa privacy",
+    terms: "Mga tuntunin ng paggamit",
+    support: "Tulong",
+    rights: "Nakalaan ang lahat ng karapatan.",
+  },
+  faq: "Mga madalas itanong",
+  sources: "Mga sanggunian",
+  tryNext: "Subukan din",
+  store: { play: "Kunin ito sa Google Play", appStore: "I-download sa App Store", chrome: "Idagdag sa Chrome", note: "Libre · walang ads · walang account" },
+  article: {
+    team: "Brainura team",
+    minRead: (n) => `${n} minutong basahin`,
+    toc: "Sa artikulong ito",
+    takeaways: "Sa madaling salita",
+    updated: "In-update",
+  },
+  blocks: { callout: { tip: "Tip", note: "Dapat malaman", warning: "Mag-ingat" }, myth: "Mito", fact: "Ang sabi ng pag-aaral" },
+  hub: {
+    homeTitle: "Brain games at mga cognitive test",
+    homeLead: "Libreng test online, maiikling brain games at malilinaw na artikulo tungkol sa memorya, focus at pagbasa.",
+    testsTitle: "Libreng cognitive test online",
+    testsLead: "Maiikling test batay sa mga klasikong gawain ng cognitive psychology: memorya, reaction time, Stroop test at Schulte table. Walang sign-up.",
+    gamesTitle: "Brain games para sa matatanda",
+    gamesLead: "Maiikling pang-araw-araw na laro para sa memorya, focus, bilis at lohika sa Brainura app. Ang ilan ay puwedeng laruin dito, may mga patakaran.",
+    learnTitle: "Mga artikulo",
+    learnLead: "Malilinaw na artikulo tungkol sa memorya, focus at pagbasa, bawat sinasabi ay may pag-aaral: speed reading, working memory, Dunning-Kruger effect at iba pa.",
+    takeTest: "Simulan ang test",
+    read: "Basahin",
+    about: "Alamin pa",
+  },
+  game: {
+    free: "Libre sa app",
+    premium: "Premium na laro",
+    howToPlay: (n) => `Paano laruin ang ${n}`,
+    playIn: (n) => `Laruin ang ${n} sa Brainura app`,
+    playInBody: "Isa sa 26 na maiikling laro na may level na umaangkop sa iyo. Limang minuto sa isang araw, walang ads at walang account.",
+    playHere: (n) => `${n}: laruin dito mismo online`,
+  },
+  skills: { Memory: "Memorya", Attention: "Focus", Speed: "Bilis", Logic: "Lohika", Language: "Wika", Emotions: "Emosyon" },
+  download: {
+    title: "Limang minuto sa isang araw para sa utak mo",
+    body: "Ang Brainura ay 26 na maiikling laro para sa memorya, focus, bilis at lohika, walang ads at walang malalaking pangako.",
+  },
+  promo: {
+    title: "Mas maraming brain games sa app",
+    body: "May 26 na maiikling laro ang Brainura para sa memorya, focus, bilis at lohika, may pang-araw-araw na plano at level na umaangkop sa iyo. 13 laro ang libre.",
+  },
+  notFound: { title: "Hindi nahanap ang page", body: "Wala ang page na ito o nailipat na.", home: "Bumalik sa home" },
+  consent: {
+    text: "Gumagamit kami ng Google Analytics cookies para makita kung aling mga page ang kapaki-pakinabang. Hindi namin ito ginagamit para sa ads.",
+    accept: "Tanggapin",
+    decline: "Tanggihan",
+    more: "Patakaran sa privacy",
+    settings: "Mga setting ng cookie",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 // العربية (ar.brainura.app), 05.12.2026. Первая RTL-версия. Фусха без диалектизмов, обращение на «أنت» (как в приложении),
 // цифры западные (как в приложении), кавычки «…». В приложении на арабском 21 игра из 26 (буквенные и игры чтения
 // скрыты для связного письма) — поэтому «21 لعبة», а не 26; из них бесплатных 11 (13 минус анаграммы и перевёрнутое чтение).
@@ -2177,5 +2244,6 @@ export const UI: Record<Locale, Ui> = {
   et: ET,
   ms: MS,
   ar: AR,
+  fil: FIL,
   qa: EN,
 };

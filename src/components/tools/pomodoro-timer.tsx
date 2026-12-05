@@ -879,7 +879,33 @@ const AR: Strings = {
   },
   note: "يعمل في هذه النافذة حتى دون إنترنت ودون تسجيل. تبقى الإعدادات وعدّاد اليوم في متصفحك فقط.",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
+const FIL: Strings = {
+  phase: { focus: "Focus", short: "Maikling pahinga", long: "Mahabang pahinga" },
+  tab: { focus: "Trabaho", short: "Pahinga", long: "Mahabang pahinga" },
+  start: "Simulan",
+  pause: "I-pause",
+  resume: "Ituloy",
+  reset: "I-reset",
+  skip: "Laktawan",
+  settings: "Mga setting",
+  done: "Tapos",
+  focusMin: "Trabaho, minuto",
+  shortMin: "Maikling pahinga, minuto",
+  longMin: "Mahabang pahinga, minuto",
+  longEvery: "Mahabang pahinga pagkatapos ng",
+  sound: "Tunog sa dulo",
+  restore: "Ibalik ang 25 / 5 / 15",
+  today: (n) => `Pomodoro ngayong araw: ${n}`,
+  cycle: (i, n) => `Pomodoro ${i}/${n}`,
+  ended: {
+    focus: "Tapos na ang pomodoro. Oras na para magpahinga.",
+    short: "Tapos na ang pahinga. Simulan ang susunod na pomodoro?",
+    long: "Tapos na ang mahabang pahinga. Magsimula ng bagong serye kung gusto mo.",
+  },
+  note: "Gumagana sa tab na ito kahit walang internet at walang sign-up. Ang mga setting at bilang ngayong araw ay nasa browser mo lang.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

@@ -473,7 +473,19 @@ const AR: Strings = {
   hint: "بأسهم لوحة المفاتيح أو بالسحب تحرّك كل المربعات دفعة واحدة. يندمج مربعان يحملان الرقم نفسه في مربع واحد. خطّط لبضع حركات مقدمًا: أبقِ أكبر مربع في زاوية وابنِ حوله.",
   board: "لوحة الأرقام. حرّك المربعات بأسهم لوحة المفاتيح.",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
+const FIL: Strings = {
+  score: "Puntos",
+  best: "Rekord",
+  start: "Simulan",
+  newGame: "Bagong laro",
+  over: (s) => `Wala nang galaw · ${s} puntos – ulit`,
+  won: "Naabot mo ang 2048!",
+  keepGoing: "Ituloy ang laro",
+  hint: "Gamit ang arrow keys o swipe, sabay-sabay mong itinutulak ang lahat ng tile. Nagsasama sa isa ang dalawang tile na may parehong numero. Mag-isip ng ilang galaw nang maaga: itago ang pinakamalaking tile sa sulok at magtayo sa paligid nito.",
+  board: "Board ng mga numero. Itulak ang mga tile gamit ang arrow keys.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

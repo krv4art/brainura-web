@@ -1112,7 +1112,42 @@ const AR: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR };
+// Filipino (05.12.2026): mga button gaya ng sa app (premium.json / settings.json): «I-restore ang mga binili»,
+// «Delikadong bahagi», «I-reset ang pag-unlad». Walang Filipino ang iOS — Ingles ang mga pangalan sa iPhone.
+const FIL: Support = {
+  meta: { title: "Tulong", description: "Tulong sa Brainura: mag-email sa amin o tingnan ang mga madalas itanong. Pag-cancel ng subscription, pag-restore ng binili at pagbura ng datos." },
+  h1: { before: "Nandito kami para ", accent: "tumulong" },
+  lead: "Nasa ibaba ang karamihan sa mga sagot. Kung wala roon ang hinahanap mo, mag-email sa amin: sumasagot kami sa loob ng isang araw ng trabaho.",
+  email: { title: "Tulong sa email", body: "Sumulat sa amin anumang oras sa address sa ibaba: binabasa namin ang bawat mensahe." },
+  faqTitle: "Mga madalas itanong",
+  items: [
+    {
+      q: "Paano i-cancel ang subscription?",
+      a: "Ang subscription ay pinamamahalaan sa App Store (iOS) at Google Play (Android). iPhone: Settings → ang pangalan mo → Subscriptions → Brainura → Cancel Subscription. Android: Google Play → icon ng profile → Mga pagbabayad at subscription → Mga subscription → Brainura → Kanselahin ang subscription. Mananatiling aktibo ang Premium hanggang matapos ang bayad na panahon.",
+    },
+    {
+      q: "Bayad na ang Premium pero hindi gumagana sa app.",
+      a: `Buksan ang Premium screen sa Brainura app at pindutin ang “I-restore ang mga binili”. Kung hindi pa rin, isara nang buo ang app at buksan ulit. Ayaw pa rin? Sumulat sa ${SUPPORT_EMAIL} at ilakip ang resibo ng pagbili: aayusin namin ito sa loob ng 24 oras.`,
+    },
+    {
+      q: "Puwede bang ilipat ang progress sa pagitan ng iPhone at Android?",
+      a: "Hindi pa. Walang account ang Brainura, kaya nananatili ang progress sa device kung saan ito naipon. Binibili ang subscription sa Apple o Google, kaya hindi awtomatikong lumilipat sa kabilang platform ang biniling subscription.",
+    },
+    {
+      q: "Ano ang mangyayari sa datos ko kapag binura ko ang app?",
+      a: `Kapag binura ang app, mabubura rin ang lahat ng naka-save sa device. Kung gusto mong burahin ang progress pero panatilihin ang app, buksan ang Settings → “Delikadong bahagi” → “I-reset ang pag-unlad”. Kung gusto mo ring burahin ang datos na naka-sync sa server namin, sumulat sa ${SUPPORT_EMAIL} na may subject na “Data Deletion Request”: buburahin namin ito sa loob ng 30 araw. Dahil walang account ang Brainura, isama ang palayaw na ginamit mo sa app kung mayroon: sa ganoon, mahahanap namin ang datos mo.`,
+    },
+    {
+      q: "Paano makakuha ng refund?",
+      a: "Ang Apple at Google mismo ang nagpapasya sa refund ng subscription: reportaproblem.apple.com (iOS) o play.google.com/store/account (Android). Kadalasang ibinabalik ang hindi pa nagagamit na billing period. Hindi kami mismo makakapag-refund ng biniling ginawa sa App Store o Google Play.",
+    },
+    {
+      q: "Angkop ba ang Brainura sa nakatatanda o sa may dementia?",
+      a: "Ang Brainura ay app para sa pagsasanay at libangan, hindi medical device. Hindi ito para mag-diagnose, gumamot o magpagaling ng cognitive disorder. Kung nag-aalala ka sa memorya o pag-iisip, kumonsulta sa doktor.",
+    },
+  ],
+};
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

@@ -1173,7 +1173,42 @@ const AR: Strings = {
     { q: "السنة الضوئية وحدة لقياس…", options: ["الزمن", "المسافة", "السرعة", "السطوع"], answer: 1 },
   ],
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
+const FIL: Strings = {
+  title: "Subukan: hulaan muna ang resulta mo",
+  intro: "Sampung maiikling tanong tungkol sa lohika at pangkalahatang kaalaman. Bago magsimula, hulaan kung ilang tamang sagot ang inaasahan mo. Sa dulo, makikita mo ang agwat ng hula at resulta.",
+  start: "Simulan",
+  estimateQ: "Ilang tamang sagot sa sampu ang inaasahan mo?",
+  estimateHint: "Pumili ng isang numero. Walang maling hula.",
+  progress: (i, n) => `Tanong ${i}/${n}`,
+  resultTitle: "Ang hula at resulta mo",
+  guessed: "Hula",
+  scored: "Resulta",
+  verdict: {
+    over: (d) => `Mas mataas ang hula kaysa resulta: agwat na ${d}.`,
+    under: (d) => `Mas mababa ang hula kaysa resulta: agwat na ${d}.`,
+    close: "Hindi lumayo ng higit sa isang sagot ang hula mo sa resulta. Tumpak na pagtantya sa sarili iyan.",
+  },
+  why: "Kaunti lang ang sinasabi ng isang test tungkol sa iyo: inilalarawan ng effect na ito ang average ng malalaking grupo, at magaspang na sukat ang sampung tanong. Ang kapaki-pakinabang na ugali ay ikumpara ang kumpiyansa sa resulta.",
+  review: "Mga sagot",
+  yourAnswer: "Sagot mo",
+  correct: "tama",
+  again: "Subukan ulit",
+  privacy: "Hindi ipinapadala kahit saan at hindi sine-save ang mga sagot mo.",
+  questions: [
+    { q: "Ang notebook at lapis ay ₱110 lahat. Mas mahal ng ₱100 ang notebook kaysa lapis. Magkano ang lapis?", options: ["₱10", "₱5", "₱100", "₱15"], answer: 1 },
+    { q: "5 printer ang nakakapag-print ng 5 pahina sa loob ng 5 minuto. Gaano katagal mag-print ng 100 pahina ang 100 printer?", options: ["100 minuto", "20 minuto", "5 minuto", "1 minuto"], answer: 2 },
+    { q: "Dumodoble araw-araw ang lumot sa lawa. Sa ika-48 araw, natakpan nito ang buong lawa. Sa ikailang araw nito natakpan ang kalahati?", options: ["Ika-24 na araw", "Ika-47 na araw", "Ika-36 na araw", "Ika-46 na araw"], answer: 1 },
+    { q: "Aling planeta ang pinakamalapit sa Araw?", options: ["Venus", "Mars", "Mercury", "Earth"], answer: 2 },
+    { q: "“Lahat ng rosas ay bulaklak. Ang ilang bulaklak ay mabilis malanta. Kaya ang ilang rosas ay mabilis malanta.” Sumusunod ba ang konklusyon sa mga premise?", options: ["Oo, tiyak", "Hindi, hindi sumusunod", "Sa tag-init lang", "Oo, kung maraming rosas"], answer: 1 },
+    { q: "Anong numero ang susunod: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "May apat na anak ang nanay ni Ana. Ang tatlo ay sina Umaga, Tanghali at Hapon. Ano ang pangalan ng ikaapat?", options: ["Gabi", "Ana", "Madaling-araw", "Hindi malalaman"], answer: 1 },
+    { q: "3:15 ang oras sa orasan. Ilang digri ang anggulo sa pagitan ng maikli at mahabang kamay?", options: ["0°", "7.5°", "15°", "30°"], answer: 1 },
+    { q: "Limang beses sunod-sunod na lumabas ang ulo sa patas na barya. Ano ang tsansa na ulo rin ang susunod na hagis?", options: ["Mas mababa sa 50%", "Eksaktong 50%", "Mas mataas sa 50%", "Mga 3%"], answer: 1 },
+    { q: "Ang light-year ay yunit ng …", options: ["oras", "distansya", "bilis", "liwanag"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

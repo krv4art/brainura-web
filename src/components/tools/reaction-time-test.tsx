@@ -500,7 +500,22 @@ const AR: Strings = {
   deviceNote: "جهازك يضيف تأخيرًا خاصًا به، لذا قارن نتائجك على الجهاز نفسه بدل مقارنتها بنتائج الآخرين.",
   ms: "مللي ثانية",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
+const FIL: Strings = {
+  idle: ["Reaction time test", "I-click o pindutin dito (o ang spacebar) para magsimula. Hintayin ang berde at mag-click nang pinakamabilis na kaya mo."],
+  wait: "Hintayin ang berde …",
+  go: "PINDOT!",
+  early: ["Masyadong maaga!", "Nag-click ka bago naging berde. I-click para ulitin ang round na ito."],
+  shown: (a, t) => `Subok ${a}/${t}. I-click para magpatuloy.`,
+  doneTitle: (avg) => `Average ${avg} ms`,
+  doneSub: "I-click para subukan ulit.",
+  bestAvg: "Pinakamagandang average mo:",
+  fastest: "Pinakamabilis:",
+  slowest: "pinakamabagal:",
+  deviceNote: "May sariling delay ang device mo. Kaya ikumpara ang oras mo sa parehong device, hindi sa resulta ng ibang tao.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

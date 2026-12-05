@@ -595,7 +595,24 @@ const AR: Strings = {
   share: (m, s) => `مطابقة البطاقات: وجدت كل الأزواج في ${mvAr(m)} و${s} ثانية 🧠 هل تستطيع أن تفعل أفضل؟`,
   challenge: "هل تستطيع أن تفعل أفضل؟",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
+const FIL: Strings = {
+  size: "Card:",
+  pairs: (n) => `${n} pares`,
+  moves: (n) => `${n} galaw`,
+  found: (d, t) => `Pares ${d}/${t}`,
+  best: "Rekord:",
+  start: "Simulan",
+  result: (m, s) => `${m} galaw · ${s} s – ulit`,
+  hint: "Buksan ang mga card nang dalawa-dalawa. Mananatiling bukas ang magkaparehong larawan, ang iba ay sasara ulit. Tandaan kung nasaan ang bawat larawan at linisin ang board sa pinakakaunting galaw.",
+  card: "Card",
+  sec: "s",
+  name: "Memory game",
+  stat: (m, s) => `${m} galaw · ${s} s`,
+  share: (m, s) => `Memory game: lahat ng pares sa ${m} galaw at ${s} segundo 🧠 Kaya mo bang talunin?`,
+  challenge: "Kaya mo bang talunin?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

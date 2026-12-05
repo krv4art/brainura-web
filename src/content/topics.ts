@@ -1234,6 +1234,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Adakah latihan otak membantu, adakah kita hanya guna 10% otak, wujudkah gaya pembelajaran? Dakwaan popular dibandingkan dengan data.",
     },
   },
+  fil: {
+    // 05.12.2026: mga rubrik ayon sa pangunahing keyword ng mga artikulo (working memory, Dunning-Kruger effect, pomodoro technique, speed reading).
+    memory: {
+      slug: "memorya",
+      name: "Memorya",
+      h1: "Memorya: paano ito gumagana at paano ito gamitin nang mas mahusay",
+      title: "Memorya: mga artikulo kung paano ito gumagana",
+      description: "Working memory, short-term at long-term memory, paglimot at mga paraan ng pagsasaulo: malinaw na paliwanag, bawat sinasabi ay may pag-aaral.",
+    },
+    attention: {
+      slug: "focus",
+      name: "Atensyon at focus",
+      h1: "Atensyon at focus: ano talaga ang nakakatulong",
+      title: "Atensyon at focus: mga artikulo",
+      description: "Paano gumagana ang atensyon, bakit kumakain ng oras ang multitasking at aling paraan ng pag-focus ang may batayan. Mula pomodoro hanggang attention test.",
+    },
+    thinking: {
+      slug: "paano-tayo-nag-iisip",
+      name: "Paano tayo nag-iisip",
+      h1: "Paano tayo nag-iisip: bias, shortcut at kutob",
+      title: "Paano tayo nag-iisip: cognitive bias",
+      description: "Cognitive bias, mga shortcut ng isip at kutob: ano ang alam ng psychology tungkol dito, may maliliit na eksperimentong puwede mong subukan sa bahay.",
+    },
+    reading: {
+      slug: "pagbasa",
+      name: "Pagbasa at pag-aaral",
+      h1: "Pagbasa at pag-aaral: bilis, pag-unawa, memorya",
+      title: "Pagbasa, pag-unawa at pag-aaral",
+      description: "Gumagana ba ang speed reading, paano gumagalaw ang mata sa linya, gaano tayo kabilis magbasa at paano mag-aral nang mas matalino: batay sa pag-aaral.",
+    },
+    myths: {
+      slug: "mga-mito-sa-utak",
+      name: "Mga mito tungkol sa utak",
+      h1: "Mga mito tungkol sa utak: ang sabi ng pag-aaral",
+      title: "Mga mito at katotohanan tungkol sa utak",
+      description: "Nakakatulong ba ang brain training, 10% lang ba ng utak ang ginagamit natin, totoo ba ang learning styles? Mga sikat na paniniwala laban sa datos.",
+    },
+  },
   ar: {
     // 05.12.2026: أقسام حسب الكلمات الرئيسية للمقالات (الذاكرة العاملة، تأثير دانينغ كروجر، تقنية بومودورو، القراءة السريعة).
     memory: {

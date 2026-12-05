@@ -1269,7 +1269,44 @@ const AR: Strings = {
   note: (m) =>
     `كل إجابة صحيحة تضيف ${m === "grid" ? "خانة واحدة" : "رقمًا واحدًا"}. لكل طول محاولتان، وينتهي الاختبار بعد خطأين متتاليين. تُحفظ أفضل نتيجة على هذا الجهاز.`,
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR};
+const FIL: Strings = {
+  modes: { digits: "Mga numero", backwards: "Baligtad na numero", grid: "Sunod-sunod na kahon" },
+  modeGroup: "Uri ng test",
+  best: "Rekord:",
+  length: "Haba",
+  lastTry: " · huling subok",
+  unit: (m, n) => `${n} ${m === "grid" ? "kahon" : "numero"}`,
+  unitWord: (m) => (m === "grid" ? "kahon" : "numero"),
+  cell: (n) => `Kahon ${n}`,
+  typeInOrder: "Ilagay ang mga numero sa parehong pagkakasunod",
+  typeReverse: "Ilagay ang mga numero nang pabaligtad",
+  check: "Suriin",
+  tapInOrder: (d, t) => `Pindutin ang mga kahon sa parehong pagkakasunod (${d}/${t})`,
+  intro: {
+    grid: "Iilaw ang mga kahon isa-isa. Pagkatapos, pindutin ang mga ito sa parehong pagkakasunod.",
+    backwards: "Lalabas ang mga numero isa-isa. Pagkatapos, ilagay ang mga ito nang pabaligtad: para sa 4 7 1, i-type ang 174.",
+    digits: "Lalabas ang mga numero isa-isa. Pagkatapos, ilagay ang mga ito sa parehong pagkakasunod.",
+  },
+  start: "Simulan",
+  correct: "Tama!",
+  notQuite: "Malapit na",
+  next: (w) => `Susunod: ${w}.`,
+  sequenceWas: "Ang pagkakasunod ay",
+  cellsOrder: " (nakanumero ang mga kahon mula kaliwa pakanan, itaas pababa)",
+  oneMore: (w) => `. Isa pang subok: ${w}.`,
+  cont: "Magpatuloy",
+  yourSpan: "Ang memory span mo",
+  tryAgain: "Subukan ulit",
+  typical: {
+    digits: "Karamihan sa matatanda ay nakakatanda ng 6–8 numero nang sunod-sunod.",
+    backwards: "Mas mahirap ang pabaligtad: karamihan sa matatanda ay kaya ang 4–6 na numero.",
+    grid: "Sa ganitong gawain, karamihan sa matatanda ay nakakaulit ng 5–7 kahon.",
+  },
+  note: (m) =>
+    `Bawat tamang sagot ay nagdadagdag ng ${m === "grid" ? "isa pang kahon" : "isa pang numero"}. May dalawang subok bawat haba; matatapos ang test pagkatapos ng dalawang sunod na mali. Naka-save sa device na ito ang pinakamagandang resulta.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];
