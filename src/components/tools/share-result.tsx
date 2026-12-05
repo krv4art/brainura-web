@@ -381,7 +381,18 @@ const FIL: Strings = {
   copied: "Nakopya!",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL};
+const CA: Strings = {
+  done: "Fet!",
+  record: "Nou rècord personal! 🏆",
+  nudge: "Creus que algú ho pot superar? Repta'l.",
+  cta: "Repta",
+  again: "Torna-ho a provar",
+  via: "Envia el repte per:",
+  copy: "Copia",
+  copied: "Copiat!",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA};
 
 export interface ShareResultProps {
   lang: Locale;

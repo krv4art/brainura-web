@@ -1147,7 +1147,42 @@ const FIL: Support = {
     },
   ],
 };
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL };
+// Català (05.12.2026): botons com a l'app (premium.json / settings.json): «Restaura les compres», «Zona de perill»,
+// «Restableix el progrés». Rutes de les botigues tal com apareixen en català a iOS i Google Play.
+const CA: Support = {
+  meta: { title: "Ajuda", description: "Ajuda de Brainura: escriu-nos un correu o consulta les preguntes freqüents. Cancel·lar la subscripció, restaurar compres i esborrar dades." },
+  h1: { before: "Som aquí per ", accent: "ajudar-te" },
+  lead: "La majoria de respostes són a sota. Si no hi trobes la teva, escriu-nos un correu: responem en un dia laborable.",
+  email: { title: "Ajuda per correu", body: "Escriu-nos quan vulguis a l'adreça de sota: llegim tots els missatges." },
+  faqTitle: "Preguntes freqüents",
+  items: [
+    {
+      q: "Com cancel·lo la subscripció?",
+      a: "Les subscripcions es gestionen a l'App Store (iOS) i a Google Play (Android). iPhone: Configuració → el teu nom → Subscripcions → Brainura → Cancel·la la subscripció. Android: Google Play → icona del perfil → Pagaments i subscripcions → Subscripcions → Brainura → Cancel·la la subscripció. Premium continua actiu fins al final del període pagat.",
+    },
+    {
+      q: "He pagat Premium però no funciona a l'app.",
+      a: `Obre la pantalla Premium a l'app Brainura i toca «Restaura les compres». Si no funciona, tanca l'app del tot i torna-la a obrir. Encara no? Escriu a ${SUPPORT_EMAIL} i adjunta el rebut de la compra: ho resoldrem en 24 hores.`,
+    },
+    {
+      q: "Puc passar el progrés entre iPhone i Android?",
+      a: "Encara no. Brainura no té comptes, de manera que el progrés es queda al dispositiu on l'has acumulat. La subscripció es compra a través d'Apple o de Google, així que una compra en una plataforma no passa automàticament a l'altra.",
+    },
+    {
+      q: "Què passa amb les meves dades si esborro l'app?",
+      a: `Quan esborres l'app, també s'esborra tot el que estava desat al dispositiu. Si vols esborrar el progrés però conservar l'app, obre Configuració → «Zona de perill» → «Restableix el progrés». Si també vols esborrar les dades sincronitzades amb el nostre servidor, escriu a ${SUPPORT_EMAIL} amb l'assumpte «Data Deletion Request»: les esborrarem en 30 dies. Com que Brainura no té comptes, indica el sobrenom que fas servir a l'app, si en tens: així podrem trobar les teves dades.`,
+    },
+    {
+      q: "Com aconsegueixo un reemborsament?",
+      a: "Els reemborsaments de subscripcions els decideixen directament Apple i Google: reportaproblem.apple.com (iOS) o play.google.com/store/account (Android). Normalment es retorna el període de facturació no utilitzat. Nosaltres no podem reemborsar compres fetes a l'App Store o a Google Play.",
+    },
+    {
+      q: "Brainura és adequada per a gent gran o per a persones amb demència?",
+      a: "Brainura és una app d'entrenament i entreteniment, no un dispositiu mèdic. No serveix per diagnosticar, tractar ni curar trastorns cognitius. Si et preocupa la memòria o el pensament, parla-ne amb un metge.",
+    },
+  ],
+};
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

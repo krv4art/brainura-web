@@ -1208,7 +1208,42 @@ const FIL: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL};
+const CA: Strings = {
+  title: "Prova-ho: primer estima el teu resultat",
+  intro: "Deu preguntes curtes de lògica i cultura general. Abans de començar, estima quantes respostes correctes esperes. Al final veuràs la diferència entre l'estimació i el resultat.",
+  start: "Comença",
+  estimateQ: "Quantes respostes correctes de deu esperes?",
+  estimateHint: "Tria un número. No hi ha estimacions incorrectes.",
+  progress: (i, n) => `Pregunta ${i}/${n}`,
+  resultTitle: "La teva estimació i el teu resultat",
+  guessed: "Estimació",
+  scored: "Resultat",
+  verdict: {
+    over: (d) => `L'estimació supera el resultat: diferència de ${d}.`,
+    under: (d) => `L'estimació és inferior al resultat: diferència de ${d}.`,
+    close: "L'estimació no s'allunya del resultat més d'una resposta. És una autoavaluació precisa.",
+  },
+  why: "Un sol test diu poc de tu: l'efecte descriu mitjanes de grups grans, i deu preguntes són una mesura aproximada. L'hàbit útil és comparar la confiança amb el resultat.",
+  review: "Respostes",
+  yourAnswer: "La teva resposta",
+  correct: "correcta",
+  again: "Torna-ho a provar",
+  privacy: "Les teves respostes no s'envien enlloc i no es desen.",
+  questions: [
+    { q: "Una llibreta i un llapis costen 1,10 € en total. La llibreta costa 1 € més que el llapis. Quant costa el llapis?", options: ["10 cèntims", "5 cèntims", "1 €", "15 cèntims"], answer: 1 },
+    { q: "5 impressores imprimeixen 5 fulls en 5 minuts. Quant tarden 100 impressores a imprimir 100 fulls?", options: ["100 minuts", "20 minuts", "5 minuts", "1 minut"], answer: 2 },
+    { q: "Les algues d'un estany es dupliquen cada dia. El dia 48 cobreixen tot l'estany. Quin dia en cobrien la meitat?", options: ["El dia 24", "El dia 47", "El dia 36", "El dia 46"], answer: 1 },
+    { q: "Quin planeta és el més proper al Sol?", options: ["Venus", "Mart", "Mercuri", "La Terra"], answer: 2 },
+    { q: "«Totes les roses són flors. Algunes flors es marceixen de pressa. Per tant, algunes roses es marceixen de pressa.» La conclusió se segueix de les premisses?", options: ["Sí, segur", "No, no se segueix", "Només a l'estiu", "Sí, si hi ha moltes roses"], answer: 1 },
+    { q: "Quin número ve després: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "La mare de l'Anna té quatre fills. Tres es diuen Matí, Tarda i Vespre. Com es diu el quart?", options: ["Nit", "Anna", "Alba", "No es pot saber"], answer: 1 },
+    { q: "Un rellotge marca les 3:15. Quin angle formen l'agulla de les hores i la dels minuts?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Una moneda equilibrada ha sortit cara cinc vegades seguides. Quina probabilitat hi ha que la tirada següent també sigui cara?", options: ["Menys del 50 %", "Exactament el 50 %", "Més del 50 %", "Un 3 % aproximadament"], answer: 1 },
+    { q: "Un any llum és una unitat de …", options: ["temps", "distància", "velocitat", "brillantor"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

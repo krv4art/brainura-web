@@ -1306,7 +1306,44 @@ const FIL: Strings = {
     `Bawat tamang sagot ay nagdadagdag ng ${m === "grid" ? "isa pang kahon" : "isa pang numero"}. May dalawang subok bawat haba; matatapos ang test pagkatapos ng dalawang sunod na mali. Naka-save sa device na ito ang pinakamagandang resulta.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL};
+const CA: Strings = {
+  modes: { digits: "Xifres", backwards: "Xifres a la inversa", grid: "Seqüència de caselles" },
+  modeGroup: "Tipus de test",
+  best: "Rècord:",
+  length: "Longitud",
+  lastTry: " · darrer intent",
+  unit: (m, n) => `${n} ${m === "grid" ? (n === 1 ? "casella" : "caselles") : (n === 1 ? "xifra" : "xifres")}`,
+  unitWord: (m) => (m === "grid" ? "caselles" : "xifres"),
+  cell: (n) => `Casella ${n}`,
+  typeInOrder: "Escriu les xifres en el mateix ordre",
+  typeReverse: "Escriu les xifres en ordre invers",
+  check: "Comprova",
+  tapInOrder: (d, t) => `Toca les caselles en el mateix ordre (${d}/${t})`,
+  intro: {
+    grid: "Les caselles s'il·luminen una darrere l'altra. Després, toca-les en el mateix ordre.",
+    backwards: "Les xifres apareixen una darrere l'altra. Després, escriu-les a la inversa: per a 4 7 1, escriu 174.",
+    digits: "Les xifres apareixen una darrere l'altra. Després, escriu-les en el mateix ordre.",
+  },
+  start: "Comença",
+  correct: "Correcte!",
+  notQuite: "Gairebé",
+  next: (w) => `Següent: ${w}.`,
+  sequenceWas: "La seqüència era",
+  cellsOrder: " (caselles numerades d'esquerra a dreta, de dalt a baix)",
+  oneMore: (w) => `. Un intent més: ${w}.`,
+  cont: "Continua",
+  yourSpan: "La teva amplitud de memòria",
+  tryAgain: "Torna-ho a provar",
+  typical: {
+    digits: "La majoria d'adults recorden 6–8 xifres en ordre.",
+    backwards: "A la inversa és més difícil: la majoria d'adults en recorden 4–6.",
+    grid: "En tasques de seqüència com aquesta, la majoria d'adults repeteixen 5–7 caselles.",
+  },
+  note: (m) =>
+    `Cada resposta correcta afegeix ${m === "grid" ? "una casella més" : "una xifra més"}. Cada longitud té dos intents; després de dos errors seguits, el test s'acaba. El millor resultat es desa en aquest dispositiu.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

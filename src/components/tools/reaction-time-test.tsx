@@ -515,7 +515,22 @@ const FIL: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL};
+const CA: Strings = {
+  idle: ["Test de reflexos", "Fes clic o toca aquí (o prem la barra espaiadora) per començar. Espera el verd i fes clic tan ràpid com puguis."],
+  wait: "Espera el verd …",
+  go: "ARA!",
+  early: ["Massa aviat!", "Has fet clic abans que es posés verd. Fes clic per repetir aquesta ronda."],
+  shown: (a, t) => `Intent ${a}/${t}. Fes clic per continuar.`,
+  doneTitle: (avg) => `Mitjana ${avg} ms`,
+  doneSub: "Fes clic per tornar-ho a provar.",
+  bestAvg: "La teva millor mitjana:",
+  fastest: "El més ràpid:",
+  slowest: "el més lent:",
+  deviceNote: "El teu dispositiu hi afegeix el seu propi retard. Per això compara els teus temps al mateix dispositiu, no amb els resultats d'altres persones.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

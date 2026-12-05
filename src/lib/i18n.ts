@@ -22,7 +22,7 @@
 // `qa` — псевдо-язык для проверки механизма: собирается только при SITE_QA_LOCALE=1,
 // открывается на `qa.localhost:<порт>`; в проде его нет.
 
-export type Locale = "en" | "ru" | "uk" | "de" | "es" | "pt" | "it" | "fr" | "pl" | "nl" | "ja" | "tr" | "cs" | "sv" | "ro" | "hu" | "el" | "id" | "vi" | "da" | "nb" | "fi" | "sk" | "hr" | "bg" | "sr" | "sl" | "lt" | "lv" | "et" | "ms" | "ar" | "fil" | "qa";
+export type Locale = "en" | "ru" | "uk" | "de" | "es" | "pt" | "it" | "fr" | "pl" | "nl" | "ja" | "tr" | "cs" | "sv" | "ro" | "hu" | "el" | "id" | "vi" | "da" | "nb" | "fi" | "sk" | "hr" | "bg" | "sr" | "sl" | "lt" | "lv" | "et" | "ms" | "ar" | "fil" | "ca" | "qa";
 
 export interface LocaleInfo {
   /** BCP 47 для hreflang и <html lang>. */
@@ -111,6 +111,8 @@ export const LOCALES: Record<Locale, LocaleInfo> = {
   // fil: 05.12.2026 — Филиппины; без теста чтения (нормы IReST для филиппинского нет). Ищут по-английски
   // (reaction time test 14 800 против «bilis ng reaksyon» ~0) — главные ключи английские фразы внутри филиппинского текста. STATUS_fil.md.
   fil: { hreflang: "fil", host: "fil.brainura.app", nativeName: "Filipino", dateLocale: "fil-PH" },
+  // ca: 05.12.2026 — без теста чтения (нормы IReST для каталанского нет; es 218 не переносим). STATUS_ca.md.
+  ca: { hreflang: "ca", host: "ca.brainura.app", nativeName: "Català", dateLocale: "ca-ES" },
   qa: { hreflang: "en-GB", host: "qa.brainura.app", nativeName: "QA", dateLocale: "en-GB", preview: true },
 };
 
@@ -195,13 +197,16 @@ export const SECTION_SLUGS: Record<Locale, Record<SectionName, string>> = {
   // fil: 05.12.2026 — по KP Филиппины: «brain games» 1 600 («palaisipan» 6 600 = загадки с ответами, не тот интент),
   // «memory test» 720 → «mga-test», «mga-artikulo».
   fil: { tests: "mga-test", games: "brain-games", learn: "mga-artikulo", compare: "paghahambing" },
+  // ca: 05.12.2026 — по KP Испания (каталанский): «jocs de lògica» 50 («jocs de memòria» 140 — только память),
+  // «test de Stroop» 720 → «tests-cognitius», «articles».
+  ca: { tests: "tests-cognitius", games: "jocs-de-logica", learn: "articles", compare: "comparatives" },
   // qa: другие слаги, чтобы проверить, что нигде не осталось жёстких «/tests»
   qa: { tests: "testy-qa", games: "igry-qa", learn: "stati-qa", compare: "compare-qa" },
 };
 
 // Адрес страницы поддержки на языке (13.11.2026). Снаружи — локализованный, внутри — `[lang]/support`
 // (прокси переписывает, `/support` на поддомене с другим адресом уводит 308 на него).
-export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", pt: "ajuda", qa: "support-qa", it: "assistenza", fr: "aide", pl: "pomoc", nl: "hulp", ja: "support", tr: "destek", cs: "podpora", sv: "hjalp", ro: "ajutor", hu: "segitseg", el: "voitheia", id: "bantuan", vi: "ho-tro", da: "hjaelp", nb: "hjelp", fi: "tuki", sk: "podpora", hr: "podrska", bg: "poddrazhka", sr: "podrska", sl: "podpora", lt: "pagalba", lv: "atbalsts", et: "tugi", ms: "sokongan", ar: "daam", fil: "tulong" };
+export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", pt: "ajuda", qa: "support-qa", it: "assistenza", fr: "aide", pl: "pomoc", nl: "hulp", ja: "support", tr: "destek", cs: "podpora", sv: "hjalp", ro: "ajutor", hu: "segitseg", el: "voitheia", id: "bantuan", vi: "ho-tro", da: "hjaelp", nb: "hjelp", fi: "tuki", sk: "podpora", hr: "podrska", bg: "poddrazhka", sr: "podrska", sl: "podpora", lt: "pagalba", lv: "atbalsts", et: "tugi", ms: "sokongan", ar: "daam", fil: "tulong", ca: "ajuda" };
 
 /** Путь поддержки на языке: supportPath("ru") → "/podderzhka". */
 export function supportPath(lang: Locale): string {

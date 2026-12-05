@@ -2144,6 +2144,72 @@ const FIL: Ui = {
   },
 };
 
+// Català (ca.brainura.app), 05.12.2026. To de l'app: «tu», botons en imperatiu de 2a persona (Comença, Juga, Prova).
+// 26 jocs a l'app, 13 gratuïts. Cometes «…», coma decimal.
+const CA: Ui = {
+  nav: { home: "Inici", features: "Funcions", games: "Jocs", tests: "Tests", learn: "Articles", support: "Ajuda", download: "Baixa", menu: "Menú" },
+  footer: {
+    brainGames: "Jocs de lògica",
+    brainTests: "Tests cognitius",
+    learn: "Articles",
+    privacy: "Política de privadesa",
+    terms: "Condicions d'ús",
+    support: "Ajuda",
+    rights: "Tots els drets reservats.",
+  },
+  faq: "Preguntes freqüents",
+  sources: "Fonts",
+  tryNext: "Prova també",
+  store: { play: "Disponible a Google Play", appStore: "Baixa-la a l'App Store", chrome: "Afegeix a Chrome", note: "Gratis · sense anuncis · sense compte" },
+  article: {
+    team: "Equip de Brainura",
+    minRead: (n) => `${n} min de lectura`,
+    toc: "En aquest article",
+    takeaways: "En resum",
+    updated: "Actualitzat",
+  },
+  blocks: { callout: { tip: "Consell", note: "Cal saber", warning: "Compte" }, myth: "Mite", fact: "Què diu la recerca" },
+  hub: {
+    homeTitle: "Jocs de lògica i tests cognitius",
+    homeLead: "Tests gratuïts en línia, jocs curts per a la ment i articles clars sobre memòria, atenció i lectura.",
+    testsTitle: "Tests cognitius gratuïts en línia",
+    testsLead: "Tests breus basats en tasques clàssiques de la psicologia cognitiva: memòria, temps de reacció, test de Stroop i taula de Schulte. Sense registre.",
+    gamesTitle: "Jocs de lògica i memòria per a adults",
+    gamesLead: "Jocs diaris i curts per a la memòria, l'atenció, la rapidesa i la lògica a l'app Brainura. Alguns es poden jugar aquí, amb les regles.",
+    learnTitle: "Articles",
+    learnLead: "Articles clars sobre memòria, atenció i lectura, cada afirmació amb estudis: lectura ràpida, memòria de treball, efecte Dunning-Kruger i més.",
+    takeTest: "Fes el test",
+    read: "Llegeix",
+    about: "Més informació",
+  },
+  game: {
+    free: "Gratis a l'app",
+    premium: "Joc Premium",
+    howToPlay: (n) => `Com es juga a ${n}`,
+    playIn: (n) => `Juga a ${n} a l'app Brainura`,
+    playInBody: "Un dels 26 jocs curts amb nivells que s'adapten a tu. Cinc minuts al dia, sense anuncis i sense compte.",
+    playHere: (n) => `${n}: juga aquí mateix en línia`,
+  },
+  skills: { Memory: "Memòria", Attention: "Atenció", Speed: "Rapidesa", Logic: "Lògica", Language: "Llenguatge", Emotions: "Emocions" },
+  download: {
+    title: "Cinc minuts al dia per al teu cervell",
+    body: "Brainura són 26 jocs curts per a la memòria, l'atenció, la rapidesa i la lògica, sense anuncis i sense grans promeses.",
+  },
+  promo: {
+    title: "Més jocs per a la ment a l'app",
+    body: "Brainura té 26 jocs curts per a la memòria, l'atenció, la rapidesa i la lògica, un pla diari i nivells que s'adapten a tu. 13 jocs són gratuïts.",
+  },
+  notFound: { title: "No s'ha trobat la pàgina", body: "Aquesta pàgina no existeix o s'ha traslladat.", home: "Torna a l'inici" },
+  consent: {
+    text: "Fem servir galetes de Google Analytics per veure quines pàgines són útils. No les fem servir per a publicitat.",
+    accept: "Accepta",
+    decline: "Rebutja",
+    more: "Política de privadesa",
+    settings: "Configuració de galetes",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 // العربية (ar.brainura.app), 05.12.2026. Первая RTL-версия. Фусха без диалектизмов, обращение на «أنت» (как в приложении),
 // цифры западные (как в приложении), кавычки «…». В приложении на арабском 21 игра из 26 (буквенные и игры чтения
 // скрыты для связного письма) — поэтому «21 لعبة», а не 26; из них бесплатных 11 (13 минус анаграммы и перевёрнутое чтение).
@@ -2245,5 +2311,6 @@ export const UI: Record<Locale, Ui> = {
   ms: MS,
   ar: AR,
   fil: FIL,
+  ca: CA,
   qa: EN,
 };

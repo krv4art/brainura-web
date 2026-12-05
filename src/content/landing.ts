@@ -4109,7 +4109,131 @@ const FIL: Landing = {
     lead: "Subukan ang brain training mismo sa browser at tingnan kung paano ito gumagana.",
   },
 };
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL };
+// Català (05.12.2026): 26 jocs a l'app, 13 gratuïts. Noms dels jocs d'exercise_names/ca.dart.
+// Les captures encara són en anglès (public/screenshots/shot-*.jpg) — captures en català més endavant (capture_web.py --lang ca).
+const CA: Landing = {
+  meta: {
+    title: "Brainura – entrenament mental de 5 minuts al dia",
+    description:
+      "Entrena el cervell cinc minuts al dia: 26 jocs curts per a la memòria, l'atenció, la rapidesa mental i la lògica. 41 idiomes, pla diari, ratxes, sense anuncis.",
+  },
+  badge: "26 jocs per a la ment · Sense anuncis",
+  h1: { before: "Entrena el cervell ", nowrap: "5 minuts", accent: " al dia", after: "." },
+  lead:
+    "Brainura és una col·lecció de jocs curts per entrenar la memòria, l'atenció, la rapidesa i la lògica. Juga sol o repta els amics, segueix el pla diari i mira com creix la teva ratxa. Sense anuncis.",
+  stores: {
+    playTop: "Disponible a",
+    playName: "Google Play",
+    appleTop: "Baixa-la a",
+    appleName: "App Store",
+    chromeTop: "Afegeix a Chrome",
+    chromeName: "Extensió de Chrome",
+    note: "Instal·lació gratuïta · 13 jocs gratuïts per sempre",
+  },
+  areas: ["Memòria", "Atenció", "Rapidesa mental", "Lògica", "Intel·ligència emocional"],
+  screenshots: {
+    title: "Com és",
+    lead: "Un cop d'ull a l'app d'Android: entrenament diari, Arena, catàleg de jocs i recompenses.",
+    shots: [
+      { src: "/screenshots/shot-1.jpg", caption: "El teu entrenament diari de cinc minuts" },
+      { src: "/screenshots/shot-2.jpg", caption: "Duels en directe amb amics" },
+      { src: "/screenshots/shot-3.jpg", caption: "26 jocs – per a cada habilitat" },
+      { src: "/screenshots/shot-4.jpg", caption: "Nivells que creixen amb tu" },
+      { src: "/screenshots/shot-5.jpg", caption: "Guanya XP i desbloqueja assoliments" },
+    ],
+  },
+  features: {
+    title: "Què hi ha",
+    accent: "a l'app",
+    lead:
+      "Jocs curts basats en tasques clàssiques de la psicologia cognitiva, agrupats segons l'habilitat que entrenen: memòria, atenció, rapidesa mental, lògica i intel·ligència emocional.",
+    items: [
+      {
+        icon: "brain",
+        title: "26 jocs per a la ment",
+        body:
+          "Test de Stroop, Taules de Schulte, Matriu mental, sudoku, anagrames, Endevina l'emoció i molts més. Cada joc entrena la memòria, l'atenció, la rapidesa, la lògica o la intel·ligència emocional. 13 jocs són gratuïts per sempre, la resta són a Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Pla diari de cinc minuts",
+        body: "Entrenaments curts, un pla per a cada dia i un recordatori a l'hora que triïs. Allarga la ratxa sense sacrificar el vespre.",
+      },
+      {
+        icon: "users",
+        title: "Duels amb amics",
+        body:
+          "Al repte diari de l'Arena tothom resol la mateixa tasca; als duels en directe jugues directament contra un amic. Disponible als dispositius Android.",
+      },
+      {
+        icon: "target",
+        title: "Dificultat que s'adapta",
+        body:
+          "La majoria de jocs tenen fins a 80 nivells. Si te'n surts, el nivell puja; si no, baixa: prou difícil perquè no t'avorreixis, i sense atzucacs.",
+      },
+      {
+        icon: "trophy",
+        title: "Ratxes, XP i assoliments",
+        body: "Més de 100 assoliments, ratxes diàries i punts d'experiència fan visible la teva constància.",
+      },
+      {
+        icon: "shield",
+        title: "Sense anuncis, 41 idiomes",
+        body:
+          "No hi ha anuncis entre jocs. L'app està disponible en 41 idiomes, català inclòs – de l'anglès i el castellà al finès, l'hindi i el tai.",
+      },
+    ],
+  },
+  faq: {
+    title: "Preguntes freqüents",
+    lead: "Respostes breus. Si hi falta alguna cosa, consulta la {support}.",
+    supportLink: "pàgina d'ajuda",
+    items: [
+      {
+        q: "Quant de temps cal?",
+        a: "Un entrenament dura uns cinc minuts: tria qualsevol joc o segueix el pla diari. Si en vols més, continua jugant.",
+      },
+      {
+        q: "Es basa realment en la ciència?",
+        a: "Els jocs es basen en tasques clàssiques de la psicologia cognitiva: el test de Stroop, la taula de Schulte, exercicis de temps de reacció i de memòria de treball. Brainura és una app d'entrenament i entreteniment, no un dispositiu mèdic, i no afirmem que diagnostiqui, tracti o protegeixi de cap malaltia.",
+      },
+      {
+        q: "Quant costa l'app?",
+        a: "La instal·lació és gratuïta. 13 jocs són gratuïts per sempre. La resta són a Premium – una subscripció que es pot comprar a Android mensualment o anualment. El preu depèn del país i es mostra a la botiga (per exemple, als EUA 5,99 USD al mes o 21,99 USD l'any). L'app d'iPhone ara mateix és gratuïta.",
+      },
+      {
+        q: "Cal un compte?",
+        a: "No. Sense registre: obre l'app i comença. La majoria de jocs funcionen sense internet; l'Arena i algunes altres funcions en necessiten.",
+      },
+      {
+        q: "El progrés se sincronitza entre iPhone i Android?",
+        a: "Encara no. Brainura no té comptes, de manera que el progrés es queda al dispositiu on l'has acumulat. La subscripció es compra a través d'Apple o de Google, així que una compra en una plataforma no passa automàticament a l'altra.",
+      },
+      {
+        q: "Per a qui és l'app?",
+        a: "Per a qualsevol persona que busqui un entrenament mental diari i breu. La dificultat va de fàcil a molt difícil: tant qui comença com qui és aficionat als trencaclosques hi trobaran el seu nivell.",
+      },
+      {
+        q: "Què és l'extensió de Chrome?",
+        a: "Una extensió gratuïta amb 6 jocs per a una pausa mental breu enmig de la jornada. Instal·la-la des de la Chrome Web Store amb el botó de dalt.",
+      },
+    ],
+  },
+  cta: {
+    title: "Comença avui el teu primer entrenament de cinc minuts",
+    body: "Instal·lació gratuïta. 13 jocs gratuïts per sempre.",
+    play: "Disponible a Google Play",
+    apple: "Baixa-la a l'App Store",
+    chrome: "Afegeix l'extensió de Chrome",
+    help: "Necessites ajuda? {link}.",
+    helpLink: "Escriu-nos",
+  },
+  catalog: {
+    title: "Tests, jocs i articles",
+    lead: "Prova l'entrenament mental directament al navegador i mira com funciona.",
+  },
+};
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

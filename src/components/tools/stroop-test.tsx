@@ -846,7 +846,30 @@ const FIL: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL};
+const CA: Strings = {
+  colors: {
+    red: { label: "Vermell", hotkey: "1" },
+    green: { label: "Verd", hotkey: "2" },
+    blue: { label: "Blau", hotkey: "3" },
+    yellow: { label: "Groc", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Els noms dels colors estan escrits amb tinta de colors. Fes clic al ",
+    "color de la tinta",
+    `, no a la paraula. ${n} paraules, tan ràpid i precís com puguis. Teclat: ${keys}.`,
+  ],
+  start: "Comença el test de Stroop",
+  effect: "El teu efecte Stroop",
+  matching: "Coincidents",
+  mismatched: "No coincidents",
+  accuracy: "Precisió",
+  again: "Torna-ho a provar",
+  explain: "L'efecte Stroop mostra quant més lent respons quan la paraula i el color de la tinta no coincideixen. Només compten les respostes correctes.",
+  smallest: "El teu efecte més petit fins ara:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

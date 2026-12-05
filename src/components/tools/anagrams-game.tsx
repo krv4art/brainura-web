@@ -326,7 +326,16 @@ const WORDS_FIL = [
   "orasan", "tinapay", "prutas", "kalsada", "kabayo", "kalabaw", "payong", "sapatos", "dyaryo", "lamesa",
   "kuwarto", "kandila", "gitara", "musika", "laruan", "pagkain", "hardin", "tahanan", "kamatis", "liwanag",
 ];
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL};
+// Català: del banc de l'app (`anagram_words_service.dart`): sense diacrítics, Ç ni L·L, sense segona anagrama.
+const WORDS_CA = [
+  "lluna", "arbre", "taula", "peix", "flor", "poma", "camp", "vent", "pluja", "pont",
+  "bosc", "somni", "llet", "pedra", "fulla", "festa", "cant", "ball", "goma", "fusta",
+  "guant", "boca", "dent", "sang", "tassa", "cotxe", "blau", "verd", "paper", "sopar",
+  "cervell", "cadira", "ovella", "mirall", "carrer", "cavall", "llibre", "ciutat", "camisa", "escola",
+  "persona", "cartera", "castell", "botiga", "coratge", "amistat", "cultura", "armari", "teclat", "pinzell",
+  "vaixell", "martell", "cargol", "espelma", "balena", "gallina", "conill", "tortuga", "campana", "ganivet",
+];
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -732,7 +741,18 @@ const FIL: Strings = {
   hint: "Ayusin ang magkakahalong letra para makabuo ng pinakamaraming salita sa loob ng 60 segundo. Pindutin ang mga letra nang sunod-sunod o i-type ang salita sa keyboard. Kapag naipit, laktawan: tuloy ang oras, huwag magtagal sa iisang salita.",
   sec: "s",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL};
+const CA: Strings = {
+  words: (n) => (n === 1 ? "1 paraula" : `${n} paraules`),
+  best: "Rècord:",
+  start: "Comença · 60 s",
+  result: (n) => `${n === 1 ? "1 paraula" : `${n} paraules`} en 60 segons – un altre cop`,
+  skip: "Salta",
+  clear: "Esborra",
+  answerWas: (w) => `La paraula era «${w}»`,
+  hint: "Ordena les lletres barrejades per formar tantes paraules com puguis en 60 segons. Toca les lletres en ordre o escriu la paraula amb el teclat. Si t'encalles, salta: el temps corre, no et quedis en una sola paraula.",
+  sec: "s",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

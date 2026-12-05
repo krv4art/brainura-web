@@ -485,7 +485,19 @@ const FIL: Strings = {
   board: "Board ng mga numero. Itulak ang mga tile gamit ang arrow keys.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL};
+const CA: Strings = {
+  score: "Punts",
+  best: "Rècord",
+  start: "Comença",
+  newGame: "Partida nova",
+  over: (s) => `No queden moviments · ${s} punts – un altre cop`,
+  won: "Has arribat a 2048!",
+  keepGoing: "Continua jugant",
+  hint: "Amb les fletxes o lliscant el dit, empenys totes les fitxes alhora. Dues fitxes amb el mateix número es fusionen en una. Pensa uns quants moviments per endavant: deixa la fitxa més gran en un racó i construeix al seu voltant.",
+  board: "Tauler de números. Mou les fitxes amb les fletxes.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

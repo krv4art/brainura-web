@@ -1272,6 +1272,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Nakakatulong ba ang brain training, 10% lang ba ng utak ang ginagamit natin, totoo ba ang learning styles? Mga sikat na paniniwala laban sa datos.",
     },
   },
+  ca: {
+    // 05.12.2026: rúbriques segons les paraules clau principals dels articles (memòria de treball, efecte Dunning-Kruger, tècnica pomodoro, lectura ràpida).
+    memory: {
+      slug: "memoria",
+      name: "Memòria",
+      h1: "Memòria: com funciona i com fer-la servir millor",
+      title: "Memòria: articles sobre com funciona",
+      description: "Memòria de treball, memòria a curt i llarg termini, oblit i tècniques per memoritzar: explicat amb claredat, cada afirmació amb estudis.",
+    },
+    attention: {
+      slug: "atencio",
+      name: "Atenció i concentració",
+      h1: "Atenció i concentració: què ajuda de debò",
+      title: "Atenció i concentració: articles",
+      description: "Com funciona l'atenció, per què la multitasca roba temps i quines tècniques de concentració tenen base. De la pomodoro als tests d'atenció.",
+    },
+    thinking: {
+      slug: "com-pensem",
+      name: "Com pensem",
+      h1: "Com pensem: biaixos, dreceres i intuïció",
+      title: "Com pensem: biaixos cognitius",
+      description: "Biaixos cognitius, dreceres mentals i intuïció: què en sap la psicologia, amb petits experiments que pots provar a casa.",
+    },
+    reading: {
+      slug: "lectura",
+      name: "Lectura i estudi",
+      h1: "Lectura i estudi: velocitat, comprensió, memòria",
+      title: "Lectura, comprensió i estudi",
+      description: "Funciona la lectura ràpida, com es mouen els ulls per la línia, a quina velocitat llegim i com estudiar millor: basat en estudis.",
+    },
+    myths: {
+      slug: "mites-sobre-el-cervell",
+      name: "Mites sobre el cervell",
+      h1: "Mites sobre el cervell: què diu la recerca",
+      title: "Mites i fets sobre el cervell",
+      description: "Ajuda l'entrenament cerebral, fem servir només el 10% del cervell, existeixen els estils d'aprenentatge? Creences populars contra les dades.",
+    },
+  },
   ar: {
     // 05.12.2026: أقسام حسب الكلمات الرئيسية للمقالات (الذاكرة العاملة، تأثير دانينغ كروجر، تقنية بومودورو، القراءة السريعة).
     memory: {
