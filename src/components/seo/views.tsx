@@ -114,7 +114,7 @@ export function ArticleView({ a, lang }: { a: Article; lang: Locale }) {
       ]}
       h1={a.h1}
       description={a.description}
-      lead={<p>{a.lead}</p>}
+      lead={<p><Inline text={a.lead} /></p>}
       takeaways={a.takeaways}
       sections={a.sections}
       faq={a.faq}
@@ -171,7 +171,7 @@ export function GameView({
       ]}
       h1={p.h1}
       description={p.description}
-      lead={<p>{p.lead}</p>}
+      lead={<p><Inline text={p.lead} /></p>}
       hero={
         <>
           <div className="flex flex-wrap items-center gap-2 text-sm">

@@ -6,9 +6,11 @@ import type { LocaleContent } from "./index";
 import { AR_TESTS } from "./ar-tests";
 import { AR_GAMES } from "./ar-games";
 import { AR_GAMES_2 } from "./ar-games-2";
+import { AR_ARTICLES } from "./ar-articles";
+import { AR_ARTICLES_2 } from "./ar-articles-2";
 
 export const AR: LocaleContent = {
   tests: AR_TESTS,
   games: [...AR_GAMES, ...AR_GAMES_2],
-  articles: [],
+  articles: [...AR_ARTICLES, ...AR_ARTICLES_2],
 };

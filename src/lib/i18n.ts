@@ -107,7 +107,7 @@ export const LOCALES: Record<Locale, LocaleInfo> = {
   ms: { hreflang: "ms", host: "ms.brainura.app", nativeName: "Bahasa Melayu", dateLocale: "ms-MY" },
   // ar: 05.12.2026 — первая RTL-версия (<html dir="rtl">, шрифт Cairo, как в приложении). Без анаграмм и
   // «зеркального чтения» (в приложении скрыты для связного письма); тест чтения по IReST ar 138. STATUS_ar.md.
-  ar: { hreflang: "ar", host: "ar.brainura.app", nativeName: "العربية", dateLocale: "ar-EG", dir: "rtl" },
+  ar: { hreflang: "ar", host: "ar.brainura.app", nativeName: "العربية", dateLocale: "ar-EG-u-nu-latn", dir: "rtl" },
   qa: { hreflang: "en-GB", host: "qa.brainura.app", nativeName: "QA", dateLocale: "en-GB", preview: true },
 };
 
