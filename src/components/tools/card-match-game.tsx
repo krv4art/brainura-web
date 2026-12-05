@@ -646,7 +646,24 @@ const HE: Strings = {
   challenge: "מישהו יכול יותר טוב?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE};
+const FA: Strings = {
+  size: "کارت‌ها:",
+  pairs: (n) => `${n} جفت`,
+  moves: (n) => `${n} حرکت`,
+  found: (d, t) => `جفت‌ها ${d}/${t}`,
+  best: "رکورد:",
+  start: "شروع",
+  result: (m, s) => `${m} حرکت · ${s} ثانیه – دوباره`,
+  hint: "کارت‌ها را دوتا‌دوتا برگردانید. تصویرهای یکسان باز می‌مانند و بقیه دوباره بسته می‌شوند. جای هر تصویر را به خاطر بسپارید و صفحه را با کمترین حرکت خالی کنید.",
+  card: "کارت",
+  sec: "ث",
+  name: "بازی حافظه‌ی کارت",
+  stat: (m, s) => `${m} حرکت · ${s} ثانیه`,
+  share: (m, s) => `بازی حافظه‌ی کارت: همه‌ی جفت‌ها در ${m} حرکت و ${s} ثانیه 🧠 شما بهتر می‌توانید؟`,
+  challenge: "شما بهتر می‌توانید؟",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

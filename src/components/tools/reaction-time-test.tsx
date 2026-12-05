@@ -545,7 +545,22 @@ const HE: Strings = {
   ms: "מ\"ש",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE};
+const FA: Strings = {
+  idle: ["تست سرعت عکس‌العمل", "برای شروع اینجا کلیک یا لمس کنید (یا کلید فاصله را بزنید). منتظر سبز بمانید و هر چه سریع‌تر کلیک کنید."],
+  wait: "منتظر سبز بمانید …",
+  go: "الان!",
+  early: ["خیلی زود!", "پیش از سبز شدن کلیک کردید. برای تکرار این دور کلیک کنید."],
+  shown: (a, t) => `تلاش ${a}/${t}. برای ادامه کلیک کنید.`,
+  doneTitle: (avg) => `میانگین ${avg} میلی‌ثانیه`,
+  doneSub: "برای امتحان دوباره کلیک کنید.",
+  bestAvg: "بهترین میانگین شما:",
+  fastest: "سریع‌ترین:",
+  slowest: "کندترین:",
+  deviceNote: "دستگاه شما هم تأخیر خودش را اضافه می‌کند. پس زمان‌ها را روی همان دستگاه مقایسه کنید، نه با نتیجه‌ی دیگران.",
+  ms: "میلی‌ثانیه",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

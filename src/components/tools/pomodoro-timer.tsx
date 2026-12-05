@@ -957,7 +957,33 @@ const HE: Strings = {
   note: "עובד בלשונית הזו גם בלי אינטרנט ובלי הרשמה. ההגדרות והספירה של היום נשמרות רק בדפדפן שלך.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE};
+const FA: Strings = {
+  phase: { focus: "تمرکز", short: "استراحت کوتاه", long: "استراحت طولانی" },
+  tab: { focus: "کار", short: "استراحت", long: "استراحت طولانی" },
+  start: "شروع",
+  pause: "توقف",
+  resume: "ادامه",
+  reset: "شروع دوباره",
+  skip: "رد شدن",
+  settings: "تنظیمات",
+  done: "تمام",
+  focusMin: "کار، دقیقه",
+  shortMin: "استراحت کوتاه، دقیقه",
+  longMin: "استراحت طولانی، دقیقه",
+  longEvery: "استراحت طولانی بعد از",
+  sound: "صدا در پایان",
+  restore: "بازگشت به 25 / 5 / 15",
+  today: (n) => `پومودوروهای امروز: ${n}`,
+  cycle: (i, n) => `پومودورو ${i}/${n}`,
+  ended: {
+    focus: "پومودورو تمام شد. وقت استراحت است.",
+    short: "استراحت تمام شد. پومودوروی بعدی را شروع کنیم؟",
+    long: "استراحت طولانی تمام شد. اگر خواستید یک دور تازه شروع کنید.",
+  },
+  note: "در همین زبانه حتی بدون اینترنت و بدون ثبت‌نام کار می‌کند. تنظیمات و شمارش امروز فقط در مرورگر شما می‌ماند.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

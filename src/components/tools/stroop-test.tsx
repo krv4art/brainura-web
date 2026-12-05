@@ -892,7 +892,30 @@ const HE: Strings = {
   ms: "מ\"ש",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE};
+const FA: Strings = {
+  colors: {
+    red: { label: "قرمز", hotkey: "1" },
+    green: { label: "سبز", hotkey: "2" },
+    blue: { label: "آبی", hotkey: "3" },
+    yellow: { label: "زرد", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "نام رنگ‌ها با جوهر رنگی نوشته شده است. روی ",
+    "رنگ جوهر",
+    ` کلیک کنید، نه خود کلمه. ${n} کلمه، هر چه سریع‌تر و دقیق‌تر. صفحه‌کلید: ${keys}.`,
+  ],
+  start: "شروع آزمون استروپ",
+  effect: "اثر استروپ شما",
+  matching: "هماهنگ",
+  mismatched: "ناهماهنگ",
+  accuracy: "دقت",
+  again: "دوباره امتحان کنید",
+  explain: "اثر استروپ نشان می‌دهد وقتی کلمه و رنگ جوهر با هم نمی‌خوانند، پاسخ شما چقدر کندتر می‌شود. فقط پاسخ‌های درست شمرده می‌شوند.",
+  smallest: "کوچک‌ترین اثر شما تا امروز:",
+  ms: "میلی‌ثانیه",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

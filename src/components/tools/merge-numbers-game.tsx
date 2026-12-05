@@ -509,7 +509,19 @@ const HE: Strings = {
   board: "לוח מספרים. מזיזים את האריחים בעזרת החצים.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE};
+const FA: Strings = {
+  score: "امتیاز",
+  best: "رکورد",
+  start: "شروع",
+  newGame: "بازی جدید",
+  over: (s) => `حرکتی نمانده · ${s} امتیاز – دوباره`,
+  won: "به 2048 رسیدید!",
+  keepGoing: "ادامه‌ی بازی",
+  hint: "با کلیدهای جهت‌نما یا کشیدن انگشت، همه‌ی کاشی‌ها را با هم هل می‌دهید. دو کاشی با عدد یکسان در هم ادغام می‌شوند. چند حرکت جلوتر را ببینید: بزرگ‌ترین کاشی را در گوشه نگه دارید و دور آن بسازید.",
+  board: "صفحه‌ی اعداد. کاشی‌ها را با کلیدهای جهت‌نما حرکت دهید.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

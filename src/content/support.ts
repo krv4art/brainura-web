@@ -1217,7 +1217,42 @@ const HE: Support = {
     },
   ],
 };
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE };
+// فارسی (05.12.2026): نام دکمه‌ها مثل اپلیکیشن (premium.json / settings.json): «بازیابی خریدها»، «منطقه‌ی خطر»،
+// «بازنشانی پیشرفت». در ایران پرداخت از Google Play ممکن نیست — در پاسخ‌ها صادقانه گفته‌ایم.
+const FA: Support = {
+  meta: { title: "پشتیبانی", description: "پشتیبانی Brainura: به ما ایمیل بزنید یا پرسش‌های متداول را ببینید. لغو اشتراک، بازیابی خرید و حذف داده‌ها." },
+  h1: { before: "ما اینجا هستیم تا ", accent: "کمک کنیم" },
+  lead: "بیشتر پاسخ‌ها پایین‌تر است. اگر پاسختان را پیدا نکردید، به ما ایمیل بزنید: در یک روز کاری جواب می‌دهیم.",
+  email: { title: "پشتیبانی با ایمیل", body: "هر وقت خواستید به نشانی زیر بنویسید: همه‌ی پیام‌ها را می‌خوانیم." },
+  faqTitle: "پرسش‌های متداول",
+  items: [
+    {
+      q: "اشتراک را چطور لغو کنم؟",
+      a: "اشتراک‌ها در App Store (iOS) و Google Play (Android) مدیریت می‌شوند. iPhone: Settings ← نام شما ← Subscriptions ← Brainura ← Cancel Subscription. Android: Google Play ← تصویر نمایه ← پرداخت‌ها و اشتراک‌ها ← اشتراک‌ها ← Brainura ← لغو اشتراک. Premium تا پایان دوره‌ی پرداخت‌شده فعال می‌ماند.",
+    },
+    {
+      q: "Premium را خریده‌ام ولی در اپلیکیشن کار نمی‌کند.",
+      a: `صفحه‌ی Premium را در اپلیکیشن Brainura باز کنید و «بازیابی خریدها» را بزنید. اگر نشد، اپلیکیشن را کامل ببندید و دوباره باز کنید. باز هم کار نکرد؟ به ${SUPPORT_EMAIL} بنویسید و رسید خرید را ضمیمه کنید: ظرف 24 ساعت درستش می‌کنیم.`,
+    },
+    {
+      q: "می‌شود پیشرفت را بین iPhone و Android منتقل کرد؟",
+      a: "هنوز نه. Brainura حساب کاربری ندارد، پس پیشرفت روی دستگاهی می‌ماند که در آن جمع شده است. اشتراک از Apple یا Google خریده می‌شود و خرید روی یک پلتفرم خودکار به دیگری منتقل نمی‌شود.",
+    },
+    {
+      q: "اگر اپلیکیشن را پاک کنم، داده‌هایم چه می‌شود؟",
+      a: `با پاک کردن اپلیکیشن هر چه روی دستگاه ذخیره شده بود هم پاک می‌شود. اگر می‌خواهید پیشرفت را پاک کنید ولی اپلیکیشن بماند: تنظیمات ← «منطقه‌ی خطر» ← «بازنشانی پیشرفت». اگر می‌خواهید داده‌هایی که با سرور ما همگام شده‌اند هم پاک شوند، با موضوع «Data Deletion Request» به ${SUPPORT_EMAIL} بنویسید: ظرف 30 روز پاکشان می‌کنیم. چون Brainura حساب کاربری ندارد، اگر نام مستعاری در اپلیکیشن داشتید آن را هم بنویسید تا داده‌هایتان را پیدا کنیم.`,
+    },
+    {
+      q: "چطور پولم را پس بگیرم؟",
+      a: "درباره‌ی بازپرداخت اشتراک مستقیماً Apple و Google تصمیم می‌گیرند: reportaproblem.apple.com (iOS) یا play.google.com/store/account (Android). معمولاً دوره‌ی استفاده‌نشده بازپرداخت می‌شود. ما خودمان نمی‌توانیم خریدهای App Store یا Google Play را بازپرداخت کنیم.",
+    },
+    {
+      q: "Brainura برای سالمندان یا افراد مبتلا به زوال عقل مناسب است؟",
+      a: "Brainura اپلیکیشنی برای تمرین و سرگرمی است، نه وسیله‌ی پزشکی. برای تشخیص، درمان یا بهبود اختلال‌های شناختی ساخته نشده است. اگر حافظه یا فکرتان نگرانتان کرده، با پزشک صحبت کنید.",
+    },
+  ],
+};
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

@@ -1380,7 +1380,44 @@ const HE: Strings = {
     `כל תשובה נכונה מוסיפה ${m === "grid" ? "עוד משבצת" : "עוד ספרה"}. לכל אורך יש שני ניסיונות; אחרי שתי טעויות ברצף המבחן נגמר. התוצאה הטובה ביותר נשמרת במכשיר הזה.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE};
+const FA: Strings = {
+  modes: { digits: "اعداد", backwards: "اعداد معکوس", grid: "ترتیب خانه‌ها" },
+  modeGroup: "نوع تست",
+  best: "رکورد:",
+  length: "طول",
+  lastTry: " · آخرین تلاش",
+  unit: (m, n) => `${n} ${m === "grid" ? "خانه" : "رقم"}`,
+  unitWord: (m) => (m === "grid" ? "خانه" : "رقم"),
+  cell: (n) => `خانه‌ی ${n}`,
+  typeInOrder: "اعداد را به همان ترتیب وارد کنید",
+  typeReverse: "اعداد را به ترتیب معکوس وارد کنید",
+  check: "بررسی",
+  tapInOrder: (d, t) => `خانه‌ها را به همان ترتیب لمس کنید (${d}/${t})`,
+  intro: {
+    grid: "خانه‌ها یکی‌یکی روشن می‌شوند. سپس آن‌ها را به همان ترتیب لمس کنید.",
+    backwards: "اعداد یکی‌یکی ظاهر می‌شوند. سپس آن‌ها را معکوس وارد کنید: برای 4 7 1 بنویسید 174.",
+    digits: "اعداد یکی‌یکی ظاهر می‌شوند. سپس آن‌ها را به همان ترتیب وارد کنید.",
+  },
+  start: "شروع",
+  correct: "درست است!",
+  notQuite: "نزدیک بود",
+  next: (w) => `بعدی: ${w}.`,
+  sequenceWas: "ترتیب این بود:",
+  cellsOrder: " (خانه‌ها از چپ به راست و از بالا به پایین شماره خورده‌اند)",
+  oneMore: (w) => `. یک تلاش دیگر: ${w}.`,
+  cont: "ادامه",
+  yourSpan: "دامنه‌ی حافظه‌ی شما",
+  tryAgain: "دوباره امتحان کنید",
+  typical: {
+    digits: "بیشتر بزرگسالان 6 تا 8 رقم را به ترتیب به خاطر می‌سپارند.",
+    backwards: "معکوس سخت‌تر است: بیشتر بزرگسالان 4 تا 6 رقم را تکرار می‌کنند.",
+    grid: "در چنین تکلیف‌هایی بیشتر بزرگسالان 5 تا 7 خانه را تکرار می‌کنند.",
+  },
+  note: (m) =>
+    `هر پاسخ درست ${m === "grid" ? "یک خانه" : "یک رقم"} اضافه می‌کند. هر طول دو تلاش دارد؛ بعد از دو خطای پشت‌سرهم تست تمام می‌شود. بهترین نتیجه روی همین دستگاه ذخیره می‌شود.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];
