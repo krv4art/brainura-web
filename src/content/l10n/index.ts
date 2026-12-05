@@ -44,6 +44,7 @@ import { LT } from "./lt";
 import { LV } from "./lv";
 import { ET } from "./et";
 import { MS } from "./ms";
+import { AR } from "./ar";
 
 /** Инструменты в браузере — у каждого свой словарь строк по языкам. */
 export type ToolKey = "memory-test" | "reading-speed-test" | "reaction-time-test" | "schulte-table" | "stroop-test";
@@ -111,5 +112,6 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   lv: LV,
   et: ET,
   ms: MS,
+  ar: AR,
   qa: QA,
 };
