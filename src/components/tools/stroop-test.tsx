@@ -1030,7 +1030,30 @@ const BN: Strings = {
   ms: "মিলিসেকেন্ড",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN};
+const TA: Strings = {
+  colors: {
+    red: { label: "சிவப்பு", hotkey: "1" },
+    green: { label: "பச்சை", hotkey: "2" },
+    blue: { label: "நீலம்", hotkey: "3" },
+    yellow: { label: "மஞ்சள்", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "நிறங்களின் பெயர்கள் வண்ண மையில் எழுதப்பட்டுள்ளன. ",
+    "மையின் நிறத்தைக்",
+    ` கிளிக் செய்யுங்கள், சொல்லை அல்ல. ${n} சொற்கள், முடிந்தவரை வேகமாகவும் துல்லியமாகவும். விசைப்பலகை: ${keys}.`,
+  ],
+  start: "ஸ்ட்ரூப் சோதனையைத் தொடங்கு",
+  effect: "உங்கள் ஸ்ட்ரூப் விளைவு",
+  matching: "பொருந்தும்",
+  mismatched: "பொருந்தாத",
+  accuracy: "துல்லியம்",
+  again: "மீண்டும் முயற்சி செய்",
+  explain: "சொல்லும் மையின் நிறமும் பொருந்தாதபோது பதில் எவ்வளவு மெதுவாகிறது என்பதை ஸ்ட்ரூப் விளைவு காட்டுகிறது. சரியான பதில்கள் மட்டுமே கணக்கிடப்படும்.",
+  smallest: "இதுவரை உங்கள் மிகச் சிறிய விளைவு:",
+  ms: "மில்லி வினாடிகள்",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -581,7 +581,19 @@ const BN: Strings = {
   board: "সংখ্যার বোর্ড। টাইল তীর কি দিয়ে সরান।",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN};
+const TA: Strings = {
+  score: "புள்ளிகள்",
+  best: "சாதனை",
+  start: "தொடங்கு",
+  newGame: "புதிய விளையாட்டு",
+  over: (s) => `நகர்வுகள் இல்லை · ${s} புள்ளிகள் – மீண்டும்`,
+  won: "2048 கிடைத்தது!",
+  keepGoing: "தொடர்ந்து விளையாடு",
+  hint: "அம்புக்குறி விசைகளாலோ விரலை நகர்த்தியோ எல்லா ஓடுகளையும் ஒன்றாகத் தள்ளுங்கள். ஒரே எண்ணுள்ள இரண்டு ஓடுகள் ஒன்றாக இணையும். சில நகர்வுகள் முன்னதாகச் சிந்தியுங்கள்: மிகப் பெரிய ஓட்டை ஒரு மூலையில் வைத்து அதைச் சுற்றிக் கட்டுங்கள்.",
+  board: "எண் பலகை. ஓடுகளை அம்புக்குறி விசைகளால் நகர்த்துங்கள்.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

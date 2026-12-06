@@ -1113,7 +1113,33 @@ const BN: Strings = {
   note: "এই ট্যাবেই ইন্টারনেট আর নিবন্ধন ছাড়াও চলে। সেটিংস আর আজকের গণনা শুধু আপনার ব্রাউজারে থাকে।",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN};
+const TA: Strings = {
+  phase: { focus: "கவனம்", short: "சிறு இடைவேளை", long: "நீண்ட இடைவேளை" },
+  tab: { focus: "வேலை", short: "இடைவேளை", long: "நீண்ட இடைவேளை" },
+  start: "தொடங்கு",
+  pause: "நிறுத்து",
+  resume: "தொடர்",
+  reset: "மீண்டும் தொடங்கு",
+  skip: "தவிர்",
+  settings: "அமைப்புகள்",
+  done: "முடிந்தது",
+  focusMin: "வேலை, நிமிடங்கள்",
+  shortMin: "சிறு இடைவேளை, நிமிடங்கள்",
+  longMin: "நீண்ட இடைவேளை, நிமிடங்கள்",
+  longEvery: "இத்தனைக்குப் பிறகு நீண்ட இடைவேளை",
+  sound: "முடிவில் ஒலி",
+  restore: "25 / 5 / 15-க்குத் திரும்பு",
+  today: (n) => `இன்றைய பொமோடோரோக்கள்: ${n}`,
+  cycle: (i, n) => `பொமோடோரோ ${i}/${n}`,
+  ended: {
+    focus: "பொமோடோரோ முடிந்தது. இடைவேளை நேரம்.",
+    short: "இடைவேளை முடிந்தது. அடுத்த பொமோடோரோவைத் தொடங்கலாமா?",
+    long: "நீண்ட இடைவேளை முடிந்தது. விரும்பினால் புதிய சுற்றைத் தொடங்குங்கள்.",
+  },
+  note: "இந்தத் தாவலிலேயே இணையமும் பதிவும் இல்லாமல் இயங்கும். அமைப்புகளும் இன்றைய எண்ணிக்கையும் உங்கள் உலாவியில் மட்டுமே இருக்கும்.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

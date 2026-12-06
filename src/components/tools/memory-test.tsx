@@ -1602,7 +1602,44 @@ const BN: Strings = {
     `প্রতিটি সঠিক উত্তর ${m === "grid" ? "একটি ঘর" : "একটি সংখ্যা"} যোগ করে। প্রতি দৈর্ঘ্যে দুটি চেষ্টা; পরপর দুটি ভুলের পর টেস্ট শেষ। সেরা ফলাফল এই ডিভাইসেই সংরক্ষিত থাকে।`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN};
+const TA: Strings = {
+  modes: { digits: "எண்கள்", backwards: "தலைகீழ் எண்கள்", grid: "கட்டங்களின் வரிசை" },
+  modeGroup: "சோதனை வகை",
+  best: "சாதனை:",
+  length: "நீளம்",
+  lastTry: " · கடைசி முயற்சி",
+  unit: (m, n) => `${n} ${m === "grid" ? "கட்டங்கள்" : "எண்கள்"}`,
+  unitWord: (m) => (m === "grid" ? "கட்டங்கள்" : "எண்கள்"),
+  cell: (n) => `கட்டம் ${n}`,
+  typeInOrder: "எண்களை அதே வரிசையில் எழுதுங்கள்",
+  typeReverse: "எண்களைத் தலைகீழ் வரிசையில் எழுதுங்கள்",
+  check: "சரிபார்",
+  tapInOrder: (d, t) => `கட்டங்களை அதே வரிசையில் தொடுங்கள் (${d}/${t})`,
+  intro: {
+    grid: "கட்டங்கள் ஒவ்வொன்றாக ஒளிரும். பிறகு அதே வரிசையில் தொடுங்கள்.",
+    backwards: "எண்கள் ஒவ்வொன்றாகத் தோன்றும். பிறகு தலைகீழாக எழுதுங்கள்: 4 7 1-க்கு 174 என்று எழுதுங்கள்.",
+    digits: "எண்கள் ஒவ்வொன்றாகத் தோன்றும். பிறகு அதே வரிசையில் எழுதுங்கள்.",
+  },
+  start: "தொடங்கு",
+  correct: "சரி!",
+  notQuite: "கிட்டத்தட்ட",
+  next: (w) => `அடுத்தது: ${w}.`,
+  sequenceWas: "வரிசை இது:",
+  cellsOrder: " (கட்ட எண்கள் இடமிருந்து வலமாக, மேலிருந்து கீழாக)",
+  oneMore: (w) => `. இன்னொரு முயற்சி: ${w}.`,
+  cont: "தொடர்",
+  yourSpan: "உங்கள் நினைவு வரம்பு",
+  tryAgain: "மீண்டும் முயற்சி செய்",
+  typical: {
+    digits: "பெரும்பாலான பெரியவர்கள் 6 முதல் 8 எண்களை வரிசைப்படி நினைவில் வைக்கிறார்கள்.",
+    backwards: "தலைகீழ் கடினம்: பெரும்பாலான பெரியவர்கள் 4 முதல் 6 எண்களைத் திரும்பச் சொல்கிறார்கள்.",
+    grid: "இத்தகைய பணிகளில் பெரும்பாலான பெரியவர்கள் 5 முதல் 7 கட்டங்களைத் திரும்பச் செய்கிறார்கள்.",
+  },
+  note: (m) =>
+    `ஒவ்வொரு சரியான பதிலும் ${m === "grid" ? "ஒரு கட்டத்தைச்" : "ஒரு எண்ணைச்"} சேர்க்கிறது. ஒவ்வொரு நீளத்துக்கும் இரண்டு முயற்சிகள்; தொடர்ந்து இரண்டு தவறுகளுக்குப் பிறகு சோதனை முடியும். சிறந்த முடிவு இந்தச் சாதனத்தில் மட்டுமே சேமிக்கப்படும்.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

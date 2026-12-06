@@ -748,7 +748,24 @@ const BN: Strings = {
   challenge: "আপনি কি এর চেয়ে ভালো পারবেন?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN};
+const TA: Strings = {
+  size: "அட்டைகள்:",
+  pairs: (n) => `${n} ஜோடிகள்`,
+  moves: (n) => `${n} நகர்வுகள்`,
+  found: (d, t) => `ஜோடிகள் ${d}/${t}`,
+  best: "சாதனை:",
+  start: "தொடங்கு",
+  result: (m, s) => `${m} நகர்வுகள் · ${s} வினாடிகள் – மீண்டும்`,
+  hint: "அட்டைகளை இரண்டிரண்டாகத் திருப்புங்கள். ஒரே படங்கள் திறந்தே இருக்கும், மற்றவை மீண்டும் மூடிக்கொள்ளும். ஒவ்வொரு படத்தின் இடத்தையும் நினைவில் வைத்து, முடிந்தவரை குறைந்த நகர்வுகளில் மேசையைக் காலி செய்யுங்கள்.",
+  card: "அட்டை",
+  sec: "வி.",
+  name: "மெமரி கேம்",
+  stat: (m, s) => `${m} நகர்வுகள் · ${s} வினாடிகள்`,
+  share: (m, s) => `மெமரி கேம்: எல்லா ஜோடிகளும் ${m} நகர்வுகளில், ${s} வினாடிகளில் 🧠 உங்களால் இதைவிடச் சிறப்பாகச் செய்ய முடியுமா?`,
+  challenge: "உங்களால் இதைவிடச் சிறப்பாகச் செய்ய முடியுமா?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

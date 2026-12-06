@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Cairo, Manrope, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Hebrew } from "next/font/google";
+import { Cairo, Manrope, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Hebrew, Noto_Sans_Tamil } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SiteAnalytics } from "@/components/site-analytics";
 import { SiteHeader } from "@/components/site-header";
@@ -32,6 +32,9 @@ const notoDevanagari = Noto_Sans_Devanagari({ subsets: ["devanagari", "latin"], 
 // Бенгальское письмо (bn, 06.12.2026): Noto Sans Bengali, как фолбэк в приложении.
 const notoBengali = Noto_Sans_Bengali({ subsets: ["bengali", "latin"], variable: "--font-bengali", display: "swap", preload: false });
 
+// Тамильское письмо (ta, 06.12.2026): Noto Sans Tamil, как фолбэк в приложении.
+const notoTamil = Noto_Sans_Tamil({ subsets: ["tamil", "latin"], variable: "--font-tamil", display: "swap", preload: false });
+
 /** Шрифт письма языка поверх Manrope: класс next/font и имя CSS-переменной. Нет в таблице — только Manrope. */
 const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>> = {
   ar: { className: cairo.variable, cssVar: "--font-cairo" },
@@ -42,6 +45,7 @@ const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>
   mr: { className: notoDevanagari.variable, cssVar: "--font-devanagari" },
   ne: { className: notoDevanagari.variable, cssVar: "--font-devanagari" },
   bn: { className: notoBengali.variable, cssVar: "--font-bengali" },
+  ta: { className: notoTamil.variable, cssVar: "--font-tamil" },
 };
 
 export const dynamicParams = false;

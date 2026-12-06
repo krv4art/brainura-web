@@ -28,6 +28,12 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Страховка для языков с длинными словами (ta, te, kn, ml; 06.12.2026): слово шире строки в крупном
+   заголовке переносится, а не даёт горизонтальный скролл на 390 px. Обычные слова не затрагивает. */
+h1, h2, h3 {
+  overflow-wrap: break-word;
+}
+
 /* Появление новой плитки в «Слиянии чисел» (components/tools/merge-numbers-game.tsx). */
 @keyframes pop {
   from { transform: scale(0.6); opacity: 0.4; }

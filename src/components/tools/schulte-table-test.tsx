@@ -524,7 +524,19 @@ const BN: Strings = {
   sec: "সে.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN};
+const TA: Strings = {
+  grid: "அட்டவணை:",
+  find: "தேடு",
+  errors: (n) => `தவறுகள்: ${n}`,
+  best: (n) => `சாதனை ${n}×${n}:`,
+  result: (secs, e) => `${secs} வினாடிகள் · தவறுகள்: ${e} – மீண்டும்`,
+  start: (n) => `${n}×${n} தொடங்கு`,
+  hint: (total) =>
+    `1 முதல் ${total} வரையிலான எண்களை வரிசைப்படி தொடுங்கள். பார்வையை அட்டவணையின் நடுவில் வைத்து, அடுத்த எண்ணை ஓரப் பார்வையால் தேடுங்கள்.`,
+  sec: "வி.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -635,7 +635,22 @@ const BN: Strings = {
   ms: "মিলিসেকেন্ড",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN};
+const TA: Strings = {
+  idle: ["எதிர்வினை நேர சோதனை", "தொடங்க இங்கே கிளிக் செய்யுங்கள் அல்லது தொடுங்கள் (அல்லது ஸ்பேஸ் அழுத்துங்கள்). பச்சைக்காகக் காத்திருந்து முடிந்தவரை வேகமாகக் கிளிக் செய்யுங்கள்."],
+  wait: "பச்சைக்காகக் காத்திருங்கள் …",
+  go: "இப்போது!",
+  early: ["மிக விரைவு!", "பச்சையாவதற்கு முன்பே கிளிக் செய்துவிட்டீர்கள். இந்தச் சுற்றை மீண்டும் செய்ய கிளிக் செய்யுங்கள்."],
+  shown: (a, t) => `முயற்சி ${a}/${t}. தொடர கிளிக் செய்யுங்கள்.`,
+  doneTitle: (avg) => `சராசரி ${avg} மில்லி வினாடிகள்`,
+  doneSub: "மீண்டும் முயற்சி செய்ய கிளிக் செய்யுங்கள்.",
+  bestAvg: "உங்கள் சிறந்த சராசரி:",
+  fastest: "மிக வேகமானது:",
+  slowest: "மிக மெதுவானது:",
+  deviceNote: "உங்கள் சாதனமும் தன் தாமதத்தைச் சேர்க்கிறது. எனவே நேரங்களை ஒரே சாதனத்தில் ஒப்பிடுங்கள், மற்றவர்களின் முடிவுகளுடன் அல்ல.",
+  ms: "மில்லி வினாடிகள்",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -469,7 +469,18 @@ const BN: Strings = {
   copied: "কপি হয়েছে!",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN};
+const TA: Strings = {
+  done: "முடிந்தது!",
+  record: "புதிய தனிப்பட்ட சாதனை! 🏆",
+  nudge: "யாராவது இதைவிடச் சிறப்பாகச் செய்வார்களா? சவால் விடுங்கள்.",
+  cta: "சவால் விடு",
+  again: "மீண்டும் முயற்சி செய்",
+  via: "சவாலை அனுப்பு:",
+  copy: "நகலெடு",
+  copied: "நகலெடுக்கப்பட்டது!",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA};
 
 export interface ShareResultProps {
   lang: Locale;
