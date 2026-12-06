@@ -1087,7 +1087,33 @@ const NE: Strings = {
   note: "यही ट्याबमा इन्टरनेट र दर्ताबिना पनि चल्छ। सेटिङ र आजको गन्ती तपाईंको ब्राउजरमा मात्र रहन्छ।",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE};
+const BN: Strings = {
+  phase: { focus: "একাগ্রতা", short: "ছোট বিরতি", long: "লম্বা বিরতি" },
+  tab: { focus: "কাজ", short: "বিরতি", long: "লম্বা বিরতি" },
+  start: "শুরু করুন",
+  pause: "থামান",
+  resume: "চালিয়ে যান",
+  reset: "আবার শুরু",
+  skip: "এড়িয়ে যান",
+  settings: "সেটিংস",
+  done: "শেষ",
+  focusMin: "কাজ, মিনিট",
+  shortMin: "ছোট বিরতি, মিনিট",
+  longMin: "লম্বা বিরতি, মিনিট",
+  longEvery: "লম্বা বিরতি এতগুলোর পর",
+  sound: "শেষে শব্দ",
+  restore: "25 / 5 / 15-এ ফিরুন",
+  today: (n) => `আজকের পোমোডোরো: ${n}`,
+  cycle: (i, n) => `পোমোডোরো ${i}/${n}`,
+  ended: {
+    focus: "পোমোডোরো শেষ। বিরতির সময়।",
+    short: "বিরতি শেষ। পরের পোমোডোরো শুরু করবেন?",
+    long: "লম্বা বিরতি শেষ। চাইলে নতুন রাউন্ড শুরু করুন।",
+  },
+  note: "এই ট্যাবেই ইন্টারনেট আর নিবন্ধন ছাড়াও চলে। সেটিংস আর আজকের গণনা শুধু আপনার ব্রাউজারে থাকে।",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

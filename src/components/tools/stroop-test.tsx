@@ -1007,7 +1007,30 @@ const NE: Strings = {
   ms: "मिलिसेकेन्ड",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE};
+const BN: Strings = {
+  colors: {
+    red: { label: "লাল", hotkey: "1" },
+    green: { label: "সবুজ", hotkey: "2" },
+    blue: { label: "নীল", hotkey: "3" },
+    yellow: { label: "হলুদ", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "রঙের নাম রঙিন কালিতে লেখা। ",
+    "কালির রঙে",
+    ` ক্লিক করুন, শব্দে নয়। ${n}টি শব্দ, যত দ্রুত আর নির্ভুলভাবে সম্ভব। কিবোর্ড: ${keys}।`,
+  ],
+  start: "স্ট্রুপ টেস্ট শুরু করুন",
+  effect: "আপনার স্ট্রুপ প্রভাব",
+  matching: "মিলে যাওয়া",
+  mismatched: "না মেলা",
+  accuracy: "নির্ভুলতা",
+  again: "আবার চেষ্টা করুন",
+  explain: "শব্দ আর কালির রঙ না মিললে উত্তর কতটা ধীর হয়, স্ট্রুপ প্রভাব তা দেখায়। শুধু সঠিক উত্তর গোনা হয়।",
+  smallest: "এখন পর্যন্ত আপনার সবচেয়ে ছোট প্রভাব:",
+  ms: "মিলিসেকেন্ড",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

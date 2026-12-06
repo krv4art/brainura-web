@@ -512,7 +512,19 @@ const NE: Strings = {
   sec: "से.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE};
+const BN: Strings = {
+  grid: "টেবিল:",
+  find: "খুঁজুন",
+  errors: (n) => `ভুল: ${n}`,
+  best: (n) => `রেকর্ড ${n}×${n}:`,
+  result: (secs, e) => `${secs} সেকেন্ড · ভুল: ${e} – আবার`,
+  start: (n) => `${n}×${n} শুরু করুন`,
+  hint: (total) =>
+    `1 থেকে ${total} পর্যন্ত সংখ্যা ক্রমানুসারে চাপুন। দৃষ্টি টেবিলের মাঝখানে রাখুন আর পরের সংখ্যা পাশের দৃষ্টিতে খুঁজুন।`,
+  sec: "সে.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

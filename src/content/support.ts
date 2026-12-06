@@ -1388,7 +1388,41 @@ const NE: Support = {
     },
   ],
 };
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE };
+// বাংলা (06.12.2026): বোতামের নাম অ্যাপের মতো (premium.json / settings.json): «ক্রয় পুনরুদ্ধার করুন», «বিপজ্জনক এলাকা», «অগ্রগতি রিসেট»।
+const BN: Support = {
+  meta: { title: "সহায়তা", description: "Brainura সহায়তা: আমাদের ইমেল করুন বা সচরাচর জিজ্ঞাসা দেখুন। সাবস্ক্রিপশন বাতিল, ক্রয় পুনরুদ্ধার আর ডেটা মুছে ফেলা।" },
+  h1: { before: "আমরা এখানে আছি ", accent: "সাহায্যের জন্য" },
+  lead: "বেশিরভাগ উত্তর নিচে আছে। উত্তর না পেলে আমাদের ইমেল করুন: আমরা এক কর্মদিবসের মধ্যে উত্তর দিই।",
+  email: { title: "ইমেলে সহায়তা", body: "যখন খুশি নিচের ঠিকানায় লিখুন: আমরা প্রতিটি বার্তা পড়ি।" },
+  faqTitle: "সচরাচর জিজ্ঞাসা",
+  items: [
+    {
+      q: "সাবস্ক্রিপশন কীভাবে বাতিল করব?",
+      a: "সাবস্ক্রিপশন App Store (iOS) আর Google Play (Android)-এ পরিচালিত হয়। iPhone: Settings → আপনার নাম → Subscriptions → Brainura → Cancel Subscription। Android: Google Play → প্রোফাইল ছবি → পেমেন্ট ও সাবস্ক্রিপশন → সাবস্ক্রিপশন → Brainura → সাবস্ক্রিপশন বাতিল করুন। Premium পরিশোধিত মেয়াদের শেষ পর্যন্ত চালু থাকে।",
+    },
+    {
+      q: "Premium কিনেছি, কিন্তু অ্যাপে কাজ করছে না।",
+      a: `Brainura অ্যাপে Premium পেজ খুলুন আর «ক্রয় পুনরুদ্ধার করুন» চাপুন। না হলে অ্যাপ পুরোপুরি বন্ধ করে আবার খুলুন। এখনো না? ${SUPPORT_EMAIL}-এ কেনার রসিদসহ লিখুন: আমরা 24 ঘণ্টার মধ্যে ঠিক করে দেব।`,
+    },
+    {
+      q: "iPhone আর Android-এর মধ্যে অগ্রগতি সরানো যায়?",
+      a: "এখনো না। Brainura-তে অ্যাকাউন্ট নেই, তাই অগ্রগতি যে ডিভাইসে জমেছে সেখানেই থাকে। সাবস্ক্রিপশন Apple বা Google থেকে কেনা হয় আর এক প্ল্যাটফর্মের কেনা নিজে থেকে অন্যটিতে যায় না।",
+    },
+    {
+      q: "অ্যাপ মুছলে আমার ডেটার কী হয়?",
+      a: `অ্যাপ মুছলে ডিভাইসে সংরক্ষিত সবকিছুও মুছে যায়। অগ্রগতি মুছতে চান কিন্তু অ্যাপ রাখতে চান: সেটিংস → «বিপজ্জনক এলাকা» → «অগ্রগতি রিসেট»। আমাদের সার্ভারে সিঙ্ক হওয়া ডেটাও মুছতে চাইলে «Data Deletion Request» বিষয় দিয়ে ${SUPPORT_EMAIL}-এ লিখুন: আমরা 30 দিনের মধ্যে মুছে দেব। Brainura-তে অ্যাকাউন্ট নেই, তাই অ্যাপে আপনার কোনো ডাকনাম থাকলে সেটিও লিখুন, যাতে ডেটা খুঁজে পাওয়া যায়।`,
+    },
+    {
+      q: "টাকা ফেরত কীভাবে পাব?",
+      a: "সাবস্ক্রিপশনের টাকা ফেরতের সিদ্ধান্ত সরাসরি Apple আর Google নেয়: reportaproblem.apple.com (iOS) বা play.google.com/store/account (Android)। সাধারণত অব্যবহৃত মেয়াদের টাকা ফেরত হয়। আমরা নিজেরা App Store বা Google Play-এর কেনা ফেরত দিতে পারি না।",
+    },
+    {
+      q: "Brainura কি বয়স্ক বা ডিমেনশিয়ায় আক্রান্তদের জন্য উপযুক্ত?",
+      a: "Brainura ব্যায়াম আর বিনোদনের অ্যাপ, চিকিৎসা যন্ত্র নয়। এটি জ্ঞানীয় সমস্যার নির্ণয়, চিকিৎসা বা উন্নতির জন্য তৈরি নয়। স্মৃতি বা চিন্তা নিয়ে দুশ্চিন্তা থাকলে চিকিৎসকের সঙ্গে কথা বলুন।",
+    },
+  ],
+};
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

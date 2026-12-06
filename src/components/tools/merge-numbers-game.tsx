@@ -569,7 +569,19 @@ const NE: Strings = {
   board: "अङ्कको बोर्ड। टाइलहरू तीरका कुञ्जीले सार्नुहोस्।",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE};
+const BN: Strings = {
+  score: "স্কোর",
+  best: "রেকর্ড",
+  start: "শুরু করুন",
+  newGame: "নতুন গেম",
+  over: (s) => `আর কোনো চাল নেই · ${s} পয়েন্ট – আবার`,
+  won: "2048 হয়ে গেছে!",
+  keepGoing: "খেলা চালিয়ে যান",
+  hint: "তীর কি বা আঙুল সরিয়ে সব টাইল একসঙ্গে ঠেলুন। একই সংখ্যার দুটি টাইল মিলে একটি হয়। কয়েক চাল আগে ভাবুন: সবচেয়ে বড় টাইলটি কোণে রাখুন আর তার চারপাশে গড়ুন।",
+  board: "সংখ্যার বোর্ড। টাইল তীর কি দিয়ে সরান।",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

@@ -1565,7 +1565,44 @@ const NE: Strings = {
     `हरेक सही उत्तरले ${m === "grid" ? "एउटा कोठा" : "एउटा अङ्क"} थप्छ। हरेक लम्बाइका दुई प्रयास; लगातार दुई गल्तीपछि परीक्षण सकिन्छ। सबैभन्दा राम्रो नतिजा यही उपकरणमा सुरक्षित रहन्छ।`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE};
+const BN: Strings = {
+  modes: { digits: "সংখ্যা", backwards: "উল্টো সংখ্যা", grid: "ঘরের ক্রম" },
+  modeGroup: "টেস্টের ধরন",
+  best: "রেকর্ড:",
+  length: "দৈর্ঘ্য",
+  lastTry: " · শেষ চেষ্টা",
+  unit: (m, n) => `${n}টি ${m === "grid" ? "ঘর" : "সংখ্যা"}`,
+  unitWord: (m) => (m === "grid" ? "ঘর" : "সংখ্যা"),
+  cell: (n) => `ঘর ${n}`,
+  typeInOrder: "সংখ্যাগুলো একই ক্রমে লিখুন",
+  typeReverse: "সংখ্যাগুলো উল্টো ক্রমে লিখুন",
+  check: "যাচাই করুন",
+  tapInOrder: (d, t) => `ঘরগুলো একই ক্রমে চাপুন (${d}/${t})`,
+  intro: {
+    grid: "ঘরগুলো একে একে জ্বলে ওঠে। তারপর একই ক্রমে চাপুন।",
+    backwards: "সংখ্যাগুলো একে একে আসে। তারপর উল্টো করে লিখুন: 4 7 1-এর জন্য 174 লিখুন।",
+    digits: "সংখ্যাগুলো একে একে আসে। তারপর একই ক্রমে লিখুন।",
+  },
+  start: "শুরু করুন",
+  correct: "সঠিক!",
+  notQuite: "প্রায়",
+  next: (w) => `পরেরটি: ${w}।`,
+  sequenceWas: "ক্রমটি ছিল:",
+  cellsOrder: " (ঘরের নম্বর বাঁ থেকে ডানে আর ওপর থেকে নিচে)",
+  oneMore: (w) => `। আরেকটি চেষ্টা: ${w}।`,
+  cont: "চালিয়ে যান",
+  yourSpan: "আপনার স্মৃতির সীমা",
+  tryAgain: "আবার চেষ্টা করুন",
+  typical: {
+    digits: "বেশিরভাগ প্রাপ্তবয়স্ক 6 থেকে 8টি সংখ্যা ক্রমানুসারে মনে রাখেন।",
+    backwards: "উল্টো কঠিন: বেশিরভাগ প্রাপ্তবয়স্ক 4 থেকে 6টি সংখ্যা পুনরাবৃত্তি করেন।",
+    grid: "এ ধরনের কাজে বেশিরভাগ প্রাপ্তবয়স্ক 5 থেকে 7টি ঘর পুনরাবৃত্তি করেন।",
+  },
+  note: (m) =>
+    `প্রতিটি সঠিক উত্তর ${m === "grid" ? "একটি ঘর" : "একটি সংখ্যা"} যোগ করে। প্রতি দৈর্ঘ্যে দুটি চেষ্টা; পরপর দুটি ভুলের পর টেস্ট শেষ। সেরা ফলাফল এই ডিভাইসেই সংরক্ষিত থাকে।`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];
