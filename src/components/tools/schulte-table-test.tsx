@@ -488,7 +488,19 @@ const HI: Strings = {
   sec: "से.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI};
+const MR: Strings = {
+  grid: "टेबल:",
+  find: "शोधा",
+  errors: (n) => `चुका: ${n}`,
+  best: (n) => `विक्रम ${n}×${n}:`,
+  result: (secs, e) => `${secs} सेकंद · चुका: ${e} – पुन्हा`,
+  start: (n) => `${n}×${n} सुरू करा`,
+  hint: (total) =>
+    `1 ते ${total} पर्यंतचे अंक क्रमाने दाबा. नजर टेबलच्या मध्यभागी ठेवा आणि पुढचा अंक बाजूच्या नजरेने शोधा.`,
+  sec: "से.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

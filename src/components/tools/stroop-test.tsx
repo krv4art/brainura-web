@@ -961,7 +961,30 @@ const HI: Strings = {
   ms: "मिलीसेकंड",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI};
+const MR: Strings = {
+  colors: {
+    red: { label: "लाल", hotkey: "1" },
+    green: { label: "हिरवा", hotkey: "2" },
+    blue: { label: "निळा", hotkey: "3" },
+    yellow: { label: "पिवळा", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "रंगांची नावे रंगीत शाईत लिहिली आहेत. ",
+    "शाईच्या रंगावर",
+    ` क्लिक करा, शब्दावर नाही. ${n} शब्द, शक्य तितक्या वेगाने आणि अचूकपणे. कीबोर्ड: ${keys}.`,
+  ],
+  start: "स्ट्रूप टेस्ट सुरू करा",
+  effect: "तुमचा स्ट्रूप परिणाम",
+  matching: "जुळणारे",
+  mismatched: "न जुळणारे",
+  accuracy: "अचूकता",
+  again: "पुन्हा प्रयत्न करा",
+  explain: "शब्द आणि शाईचा रंग जुळत नाहीत तेव्हा उत्तर किती संथ होते, हे स्ट्रूप परिणाम दाखवतो. फक्त बरोबर उत्तरे मोजली जातात.",
+  smallest: "आतापर्यंतचा तुमचा सर्वात लहान परिणाम:",
+  ms: "मिलिसेकंद",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

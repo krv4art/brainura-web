@@ -1035,7 +1035,33 @@ const HI: Strings = {
   note: "इसी टैब में इंटरनेट और रजिस्ट्रेशन के बिना भी चलता है। सेटिंग और आज की गिनती सिर्फ़ आपके ब्राउज़र में रहती हैं।",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI};
+const MR: Strings = {
+  phase: { focus: "एकाग्रता", short: "छोटा ब्रेक", long: "मोठा ब्रेक" },
+  tab: { focus: "काम", short: "ब्रेक", long: "मोठा ब्रेक" },
+  start: "सुरू करा",
+  pause: "थांबवा",
+  resume: "पुढे चला",
+  reset: "पुन्हा सुरू",
+  skip: "वगळा",
+  settings: "सेटिंग्ज",
+  done: "पूर्ण",
+  focusMin: "काम, मिनिटे",
+  shortMin: "छोटा ब्रेक, मिनिटे",
+  longMin: "मोठा ब्रेक, मिनिटे",
+  longEvery: "मोठा ब्रेक इतक्यांनंतर",
+  sound: "शेवटी आवाज",
+  restore: "25 / 5 / 15 वर परत",
+  today: (n) => `आजचे पोमोडोरो: ${n}`,
+  cycle: (i, n) => `पोमोडोरो ${i}/${n}`,
+  ended: {
+    focus: "पोमोडोरो पूर्ण. ब्रेकची वेळ.",
+    short: "ब्रेक संपला. पुढचा पोमोडोरो सुरू करायचा?",
+    long: "मोठा ब्रेक संपला. हवे असल्यास नवी फेरी सुरू करा.",
+  },
+  note: "याच टॅबमध्ये इंटरनेट आणि नोंदणीशिवायही चालते. सेटिंग्ज आणि आजची मोजणी फक्त तुमच्या ब्राउझरमध्ये राहते.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

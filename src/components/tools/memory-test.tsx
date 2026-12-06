@@ -1491,7 +1491,44 @@ const HI: Strings = {
     `हर सही जवाब ${m === "grid" ? "एक खाना" : "एक अंक"} जोड़ता है। हर लंबाई की दो कोशिशें हैं; लगातार दो ग़लतियों के बाद टेस्ट ख़त्म। सबसे अच्छा नतीजा इसी डिवाइस पर सेव रहता है।`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI};
+const MR: Strings = {
+  modes: { digits: "अंक", backwards: "उलटे अंक", grid: "चौकोनांचा क्रम" },
+  modeGroup: "चाचणीचा प्रकार",
+  best: "विक्रम:",
+  length: "लांबी",
+  lastTry: " · शेवटचा प्रयत्न",
+  unit: (m, n) => `${n} ${m === "grid" ? "चौकोन" : "अंक"}`,
+  unitWord: (m) => (m === "grid" ? "चौकोन" : "अंक"),
+  cell: (n) => `चौकोन ${n}`,
+  typeInOrder: "अंक त्याच क्रमाने लिहा",
+  typeReverse: "अंक उलट्या क्रमाने लिहा",
+  check: "तपासा",
+  tapInOrder: (d, t) => `चौकोन त्याच क्रमाने दाबा (${d}/${t})`,
+  intro: {
+    grid: "चौकोन एकेक करून उजळतात. मग ते त्याच क्रमाने दाबा.",
+    backwards: "अंक एकेक करून दिसतात. मग ते उलटे लिहा: 4 7 1 साठी 174 लिहा.",
+    digits: "अंक एकेक करून दिसतात. मग ते त्याच क्रमाने लिहा.",
+  },
+  start: "सुरू करा",
+  correct: "बरोबर!",
+  notQuite: "जवळजवळ",
+  next: (w) => `पुढे: ${w}.`,
+  sequenceWas: "क्रम असा होता:",
+  cellsOrder: " (चौकोनांचे क्रमांक डावीकडून उजवीकडे आणि वरून खाली आहेत)",
+  oneMore: (w) => `. आणखी एक प्रयत्न: ${w}.`,
+  cont: "पुढे चला",
+  yourSpan: "तुमच्या स्मरणशक्तीची मर्यादा",
+  tryAgain: "पुन्हा प्रयत्न करा",
+  typical: {
+    digits: "बहुतेक प्रौढ 6 ते 8 अंक क्रमाने लक्षात ठेवतात.",
+    backwards: "उलटे अवघड आहे: बहुतेक प्रौढ 4 ते 6 अंक पुन्हा सांगतात.",
+    grid: "अशा कामांत बहुतेक प्रौढ 5 ते 7 चौकोन पुन्हा दाखवतात.",
+  },
+  note: (m) =>
+    `प्रत्येक बरोबर उत्तर ${m === "grid" ? "एक चौकोन" : "एक अंक"} वाढवते. प्रत्येक लांबीसाठी दोन प्रयत्न; सलग दोन चुकांनंतर चाचणी संपते. सर्वोत्तम निकाल याच डिव्हाइसवर जतन होतो.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

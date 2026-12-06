@@ -1320,7 +1320,41 @@ const HI: Support = {
     },
   ],
 };
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI };
+// मराठी (05.12.2026): बटणांची नावे ॲपप्रमाणे (premium.json / settings.json): «खरेदी पुनर्संचयित करा», «धोक्याचा विभाग», «प्रगती रीसेट करा».
+const MR: Support = {
+  meta: { title: "मदत", description: "Brainura मदत: आम्हाला ईमेल करा किंवा नेहमीचे प्रश्न पाहा. सदस्यता रद्द करणे, खरेदी पुनर्संचयित करणे आणि डेटा हटवणे." },
+  h1: { before: "आम्ही इथे आहोत ", accent: "मदतीसाठी" },
+  lead: "बहुतेक उत्तरे खाली आहेत. उत्तर न मिळाल्यास आम्हाला ईमेल करा: आम्ही एका कामकाजाच्या दिवसात उत्तर देतो.",
+  email: { title: "ईमेलद्वारे मदत", body: "हवे तेव्हा खालील पत्त्यावर लिहा: आम्ही प्रत्येक संदेश वाचतो." },
+  faqTitle: "नेहमी विचारले जाणारे प्रश्न",
+  items: [
+    {
+      q: "सदस्यता कशी रद्द करावी?",
+      a: "सदस्यता App Store (iOS) आणि Google Play (Android) मध्ये व्यवस्थापित होतात. iPhone: Settings → तुमचे नाव → Subscriptions → Brainura → Cancel Subscription. Android: Google Play → प्रोफाइल फोटो → पेमेंट आणि सदस्यता → सदस्यता → Brainura → सदस्यता रद्द करा. Premium भरलेल्या कालावधीच्या शेवटपर्यंत चालू राहते.",
+    },
+    {
+      q: "Premium घेतले, पण ॲपमध्ये चालत नाही.",
+      a: `Brainura ॲपमध्ये Premium पेज उघडा आणि «खरेदी पुनर्संचयित करा» दाबा. तरीही न झाल्यास ॲप पूर्ण बंद करून पुन्हा उघडा. अजूनही नाही? ${SUPPORT_EMAIL} वर खरेदीच्या पावतीसह लिहा: आम्ही 24 तासांत दुरुस्त करू.`,
+    },
+    {
+      q: "iPhone आणि Android मध्ये प्रगती हलवता येते का?",
+      a: "अजून नाही. Brainura मध्ये खाते नाही, त्यामुळे प्रगती ज्या डिव्हाइसवर जमा झाली तिथेच राहते. सदस्यता Apple किंवा Google कडून घेतली जाते आणि एका प्लॅटफॉर्मवरील खरेदी आपोआप दुसऱ्यावर जात नाही.",
+    },
+    {
+      q: "ॲप काढल्यावर माझ्या डेटाचे काय होते?",
+      a: `ॲप काढल्याने डिव्हाइसवर जतन केलेले सर्व काही मिटते. प्रगती मिटवायची पण ॲप ठेवायचे असल्यास: सेटिंग्ज → «धोक्याचा विभाग» → «प्रगती रीसेट करा». आमच्या सर्व्हरशी सिंक झालेला डेटाही हटवायचा असल्यास «Data Deletion Request» या विषयासह ${SUPPORT_EMAIL} वर लिहा: आम्ही 30 दिवसांत हटवू. Brainura मध्ये खाते नाही, म्हणून ॲपमध्ये तुमचे टोपणनाव असल्यास तेही लिहा, म्हणजे डेटा शोधता येईल.`,
+    },
+    {
+      q: "पैसे परत कसे मिळतील?",
+      a: "सदस्यतेचे पैसे परत करण्याचा निर्णय थेट Apple आणि Google घेतात: reportaproblem.apple.com (iOS) किंवा play.google.com/store/account (Android). सहसा न वापरलेल्या कालावधीचे पैसे परत मिळतात. आम्ही स्वतः App Store किंवा Google Play ची खरेदी परत करू शकत नाही.",
+    },
+    {
+      q: "Brainura ज्येष्ठांसाठी किंवा स्मृतिभ्रंश असलेल्यांसाठी योग्य आहे का?",
+      a: "Brainura हे व्यायाम आणि मनोरंजनाचे ॲप आहे, वैद्यकीय उपकरण नाही. ते बोधात्मक विकारांचे निदान, उपचार किंवा सुधारणा करण्यासाठी बनलेले नाही. स्मरणशक्ती किंवा विचारांबद्दल चिंता वाटल्यास डॉक्टरांशी बोला.",
+    },
+  ],
+};
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

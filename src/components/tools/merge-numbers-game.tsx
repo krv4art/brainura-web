@@ -545,7 +545,19 @@ const HI: Strings = {
   board: "नंबरों का बोर्ड। टाइलें तीर वाली कुंजियों से चलाएँ।",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI};
+const MR: Strings = {
+  score: "स्कोअर",
+  best: "विक्रम",
+  start: "सुरू करा",
+  newGame: "नवीन गेम",
+  over: (s) => `एकही चाल उरली नाही · ${s} गुण – पुन्हा`,
+  won: "2048 झाले!",
+  keepGoing: "खेळ सुरू ठेवा",
+  hint: "बाणांच्या कळा किंवा बोट सरकवून सर्व टाइल्स एकत्र ढकला. सारख्या अंकाच्या दोन टाइल्स मिळून एक होतात. काही चाली पुढचा विचार करा: सर्वात मोठी टाइल कोपऱ्यात ठेवा आणि तिच्याभोवती रचना करा.",
+  board: "अंकांचा बोर्ड. टाइल्स बाणांच्या कळांनी हलवा.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",
