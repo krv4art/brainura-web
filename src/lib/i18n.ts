@@ -22,7 +22,7 @@
 // `qa` — псевдо-язык для проверки механизма: собирается только при SITE_QA_LOCALE=1,
 // открывается на `qa.localhost:<порт>`; в проде его нет.
 
-export type Locale = "en" | "ru" | "uk" | "de" | "es" | "pt" | "it" | "fr" | "pl" | "nl" | "ja" | "tr" | "cs" | "sv" | "ro" | "hu" | "el" | "id" | "vi" | "da" | "nb" | "fi" | "sk" | "hr" | "bg" | "sr" | "sl" | "lt" | "lv" | "et" | "ms" | "ar" | "fil" | "ca" | "he" | "fa" | "ur" | "qa";
+export type Locale = "en" | "ru" | "uk" | "de" | "es" | "pt" | "it" | "fr" | "pl" | "nl" | "ja" | "tr" | "cs" | "sv" | "ro" | "hu" | "el" | "id" | "vi" | "da" | "nb" | "fi" | "sk" | "hr" | "bg" | "sr" | "sl" | "lt" | "lv" | "et" | "ms" | "ar" | "fil" | "ca" | "he" | "fa" | "ur" | "hi" | "qa";
 
 export interface LocaleInfo {
   /** BCP 47 для hreflang и <html lang>. */
@@ -122,6 +122,9 @@ export const LOCALES: Record<Locale, LocaleInfo> = {
   // ur: 05.12.2026 — четвёртая RTL-версия (Cairo, как в приложении). Как ar/fa: без анаграмм и «зеркального чтения» (связное
   // письмо), теста чтения нет (нормы IReST для урду нет). Цифры западные (`-u-nu-latn`). STATUS_ur.md.
   ur: { hreflang: "ur", host: "ur.brainura.app", nativeName: "اردو", dateLocale: "ur-PK-u-nu-latn", dir: "rtl" },
+  // hi: 05.12.2026 — первая абугида (шрифт Noto Sans Devanagari в layout). Как в приложении: без анаграмм, «зеркального
+  // чтения», маски и перемешивания (гейт абугиды), теста чтения нет (нормы IReST для хинди нет). STATUS_hi.md.
+  hi: { hreflang: "hi", host: "hi.brainura.app", nativeName: "हिन्दी", dateLocale: "hi-IN-u-nu-latn" },
   qa: { hreflang: "en-GB", host: "qa.brainura.app", nativeName: "QA", dateLocale: "en-GB", preview: true },
 };
 
@@ -216,13 +219,15 @@ export const SECTION_SLUGS: Record<Locale, Record<SectionName, string>> = {
   // ur: 05.12.2026 — латиницей: «دماغی کھیل» (хаб игр), «ٹیسٹ», «مضامین». В Пакистане ищут в основном по-английски (KP),
   // урду-письмом спрос почти нулевой — страницы держат урду-ключ из выдачи + английский термин один раз.
   ur: { tests: "test", games: "dimaghi-khel", learn: "mazameen", compare: "muqabla" },
+  // hi: 05.12.2026 — латиницей: «ब्रेन गेम» (KP 170, хаб игр), «टेस्ट», «लेख». В Индии ищут во многом по-английски.
+  hi: { tests: "test", games: "brain-games", learn: "lekh", compare: "tulna" },
   // qa: другие слаги, чтобы проверить, что нигде не осталось жёстких «/tests»
   qa: { tests: "testy-qa", games: "igry-qa", learn: "stati-qa", compare: "compare-qa" },
 };
 
 // Адрес страницы поддержки на языке (13.11.2026). Снаружи — локализованный, внутри — `[lang]/support`
 // (прокси переписывает, `/support` на поддомене с другим адресом уводит 308 на него).
-export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", pt: "ajuda", qa: "support-qa", it: "assistenza", fr: "aide", pl: "pomoc", nl: "hulp", ja: "support", tr: "destek", cs: "podpora", sv: "hjalp", ro: "ajutor", hu: "segitseg", el: "voitheia", id: "bantuan", vi: "ho-tro", da: "hjaelp", nb: "hjelp", fi: "tuki", sk: "podpora", hr: "podrska", bg: "poddrazhka", sr: "podrska", sl: "podpora", lt: "pagalba", lv: "atbalsts", et: "tugi", ms: "sokongan", ar: "daam", fil: "tulong", ca: "ajuda", he: "tmicha", fa: "poshtibani", ur: "madad" };
+export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", pt: "ajuda", qa: "support-qa", it: "assistenza", fr: "aide", pl: "pomoc", nl: "hulp", ja: "support", tr: "destek", cs: "podpora", sv: "hjalp", ro: "ajutor", hu: "segitseg", el: "voitheia", id: "bantuan", vi: "ho-tro", da: "hjaelp", nb: "hjelp", fi: "tuki", sk: "podpora", hr: "podrska", bg: "poddrazhka", sr: "podrska", sl: "podpora", lt: "pagalba", lv: "atbalsts", et: "tugi", ms: "sokongan", ar: "daam", fil: "tulong", ca: "ajuda", he: "tmicha", fa: "poshtibani", ur: "madad", hi: "sahayata" };
 
 /** Путь поддержки на языке: supportPath("ru") → "/podderzhka". */
 export function supportPath(lang: Locale): string {

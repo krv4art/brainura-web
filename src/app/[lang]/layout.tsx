@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Cairo, Manrope, Noto_Sans_Hebrew } from "next/font/google";
+import { Cairo, Manrope, Noto_Sans_Devanagari, Noto_Sans_Hebrew } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SiteAnalytics } from "@/components/site-analytics";
 import { SiteHeader } from "@/components/site-header";
@@ -26,6 +26,18 @@ const cairo = Cairo({ subsets: ["arabic", "latin"], variable: "--font-cairo", di
 // Иврит (05.12.2026): в Cairo нет еврейских букв — Noto Sans Hebrew, как фолбэк в приложении.
 const notoHebrew = Noto_Sans_Hebrew({ subsets: ["hebrew", "latin"], variable: "--font-hebrew", display: "swap", preload: false });
 
+// Деванагари (hi, 05.12.2026; дальше mr, ne): в Manrope нет этих букв — Noto Sans Devanagari, как фолбэк в приложении.
+const notoDevanagari = Noto_Sans_Devanagari({ subsets: ["devanagari", "latin"], variable: "--font-devanagari", display: "swap", preload: false });
+
+/** Шрифт письма языка поверх Manrope: класс next/font и имя CSS-переменной. Нет в таблице — только Manrope. */
+const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>> = {
+  ar: { className: cairo.variable, cssVar: "--font-cairo" },
+  fa: { className: cairo.variable, cssVar: "--font-cairo" },
+  ur: { className: cairo.variable, cssVar: "--font-cairo" },
+  he: { className: notoHebrew.variable, cssVar: "--font-hebrew" },
+  hi: { className: notoDevanagari.variable, cssVar: "--font-devanagari" },
+};
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -49,13 +61,13 @@ export default async function LangLayout({ children, params }: { children: React
   if (!isLocale(lang) || !subdomainLocales().includes(lang)) notFound();
   const sections = sectionsAvailable(lang);
   const rtl = LOCALES[lang].dir === "rtl";
-  const font = lang === "he" ? notoHebrew : cairo;
+  const font = SCRIPT_FONT[lang];
   return (
     <html
       lang={LOCALES[lang].hreflang}
       dir={rtl ? "rtl" : undefined}
-      className={`${manrope.variable} ${rtl ? font.variable : ""} h-full antialiased`}
-      style={rtl ? ({ "--font-sans": `var(${lang === "he" ? "--font-hebrew" : "--font-cairo"}), system-ui, sans-serif` } as React.CSSProperties) : undefined}
+      className={`${manrope.variable} ${font ? font.className : ""} h-full antialiased`}
+      style={font ? ({ "--font-sans": `var(${font.cssVar}), system-ui, sans-serif` } as React.CSSProperties) : undefined}
     >
       <body className="min-h-full flex flex-col">
         <SiteHeader lang={lang} sections={sections} />

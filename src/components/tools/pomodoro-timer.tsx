@@ -1009,7 +1009,33 @@ const UR: Strings = {
   note: "اسی ٹیب میں انٹرنیٹ اور رجسٹریشن کے بغیر بھی چلتا ہے۔ سیٹنگز اور آج کی گنتی صرف آپ کے براؤزر میں رہتی ہیں۔",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR};
+const HI: Strings = {
+  phase: { focus: "एकाग्रता", short: "छोटा ब्रेक", long: "लंबा ब्रेक" },
+  tab: { focus: "काम", short: "ब्रेक", long: "लंबा ब्रेक" },
+  start: "शुरू करें",
+  pause: "रोकें",
+  resume: "जारी रखें",
+  reset: "फिर से शुरू",
+  skip: "छोड़ें",
+  settings: "सेटिंग",
+  done: "हो गया",
+  focusMin: "काम, मिनट",
+  shortMin: "छोटा ब्रेक, मिनट",
+  longMin: "लंबा ब्रेक, मिनट",
+  longEvery: "लंबा ब्रेक इतने के बाद",
+  sound: "अंत में आवाज़",
+  restore: "25 / 5 / 15 पर लौटें",
+  today: (n) => `आज के पोमोडोरो: ${n}`,
+  cycle: (i, n) => `पोमोडोरो ${i}/${n}`,
+  ended: {
+    focus: "पोमोडोरो पूरा। ब्रेक का समय।",
+    short: "ब्रेक ख़त्म। अगला पोमोडोरो शुरू करें?",
+    long: "लंबा ब्रेक ख़त्म। चाहें तो नया दौर शुरू करें।",
+  },
+  note: "इसी टैब में इंटरनेट और रजिस्ट्रेशन के बिना भी चलता है। सेटिंग और आज की गिनती सिर्फ़ आपके ब्राउज़र में रहती हैं।",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

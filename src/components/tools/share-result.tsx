@@ -425,7 +425,18 @@ const UR: Strings = {
   copied: "کاپی ہو گیا!",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR};
+const HI: Strings = {
+  done: "हो गया!",
+  record: "नया निजी रिकॉर्ड! 🏆",
+  nudge: "क्या कोई इससे बेहतर कर सकता है? उसे चुनौती दें।",
+  cta: "चुनौती दें",
+  again: "फिर से कोशिश करें",
+  via: "चुनौती भेजें:",
+  copy: "कॉपी करें",
+  copied: "कॉपी हो गया!",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI};
 
 export interface ShareResultProps {
   lang: Locale;

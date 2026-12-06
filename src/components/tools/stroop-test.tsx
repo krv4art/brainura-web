@@ -938,7 +938,30 @@ const UR: Strings = {
   ms: "ملی سیکنڈ",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR};
+const HI: Strings = {
+  colors: {
+    red: { label: "लाल", hotkey: "1" },
+    green: { label: "हरा", hotkey: "2" },
+    blue: { label: "नीला", hotkey: "3" },
+    yellow: { label: "पीला", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "रंगों के नाम रंगीन स्याही में लिखे हैं। ",
+    "स्याही के रंग",
+    ` पर क्लिक करें, शब्द पर नहीं। ${n} शब्द, जितनी तेज़ी और सटीकता से हो सके। कीबोर्ड: ${keys}।`,
+  ],
+  start: "स्ट्रूप टेस्ट शुरू करें",
+  effect: "आपका स्ट्रूप प्रभाव",
+  matching: "मेल खाते",
+  mismatched: "बेमेल",
+  accuracy: "सटीकता",
+  again: "फिर से कोशिश करें",
+  explain: "स्ट्रूप प्रभाव बताता है कि जब शब्द और स्याही का रंग मेल नहीं खाते तो जवाब कितना धीमा हो जाता है। सिर्फ़ सही जवाब गिने जाते हैं।",
+  smallest: "अब तक आपका सबसे छोटा प्रभाव:",
+  ms: "मिलीसेकंड",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

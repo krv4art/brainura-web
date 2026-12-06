@@ -1286,7 +1286,41 @@ const UR: Support = {
     },
   ],
 };
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR };
+// हिन्दी (05.12.2026): बटनों के नाम ऐप जैसे (premium.json / settings.json): «ख़रीदारी वापस पाएँ», «ख़तरे का क्षेत्र», «प्रगति रीसेट करें»।
+const HI: Support = {
+  meta: { title: "सहायता", description: "Brainura सहायता: हमें ईमेल करें या आम सवाल देखें। सदस्यता रद्द करना, ख़रीदारी वापस पाना और डेटा हटाना।" },
+  h1: { before: "हम यहाँ हैं ", accent: "मदद के लिए" },
+  lead: "ज़्यादातर जवाब नीचे हैं। जवाब न मिले तो हमें ईमेल करें: हम एक कामकाजी दिन में जवाब देते हैं।",
+  email: { title: "ईमेल से सहायता", body: "जब चाहें नीचे दिए पते पर लिखें: हम हर संदेश पढ़ते हैं।" },
+  faqTitle: "अक्सर पूछे जाने वाले सवाल",
+  items: [
+    {
+      q: "सदस्यता कैसे रद्द करें?",
+      a: "सदस्यताएँ App Store (iOS) और Google Play (Android) में संभाली जाती हैं। iPhone: Settings → आपका नाम → Subscriptions → Brainura → Cancel Subscription। Android: Google Play → प्रोफ़ाइल फ़ोटो → पेमेंट और सदस्यताएँ → सदस्यताएँ → Brainura → सदस्यता रद्द करें। Premium चुकाई गई अवधि के अंत तक चलता रहता है।",
+    },
+    {
+      q: "Premium ख़रीदा, लेकिन ऐप में काम नहीं कर रहा।",
+      a: `Brainura ऐप में Premium पेज खोलें और «ख़रीदारी वापस पाएँ» दबाएँ। काम न बने तो ऐप पूरी तरह बंद करके फिर खोलें। फिर भी नहीं? ${SUPPORT_EMAIL} पर ख़रीद की रसीद के साथ लिखें: हम 24 घंटे में ठीक कर देंगे।`,
+    },
+    {
+      q: "क्या iPhone और Android के बीच प्रगति ले जा सकते हैं?",
+      a: "अभी नहीं। Brainura में खाता नहीं है, इसलिए प्रगति उसी डिवाइस पर रहती है जहाँ जमा हुई। सदस्यता Apple या Google से ख़रीदी जाती है और एक प्लेटफ़ॉर्म की ख़रीद अपने आप दूसरे पर नहीं जाती।",
+    },
+    {
+      q: "ऐप हटाने पर मेरे डेटा का क्या होता है?",
+      a: `ऐप हटाने से डिवाइस पर सेव सब कुछ भी मिट जाता है। अगर प्रगति मिटानी है पर ऐप रखना है: सेटिंग → «ख़तरे का क्षेत्र» → «प्रगति रीसेट करें»। अगर हमारे सर्वर से सिंक हुआ डेटा भी हटवाना है तो «Data Deletion Request» विषय के साथ ${SUPPORT_EMAIL} पर लिखें: हम 30 दिन में हटा देंगे। Brainura में खाता नहीं है, इसलिए ऐप में आपका कोई निकनेम था तो वह भी लिखें ताकि डेटा ढूँढा जा सके।`,
+    },
+    {
+      q: "पैसे वापस कैसे मिलेंगे?",
+      a: "सदस्यता के पैसे वापस करने का फ़ैसला सीधे Apple और Google करते हैं: reportaproblem.apple.com (iOS) या play.google.com/store/account (Android)। आम तौर पर बिना इस्तेमाल हुई अवधि के पैसे लौट आते हैं। हम ख़ुद App Store या Google Play की ख़रीद वापस नहीं कर सकते।",
+    },
+    {
+      q: "क्या Brainura बुज़ुर्गों या डिमेंशिया वाले लोगों के लिए सही है?",
+      a: "Brainura कसरत और मनोरंजन का ऐप है, मेडिकल डिवाइस नहीं। यह संज्ञानात्मक विकारों की पहचान, इलाज या सुधार के लिए नहीं बना। याददाश्त या सोच को लेकर चिंता हो तो डॉक्टर से बात करें।",
+    },
+  ],
+};
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];
