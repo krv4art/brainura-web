@@ -1061,7 +1061,33 @@ const MR: Strings = {
   note: "याच टॅबमध्ये इंटरनेट आणि नोंदणीशिवायही चालते. सेटिंग्ज आणि आजची मोजणी फक्त तुमच्या ब्राउझरमध्ये राहते.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR};
+const NE: Strings = {
+  phase: { focus: "एकाग्रता", short: "छोटो विश्राम", long: "लामो विश्राम" },
+  tab: { focus: "काम", short: "विश्राम", long: "लामो विश्राम" },
+  start: "सुरु गर्नुहोस्",
+  pause: "रोक्नुहोस्",
+  resume: "जारी राख्नुहोस्",
+  reset: "फेरि सुरु",
+  skip: "छोड्नुहोस्",
+  settings: "सेटिङ",
+  done: "सकियो",
+  focusMin: "काम, मिनेट",
+  shortMin: "छोटो विश्राम, मिनेट",
+  longMin: "लामो विश्राम, मिनेट",
+  longEvery: "लामो विश्राम यति पछि",
+  sound: "अन्त्यमा आवाज",
+  restore: "25 / 5 / 15 मा फर्कनुहोस्",
+  today: (n) => `आजका पोमोडोरो: ${n}`,
+  cycle: (i, n) => `पोमोडोरो ${i}/${n}`,
+  ended: {
+    focus: "पोमोडोरो सकियो। विश्रामको समय।",
+    short: "विश्राम सकियो। अर्को पोमोडोरो सुरु गर्ने?",
+    long: "लामो विश्राम सकियो। चाहनुहुन्छ भने नयाँ चरण सुरु गर्नुहोस्।",
+  },
+  note: "यही ट्याबमा इन्टरनेट र दर्ताबिना पनि चल्छ। सेटिङ र आजको गन्ती तपाईंको ब्राउजरमा मात्र रहन्छ।",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

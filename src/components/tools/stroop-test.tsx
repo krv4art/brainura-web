@@ -984,7 +984,30 @@ const MR: Strings = {
   ms: "मिलिसेकंद",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR};
+const NE: Strings = {
+  colors: {
+    red: { label: "रातो", hotkey: "1" },
+    green: { label: "हरियो", hotkey: "2" },
+    blue: { label: "निलो", hotkey: "3" },
+    yellow: { label: "पहेँलो", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "रङका नाम रङ्गीन मसीमा लेखिएका छन्। ",
+    "मसीको रङमा",
+    ` क्लिक गर्नुहोस्, शब्दमा होइन। ${n} शब्द, सकेसम्म छिटो र सही। किबोर्ड: ${keys}।`,
+  ],
+  start: "स्ट्रुप टेस्ट सुरु गर्नुहोस्",
+  effect: "तपाईंको स्ट्रुप प्रभाव",
+  matching: "मिल्ने",
+  mismatched: "नमिल्ने",
+  accuracy: "शुद्धता",
+  again: "फेरि प्रयास गर्नुहोस्",
+  explain: "शब्द र मसीको रङ नमिल्दा उत्तर कति ढिलो हुन्छ, स्ट्रुप प्रभावले देखाउँछ। सही उत्तर मात्र गनिन्छन्।",
+  smallest: "अहिलेसम्मको तपाईंको सबैभन्दा सानो प्रभाव:",
+  ms: "मिलिसेकेन्ड",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

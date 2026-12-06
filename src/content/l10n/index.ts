@@ -52,6 +52,7 @@ import { FA } from "./fa";
 import { UR } from "./ur";
 import { HI } from "./hi";
 import { MR } from "./mr";
+import { NE } from "./ne";
 
 /** Инструменты в браузере — у каждого свой словарь строк по языкам. */
 export type ToolKey = "memory-test" | "reading-speed-test" | "reaction-time-test" | "schulte-table" | "stroop-test";
@@ -127,5 +128,6 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   ur: UR,
   hi: HI,
   mr: MR,
+  ne: NE,
   qa: QA,
 };

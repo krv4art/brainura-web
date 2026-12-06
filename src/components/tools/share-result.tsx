@@ -447,7 +447,18 @@ const MR: Strings = {
   copied: "कॉपी झाले!",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR};
+const NE: Strings = {
+  done: "सकियो!",
+  record: "नयाँ व्यक्तिगत रेकर्ड! 🏆",
+  nudge: "कसैले यसभन्दा राम्रो गर्न सक्ला? चुनौती दिनुहोस्।",
+  cta: "चुनौती दिनुहोस्",
+  again: "फेरि प्रयास गर्नुहोस्",
+  via: "चुनौती पठाउनुहोस्:",
+  copy: "कपी गर्नुहोस्",
+  copied: "कपी भयो!",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE};
 
 export interface ShareResultProps {
   lang: Locale;

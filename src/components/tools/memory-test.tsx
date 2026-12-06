@@ -1528,7 +1528,44 @@ const MR: Strings = {
     `प्रत्येक बरोबर उत्तर ${m === "grid" ? "एक चौकोन" : "एक अंक"} वाढवते. प्रत्येक लांबीसाठी दोन प्रयत्न; सलग दोन चुकांनंतर चाचणी संपते. सर्वोत्तम निकाल याच डिव्हाइसवर जतन होतो.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR};
+const NE: Strings = {
+  modes: { digits: "अङ्क", backwards: "उल्टो अङ्क", grid: "कोठाको क्रम" },
+  modeGroup: "परीक्षणको प्रकार",
+  best: "रेकर्ड:",
+  length: "लम्बाइ",
+  lastTry: " · अन्तिम प्रयास",
+  unit: (m, n) => `${n} ${m === "grid" ? "कोठा" : "अङ्क"}`,
+  unitWord: (m) => (m === "grid" ? "कोठा" : "अङ्क"),
+  cell: (n) => `कोठा ${n}`,
+  typeInOrder: "अङ्क उही क्रममा लेख्नुहोस्",
+  typeReverse: "अङ्क उल्टो क्रममा लेख्नुहोस्",
+  check: "जाँच्नुहोस्",
+  tapInOrder: (d, t) => `कोठाहरू उही क्रममा थिच्नुहोस् (${d}/${t})`,
+  intro: {
+    grid: "कोठाहरू एक-एक गरी उज्यालो हुन्छन्। त्यसपछि उही क्रममा थिच्नुहोस्।",
+    backwards: "अङ्कहरू एक-एक गरी देखिन्छन्। त्यसपछि उल्टो लेख्नुहोस्: 4 7 1 का लागि 174 लेख्नुहोस्।",
+    digits: "अङ्कहरू एक-एक गरी देखिन्छन्। त्यसपछि उही क्रममा लेख्नुहोस्।",
+  },
+  start: "सुरु गर्नुहोस्",
+  correct: "सही!",
+  notQuite: "लगभग",
+  next: (w) => `अर्को: ${w}।`,
+  sequenceWas: "क्रम यस्तो थियो:",
+  cellsOrder: " (कोठाका क्रमाङ्क बायाँबाट दायाँ र माथिबाट तल छन्)",
+  oneMore: (w) => `। अर्को एक प्रयास: ${w}।`,
+  cont: "जारी राख्नुहोस्",
+  yourSpan: "तपाईंको स्मरण शक्तिको सीमा",
+  tryAgain: "फेरि प्रयास गर्नुहोस्",
+  typical: {
+    digits: "धेरैजसो वयस्कले 6 देखि 8 अङ्क क्रमैसँग सम्झन्छन्।",
+    backwards: "उल्टो गाह्रो छ: धेरैजसो वयस्कले 4 देखि 6 अङ्क दोहोर्‍याउँछन्।",
+    grid: "यस्ता काममा धेरैजसो वयस्कले 5 देखि 7 कोठा दोहोर्‍याउँछन्।",
+  },
+  note: (m) =>
+    `हरेक सही उत्तरले ${m === "grid" ? "एउटा कोठा" : "एउटा अङ्क"} थप्छ। हरेक लम्बाइका दुई प्रयास; लगातार दुई गल्तीपछि परीक्षण सकिन्छ। सबैभन्दा राम्रो नतिजा यही उपकरणमा सुरक्षित रहन्छ।`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

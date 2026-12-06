@@ -605,7 +605,22 @@ const MR: Strings = {
   ms: "मिलिसेकंद",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR};
+const NE: Strings = {
+  idle: ["प्रतिक्रिया समय परीक्षण", "सुरु गर्न यहाँ क्लिक वा ट्याप गर्नुहोस् (वा स्पेस थिच्नुहोस्)। हरियो रङको पर्खाइ गर्नुहोस् र सकेसम्म छिटो क्लिक गर्नुहोस्।"],
+  wait: "हरियो रङको पर्खाइ गर्नुहोस् …",
+  go: "अहिले!",
+  early: ["धेरै चाँडो!", "हरियो हुनुअघि नै क्लिक भयो। यो चरण दोहोर्‍याउन क्लिक गर्नुहोस्।"],
+  shown: (a, t) => `प्रयास ${a}/${t}। अगाडि बढ्न क्लिक गर्नुहोस्।`,
+  doneTitle: (avg) => `औसत ${avg} मिलिसेकेन्ड`,
+  doneSub: "फेरि प्रयास गर्न क्लिक गर्नुहोस्।",
+  bestAvg: "तपाईंको सबैभन्दा राम्रो औसत:",
+  fastest: "सबैभन्दा छिटो:",
+  slowest: "सबैभन्दा ढिलो:",
+  deviceNote: "तपाईंको उपकरणले पनि आफ्नै ढिलाइ थप्छ। त्यसैले समयको तुलना उही उपकरणमा गर्नुहोस्, अरूको नतिजासँग होइन।",
+  ms: "मिलिसेकेन्ड",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -37,6 +37,7 @@ const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>
   he: { className: notoHebrew.variable, cssVar: "--font-hebrew" },
   hi: { className: notoDevanagari.variable, cssVar: "--font-devanagari" },
   mr: { className: notoDevanagari.variable, cssVar: "--font-devanagari" },
+  ne: { className: notoDevanagari.variable, cssVar: "--font-devanagari" },
 };
 
 export const dynamicParams = false;
