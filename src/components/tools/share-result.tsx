@@ -480,7 +480,40 @@ const TA: Strings = {
   copied: "நகலெடுக்கப்பட்டது!",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA};
+const TE: Strings = {
+  done: "పూర్తయింది!",
+  record: "కొత్త వ్యక్తిగత రికార్డు! 🏆",
+  nudge: "ఎవరైనా ఇంతకంటే బాగా చేయగలరా? సవాల్ విసరండి.",
+  cta: "సవాల్ విసురు",
+  again: "మళ్లీ ప్రయత్నించు",
+  via: "సవాల్ పంపండి:",
+  copy: "కాపీ చేయి",
+  copied: "కాపీ అయింది!",
+};
+
+const GU: Strings = {
+  done: "પૂરું!",
+  record: "નવો વ્યક્તિગત રેકોર્ડ! 🏆",
+  nudge: "કોઈ આનાથી સારું કરી શકે? પડકાર ફેંકો.",
+  cta: "પડકાર ફેંકો",
+  again: "ફરી પ્રયાસ કરો",
+  via: "પડકાર મોકલો:",
+  copy: "કૉપિ કરો",
+  copied: "કૉપિ થઈ ગયું!",
+};
+
+const KN: Strings = {
+  done: "ಮುಗಿಯಿತು!",
+  record: "ಹೊಸ ವೈಯಕ್ತಿಕ ದಾಖಲೆ! 🏆",
+  nudge: "ಯಾರಾದರೂ ಇದಕ್ಕಿಂತ ಚೆನ್ನಾಗಿ ಮಾಡಬಲ್ಲರೇ? ಸವಾಲು ಹಾಕಿ.",
+  cta: "ಸವಾಲು ಹಾಕಿ",
+  again: "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+  via: "ಸವಾಲು ಕಳುಹಿಸಿ:",
+  copy: "ನಕಲಿಸಿ",
+  copied: "ನಕಲಿಸಲಾಗಿದೆ!",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN};
 
 export interface ShareResultProps {
   lang: Locale;

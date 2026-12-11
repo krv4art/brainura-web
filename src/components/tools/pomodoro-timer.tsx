@@ -1139,7 +1139,85 @@ const TA: Strings = {
   note: "இந்தத் தாவலிலேயே இணையமும் பதிவும் இல்லாமல் இயங்கும். அமைப்புகளும் இன்றைய எண்ணிக்கையும் உங்கள் உலாவியில் மட்டுமே இருக்கும்.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA};
+const TE: Strings = {
+  phase: { focus: "ఏకాగ్రత", short: "చిన్న విరామం", long: "పెద్ద విరామం" },
+  tab: { focus: "పని", short: "విరామం", long: "పెద్ద విరామం" },
+  start: "ప్రారంభించు",
+  pause: "ఆపు",
+  resume: "కొనసాగించు",
+  reset: "మొదటి నుంచి",
+  skip: "దాటవేయి",
+  settings: "సెట్టింగ్‌లు",
+  done: "పూర్తయింది",
+  focusMin: "పని, నిమిషాలు",
+  shortMin: "చిన్న విరామం, నిమిషాలు",
+  longMin: "పెద్ద విరామం, నిమిషాలు",
+  longEvery: "ఇన్ని పొమోడోరోల తర్వాత పెద్ద విరామం",
+  sound: "ముగింపులో శబ్దం",
+  restore: "25 / 5 / 15 కు తిరిగి వెళ్లు",
+  today: (n) => `ఈరోజు పొమోడోరోలు: ${n}`,
+  cycle: (i, n) => `పొమోడోరో ${i}/${n}`,
+  ended: {
+    focus: "పొమోడోరో పూర్తయింది. విరామం తీసుకునే సమయం.",
+    short: "విరామం ముగిసింది. తర్వాతి పొమోడోరో ప్రారంభిద్దామా?",
+    long: "పెద్ద విరామం ముగిసింది. కావాలంటే కొత్త రౌండ్ ప్రారంభించండి.",
+  },
+  note: "ఈ ట్యాబ్‌లోనే ఇంటర్నెట్, నమోదు లేకుండా పనిచేస్తుంది. సెట్టింగ్‌లు, ఈరోజు లెక్క మీ బ్రౌజర్‌లో మాత్రమే ఉంటాయి.",
+};
+
+const GU: Strings = {
+  phase: { focus: "એકાગ્રતા", short: "ટૂંકો વિરામ", long: "લાંબો વિરામ" },
+  tab: { focus: "કામ", short: "વિરામ", long: "લાંબો વિરામ" },
+  start: "શરૂ કરો",
+  pause: "થોભો",
+  resume: "ચાલુ રાખો",
+  reset: "શરૂઆતથી",
+  skip: "છોડો",
+  settings: "સેટિંગ",
+  done: "થઈ ગયું",
+  focusMin: "કામ, મિનિટ",
+  shortMin: "ટૂંકો વિરામ, મિનિટ",
+  longMin: "લાંબો વિરામ, મિનિટ",
+  longEvery: "આટલા પોમોડોરો પછી લાંબો વિરામ",
+  sound: "અંતે અવાજ",
+  restore: "25 / 5 / 15 પર પાછા જાઓ",
+  today: (n) => `આજના પોમોડોરો: ${n}`,
+  cycle: (i, n) => `પોમોડોરો ${i}/${n}`,
+  ended: {
+    focus: "પોમોડોરો પૂરો થયો. વિરામનો સમય.",
+    short: "વિરામ પૂરો થયો. આગલો પોમોડોરો શરૂ કરીએ?",
+    long: "લાંબો વિરામ પૂરો થયો. ઇચ્છો તો નવો રાઉન્ડ શરૂ કરો.",
+  },
+  note: "આ ટૅબમાં જ ઇન્ટરનેટ અને નોંધણી વગર ચાલે છે. સેટિંગ અને આજની ગણતરી ફક્ત તમારા બ્રાઉઝરમાં રહે છે.",
+};
+
+const KN: Strings = {
+  phase: { focus: "ಏಕಾಗ್ರತೆ", short: "ಸಣ್ಣ ವಿರಾಮ", long: "ದೀರ್ಘ ವಿರಾಮ" },
+  tab: { focus: "ಕೆಲಸ", short: "ವಿರಾಮ", long: "ದೀರ್ಘ ವಿರಾಮ" },
+  start: "ಪ್ರಾರಂಭಿಸಿ",
+  pause: "ವಿರಮಿಸಿ",
+  resume: "ಮುಂದುವರಿಸಿ",
+  reset: "ಮೊದಲಿನಿಂದ",
+  skip: "ಬಿಟ್ಟುಬಿಡಿ",
+  settings: "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+  done: "ಆಯಿತು",
+  focusMin: "ಕೆಲಸ, ನಿಮಿಷ",
+  shortMin: "ಸಣ್ಣ ವಿರಾಮ, ನಿಮಿಷ",
+  longMin: "ದೀರ್ಘ ವಿರಾಮ, ನಿಮಿಷ",
+  longEvery: "ಇಷ್ಟು ಪೊಮೊಡೊರೊಗಳ ನಂತರ ದೀರ್ಘ ವಿರಾಮ",
+  sound: "ಕೊನೆಯಲ್ಲಿ ಶಬ್ದ",
+  restore: "25 / 5 / 15 ಗೆ ಮರಳಿ",
+  today: (n) => `ಇಂದಿನ ಪೊಮೊಡೊರೊಗಳು: ${n}`,
+  cycle: (i, n) => `ಪೊಮೊಡೊರೊ ${i}/${n}`,
+  ended: {
+    focus: "ಪೊಮೊಡೊರೊ ಮುಗಿಯಿತು. ವಿರಾಮದ ಸಮಯ.",
+    short: "ವಿರಾಮ ಮುಗಿಯಿತು. ಮುಂದಿನ ಪೊಮೊಡೊರೊ ಪ್ರಾರಂಭಿಸೋಣವೇ?",
+    long: "ದೀರ್ಘ ವಿರಾಮ ಮುಗಿಯಿತು. ಬೇಕಿದ್ದರೆ ಹೊಸ ಸುತ್ತು ಪ್ರಾರಂಭಿಸಿ.",
+  },
+  note: "ಈ ಟ್ಯಾಬ್‌ನಲ್ಲೇ ಇಂಟರ್ನೆಟ್ ಮತ್ತು ನೋಂದಣಿ ಇಲ್ಲದೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಇಂದಿನ ಎಣಿಕೆ ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಮಾತ್ರ ಇರುತ್ತವೆ.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

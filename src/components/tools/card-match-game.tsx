@@ -765,7 +765,58 @@ const TA: Strings = {
   challenge: "உங்களால் இதைவிடச் சிறப்பாகச் செய்ய முடியுமா?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA};
+const TE: Strings = {
+  size: "కార్డులు:",
+  pairs: (n) => `${n} జోడీలు`,
+  moves: (n) => `${n} కదలికలు`,
+  found: (d, t) => `జోడీలు ${d}/${t}`,
+  best: "రికార్డు:",
+  start: "ప్రారంభించు",
+  result: (m, s) => `${m} కదలికలు · ${s} సెకన్లు – మళ్లీ`,
+  hint: "కార్డులను రెండేసి చొప్పున తిప్పండి. ఒకే బొమ్మలు తెరిచే ఉంటాయి, మిగతావి మళ్లీ మూసుకుంటాయి. ప్రతి బొమ్మ ఎక్కడ ఉందో గుర్తుంచుకుని, వీలైనంత తక్కువ కదలికల్లో బల్లను ఖాళీ చేయండి.",
+  card: "కార్డు",
+  sec: "సె.",
+  name: "మెమరీ గేమ్",
+  stat: (m, s) => `${m} కదలికలు · ${s} సెకన్లు`,
+  share: (m, s) => `మెమరీ గేమ్: అన్ని జోడీలు ${m} కదలికల్లో, ${s} సెకన్లలో 🧠 మీరు ఇంతకంటే బాగా చేయగలరా?`,
+  challenge: "మీరు ఇంతకంటే బాగా చేయగలరా?",
+};
+
+const GU: Strings = {
+  size: "કાર્ડ:",
+  pairs: (n) => `${n} જોડી`,
+  moves: (n) => `${n} ચાલ`,
+  found: (d, t) => `જોડી ${d}/${t}`,
+  best: "રેકોર્ડ:",
+  start: "શરૂ કરો",
+  result: (m, s) => `${m} ચાલ · ${s} સેકન્ડ – ફરીથી`,
+  hint: "કાર્ડ બે-બે કરીને ખોલો. એકસરખાં ચિત્રો ખુલ્લાં રહે છે, બાકીનાં ફરી બંધ થઈ જાય છે. દરેક ચિત્ર ક્યાં છે તે યાદ રાખો અને શક્ય એટલી ઓછી ચાલમાં બોર્ડ ખાલી કરો.",
+  card: "કાર્ડ",
+  sec: "સે.",
+  name: "મેમરી ગેમ",
+  stat: (m, s) => `${m} ચાલ · ${s} સેકન્ડ`,
+  share: (m, s) => `મેમરી ગેમ: બધી જોડી ${m} ચાલમાં, ${s} સેકન્ડમાં 🧠 તમે આનાથી સારું કરી શકો?`,
+  challenge: "તમે આનાથી સારું કરી શકો?",
+};
+
+const KN: Strings = {
+  size: "ಕಾರ್ಡ್‌ಗಳು:",
+  pairs: (n) => `${n} ಜೋಡಿಗಳು`,
+  moves: (n) => `${n} ನಡೆಗಳು`,
+  found: (d, t) => `ಜೋಡಿಗಳು ${d}/${t}`,
+  best: "ದಾಖಲೆ:",
+  start: "ಪ್ರಾರಂಭಿಸಿ",
+  result: (m, s) => `${m} ನಡೆಗಳು · ${s} ಸೆಕೆಂಡ್ – ಮತ್ತೊಮ್ಮೆ`,
+  hint: "ಕಾರ್ಡ್‌ಗಳನ್ನು ಎರಡೆರಡಾಗಿ ತೆರೆಯಿರಿ. ಒಂದೇ ಚಿತ್ರಗಳು ತೆರೆದೇ ಇರುತ್ತವೆ, ಉಳಿದವು ಮತ್ತೆ ಮುಚ್ಚಿಕೊಳ್ಳುತ್ತವೆ. ಪ್ರತಿ ಚಿತ್ರ ಎಲ್ಲಿದೆ ಎಂದು ನೆನಪಿಟ್ಟುಕೊಳ್ಳಿ ಮತ್ತು ಸಾಧ್ಯವಾದಷ್ಟು ಕಡಿಮೆ ನಡೆಗಳಲ್ಲಿ ಬೋರ್ಡ್ ಖಾಲಿ ಮಾಡಿ.",
+  card: "ಕಾರ್ಡ್",
+  sec: "ಸೆ.",
+  name: "ಮೆಮೊರಿ ಗೇಮ್",
+  stat: (m, s) => `${m} ನಡೆಗಳು · ${s} ಸೆಕೆಂಡ್`,
+  share: (m, s) => `ಮೆಮೊರಿ ಗೇಮ್: ಎಲ್ಲ ಜೋಡಿಗಳು ${m} ನಡೆಗಳಲ್ಲಿ, ${s} ಸೆಕೆಂಡ್‌ನಲ್ಲಿ 🧠 ನೀವು ಇದಕ್ಕಿಂತ ಚೆನ್ನಾಗಿ ಮಾಡಬಲ್ಲಿರಾ?`,
+  challenge: "ನೀವು ಇದಕ್ಕಿಂತ ಚೆನ್ನಾಗಿ ಮಾಡಬಲ್ಲಿರಾ?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

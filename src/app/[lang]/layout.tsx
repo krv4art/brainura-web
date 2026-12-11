@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Cairo, Manrope, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Hebrew, Noto_Sans_Tamil } from "next/font/google";
+import { Cairo, Manrope, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Hebrew, Noto_Sans_Tamil, Noto_Sans_Telugu, Noto_Sans_Gujarati, Noto_Sans_Kannada } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SiteAnalytics } from "@/components/site-analytics";
 import { SiteHeader } from "@/components/site-header";
@@ -35,6 +35,14 @@ const notoBengali = Noto_Sans_Bengali({ subsets: ["bengali", "latin"], variable:
 // Тамильское письмо (ta, 06.12.2026): Noto Sans Tamil, как фолбэк в приложении.
 const notoTamil = Noto_Sans_Tamil({ subsets: ["tamil", "latin"], variable: "--font-tamil", display: "swap", preload: false });
 
+// Письмо телугу (te, 06.12.2026): Noto Sans Telugu, как фолбэк в приложении.
+const notoTelugu = Noto_Sans_Telugu({ subsets: ["telugu", "latin"], variable: "--font-telugu", display: "swap", preload: false });
+
+// Гуджарати (gu, 07.12.2026): Noto Sans Gujarati, как фолбэк в приложении.
+const notoGujarati = Noto_Sans_Gujarati({ subsets: ["gujarati", "latin"], variable: "--font-gujarati", display: "swap", preload: false });
+// Каннада (kn, 07.12.2026): Noto Sans Kannada, как фолбэк в приложении.
+const notoKannada = Noto_Sans_Kannada({ subsets: ["kannada", "latin"], variable: "--font-kannada", display: "swap", preload: false });
+
 /** Шрифт письма языка поверх Manrope: класс next/font и имя CSS-переменной. Нет в таблице — только Manrope. */
 const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>> = {
   ar: { className: cairo.variable, cssVar: "--font-cairo" },
@@ -46,6 +54,9 @@ const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>
   ne: { className: notoDevanagari.variable, cssVar: "--font-devanagari" },
   bn: { className: notoBengali.variable, cssVar: "--font-bengali" },
   ta: { className: notoTamil.variable, cssVar: "--font-tamil" },
+  te: { className: notoTelugu.variable, cssVar: "--font-telugu" },
+  gu: { className: notoGujarati.variable, cssVar: "--font-gujarati" },
+  kn: { className: notoKannada.variable, cssVar: "--font-kannada" },
 };
 
 export const dynamicParams = false;

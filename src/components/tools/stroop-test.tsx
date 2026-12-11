@@ -1053,7 +1053,76 @@ const TA: Strings = {
   ms: "மில்லி வினாடிகள்",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA};
+const TE: Strings = {
+  colors: {
+    red: { label: "ఎరుపు", hotkey: "1" },
+    green: { label: "ఆకుపచ్చ", hotkey: "2" },
+    blue: { label: "నీలం", hotkey: "3" },
+    yellow: { label: "పసుపు", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "రంగుల పేర్లు రంగు సిరాతో రాసి ఉన్నాయి. ",
+    "సిరా రంగును",
+    ` క్లిక్ చేయండి, పదాన్ని కాదు. ${n} పదాలు, వీలైనంత వేగంగా, కచ్చితంగా. కీబోర్డు: ${keys}.`,
+  ],
+  start: "స్ట్రూప్ పరీక్ష ప్రారంభించు",
+  effect: "మీ స్ట్రూప్ ప్రభావం",
+  matching: "సరిపోలేవి",
+  mismatched: "సరిపోలనివి",
+  accuracy: "ఖచ్చితత్వం",
+  again: "మళ్లీ ప్రయత్నించు",
+  explain: "పదం, సిరా రంగు సరిపోలనప్పుడు సమాధానం ఎంత నెమ్మదిస్తుందో స్ట్రూప్ ప్రభావం చూపిస్తుంది. సరైన సమాధానాలు మాత్రమే లెక్కలోకి వస్తాయి.",
+  smallest: "ఇప్పటివరకు మీ అత్యల్ప ప్రభావం:",
+  ms: "మిల్లీసెకన్లు",
+};
+
+const GU: Strings = {
+  colors: {
+    red: { label: "લાલ", hotkey: "1" },
+    green: { label: "લીલો", hotkey: "2" },
+    blue: { label: "વાદળી", hotkey: "3" },
+    yellow: { label: "પીળો", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "રંગોનાં નામ રંગીન શાહીમાં લખેલાં છે. ",
+    "શાહીના રંગ પર",
+    ` ક્લિક કરો, શબ્દ પર નહીં. ${n} શબ્દો, શક્ય એટલું ઝડપથી અને ચોકસાઈથી. કીબોર્ડ: ${keys}.`,
+  ],
+  start: "સ્ટ્રૂપ ટેસ્ટ શરૂ કરો",
+  effect: "તમારી સ્ટ્રૂપ અસર",
+  matching: "મેળ ખાતા",
+  mismatched: "મેળ ન ખાતા",
+  accuracy: "ચોકસાઈ",
+  again: "ફરી પ્રયાસ કરો",
+  explain: "શબ્દ અને શાહીનો રંગ મેળ ન ખાય ત્યારે જવાબ કેટલો ધીમો પડે છે તે સ્ટ્રૂપ અસર બતાવે છે. ફક્ત સાચા જવાબો ગણાય છે.",
+  smallest: "અત્યાર સુધીની તમારી સૌથી ઓછી અસર:",
+  ms: "મિલિસેકન્ડ",
+};
+
+const KN: Strings = {
+  colors: {
+    red: { label: "ಕೆಂಪು", hotkey: "1" },
+    green: { label: "ಹಸಿರು", hotkey: "2" },
+    blue: { label: "ನೀಲಿ", hotkey: "3" },
+    yellow: { label: "ಹಳದಿ", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "ಬಣ್ಣಗಳ ಹೆಸರುಗಳನ್ನು ಬಣ್ಣದ ಶಾಯಿಯಲ್ಲಿ ಬರೆಯಲಾಗಿದೆ. ",
+    "ಶಾಯಿಯ ಬಣ್ಣದ ಮೇಲೆ",
+    ` ಕ್ಲಿಕ್ ಮಾಡಿ, ಪದದ ಮೇಲಲ್ಲ. ${n} ಪದಗಳು, ಸಾಧ್ಯವಾದಷ್ಟು ವೇಗವಾಗಿ ಮತ್ತು ನಿಖರವಾಗಿ. ಕೀಬೋರ್ಡ್: ${keys}.`,
+  ],
+  start: "ಸ್ಟ್ರೂಪ್ ಪರೀಕ್ಷೆ ಪ್ರಾರಂಭಿಸಿ",
+  effect: "ನಿಮ್ಮ ಸ್ಟ್ರೂಪ್ ಪರಿಣಾಮ",
+  matching: "ಹೊಂದುವ",
+  mismatched: "ಹೊಂದದ",
+  accuracy: "ನಿಖರತೆ",
+  again: "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+  explain: "ಪದ ಮತ್ತು ಶಾಯಿಯ ಬಣ್ಣ ಹೊಂದದಿದ್ದಾಗ ಉತ್ತರ ಎಷ್ಟು ನಿಧಾನವಾಗುತ್ತದೆ ಎಂಬುದನ್ನು ಸ್ಟ್ರೂಪ್ ಪರಿಣಾಮ ತೋರಿಸುತ್ತದೆ. ಸರಿಯಾದ ಉತ್ತರಗಳು ಮಾತ್ರ ಲೆಕ್ಕಕ್ಕೆ ಬರುತ್ತವೆ.",
+  smallest: "ಇದುವರೆಗಿನ ನಿಮ್ಮ ಅತಿ ಕಡಿಮೆ ಪರಿಣಾಮ:",
+  ms: "ಮಿಲಿಸೆಕೆಂಡ್",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

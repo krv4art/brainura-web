@@ -55,6 +55,9 @@ import { MR } from "./mr";
 import { NE } from "./ne";
 import { BN } from "./bn";
 import { TA } from "./ta";
+import { TE } from "./te";
+import { GU } from "./gu";
+import { KN } from "./kn";
 
 /** Инструменты в браузере — у каждого свой словарь строк по языкам. */
 export type ToolKey = "memory-test" | "reading-speed-test" | "reaction-time-test" | "schulte-table" | "stroop-test";
@@ -133,5 +136,8 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   ne: NE,
   bn: BN,
   ta: TA,
+  te: TE,
+  gu: GU,
+  kn: KN,
   qa: QA,
 };

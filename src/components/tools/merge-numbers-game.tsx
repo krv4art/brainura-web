@@ -593,7 +593,43 @@ const TA: Strings = {
   board: "எண் பலகை. ஓடுகளை அம்புக்குறி விசைகளால் நகர்த்துங்கள்.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA};
+const TE: Strings = {
+  score: "పాయింట్లు",
+  best: "రికార్డు",
+  start: "ప్రారంభించు",
+  newGame: "కొత్త ఆట",
+  over: (s) => `కదలికలు లేవు · ${s} పాయింట్లు – మళ్లీ`,
+  won: "2048 వచ్చింది!",
+  keepGoing: "ఆట కొనసాగించు",
+  hint: "బాణం కీలతో లేదా వేలితో స్వైప్ చేసి అన్ని పలకలను ఒకేసారి జరపండి. ఒకే సంఖ్య ఉన్న రెండు పలకలు కలిసిపోతాయి. కొన్ని కదలికలు ముందుగానే ఆలోచించండి: పెద్ద పలకను ఒక మూలలో ఉంచి దాని చుట్టూ కట్టండి.",
+  board: "సంఖ్యల బోర్డు. పలకలను బాణం కీలతో జరపండి.",
+};
+
+const GU: Strings = {
+  score: "પૉઇન્ટ",
+  best: "રેકોર્ડ",
+  start: "શરૂ કરો",
+  newGame: "નવી રમત",
+  over: (s) => `હવે ચાલ નથી · ${s} પૉઇન્ટ – ફરીથી`,
+  won: "2048 મળી ગયું!",
+  keepGoing: "રમત ચાલુ રાખો",
+  hint: "તીરની કી અથવા આંગળીના સ્વાઇપથી બધી ટાઇલ એકસાથે ખસેડો. એક જ સંખ્યાવાળી બે ટાઇલ જોડાઈ જાય છે. થોડી ચાલ આગળનું વિચારો: સૌથી મોટી ટાઇલ એક ખૂણામાં રાખો અને તેની આસપાસ બાંધો.",
+  board: "સંખ્યાઓનું બોર્ડ. ટાઇલ તીરની કીથી ખસેડો.",
+};
+
+const KN: Strings = {
+  score: "ಅಂಕಗಳು",
+  best: "ದಾಖಲೆ",
+  start: "ಪ್ರಾರಂಭಿಸಿ",
+  newGame: "ಹೊಸ ಆಟ",
+  over: (s) => `ಇನ್ನು ನಡೆಗಳಿಲ್ಲ · ${s} ಅಂಕಗಳು – ಮತ್ತೊಮ್ಮೆ`,
+  won: "2048 ಸಿಕ್ಕಿತು!",
+  keepGoing: "ಆಟ ಮುಂದುವರಿಸಿ",
+  hint: "ಬಾಣದ ಕೀಲಿಗಳು ಅಥವಾ ಬೆರಳಿನ ಸ್ವೈಪ್‌ನಿಂದ ಎಲ್ಲ ಟೈಲ್‌ಗಳನ್ನು ಒಟ್ಟಿಗೆ ಸರಿಸಿ. ಒಂದೇ ಸಂಖ್ಯೆಯ ಎರಡು ಟೈಲ್‌ಗಳು ಸೇರಿಕೊಳ್ಳುತ್ತವೆ. ಕೆಲವು ನಡೆ ಮುಂದೆ ಯೋಚಿಸಿ: ದೊಡ್ಡ ಟೈಲ್ ಅನ್ನು ಒಂದು ಮೂಲೆಯಲ್ಲಿಟ್ಟು ಅದರ ಸುತ್ತ ಕಟ್ಟಿ.",
+  board: "ಸಂಖ್ಯೆಗಳ ಬೋರ್ಡ್. ಟೈಲ್‌ಗಳನ್ನು ಬಾಣದ ಕೀಲಿಗಳಿಂದ ಸರಿಸಿ.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

@@ -536,7 +536,43 @@ const TA: Strings = {
   sec: "வி.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA};
+const TE: Strings = {
+  grid: "పట్టిక:",
+  find: "వెతకండి",
+  errors: (n) => `తప్పులు: ${n}`,
+  best: (n) => `రికార్డు ${n}×${n}:`,
+  result: (secs, e) => `${secs} సెకన్లు · తప్పులు: ${e} – మళ్లీ`,
+  start: (n) => `${n}×${n} ప్రారంభించు`,
+  hint: (total) =>
+    `1 నుంచి ${total} వరకు సంఖ్యలను క్రమంలో నొక్కండి. చూపును పట్టిక మధ్యలో ఉంచి, తర్వాతి సంఖ్యను పక్క చూపుతో వెతకండి.`,
+  sec: "సె.",
+};
+
+const GU: Strings = {
+  grid: "કોઠો:",
+  find: "શોધો",
+  errors: (n) => `ભૂલ: ${n}`,
+  best: (n) => `રેકોર્ડ ${n}×${n}:`,
+  result: (secs, e) => `${secs} સેકન્ડ · ભૂલ: ${e} – ફરીથી`,
+  start: (n) => `${n}×${n} શરૂ કરો`,
+  hint: (total) =>
+    `1 થી ${total} સુધીની સંખ્યાઓ ક્રમમાં ટૅપ કરો. નજર કોઠાની વચ્ચે રાખો અને આગલી સંખ્યા બાજુની નજરથી શોધો.`,
+  sec: "સે.",
+};
+
+const KN: Strings = {
+  grid: "ಕೋಷ್ಟಕ:",
+  find: "ಹುಡುಕಿ",
+  errors: (n) => `ತಪ್ಪುಗಳು: ${n}`,
+  best: (n) => `ದಾಖಲೆ ${n}×${n}:`,
+  result: (secs, e) => `${secs} ಸೆಕೆಂಡ್ · ತಪ್ಪುಗಳು: ${e} – ಮತ್ತೊಮ್ಮೆ`,
+  start: (n) => `${n}×${n} ಪ್ರಾರಂಭಿಸಿ`,
+  hint: (total) =>
+    `1 ರಿಂದ ${total} ವರೆಗಿನ ಸಂಖ್ಯೆಗಳನ್ನು ಕ್ರಮವಾಗಿ ಒತ್ತಿ. ನೋಟವನ್ನು ಕೋಷ್ಟಕದ ಮಧ್ಯದಲ್ಲಿಟ್ಟು ಮುಂದಿನ ಸಂಖ್ಯೆಯನ್ನು ಪಕ್ಕದ ನೋಟದಿಂದ ಹುಡುಕಿ.`,
+  sec: "ಸೆ.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
