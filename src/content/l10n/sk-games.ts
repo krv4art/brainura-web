@@ -418,7 +418,7 @@ export const SK_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Aké sú pravidlá sudoku?", a: "Mriežka 9×9 je rozdelená na deväť štvorcov 3×3. V každom riadku, stĺpci a štvorci musí byť každá číslica od 1 do 9 práve raz." },
         { q: "Ako riešiť sudoku rýchlo?", a: "Najprv vyplňte všetky políčka s jedným kandidátom, potom číslicu po číslici hľadajte skryté singly. Poznámky vám ušetria pamätanie kandidátov a tlačidlo späť vezme strach z chýb." },
-        { q: "Existuje aplikácia so sudoku bez reklám?", a: "Brainura nemá reklamy. Sudoku je zadarmo rovnako ako 12 ďalších hier; Premium odomkne zvyšok z 26 hier." },
+        { q: "Existuje aplikácia so sudoku bez reklám?", a: "Brainura nemá reklamy. Sudoku je zadarmo rovnako ako 12 ďalších hier; Premium odomkne zvyšok z 27 hier." },
         { q: "Čo je diagonálne sudoku?", a: "Variant, v ktorom popri riadkoch, stĺpcoch a štvorcoch obsahujú každú číslicu od 1 do 9 práve raz aj obe hlavné uhlopriečky." },
         { q: "Má každé sudoku jedno riešenie?", a: "Áno, každé zadanie má práve jedno riešenie a nájdete ho logikou." },
       ],

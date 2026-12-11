@@ -5,7 +5,7 @@ export const SITE_URL = "https://brainura.app";
 /** Число языков интерфейса приложения. Источник — список локалей в репо приложения. */
 export const APP_LANGUAGES = 41;
 /** Игр в приложении у всех (не DevMode-пилоты). */
-export const APP_GAMES = 26;
+export const APP_GAMES = 27;
 
 const PLAY_BASE = "https://play.google.com/store/apps/details?id=com.brainura.app";
 export const APP_STORE_URL =

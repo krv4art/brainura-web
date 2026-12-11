@@ -327,7 +327,7 @@ export const NL_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Wat zijn de regels van sudoku?", a: "Het rooster van 9×9 is verdeeld in negen blokken van 3×3. In elke rij, elke kolom en elk blok moet elk cijfer van 1 tot 9 precies één keer voorkomen." },
         { q: "Hoe los je een sudoku snel op?", a: "Vul eerst alle vakjes met één kandidaat in en zoek dan verborgen singles, cijfer voor cijfer. Notities besparen je het onthouden van kandidaten, en de knop ongedaan maken haalt de angst voor fouten weg." },
-        { q: "Is er een sudoku-app zonder advertenties?", a: "Brainura heeft geen advertenties. Sudoku is gratis, net als 12 andere spellen; Premium ontgrendelt de rest van de 26 spellen." },
+        { q: "Is er een sudoku-app zonder advertenties?", a: "Brainura heeft geen advertenties. Sudoku is gratis, net als 12 andere spellen; Premium ontgrendelt de rest van de 27 spellen." },
         { q: "Wat is diagonaal sudoku?", a: "Een variant waarin naast rijen, kolommen en blokken ook de twee hoofddiagonalen elk cijfer van 1 tot 9 precies één keer bevatten." },
         { q: "Heeft elke sudoku één oplossing?", a: "Ja, elke puzzel heeft precies één oplossing, en die vind je met logica." },
       ],

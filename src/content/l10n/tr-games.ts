@@ -435,7 +435,7 @@ export const TR_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Sudoku kuralları nelerdir?", a: "9×9 tablo dokuz adet 3×3 bloğa bölünmüştür. Her satırda, her sütunda ve her blokta 1'den 9'a kadar her rakam tam bir kez bulunmalıdır." },
         { q: "Sudoku hızlı nasıl çözülür?", a: "Önce tek adaylı tüm kareleri doldur, sonra rakam rakam gizli teklileri ara. Notlar adayları ezberleme yükünü alır, geri alma düğmesi de hata korkusunu." },
-        { q: "Reklamsız bir sudoku uygulaması var mı?", a: "Brainura'da reklam yok. Sudoku, 12 başka oyun gibi ücretsiz; Premium, 26 oyunun geri kalanını açar." },
+        { q: "Reklamsız bir sudoku uygulaması var mı?", a: "Brainura'da reklam yok. Sudoku, 12 başka oyun gibi ücretsiz; Premium, 27 oyunun geri kalanını açar." },
         { q: "Çapraz sudoku nedir?", a: "Satırlara, sütunlara ve bloklara ek olarak iki ana köşegenin de 1'den 9'a her rakamı tam bir kez içerdiği bir çeşit." },
         { q: "Her sudokunun tek çözümü mü var?", a: "Evet, her bulmacanın tam bir çözümü var ve mantıkla bulunur." },
       ],

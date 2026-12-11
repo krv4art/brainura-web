@@ -190,7 +190,7 @@ export const HR_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Trening pamćenja u nekoliko minuta dnevno",
-      body: "U Brainuri vas čekaju igre pamćenja poput „Parova karata“ i „Matrice pamćenja“, koje rastu s vama, i još 24 kratke igre za pažnju, brzinu i logiku. Bez reklama.",
+      body: "U Brainuri vas čekaju igre pamćenja poput „Parova karata“ i „Matrice pamćenja“, koje rastu s vama, i još 25 kratkih igara za pažnju, brzinu i logiku. Bez reklama.",
     },
     updated: U,
   },
@@ -351,7 +351,7 @@ export const HR_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Za vizualno pretraživanje isprobajte [Schulteovu tablicu](/kognitivni-testovi/schulteova-tablica), za čistu brzinu [test reakcije](/kognitivni-testovi/test-reakcije). U aplikaciji Brainura igra istog imena jedna je od 26 kratkih igara s razinama koje se prilagođavaju vama.",
+            text: "Za vizualno pretraživanje isprobajte [Schulteovu tablicu](/kognitivni-testovi/schulteova-tablica), za čistu brzinu [test reakcije](/kognitivni-testovi/test-reakcije). U aplikaciji Brainura igra istog imena jedna je od 27 kratkih igara s razinama koje se prilagođavaju vama.",
           },
         ],
       },
@@ -398,7 +398,7 @@ export const HR_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Igrajte Stroopov test svaki dan",
-      body: "Igra „Stroopov test“ u Brainuri postupno postaje teža zajedno s vama, a čeka vas i još 25 kratkih igara za pamćenje, pažnju i logiku. Bez reklama.",
+      body: "Igra „Stroopov test“ u Brainuri postupno postaje teža zajedno s vama, a čeka vas i još 26 kratkih igara za pamćenje, pažnju i logiku. Bez reklama.",
     },
     updated: U,
   },
@@ -552,7 +552,7 @@ export const HR_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Dobar test refleksa pokazuje kako ste danas, a ne koliko vrijedite. Pouzdana osnova brze reakcije su san, redovito kretanje i manje ometanja. Ako volite takve izazove, Brainura nudi igru „Refleks“ i još 25 kratkih igara za pamćenje, pažnju, brzinu i logiku; težina se prilagođava vama.",
+            text: "Dobar test refleksa pokazuje kako ste danas, a ne koliko vrijedite. Pouzdana osnova brze reakcije su san, redovito kretanje i manje ometanja. Ako volite takve izazove, Brainura nudi igru „Refleks“ i još 26 kratkih igara za pamćenje, pažnju, brzinu i logiku; težina se prilagođava vama.",
           },
         ],
       },
@@ -605,7 +605,7 @@ export const HR_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Vježbajte reflekse svaki dan",
-      body: "U Brainuri vas čeka igra „Refleks“ i još 25 kratkih igara za pamćenje, pažnju i logiku. Pet minuta dnevno, bez reklama.",
+      body: "U Brainuri vas čeka igra „Refleks“ i još 26 kratkih igara za pamćenje, pažnju i logiku. Pet minuta dnevno, bez reklama.",
     },
     updated: U,
   },
@@ -794,7 +794,7 @@ export const HR_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Schulteove tablice svaki dan u džepu",
-      body: "Igra „Schulteove tablice“ u Brainuri raste s vama razinu po razinu, zajedno s još 25 kratkih igara za pamćenje, pažnju i logiku. Bez reklama.",
+      body: "Igra „Schulteove tablice“ u Brainuri raste s vama razinu po razinu, zajedno s još 26 kratkih igara za pamćenje, pažnju i logiku. Bez reklama.",
     },
     updated: U,
   },

@@ -189,7 +189,7 @@ export const LV_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Atmiņas treniņš dažās minūtēs dienā",
-      body: "Brainura piedāvā atmiņas spēles, piemēram, «Kāršu pāri» un «Atmiņas matrica», kas aug līdz ar jums, un vēl 24 īsas spēles uzmanībai, ātrumam un loģikai. Bez reklāmām.",
+      body: "Brainura piedāvā atmiņas spēles, piemēram, «Kāršu pāri» un «Atmiņas matrica», kas aug līdz ar jums, un vēl 25 īsas spēles uzmanībai, ātrumam un loģikai. Bez reklāmām.",
     },
     updated: U,
   },
@@ -350,7 +350,7 @@ export const LV_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Vizuālajai meklēšanai izmēģiniet [Šultes tabulu](/kognitivie-testi/sultes-tabula), tīram ātrumam – [reakcijas testu](/kognitivie-testi/reakcijas-tests). Lietotnē Brainura spēle «Strūpa tests» ir viena no 26 īsām spēlēm ar līmeņiem, kas pielāgojas jums.",
+            text: "Vizuālajai meklēšanai izmēģiniet [Šultes tabulu](/kognitivie-testi/sultes-tabula), tīram ātrumam – [reakcijas testu](/kognitivie-testi/reakcijas-tests). Lietotnē Brainura spēle «Strūpa tests» ir viena no 27 īsām spēlēm ar līmeņiem, kas pielāgojas jums.",
           },
         ],
       },
@@ -397,7 +397,7 @@ export const LV_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Spēlējiet Strūpa testu katru dienu",
-      body: "Spēle «Strūpa tests» lietotnē Brainura pakāpeniski kļūst grūtāka līdz ar jums, un vēl gaida 25 īsas spēles atmiņai, uzmanībai un loģikai. Bez reklāmām.",
+      body: "Spēle «Strūpa tests» lietotnē Brainura pakāpeniski kļūst grūtāka līdz ar jums, un vēl gaida 26 īsas spēles atmiņai, uzmanībai un loģikai. Bez reklāmām.",
     },
     updated: U,
   },
@@ -556,7 +556,7 @@ export const LV_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Labs reakcijas tests parāda, kāda ir jūsu forma šodien, nevis to, cik jūs esat vērts. Drošs ātras atbildes pamats ir miegs, regulāras kustības un mazāk traucēkļu. Ja šādi izaicinājumi patīk, Brainura piedāvā spēli «Reflekss» un vēl 25 īsas spēles atmiņai, uzmanībai, ātrumam un loģikai; grūtība pielāgojas jums.",
+            text: "Labs reakcijas tests parāda, kāda ir jūsu forma šodien, nevis to, cik jūs esat vērts. Drošs ātras atbildes pamats ir miegs, regulāras kustības un mazāk traucēkļu. Ja šādi izaicinājumi patīk, Brainura piedāvā spēli «Reflekss» un vēl 26 īsas spēles atmiņai, uzmanībai, ātrumam un loģikai; grūtība pielāgojas jums.",
           },
         ],
       },
@@ -609,7 +609,7 @@ export const LV_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Trenējiet refleksus katru dienu",
-      body: "Lietotnē Brainura gaida spēle «Reflekss» un vēl 25 īsas spēles atmiņai, uzmanībai un loģikai. Piecas minūtes dienā, bez reklāmām.",
+      body: "Lietotnē Brainura gaida spēle «Reflekss» un vēl 26 īsas spēles atmiņai, uzmanībai un loģikai. Piecas minūtes dienā, bez reklāmām.",
     },
     updated: U,
   },
@@ -798,7 +798,7 @@ export const LV_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Šultes tabulas katru dienu kabatā",
-      body: "Spēle «Šultes tabulas» lietotnē Brainura aug līdz ar jums līmeni pa līmenim, un kopā ar to – vēl 25 īsas spēles atmiņai, uzmanībai un loģikai. Bez reklāmām.",
+      body: "Spēle «Šultes tabulas» lietotnē Brainura aug līdz ar jums līmeni pa līmenim, un kopā ar to – vēl 26 īsas spēles atmiņai, uzmanībai un loģikai. Bez reklāmām.",
     },
     updated: U,
   },

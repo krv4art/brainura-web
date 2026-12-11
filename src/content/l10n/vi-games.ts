@@ -419,7 +419,7 @@ export const VI_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Luật chơi sudoku là gì?", a: "Lưới 9×9 được chia thành chín khối 3×3. Trong mỗi hàng, cột và khối, mỗi số từ 1 đến 9 phải xuất hiện đúng một lần." },
         { q: "Làm sao giải sudoku nhanh?", a: "Điền trước mọi ô chỉ có một ứng viên, rồi tìm số đơn ẩn, từng số một. Ghi chú giúp bạn không phải giữ ứng viên trong đầu, còn nút hoàn tác xóa nỗi sợ sai." },
-        { q: "Có ứng dụng sudoku không quảng cáo không?", a: "Brainura không có quảng cáo. Sudoku miễn phí, cũng như 12 trò chơi khác; Premium mở phần còn lại trong 26 trò chơi." },
+        { q: "Có ứng dụng sudoku không quảng cáo không?", a: "Brainura không có quảng cáo. Sudoku miễn phí, cũng như 12 trò chơi khác; Premium mở phần còn lại trong 27 trò chơi." },
         { q: "Sudoku đường chéo là gì?", a: "Biến thể mà ngoài hàng, cột và khối, hai đường chéo chính cũng chứa mỗi số từ 1 đến 9 đúng một lần." },
         { q: "Mỗi câu đố có đúng một lời giải không?", a: "Có, mỗi câu đố có đúng một lời giải, và có thể tìm ra bằng logic." },
       ],

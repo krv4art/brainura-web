@@ -190,7 +190,7 @@ export const DA_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Træn hukommelsen et par minutter om dagen",
-      body: "I Brainura finder du hukommelsesspil som ”Vendespil” og ”Huskegitter”, der vokser med dig, plus 24 andre korte spil til koncentration, hurtighed og logik. Uden reklamer.",
+      body: "I Brainura finder du hukommelsesspil som ”Vendespil” og ”Huskegitter”, der vokser med dig, plus 25 andre korte spil til koncentration, hurtighed og logik. Uden reklamer.",
     },
     updated: U,
   },
@@ -344,7 +344,7 @@ export const DA_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Det pålidelige grundlag for en hurtig reaktion er søvn, regelmæssig motion og færre forstyrrelser. Kan du lide den slags udfordringer, har Brainura spillet ”Refleks” og 25 andre korte spil til hukommelse, koncentration, hurtighed og logik; sværhedsgraden tilpasser sig dig.",
+            text: "Det pålidelige grundlag for en hurtig reaktion er søvn, regelmæssig motion og færre forstyrrelser. Kan du lide den slags udfordringer, har Brainura spillet ”Refleks” og 26 andre korte spil til hukommelse, koncentration, hurtighed og logik; sværhedsgraden tilpasser sig dig.",
           },
         ],
       },
@@ -397,7 +397,7 @@ export const DA_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Træn reflekserne hver dag",
-      body: "I Brainura finder du spillet ”Refleks” og 25 andre korte spil til hukommelse, koncentration og logik. Fem minutter om dagen, uden reklamer.",
+      body: "I Brainura finder du spillet ”Refleks” og 26 andre korte spil til hukommelse, koncentration og logik. Fem minutter om dagen, uden reklamer.",
     },
     updated: U,
   },
@@ -558,7 +558,7 @@ export const DA_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Prøv også [Schulte-tabellen](/kognitive-tests/schulte-tabel) til visuel søgning eller [reaktionstesten](/kognitive-tests/reaktionstest) til ren hurtighed. I appen Brainura er ”Stroop-test” et af 26 korte spil, med niveauer der tilpasser sig dig.",
+            text: "Prøv også [Schulte-tabellen](/kognitive-tests/schulte-tabel) til visuel søgning eller [reaktionstesten](/kognitive-tests/reaktionstest) til ren hurtighed. I appen Brainura er ”Stroop-test” et af 27 korte spil, med niveauer der tilpasser sig dig.",
           },
         ],
       },
@@ -609,7 +609,7 @@ export const DA_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Spil Stroop-testen hver dag",
-      body: "Spillet ”Stroop-test” i Brainura bliver sværere i dit tempo, og 25 andre korte spil til hukommelse, koncentration og logik venter. Uden reklamer.",
+      body: "Spillet ”Stroop-test” i Brainura bliver sværere i dit tempo, og 26 andre korte spil til hukommelse, koncentration og logik venter. Uden reklamer.",
     },
     updated: U,
   },
@@ -798,7 +798,7 @@ export const DA_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Schulte-tavler hver dag, i lommen",
-      body: "Spillet ”Schulte-tavler” i Brainura vokser med dig niveau for niveau, sammen med 25 andre korte spil til hukommelse, koncentration og logik. Uden reklamer.",
+      body: "Spillet ”Schulte-tavler” i Brainura vokser med dig niveau for niveau, sammen med 26 andre korte spil til hukommelse, koncentration og logik. Uden reklamer.",
     },
     updated: U,
   },

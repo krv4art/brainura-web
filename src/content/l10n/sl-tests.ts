@@ -193,7 +193,7 @@ export const SL_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Trening spomina v nekaj minutah na dan",
-      body: "V Brainuri te čakajo igre spomina, kot sta »Spomin s kartami« in »Miselna matrika«, ki rastejo s tabo, in še 24 kratkih iger za pozornost, hitrost in logiko. Brez oglasov.",
+      body: "V Brainuri te čakajo igre spomina, kot sta »Spomin s kartami« in »Miselna matrika«, ki rastejo s tabo, in še 25 kratkih iger za pozornost, hitrost in logiko. Brez oglasov.",
     },
     updated: U,
   },
@@ -354,7 +354,7 @@ export const SL_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Za vidno iskanje preizkusi [Schultejevo tabelo](/kognitivni-testi/schultejeva-tabela), za čisto hitrost [test reakcijskega časa](/kognitivni-testi/reakcijski-cas). V aplikaciji Brainura je igra z istim imenom ena od 26 kratkih iger z ravnmi, ki se prilagajajo tebi.",
+            text: "Za vidno iskanje preizkusi [Schultejevo tabelo](/kognitivni-testi/schultejeva-tabela), za čisto hitrost [test reakcijskega časa](/kognitivni-testi/reakcijski-cas). V aplikaciji Brainura je igra z istim imenom ena od 27 kratkih iger z ravnmi, ki se prilagajajo tebi.",
           },
         ],
       },
@@ -401,7 +401,7 @@ export const SL_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Igraj Stroopov test vsak dan",
-      body: "Igra »Stroopov test« v Brainuri postopoma postaja težja skupaj s tabo, čaka pa te še 25 kratkih iger za spomin, pozornost in logiko. Brez oglasov.",
+      body: "Igra »Stroopov test« v Brainuri postopoma postaja težja skupaj s tabo, čaka pa te še 26 kratkih iger za spomin, pozornost in logiko. Brez oglasov.",
     },
     updated: U,
   },
@@ -555,7 +555,7 @@ export const SL_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Dober test refleksov pokaže, kako si danes, ne kakšna je tvoja vrednost. Zanesljiva osnova hitrega odziva so spanec, redno gibanje in manj motenj. Če so ti taki izzivi všeč, Brainura ponuja igro »Refleks« in še 25 kratkih iger za spomin, pozornost, hitrost in logiko; težavnost se prilagaja tebi.",
+            text: "Dober test refleksov pokaže, kako si danes, ne kakšna je tvoja vrednost. Zanesljiva osnova hitrega odziva so spanec, redno gibanje in manj motenj. Če so ti taki izzivi všeč, Brainura ponuja igro »Refleks« in še 26 kratkih iger za spomin, pozornost, hitrost in logiko; težavnost se prilagaja tebi.",
           },
         ],
       },
@@ -608,7 +608,7 @@ export const SL_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Vadi reflekse vsak dan",
-      body: "V Brainuri te čaka igra »Refleks« in še 25 kratkih iger za spomin, pozornost in logiko. Pet minut na dan, brez oglasov.",
+      body: "V Brainuri te čaka igra »Refleks« in še 26 kratkih iger za spomin, pozornost in logiko. Pet minut na dan, brez oglasov.",
     },
     updated: U,
   },
@@ -772,7 +772,7 @@ export const SL_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Bralne igre, ki ohranjajo bistrost",
-      body: "V Brainuri so štiri bralne igre, od »Zakritega besedila« do »Zrcalnega branja«, z vprašanji o razumevanju, in še 22 kratkih iger za spomin, pozornost in logiko. Brez oglasov.",
+      body: "V Brainuri so štiri bralne igre, od »Zakritega besedila« do »Zrcalnega branja«, z vprašanji o razumevanju, in še 23 kratkih iger za spomin, pozornost in logiko. Brez oglasov.",
     },
     updated: U,
   },
@@ -961,7 +961,7 @@ export const SL_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Schultejeve tabele vsak dan v žepu",
-      body: "Igra »Schultejeve tabele« v Brainuri raste s tabo raven za ravnjo, skupaj s še 25 kratkimi igrami za spomin, pozornost in logiko. Brez oglasov.",
+      body: "Igra »Schultejeve tabele« v Brainuri raste s tabo raven za ravnjo, skupaj s še 26 kratkimi igrami za spomin, pozornost in logiko. Brez oglasov.",
     },
     updated: U,
   },

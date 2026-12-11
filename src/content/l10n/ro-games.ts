@@ -419,7 +419,7 @@ export const RO_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Care sunt regulile sudoku?", a: "Grila de 9×9 este împărțită în nouă pătrate de 3×3. În fiecare rând, coloană și pătrat, fiecare cifră de la 1 la 9 trebuie să apară exact o dată." },
         { q: "Cum se rezolvă sudoku repede?", a: "Completați mai întâi toate căsuțele cu un singur candidat, apoi căutați singularii ascunși, cifră cu cifră. Notițele vă scutesc de memorarea candidaților, iar butonul de anulare îndepărtează teama de greșeli." },
-        { q: "Există o aplicație de sudoku fără reclame?", a: "Brainura nu are reclame. Sudoku este gratuit, ca și alte 12 jocuri; Premium deblochează restul celor 26 de jocuri." },
+        { q: "Există o aplicație de sudoku fără reclame?", a: "Brainura nu are reclame. Sudoku este gratuit, ca și alte 12 jocuri; Premium deblochează restul celor 27 de jocuri." },
         { q: "Ce este sudoku diagonal?", a: "O variantă în care, pe lângă rânduri, coloane și pătrate, și cele două diagonale principale conțin fiecare cifră de la 1 la 9 exact o dată." },
         { q: "Fiecare sudoku are o singură soluție?", a: "Da, fiecare problemă are exact o soluție, iar aceasta se găsește prin logică." },
       ],

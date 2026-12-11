@@ -419,7 +419,7 @@ export const HU_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Mik a sudoku szabályai?", a: "A 9×9-es rács kilenc 3×3-as négyzetre oszlik. Minden sorban, oszlopban és négyzetben minden számjegynek 1-től 9-ig pontosan egyszer kell szerepelnie." },
         { q: "Hogyan lehet gyorsan megoldani egy sudokut?", a: "Először töltse ki az összes mezőt, ahol csak egy jelölt van, aztán keresse a rejtett egyeseket, számjegyről számjegyre. A jegyzetek megkímélik a jelöltek fejben tartásától, a visszavonás gomb pedig elveszi a hibáktól való félelmet." },
-        { q: "Van reklámmentes sudoku alkalmazás?", a: "A Brainurában nincs reklám. A sudoku ingyenes, mint további 12 játék; a Premium nyitja meg a 26 játék többi részét." },
+        { q: "Van reklámmentes sudoku alkalmazás?", a: "A Brainurában nincs reklám. A sudoku ingyenes, mint további 12 játék; a Premium nyitja meg a 27 játék többi részét." },
         { q: "Mi az átlós sudoku?", a: "Olyan változat, amelyben a sorok, oszlopok és négyzetek mellett a két főátló is pontosan egyszer tartalmaz minden számjegyet 1-től 9-ig." },
         { q: "Minden sudokunak egy megoldása van?", a: "Igen, minden feladványnak pontosan egy megoldása van, és ez logikával megtalálható." },
       ],

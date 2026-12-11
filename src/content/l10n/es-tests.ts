@@ -214,7 +214,7 @@ export const ES_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Un ejercicio de atención cada día, en tu bolsillo",
-      body: "El juego «Tablas de Schulte» de Brainura crece contigo nivel a nivel, junto con otros 25 juegos cortos para la memoria, la atención y la lógica. Sin anuncios.",
+      body: "El juego «Tablas de Schulte» de Brainura crece contigo nivel a nivel, junto con otros 26 juegos cortos para la memoria, la atención y la lógica. Sin anuncios.",
     },
     updated: U,
   },
@@ -362,7 +362,7 @@ export const ES_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "La base fiable de una reacción rápida es dormir bien, moverse con regularidad y tener menos distracciones. Si te gusta este tipo de reto, Brainura tiene un juego de reflejos y otros 25 juegos cortos para la memoria, la atención, la velocidad y la lógica; la dificultad se adapta a ti.",
+            text: "La base fiable de una reacción rápida es dormir bien, moverse con regularidad y tener menos distracciones. Si te gusta este tipo de reto, Brainura tiene un juego de reflejos y otros 26 juegos cortos para la memoria, la atención, la velocidad y la lógica; la dificultad se adapta a ti.",
           },
         ],
       },
@@ -415,7 +415,7 @@ export const ES_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Entrena tus reflejos cada día",
-      body: "Brainura tiene un juego de reflejos y otros 25 juegos mentales cortos para la memoria, la atención y la lógica. Cinco minutos al día, sin anuncios.",
+      body: "Brainura tiene un juego de reflejos y otros 26 juegos mentales cortos para la memoria, la atención y la lógica. Cinco minutos al día, sin anuncios.",
     },
     updated: U,
   },
@@ -576,7 +576,7 @@ export const ES_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Prueba también la [tabla de Schulte](/tests-mentales/tabla-de-schulte) para la búsqueda visual o el [test de reacción](/tests-mentales/test-de-reaccion) para la velocidad pura. En la app Brainura, el «Test de Stroop» es uno de los 26 juegos cortos y sus niveles se adaptan a ti.",
+            text: "Prueba también la [tabla de Schulte](/tests-mentales/tabla-de-schulte) para la búsqueda visual o el [test de reacción](/tests-mentales/test-de-reaccion) para la velocidad pura. En la app Brainura, el «Test de Stroop» es uno de los 27 juegos cortos y sus niveles se adaptan a ti.",
           },
         ],
       },
@@ -623,7 +623,7 @@ export const ES_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Juega al test de Stroop cada día",
-      body: "El juego «Test de Stroop» de Brainura se vuelve más difícil contigo, y además hay otros 25 juegos cortos para la memoria, la atención y la lógica. Sin anuncios.",
+      body: "El juego «Test de Stroop» de Brainura se vuelve más difícil contigo, y además hay otros 26 juegos cortos para la memoria, la atención y la lógica. Sin anuncios.",
     },
     updated: U,
   },
@@ -796,7 +796,7 @@ export const ES_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Entrena tu memoria unos minutos al día",
-      body: "Brainura tiene juegos de memoria, «Pares de cartas» y «Matriz Mental», que crecen contigo, y otros 24 juegos cortos para la atención, la velocidad y la lógica. Sin anuncios.",
+      body: "Brainura tiene juegos de memoria, «Pares de cartas» y «Matriz Mental», que crecen contigo, y otros 25 juegos cortos para la atención, la velocidad y la lógica. Sin anuncios.",
     },
     updated: U,
   },
@@ -944,7 +944,7 @@ export const ES_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Juegos de lectura para mantenerte en forma",
-      body: "Brainura tiene cuatro juegos de lectura, de «Texto enmascarado» a «Lectura en espejo», con preguntas de comprensión, y otros 22 juegos cortos para la memoria, la atención y la lógica. Sin anuncios.",
+      body: "Brainura tiene cuatro juegos de lectura, de «Texto enmascarado» a «Lectura en espejo», con preguntas de comprensión, y otros 23 juegos cortos para la memoria, la atención y la lógica. Sin anuncios.",
     },
     updated: U,
   },

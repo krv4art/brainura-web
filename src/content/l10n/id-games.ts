@@ -419,7 +419,7 @@ export const ID_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Apa aturan sudoku?", a: "Kisi 9×9 dibagi menjadi sembilan kotak 3×3. Di setiap baris, kolom, dan kotak, setiap angka 1 sampai 9 harus muncul tepat satu kali." },
         { q: "Bagaimana cara main sudoku dengan cepat?", a: "Isi dulu semua sel yang hanya punya satu kandidat, lalu cari tunggal tersembunyi, angka demi angka. Catatan membebaskan Anda dari menyimpan kandidat di kepala, dan tombol batal menghilangkan rasa takut salah." },
-        { q: "Apakah ada aplikasi sudoku tanpa iklan?", a: "Brainura tidak punya iklan. Sudoku gratis, begitu juga 12 game lainnya; Premium membuka sisa dari 26 game." },
+        { q: "Apakah ada aplikasi sudoku tanpa iklan?", a: "Brainura tidak punya iklan. Sudoku gratis, begitu juga 12 game lainnya; Premium membuka sisa dari 27 game." },
         { q: "Apa itu sudoku diagonal?", a: "Variasi di mana selain baris, kolom, dan kotak, kedua diagonal utama juga berisi setiap angka 1 sampai 9 tepat satu kali." },
         { q: "Apakah setiap sudoku punya satu solusi?", a: "Ya, setiap teka-teki punya tepat satu solusi, dan solusi itu bisa ditemukan dengan logika." },
       ],

@@ -190,7 +190,7 @@ export const CS_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Trénink paměti na pár minut denně",
-      body: "V Brainuře najdete paměťové hry jako „Pexeso“ a „Paměťová matice“, které rostou s vámi, a dalších 24 krátkých her na pozornost, rychlost a logiku. Bez reklam.",
+      body: "V Brainuře najdete paměťové hry jako „Pexeso“ a „Paměťová matice“, které rostou s vámi, a dalších 25 krátkých her na pozornost, rychlost a logiku. Bez reklam.",
     },
     updated: U,
   },
@@ -351,7 +351,7 @@ export const CS_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Na zrakové vyhledávání vyzkoušejte [Schulteho tabulku](/kognitivni-testy/schulteho-tabulka), na čistou rychlost [test reakce](/kognitivni-testy/test-reakce). V aplikaci Brainura je „Stroopův test“ jednou z 26 krátkých her s úrovněmi, které se vám přizpůsobují.",
+            text: "Na zrakové vyhledávání vyzkoušejte [Schulteho tabulku](/kognitivni-testy/schulteho-tabulka), na čistou rychlost [test reakce](/kognitivni-testy/test-reakce). V aplikaci Brainura je „Stroopův test“ jednou z 27 krátkých her s úrovněmi, které se vám přizpůsobují.",
           },
         ],
       },
@@ -398,7 +398,7 @@ export const CS_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Hrajte Stroopův test každý den",
-      body: "Hra „Stroopův test“ v Brainuře s vámi postupně těžkne a čeká na vás dalších 25 krátkých her na paměť, pozornost a logiku. Bez reklam.",
+      body: "Hra „Stroopův test“ v Brainuře s vámi postupně těžkne a čeká na vás dalších 26 krátkých her na paměť, pozornost a logiku. Bez reklam.",
     },
     updated: U,
   },
@@ -552,7 +552,7 @@ export const CS_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Spolehlivým základem rychlé reakce je spánek, pravidelný pohyb a méně rozptýlení. Pokud máte takové výzvy rádi, Brainura nabízí hru „Reflex“ a dalších 25 krátkých her na paměť, pozornost, rychlost a logiku; obtížnost se vám přizpůsobuje.",
+            text: "Spolehlivým základem rychlé reakce je spánek, pravidelný pohyb a méně rozptýlení. Pokud máte takové výzvy rádi, Brainura nabízí hru „Reflex“ a dalších 26 krátkých her na paměť, pozornost, rychlost a logiku; obtížnost se vám přizpůsobuje.",
           },
         ],
       },
@@ -605,7 +605,7 @@ export const CS_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Trénujte reflexy každý den",
-      body: "V Brainuře najdete hru „Reflex“ a dalších 25 krátkých her na paměť, pozornost a logiku. Pět minut denně, bez reklam.",
+      body: "V Brainuře najdete hru „Reflex“ a dalších 26 krátkých her na paměť, pozornost a logiku. Pět minut denně, bez reklam.",
     },
     updated: U,
   },
@@ -794,7 +794,7 @@ export const CS_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Schulteho tabulky každý den v kapse",
-      body: "Hra „Schulteho tabulky“ v Brainuře s vámi roste úroveň po úrovni, spolu s dalšími 25 krátkými hrami na paměť, pozornost a logiku. Bez reklam.",
+      body: "Hra „Schulteho tabulky“ v Brainuře s vámi roste úroveň po úrovni, spolu s dalšími 26 krátkými hrami na paměť, pozornost a logiku. Bez reklam.",
     },
     updated: U,
   },

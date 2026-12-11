@@ -426,7 +426,7 @@ export const FI_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Mitkä ovat sudokun säännöt?", a: "9×9-ruudukko on jaettu yhdeksään 3×3-ruutuun. Jokaisessa rivissä, sarakkeessa ja ruudussa jokaisen numeron 1–9 on oltava tasan kerran." },
         { q: "Miten sudokun ratkaisee nopeasti?", a: "Täytä ensin kaikki ruudut, joissa on vain yksi ehdokas, ja etsi sitten piilotettuja yksinäisiä numero kerrallaan. Muistiinpanot säästävät ehdokkaiden muistamiselta, ja kumoamispainike vie pelon virheistä." },
-        { q: "Onko sudokusovellusta ilman mainoksia?", a: "Brainurassa ei ole mainoksia. Sudoku on ilmainen, kuten 12 muuta peliä; Premium avaa loput 26 pelistä." },
+        { q: "Onko sudokusovellusta ilman mainoksia?", a: "Brainurassa ei ole mainoksia. Sudoku on ilmainen, kuten 12 muuta peliä; Premium avaa loput 27 pelistä." },
         { q: "Mikä on diagonaalisudoku?", a: "Muunnelma, jossa rivien, sarakkeiden ja ruutujen lisäksi myös kahdella päälävistäjällä jokainen numero 1–9 on tasan kerran." },
         { q: "Onko jokaisella sudokulla ratkaisu?", a: "On, jokaisella tehtävällä on tasan yksi ratkaisu, ja sen löytää logiikalla." },
       ],

@@ -190,7 +190,7 @@ export const SK_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Tréning pamäti na pár minút denne",
-      body: "V Brainure nájdete pamäťové hry ako „Pexeso“ a „Pamäťová matica“, ktoré rastú s vami, a ďalších 24 krátkych hier na pozornosť, rýchlosť a logiku. Bez reklám.",
+      body: "V Brainure nájdete pamäťové hry ako „Pexeso“ a „Pamäťová matica“, ktoré rastú s vami, a ďalších 25 krátkych hier na pozornosť, rýchlosť a logiku. Bez reklám.",
     },
     updated: U,
   },
@@ -351,7 +351,7 @@ export const SK_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Na zrakové vyhľadávanie vyskúšajte [Schulteho tabuľku](/kognitivne-testy/schulteho-tabulka), na čistú rýchlosť [test reakčného času](/kognitivne-testy/test-reakcneho-casu). V aplikácii Brainura je „Stroopov test“ jednou z 26 krátkych hier s úrovňami, ktoré sa vám prispôsobujú.",
+            text: "Na zrakové vyhľadávanie vyskúšajte [Schulteho tabuľku](/kognitivne-testy/schulteho-tabulka), na čistú rýchlosť [test reakčného času](/kognitivne-testy/test-reakcneho-casu). V aplikácii Brainura je „Stroopov test“ jednou z 27 krátkych hier s úrovňami, ktoré sa vám prispôsobujú.",
           },
         ],
       },
@@ -398,7 +398,7 @@ export const SK_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Hrajte Stroopov test každý deň",
-      body: "Hra „Stroopov test“ v Brainure s vami postupne ťažkne a čaká na vás ďalších 25 krátkych hier na pamäť, pozornosť a logiku. Bez reklám.",
+      body: "Hra „Stroopov test“ v Brainure s vami postupne ťažkne a čaká na vás ďalších 26 krátkych hier na pamäť, pozornosť a logiku. Bez reklám.",
     },
     updated: U,
   },
@@ -551,7 +551,7 @@ export const SK_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Spoľahlivým základom rýchlej reakcie je spánok, pravidelný pohyb a menej rozptýlenia. Ak máte takéto výzvy radi, Brainura ponúka hru „Reflex“ a ďalších 25 krátkych hier na pamäť, pozornosť, rýchlosť a logiku; náročnosť sa vám prispôsobuje.",
+            text: "Spoľahlivým základom rýchlej reakcie je spánok, pravidelný pohyb a menej rozptýlenia. Ak máte takéto výzvy radi, Brainura ponúka hru „Reflex“ a ďalších 26 krátkych hier na pamäť, pozornosť, rýchlosť a logiku; náročnosť sa vám prispôsobuje.",
           },
         ],
       },
@@ -604,7 +604,7 @@ export const SK_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Trénujte reflexy každý deň",
-      body: "V Brainure nájdete hru „Reflex“ a ďalších 25 krátkych hier na pamäť, pozornosť a logiku. Päť minút denne, bez reklám.",
+      body: "V Brainure nájdete hru „Reflex“ a ďalších 26 krátkych hier na pamäť, pozornosť a logiku. Päť minút denne, bez reklám.",
     },
     updated: U,
   },
@@ -793,7 +793,7 @@ export const SK_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Schulteho tabuľky každý deň vo vrecku",
-      body: "Hra „Schulteho tabuľky“ v Brainure s vami rastie úroveň po úrovni spolu s ďalšími 25 krátkymi hrami na pamäť, pozornosť a logiku. Bez reklám.",
+      body: "Hra „Schulteho tabuľky“ v Brainure s vami rastie úroveň po úrovni spolu s ďalšími 26 krátkymi hrami na pamäť, pozornosť a logiku. Bez reklám.",
     },
     updated: U,
   },

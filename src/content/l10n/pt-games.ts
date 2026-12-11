@@ -327,7 +327,7 @@ export const PT_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Quais são as regras do sudoku?", a: "O tabuleiro de 9×9 é dividido em nove quadrados de 3×3. Em cada linha, cada coluna e cada quadrado, cada algarismo de 1 a 9 precisa aparecer exatamente uma vez." },
         { q: "Como resolver sudoku rápido?", a: "Primeiro preencha todas as casas que só têm um candidato e depois procure os únicos ocultos, algarismo por algarismo. As notas poupam você de guardar os candidatos na cabeça, e o desfazer tira o medo de errar." },
-        { q: "Existe app de sudoku sem anúncios?", a: "O Brainura não tem nenhum anúncio. O sudoku é grátis, assim como outros 12 jogos; o Premium libera o restante dos 26 jogos." },
+        { q: "Existe app de sudoku sem anúncios?", a: "O Brainura não tem nenhum anúncio. O sudoku é grátis, assim como outros 12 jogos; o Premium libera o restante dos 27 jogos." },
         { q: "O que é um sudoku diagonal?", a: "Uma variação em que, além das linhas, das colunas e dos quadrados, as duas diagonais principais também têm os algarismos de 1 a 9, uma vez cada." },
         { q: "Cada sudoku tem uma só solução?", a: "Sim: cada quebra-cabeça tem exatamente uma solução, e ela pode ser encontrada com lógica." },
       ],

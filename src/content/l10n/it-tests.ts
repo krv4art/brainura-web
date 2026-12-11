@@ -215,7 +215,7 @@ export const IT_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Le tabelle di Schulte ogni giorno, in tasca",
-      body: "Il gioco «Tabelle di Schulte» in Brainura cresce con te livello dopo livello, insieme ad altri 25 brevi giochi per memoria, attenzione e logica. Senza pubblicità.",
+      body: "Il gioco «Tabelle di Schulte» in Brainura cresce con te livello dopo livello, insieme ad altri 26 brevi giochi per memoria, attenzione e logica. Senza pubblicità.",
     },
     updated: U,
   },
@@ -368,7 +368,7 @@ export const IT_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Le basi affidabili della velocità di reazione sono sonno, attività fisica regolare e meno distrazioni. Se questo tipo di sfida ti piace, in Brainura c'è il gioco «Riflesso» e altri 25 brevi giochi per memoria, attenzione, velocità e logica; la difficoltà si adatta a te.",
+            text: "Le basi affidabili della velocità di reazione sono sonno, attività fisica regolare e meno distrazioni. Se questo tipo di sfida ti piace, in Brainura c'è il gioco «Riflesso» e altri 26 brevi giochi per memoria, attenzione, velocità e logica; la difficoltà si adatta a te.",
           },
         ],
       },
@@ -421,7 +421,7 @@ export const IT_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Allena i riflessi ogni giorno",
-      body: "In Brainura c'è il gioco «Riflesso» e altri 25 brevi giochi per memoria, attenzione e logica. Cinque minuti al giorno, senza pubblicità.",
+      body: "In Brainura c'è il gioco «Riflesso» e altri 26 brevi giochi per memoria, attenzione e logica. Cinque minuti al giorno, senza pubblicità.",
     },
     updated: U,
   },
@@ -582,7 +582,7 @@ export const IT_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Prova anche la [tabella di Schulte](/test-cognitivi/tabella-di-schulte) per la ricerca visiva o il [test dei riflessi](/test-cognitivi/test-dei-riflessi) per la velocità pura. Nell'app Brainura il «Test di Stroop» è uno di 26 brevi giochi, con livelli che si adattano a te.",
+            text: "Prova anche la [tabella di Schulte](/test-cognitivi/tabella-di-schulte) per la ricerca visiva o il [test dei riflessi](/test-cognitivi/test-dei-riflessi) per la velocità pura. Nell'app Brainura il «Test di Stroop» è uno di 27 brevi giochi, con livelli che si adattano a te.",
           },
         ],
       },
@@ -629,7 +629,7 @@ export const IT_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Gioca al test di Stroop ogni giorno",
-      body: "Il gioco «Test di Stroop» in Brainura diventa più difficile insieme a te, e ci sono altri 25 brevi giochi per memoria, attenzione e logica. Senza pubblicità.",
+      body: "Il gioco «Test di Stroop» in Brainura diventa più difficile insieme a te, e ci sono altri 26 brevi giochi per memoria, attenzione e logica. Senza pubblicità.",
     },
     updated: U,
   },
@@ -802,7 +802,7 @@ export const IT_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Allena la memoria pochi minuti al giorno",
-      body: "In Brainura ci sono giochi di memoria come «Abbina le carte» e «Matrice mentale» che crescono con te, più altri 24 brevi giochi per attenzione, velocità e logica. Senza pubblicità.",
+      body: "In Brainura ci sono giochi di memoria come «Abbina le carte» e «Matrice mentale» che crescono con te, più altri 25 brevi giochi per attenzione, velocità e logica. Senza pubblicità.",
     },
     updated: U,
   },
@@ -949,7 +949,7 @@ export const IT_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Giochi di lettura che ti tengono in forma",
-      body: "In Brainura ci sono quattro giochi di lettura, da «Testo mascherato» a «Lettura allo specchio», con domande di comprensione, più altri 22 brevi giochi per memoria, attenzione e logica. Senza pubblicità.",
+      body: "In Brainura ci sono quattro giochi di lettura, da «Testo mascherato» a «Lettura allo specchio», con domande di comprensione, più altri 23 brevi giochi per memoria, attenzione e logica. Senza pubblicità.",
     },
     updated: U,
   },

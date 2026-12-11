@@ -327,7 +327,7 @@ export const DE_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Was sind die Sudoku-Regeln?", a: "Das 9×9-Feld ist in neun 3×3-Quadrate geteilt. In jeder Zeile, jeder Spalte und jedem Quadrat muss jede Ziffer von 1 bis 9 genau einmal vorkommen." },
         { q: "Wie löst man Sudoku schnell?", a: "Tragen Sie zuerst alle Felder mit nur einem Kandidaten ein und suchen Sie dann versteckte Einer, Ziffer für Ziffer. Notizen ersparen es, Kandidaten im Kopf zu behalten, und Rückgängig nimmt die Angst vor Fehlern." },
-        { q: "Gibt es eine Sudoku-App ohne Werbung?", a: "Brainura hat überhaupt keine Werbung. Sudoku ist kostenlos, ebenso 12 weitere Spiele; Premium schaltet den Rest der 26 Spiele frei." },
+        { q: "Gibt es eine Sudoku-App ohne Werbung?", a: "Brainura hat überhaupt keine Werbung. Sudoku ist kostenlos, ebenso 12 weitere Spiele; Premium schaltet den Rest der 27 Spiele frei." },
         { q: "Was ist ein Diagonal-Sudoku?", a: "Eine Variante, bei der neben Zeilen, Spalten und Quadraten auch beide Hauptdiagonalen die Ziffern 1 bis 9 je einmal enthalten." },
         { q: "Hat jedes Rätsel nur eine Lösung?", a: "Ja, jedes Rätsel hat genau eine Lösung, und sie lässt sich mit Logik finden." },
       ],

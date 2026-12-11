@@ -327,7 +327,7 @@ export const PL_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Jakie są zasady sudoku?", a: "Diagram 9×9 dzieli się na dziewięć kwadratów 3×3. W każdym wierszu, każdej kolumnie i każdym kwadracie każda cyfra od 1 do 9 ma wystąpić dokładnie raz." },
         { q: "Jak szybko rozwiązać sudoku?", a: "Najpierw wpisz wszystkie pola z jednym kandydatem, potem szukaj ukrytych pojedynek, cyfra po cyfrze. Notatki zwalniają z pamiętania kandydatów, a przycisk cofania zabiera strach przed błędem." },
-        { q: "Czy jest aplikacja z sudoku bez reklam?", a: "Brainura nie ma reklam. Sudoku jest darmowe, podobnie jak 12 innych gier; Premium odblokowuje resztę z 26 gier." },
+        { q: "Czy jest aplikacja z sudoku bez reklam?", a: "Brainura nie ma reklam. Sudoku jest darmowe, podobnie jak 12 innych gier; Premium odblokowuje resztę z 27 gier." },
         { q: "Co to jest sudoku diagonalne?", a: "Wariant, w którym oprócz wierszy, kolumn i kwadratów także dwie główne przekątne zawierają każdą cyfrę od 1 do 9 tylko raz." },
         { q: "Czy każde sudoku ma jedno rozwiązanie?", a: "Tak, każdy diagram ma dokładnie jedno rozwiązanie i znajduje się je logiką." },
       ],

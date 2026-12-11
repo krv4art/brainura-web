@@ -441,7 +441,7 @@ export const FIL_GAMES: LocalizedGame[] = [
         { q: "Ano ang patakaran ng sudoku?", a: "Nahahati ang 9×9 na grid sa siyam na 3×3 na kahon. Sa bawat hilera, column at kahon, dapat lumabas nang eksaktong isang beses ang bawat numero 1–9." },
         { q: "Paano mabilis lutasin ang sudoku?", a: "Punan muna ang lahat ng kahong iisa lang ang kandidato, tapos hanapin ang hidden single numero kada numero. Pinalalaya ka ng notes sa pagtatanda ng mga kandidato, at ng undo sa takot magkamali." },
         { q: "Paano maglaro ng sudoku kung baguhan ka?", a: "Pumili ng madaling puzzle na maraming bigay na numero, gumalaw numero kada numero at huwag manghula. Walang timer ang mga unang level ng Brainura, kaya natututunan mo ang technique nang hindi nagmamadali." },
-        { q: "May sudoku app ba na walang ads?", a: "Walang ads ang Brainura. Libre ang sudoku, gaya ng 12 iba pang laro; binubuksan ng Premium ang natitira sa 26 na laro." },
+        { q: "May sudoku app ba na walang ads?", a: "Walang ads ang Brainura. Libre ang sudoku, gaya ng 12 iba pang laro; binubuksan ng Premium ang natitira sa 27 na laro." },
         { q: "Ano ang diagonal na sudoku?", a: "Bersyon kung saan, bukod sa hilera, column at kahon, dapat ding lumabas nang eksaktong isang beses ang bawat numero 1–9 sa dalawang pangunahing diagonal." },
         { q: "Iisa ba ang solusyon ng bawat sudoku?", a: "Oo, eksaktong iisa ang solusyon ng bawat puzzle at nahahanap mo ito gamit ang lohika." },
       ],

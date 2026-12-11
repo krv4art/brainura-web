@@ -424,7 +424,7 @@ export const HR_GAMES: LocalizedGame[] = [
         { q: "Koja su pravila sudokua?", a: "Mreža 9×9 podijeljena je na devet kvadrata 3×3. U svakom retku, stupcu i kvadratu svaka znamenka od 1 do 9 mora biti točno jednom." },
         { q: "Kako brzo riješiti sudoku?", a: "Najprije popunite sva polja s jednim kandidatom, zatim znamenku po znamenku tražite skrivene singlove. Bilješke vas oslobađaju pamćenja kandidata, a gumb natrag strah od grešaka." },
         { q: "Kako početi sa sudokuom za početnike?", a: "Odaberite lak zadatak s mnogo zadanih znamenki, idite znamenku po znamenku i ne pogađajte. Prve razine u Brainuri nemaju štopericu, pa tehnike učite bez žurbe." },
-        { q: "Postoji li aplikacija za sudoku bez reklama?", a: "Brainura nema reklame. Sudoku je besplatan kao i još 12 igara; Premium otključava ostatak od 26 igara." },
+        { q: "Postoji li aplikacija za sudoku bez reklama?", a: "Brainura nema reklame. Sudoku je besplatan kao i još 12 igara; Premium otključava ostatak od 27 igara." },
         { q: "Što je dijagonalni sudoku?", a: "Inačica u kojoj osim redaka, stupaca i kvadrata svaku znamenku od 1 do 9 točno jednom sadrže i obje glavne dijagonale." },
         { q: "Ima li svaki sudoku jedno rješenje?", a: "Da, svaki zadatak ima točno jedno rješenje i nalazite ga logikom." },
       ],

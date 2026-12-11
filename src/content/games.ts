@@ -71,6 +71,8 @@ export const GAMES_ALL: Game[] = [
   { slug: "mirror-drawing", name: "Mirror Drawing", premium: true, skills: ["Attention", "Logic"], blurb: "Draw the mirrored half of a picture." },
   { slug: "mood-swipe", name: "Mood Swipe", premium: true, skills: ["Emotions", "Speed"], blurb: "Read the face and swipe pleasant or unpleasant." },
   { slug: "read-the-face", name: "Read the Face", premium: true, skills: ["Emotions"], blurb: "Name the emotion, from smiles to contempt." },
+  // В проде с 26.11.2026 (handSwitch). Бесплатен, пока у него бейдж NEW, потом Premium — тогда поменять `premium`.
+  { slug: "duet", name: "Duet", premium: false, skills: ["Attention"], blurb: "Two-hand coordination lessons, played to the beat." },
 ];
 
 // Тексты страниц живут отдельно (game-pages.ts), чтобы этот реестр оставался коротким.

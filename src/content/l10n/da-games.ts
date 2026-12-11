@@ -424,7 +424,7 @@ export const DA_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Hvad er reglerne i sudoku?", a: "Gitteret på 9×9 er delt i ni bokse på 3×3. I hver række, hver kolonne og hver boks skal hvert tal fra 1 til 9 stå præcis én gang." },
         { q: "Hvordan løser man sudoku hurtigt?", a: "Udfyld først alle felter med en enkelt kandidat, og led så efter skjulte singler, tal for tal. Noter sparer dig for at huske kandidaterne, og fortryd-knappen tager frygten for fejl." },
-        { q: "Findes der en sudoku-app uden reklamer?", a: "Brainura har ingen reklamer. Sudoku er gratis, ligesom 12 andre spil; Premium låser resten af de 26 spil op." },
+        { q: "Findes der en sudoku-app uden reklamer?", a: "Brainura har ingen reklamer. Sudoku er gratis, ligesom 12 andre spil; Premium låser resten af de 27 spil op." },
         { q: "Hvad er diagonal sudoku?", a: "En variant, hvor ud over rækker, kolonner og bokse også de to hoveddiagonaler indeholder hvert tal fra 1 til 9 præcis én gang." },
         { q: "Har hver sudoku en løsning?", a: "Ja, hver opgave har præcis én løsning, og den finder du med logik." },
       ],

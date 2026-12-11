@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: "%s | Brainura",
   },
   description:
-    "Train your brain in 5 minutes a day. 26 short games for memory, focus, processing speed and logic. 41 languages, daily plan, streaks, no ads.",
+    "Train your brain in 5 minutes a day. 27 short games for memory, focus, processing speed and logic. 41 languages, daily plan, streaks, no ads.",
   applicationName: "Brainura",
   keywords: [
     "brain training",
@@ -39,14 +39,14 @@ export const metadata: Metadata = {
     url: siteUrl,
     title: "Brainura — Brain Training in 5 Minutes a Day",
     description:
-      "26 short games for memory, focus, processing speed and logic. No ads.",
+      "27 short games for memory, focus, processing speed and logic. No ads.",
     siteName: "Brainura",
   },
   twitter: {
     card: "summary_large_image",
     title: "Brainura — Brain Training in 5 Minutes a Day",
     description:
-      "26 short games for memory, focus, processing speed and logic. No ads.",
+      "27 short games for memory, focus, processing speed and logic. No ads.",
   },
   robots: {
     index: true,

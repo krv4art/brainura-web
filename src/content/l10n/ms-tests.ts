@@ -137,7 +137,7 @@ export const MS_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Untuk tumpuan, cuba [jadual Schulte](/ujian-kognitif/jadual-schulte); cara anda menangani gangguan ditunjukkan oleh [ujian Stroop](/ujian-kognitif/ujian-stroop). Apa yang benar-benar membantu ingatan, baca dalam artikel [cara meningkatkan daya ingatan](/artikel/cara-meningkatkan-daya-ingatan). Jika mahu menguji minda dengan lebih banyak tugasan, aplikasi Brainura ada 26 permainan pendek.",
+            text: "Untuk tumpuan, cuba [jadual Schulte](/ujian-kognitif/jadual-schulte); cara anda menangani gangguan ditunjukkan oleh [ujian Stroop](/ujian-kognitif/ujian-stroop). Apa yang benar-benar membantu ingatan, baca dalam artikel [cara meningkatkan daya ingatan](/artikel/cara-meningkatkan-daya-ingatan). Jika mahu menguji minda dengan lebih banyak tugasan, aplikasi Brainura ada 27 permainan pendek.",
           },
         ],
       },
@@ -189,7 +189,7 @@ export const MS_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Latihan ingatan beberapa minit sehari",
-      body: "Brainura menawarkan permainan ingatan seperti “Padan Kad” dan “Matriks Minda” yang berkembang bersama anda, serta 24 permainan pendek lain untuk tumpuan, kelajuan dan logik. Tanpa iklan.",
+      body: "Brainura menawarkan permainan ingatan seperti “Padan Kad” dan “Matriks Minda” yang berkembang bersama anda, serta 25 permainan pendek lain untuk tumpuan, kelajuan dan logik. Tanpa iklan.",
     },
     updated: U,
   },
@@ -350,7 +350,7 @@ export const MS_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Untuk carian visual, cuba [jadual Schulte](/ujian-kognitif/jadual-schulte); untuk kelajuan semata-mata, [ujian masa tindak balas](/ujian-kognitif/ujian-masa-tindak-balas). Dalam aplikasi Brainura, permainan “Ujian Stroop” ialah salah satu daripada 26 permainan pendek dengan tahap yang menyesuaikan diri dengan anda; ujian tumpuan lain ialah “Ujian Bourdon”.",
+            text: "Untuk carian visual, cuba [jadual Schulte](/ujian-kognitif/jadual-schulte); untuk kelajuan semata-mata, [ujian masa tindak balas](/ujian-kognitif/ujian-masa-tindak-balas). Dalam aplikasi Brainura, permainan “Ujian Stroop” ialah salah satu daripada 27 permainan pendek dengan tahap yang menyesuaikan diri dengan anda; ujian tumpuan lain ialah “Ujian Bourdon”.",
           },
         ],
       },
@@ -397,7 +397,7 @@ export const MS_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Main Ujian Stroop setiap hari",
-      body: "Permainan “Ujian Stroop” dalam aplikasi Brainura menjadi lebih sukar secara beransur-ansur bersama anda, dan menanti 25 permainan pendek lain untuk ingatan, tumpuan dan logik. Tanpa iklan.",
+      body: "Permainan “Ujian Stroop” dalam aplikasi Brainura menjadi lebih sukar secara beransur-ansur bersama anda, dan menanti 26 permainan pendek lain untuk ingatan, tumpuan dan logik. Tanpa iklan.",
     },
     updated: U,
   },
@@ -557,7 +557,7 @@ export const MS_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Ujian seperti ini menunjukkan keadaan anda hari ini, bukan nilai anda. Asas kukuh untuk jawapan pantas ialah tidur, senaman tetap dan kurang gangguan. Jika anda suka cabaran begini, Brainura menawarkan permainan “Refleks” dan 25 permainan pendek lain untuk ingatan, tumpuan, kelajuan dan logik; kesukarannya menyesuaikan diri dengan anda.",
+            text: "Ujian seperti ini menunjukkan keadaan anda hari ini, bukan nilai anda. Asas kukuh untuk jawapan pantas ialah tidur, senaman tetap dan kurang gangguan. Jika anda suka cabaran begini, Brainura menawarkan permainan “Refleks” dan 26 permainan pendek lain untuk ingatan, tumpuan, kelajuan dan logik; kesukarannya menyesuaikan diri dengan anda.",
           },
         ],
       },
@@ -610,7 +610,7 @@ export const MS_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Latih refleks setiap hari",
-      body: "Dalam aplikasi Brainura menanti permainan “Refleks” dan 25 permainan pendek lain untuk ingatan, tumpuan dan logik. Lima minit sehari, tanpa iklan.",
+      body: "Dalam aplikasi Brainura menanti permainan “Refleks” dan 26 permainan pendek lain untuk ingatan, tumpuan dan logik. Lima minit sehari, tanpa iklan.",
     },
     updated: U,
   },
@@ -799,7 +799,7 @@ export const MS_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Jadual Schulte setiap hari dalam poket",
-      body: "Permainan “Jadual Schulte” dalam aplikasi Brainura berkembang bersama anda tahap demi tahap, bersama 25 permainan pendek lain untuk ingatan, tumpuan dan logik. Tanpa iklan.",
+      body: "Permainan “Jadual Schulte” dalam aplikasi Brainura berkembang bersama anda tahap demi tahap, bersama 26 permainan pendek lain untuk ingatan, tumpuan dan logik. Tanpa iklan.",
     },
     updated: U,
   },

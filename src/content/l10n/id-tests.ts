@@ -191,7 +191,7 @@ export const ID_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Latih daya ingat Anda beberapa menit sehari",
-      body: "Di Brainura ada game daya ingat seperti «Cocokkan Kartu» dan «Matriks Pikiran» yang makin sulit seiring kemajuan Anda, plus 24 game singkat lain untuk perhatian, kecepatan, dan logika. Tanpa iklan.",
+      body: "Di Brainura ada game daya ingat seperti «Cocokkan Kartu» dan «Matriks Pikiran» yang makin sulit seiring kemajuan Anda, plus 25 game singkat lain untuk perhatian, kecepatan, dan logika. Tanpa iklan.",
     },
     updated: U,
   },
@@ -352,7 +352,7 @@ export const ID_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Coba juga [tabel Schulte](/tes/tabel-schulte) untuk pencarian visual atau [tes refleks](/tes/tes-refleks) untuk kecepatan murni. Di aplikasi Brainura, «Tes Stroop» adalah salah satu dari 26 game singkat, dengan level yang menyesuaikan diri dengan Anda.",
+            text: "Coba juga [tabel Schulte](/tes/tabel-schulte) untuk pencarian visual atau [tes refleks](/tes/tes-refleks) untuk kecepatan murni. Di aplikasi Brainura, «Tes Stroop» adalah salah satu dari 27 game singkat, dengan level yang menyesuaikan diri dengan Anda.",
           },
         ],
       },
@@ -399,7 +399,7 @@ export const ID_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Mainkan tes Stroop setiap hari",
-      body: "«Tes Stroop» di Brainura makin sulit sesuai ritme Anda, dan 25 game singkat lain menunggu untuk daya ingat, perhatian, dan logika. Tanpa iklan.",
+      body: "«Tes Stroop» di Brainura makin sulit sesuai ritme Anda, dan 26 game singkat lain menunggu untuk daya ingat, perhatian, dan logika. Tanpa iklan.",
     },
     updated: U,
   },
@@ -555,7 +555,7 @@ export const ID_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Dasar yang pasti untuk reaksi cepat adalah tidur, gerak badan teratur, dan lebih sedikit gangguan. Jika Anda suka tantangan seperti ini, Brainura punya game «Refleks» dan 25 game singkat lain untuk daya ingat, perhatian, kecepatan, dan logika; tingkat kesulitannya menyesuaikan diri dengan Anda.",
+            text: "Dasar yang pasti untuk reaksi cepat adalah tidur, gerak badan teratur, dan lebih sedikit gangguan. Jika Anda suka tantangan seperti ini, Brainura punya game «Refleks» dan 26 game singkat lain untuk daya ingat, perhatian, kecepatan, dan logika; tingkat kesulitannya menyesuaikan diri dengan Anda.",
           },
         ],
       },
@@ -608,7 +608,7 @@ export const ID_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Latih refleks Anda setiap hari",
-      body: "Brainura punya game «Refleks» dan 25 game singkat lain untuk daya ingat, perhatian, dan logika. Lima menit sehari, tanpa iklan.",
+      body: "Brainura punya game «Refleks» dan 26 game singkat lain untuk daya ingat, perhatian, dan logika. Lima menit sehari, tanpa iklan.",
     },
     updated: U,
   },
@@ -797,7 +797,7 @@ export const ID_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Tabel Schulte setiap hari, di saku Anda",
-      body: "«Tabel Schulte» di Brainura makin sulit level demi level bersama Anda, ditambah 25 game singkat lain untuk daya ingat, perhatian, dan logika. Tanpa iklan.",
+      body: "«Tabel Schulte» di Brainura makin sulit level demi level bersama Anda, ditambah 26 game singkat lain untuk daya ingat, perhatian, dan logika. Tanpa iklan.",
     },
     updated: U,
   },

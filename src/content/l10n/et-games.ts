@@ -444,7 +444,7 @@ export const ET_GAMES: LocalizedGame[] = [
         { q: "Millised on sudoku reeglid?", a: "9×9 ruudustik on jagatud üheksaks 3×3 ruuduks. Igas reas, veerus ja ruudus peab iga number 1–9 olema täpselt üks kord." },
         { q: "Kuidas sudokut kiiresti lahendada?", a: "Täida kõigepealt kõik ühe kandidaadiga lahtrid, siis otsi numberhaaval peidetud üksikuid. Märkmed vabastavad kandidaatide meeles pidamisest, tagasivõtmise nupp aga hirmust eksida." },
         { q: "Kuidas algajal sudokut lahendama hakata?", a: "Vali lihtne ülesanne paljude antud numbritega, liigu numberhaaval ja ära arva. Brainura esimestel tasemetel pole taimerit, seega õpid võtted selgeks kiirustamata." },
-        { q: "Kas on olemas sudoku rakendus ilma reklaamideta?", a: "Brainuras reklaame pole. Sudoku on tasuta, nagu veel 12 mängu; Premium avab ülejäänud 26 mängust." },
+        { q: "Kas on olemas sudoku rakendus ilma reklaamideta?", a: "Brainuras reklaame pole. Sudoku on tasuta, nagu veel 12 mängu; Premium avab ülejäänud 27 mängust." },
         { q: "Mis on diagonaalsudoku?", a: "Variant, kus lisaks ridadele, veergudele ja ruutudele peab iga number 1–9 olema täpselt üks kord ka mõlemal peadiagonaalil." },
         { q: "Kas igal sudokul on üks lahendus?", a: "Jah, igal ülesandel on täpselt üks lahendus ja selle leiad loogikaga." },
       ],

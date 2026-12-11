@@ -138,7 +138,7 @@ export const FIL_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Para sa focus, subukan ang [Schulte table](/mga-test/schulte-table); kung paano mo hinaharap ang abala, ipinapakita ng [Stroop test](/mga-test/stroop-test). Kung ano talaga ang nakakatulong sa memorya, basahin sa artikulong [paano patalasin ang memorya](/mga-artikulo/paano-patalasin-ang-memorya). Kung gusto mo ng mas maraming gawain para sa isip, may 26 na maiikling laro ang Brainura app.",
+            text: "Para sa focus, subukan ang [Schulte table](/mga-test/schulte-table); kung paano mo hinaharap ang abala, ipinapakita ng [Stroop test](/mga-test/stroop-test). Kung ano talaga ang nakakatulong sa memorya, basahin sa artikulong [paano patalasin ang memorya](/mga-artikulo/paano-patalasin-ang-memorya). Kung gusto mo ng mas maraming gawain para sa isip, may 27 na maiikling laro ang Brainura app.",
           },
         ],
       },
@@ -190,7 +190,7 @@ export const FIL_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Ilang minutong pagsasanay ng memorya araw-araw",
-      body: "May mga larong pang-memorya ang Brainura gaya ng “Hanapin ang Pares” at “Matrix ng Memorya” na sumasabay sa iyo, at 24 pang maiikling laro para sa focus, bilis at lohika. Walang ads.",
+      body: "May mga larong pang-memorya ang Brainura gaya ng “Hanapin ang Pares” at “Matrix ng Memorya” na sumasabay sa iyo, at 25 pang maiikling laro para sa focus, bilis at lohika. Walang ads.",
     },
     updated: U,
   },
@@ -351,7 +351,7 @@ export const FIL_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Para sa visual search, subukan ang [Schulte table](/mga-test/schulte-table); para sa purong bilis, ang [reaction time test](/mga-test/reaction-time-test). Sa Brainura app, ang larong “Stroop Test” ay isa sa 26 na maiikling laro na may level na umaangkop sa iyo; isa pang attention test ang “Bourdon Test”.",
+            text: "Para sa visual search, subukan ang [Schulte table](/mga-test/schulte-table); para sa purong bilis, ang [reaction time test](/mga-test/reaction-time-test). Sa Brainura app, ang larong “Stroop Test” ay isa sa 27 na maiikling laro na may level na umaangkop sa iyo; isa pang attention test ang “Bourdon Test”.",
           },
         ],
       },
@@ -398,7 +398,7 @@ export const FIL_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Laruin ang Stroop Test araw-araw",
-      body: "Unti-unting humihirap kasama mo ang larong “Stroop Test” sa Brainura app, at naghihintay ang 25 pang maiikling laro para sa memorya, focus at lohika. Walang ads.",
+      body: "Unti-unting humihirap kasama mo ang larong “Stroop Test” sa Brainura app, at naghihintay ang 26 pang maiikling laro para sa memorya, focus at lohika. Walang ads.",
     },
     updated: U,
   },
@@ -558,7 +558,7 @@ export const FIL_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Ipinapakita ng ganitong test ang kalagayan mo ngayong araw, hindi ang halaga mo. Matibay na pundasyon ng mabilis na sagot ang tulog, regular na ehersisyo at mas kaunting abala. Kung gusto mo ng ganitong hamon, may larong “Reflex” ang Brainura at 25 pang maiikling laro para sa memorya, focus, bilis at lohika; umaangkop sa iyo ang hirap.",
+            text: "Ipinapakita ng ganitong test ang kalagayan mo ngayong araw, hindi ang halaga mo. Matibay na pundasyon ng mabilis na sagot ang tulog, regular na ehersisyo at mas kaunting abala. Kung gusto mo ng ganitong hamon, may larong “Reflex” ang Brainura at 26 pang maiikling laro para sa memorya, focus, bilis at lohika; umaangkop sa iyo ang hirap.",
           },
         ],
       },
@@ -611,7 +611,7 @@ export const FIL_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Sanayin ang reflex araw-araw",
-      body: "Sa Brainura app, naghihintay ang larong “Reflex” at 25 pang maiikling laro para sa memorya, focus at lohika. Limang minuto sa isang araw, walang ads.",
+      body: "Sa Brainura app, naghihintay ang larong “Reflex” at 26 pang maiikling laro para sa memorya, focus at lohika. Limang minuto sa isang araw, walang ads.",
     },
     updated: U,
   },
@@ -800,7 +800,7 @@ export const FIL_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Schulte table araw-araw sa bulsa mo",
-      body: "Sumasabay sa iyo level kada level ang larong “Schulte Table” sa Brainura app, kasama ang 25 pang maiikling laro para sa memorya, focus at lohika. Walang ads.",
+      body: "Sumasabay sa iyo level kada level ang larong “Schulte Table” sa Brainura app, kasama ang 26 pang maiikling laro para sa memorya, focus at lohika. Walang ads.",
     },
     updated: U,
   },

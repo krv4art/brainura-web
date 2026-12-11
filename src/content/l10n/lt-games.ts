@@ -440,7 +440,7 @@ export const LT_GAMES: LocalizedGame[] = [
         { q: "Kokios sudoku taisyklės?", a: "9×9 tinklelis padalytas į devynis 3×3 kvadratus. Kiekvienoje eilutėje, stulpelyje ir kvadrate kiekvienas skaitmuo nuo 1 iki 9 turi būti lygiai vieną kartą." },
         { q: "Kaip greitai išspręsti sudoku?", a: "Pirmiausia užpildykite visus langelius su vienu kandidatu, tada skaitmuo po skaitmens ieškokite paslėptų vienetų. Pastabos atpalaiduoja nuo kandidatų įsiminimo, o atšaukimo mygtukas – nuo klaidų baimės." },
         { q: "Kaip pradėti spręsti sudoku pradedančiajam?", a: "Rinkitės lengvą užduotį su daug duotų skaitmenų, eikite skaitmuo po skaitmens ir nespėliokite. Pirmieji Brainura lygiai neturi laikmačio, todėl metodų mokotės be skubos." },
-        { q: "Ar yra sudoku programėlė be reklamų?", a: "Brainura neturi reklamų. Sudoku nemokamas, kaip ir dar 12 žaidimų; Premium atrakina likusius iš 26 žaidimų." },
+        { q: "Ar yra sudoku programėlė be reklamų?", a: "Brainura neturi reklamų. Sudoku nemokamas, kaip ir dar 12 žaidimų; Premium atrakina likusius iš 27 žaidimų." },
         { q: "Kas yra įstrižainių sudoku?", a: "Variantas, kuriame be eilučių, stulpelių ir kvadratų kiekvieną skaitmenį nuo 1 iki 9 lygiai vieną kartą turi ir abi pagrindinės įstrižainės." },
         { q: "Ar kiekvienas sudoku turi vieną sprendimą?", a: "Taip, kiekviena užduotis turi lygiai vieną sprendimą, ir jį rasite logika." },
       ],

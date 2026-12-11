@@ -185,7 +185,7 @@ export const TESTS_EN: TestPageContent[] = [
     ],
     download: {
       title: "Train your memory a few minutes a day",
-      body: "Brainura has memory games like Card Match and Mind Matrix that grow with you, level by level, alongside 24 more short games for attention, speed and logic. No ads.",
+      body: "Brainura has memory games like Card Match and Mind Matrix that grow with you, level by level, alongside 25 more short games for attention, speed and logic. No ads.",
     },
     updated: U,
   },
@@ -332,7 +332,7 @@ export const TESTS_EN: TestPageContent[] = [
     ],
     download: {
       title: "Reading games that keep you sharp",
-      body: "Brainura has four reading games, from Masked Text to Mirror Reading, with questions that check you understood, plus 22 more short games for memory, attention and logic. No ads.",
+      body: "Brainura has four reading games, from Masked Text to Mirror Reading, with questions that check you understood, plus 23 more short games for memory, attention and logic. No ads.",
     },
     updated: U,
   },
@@ -469,7 +469,7 @@ export const TESTS_EN: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Sleep, regular activity and fewer distractions are the dependable basics. If you enjoy the challenge, Brainura's **Reflex** game sits next to 25 other short games for memory, attention, speed and logic, with difficulty that adapts as you improve.",
+            text: "Sleep, regular activity and fewer distractions are the dependable basics. If you enjoy the challenge, Brainura's **Reflex** game sits next to 26 other short games for memory, attention, speed and logic, with difficulty that adapts as you improve.",
           },
         ],
       },
@@ -522,7 +522,7 @@ export const TESTS_EN: TestPageContent[] = [
     ],
     download: {
       title: "Train your reactions every day",
-      body: "Brainura has a reaction game, Reflex, plus 25 more short brain games for memory, attention and logic. Five minutes a day, no ads.",
+      body: "Brainura has a reaction game, Reflex, plus 26 more short brain games for memory, attention and logic. Five minutes a day, no ads.",
     },
     updated: U,
   },
@@ -665,7 +665,7 @@ export const TESTS_EN: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Schulte tables every day, in your pocket",
-      body: "Brainura's Schulte Tables game grows with you, level by level, alongside 25 more short games for memory, attention and logic. No ads.",
+      body: "Brainura's Schulte Tables game grows with you, level by level, alongside 26 more short games for memory, attention and logic. No ads.",
     },
     updated: U,
   },
@@ -803,7 +803,7 @@ export const TESTS_EN: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Try the [Schulte table](/tests/schulte-table) for visual search or the [reaction time test](/tests/reaction-time-test) for pure speed. In the Brainura app the Stroop Test is one of 26 short games, with levels that adapt as you improve.",
+            text: "Try the [Schulte table](/tests/schulte-table) for visual search or the [reaction time test](/tests/reaction-time-test) for pure speed. In the Brainura app the Stroop Test is one of 27 short games, with levels that adapt as you improve.",
           },
         ],
       },
@@ -850,7 +850,7 @@ export const TESTS_EN: TestPageContent[] = [
     ],
     download: {
       title: "Play the Stroop game every day",
-      body: "Brainura's Stroop Test game gets harder as you improve, and comes with 25 more short games for memory, attention and logic. No ads.",
+      body: "Brainura's Stroop Test game gets harder as you improve, and comes with 26 more short games for memory, attention and logic. No ads.",
     },
     updated: U,
   },

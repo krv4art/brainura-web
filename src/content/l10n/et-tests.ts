@@ -189,7 +189,7 @@ export const ET_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Mälutreening paari minutiga päevas",
-      body: "Brainura pakub mälumänge, näiteks „Mälukaardid“ ja „Mälumaatriks“, mis kasvavad koos sinuga, ning veel 24 lühikest mängu tähelepanu, kiiruse ja loogika jaoks. Ilma reklaamideta.",
+      body: "Brainura pakub mälumänge, näiteks „Mälukaardid“ ja „Mälumaatriks“, mis kasvavad koos sinuga, ning veel 25 lühikest mängu tähelepanu, kiiruse ja loogika jaoks. Ilma reklaamideta.",
     },
     updated: U,
   },
@@ -350,7 +350,7 @@ export const ET_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Visuaalseks otsinguks proovi [Schulte tabelit](/kognitiivsed-testid/schulte-tabel), puhta kiiruse jaoks [reaktsioonitesti](/kognitiivsed-testid/reaktsioonitest). Rakenduses Brainura on mäng „Stroopi test“ üks 26 lühikesest mängust, mille tasemed kohanduvad sinuga.",
+            text: "Visuaalseks otsinguks proovi [Schulte tabelit](/kognitiivsed-testid/schulte-tabel), puhta kiiruse jaoks [reaktsioonitesti](/kognitiivsed-testid/reaktsioonitest). Rakenduses Brainura on mäng „Stroopi test“ üks 27 lühikesest mängust, mille tasemed kohanduvad sinuga.",
           },
         ],
       },
@@ -397,7 +397,7 @@ export const ET_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Mängi Stroopi testi iga päev",
-      body: "Mäng „Stroopi test“ rakenduses Brainura muutub koos sinuga järk-järgult raskemaks ning ootamas on veel 25 lühikest mängu mälu, tähelepanu ja loogika jaoks. Ilma reklaamideta.",
+      body: "Mäng „Stroopi test“ rakenduses Brainura muutub koos sinuga järk-järgult raskemaks ning ootamas on veel 26 lühikest mängu mälu, tähelepanu ja loogika jaoks. Ilma reklaamideta.",
     },
     updated: U,
   },
@@ -556,7 +556,7 @@ export const ET_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Hea reaktsioonitest näitab, milline on sinu vorm täna, mitte seda, kui palju sa väärt oled. Kindel alus kiirele vastusele on uni, regulaarne liikumine ja vähem segajaid. Kui sellised väljakutsed meeldivad, pakub Brainura mängu „Refleks“ ja veel 25 lühikest mängu mälu, tähelepanu, kiiruse ja loogika jaoks; raskus kohandub sinuga.",
+            text: "Hea reaktsioonitest näitab, milline on sinu vorm täna, mitte seda, kui palju sa väärt oled. Kindel alus kiirele vastusele on uni, regulaarne liikumine ja vähem segajaid. Kui sellised väljakutsed meeldivad, pakub Brainura mängu „Refleks“ ja veel 26 lühikest mängu mälu, tähelepanu, kiiruse ja loogika jaoks; raskus kohandub sinuga.",
           },
         ],
       },
@@ -609,7 +609,7 @@ export const ET_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Treeni reflekse iga päev",
-      body: "Rakenduses Brainura ootavad mäng „Refleks“ ja veel 25 lühikest mängu mälu, tähelepanu ja loogika jaoks. Viis minutit päevas, ilma reklaamideta.",
+      body: "Rakenduses Brainura ootavad mäng „Refleks“ ja veel 26 lühikest mängu mälu, tähelepanu ja loogika jaoks. Viis minutit päevas, ilma reklaamideta.",
     },
     updated: U,
   },
@@ -798,7 +798,7 @@ export const ET_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Schulte tabelid iga päev taskus",
-      body: "Mäng „Schulte tabelid“ rakenduses Brainura kasvab koos sinuga tase-tasemelt ja koos sellega veel 25 lühikest mängu mälu, tähelepanu ja loogika jaoks. Ilma reklaamideta.",
+      body: "Mäng „Schulte tabelid“ rakenduses Brainura kasvab koos sinuga tase-tasemelt ja koos sellega veel 26 lühikest mängu mälu, tähelepanu ja loogika jaoks. Ilma reklaamideta.",
     },
     updated: U,
   },

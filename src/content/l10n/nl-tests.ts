@@ -211,7 +211,7 @@ export const NL_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Schulte-tabellen elke dag, in je broekzak",
-      body: "Het spel ‘Schulte-tabellen’ in Brainura groeit level na level met je mee, samen met 25 andere korte spelletjes voor geheugen, aandacht en logica. Zonder advertenties.",
+      body: "Het spel ‘Schulte-tabellen’ in Brainura groeit level na level met je mee, samen met 26 andere korte spelletjes voor geheugen, aandacht en logica. Zonder advertenties.",
     },
     updated: U,
   },
@@ -365,7 +365,7 @@ export const NL_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "De betrouwbare basis voor een snelle reactie is slaap, regelmatig bewegen en minder afleiding. Hou je van dit soort uitdagingen, dan heeft Brainura het spel ‘Reflex’ en 25 andere korte spelletjes voor geheugen, aandacht, snelheid en logica; de moeilijkheid past zich aan jou aan.",
+            text: "De betrouwbare basis voor een snelle reactie is slaap, regelmatig bewegen en minder afleiding. Hou je van dit soort uitdagingen, dan heeft Brainura het spel ‘Reflex’ en 26 andere korte spelletjes voor geheugen, aandacht, snelheid en logica; de moeilijkheid past zich aan jou aan.",
           },
         ],
       },
@@ -418,7 +418,7 @@ export const NL_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Train je reflexen elke dag",
-      body: "In Brainura vind je het spel ‘Reflex’ en 25 andere korte spelletjes voor geheugen, aandacht en logica. Vijf minuten per dag, zonder advertenties.",
+      body: "In Brainura vind je het spel ‘Reflex’ en 26 andere korte spelletjes voor geheugen, aandacht en logica. Vijf minuten per dag, zonder advertenties.",
     },
     updated: U,
   },
@@ -579,7 +579,7 @@ export const NL_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Probeer ook de [Schulte-tabel](/cognitieve-tests/schulte-tabel) voor visueel zoeken of de [reactiesnelheid test](/cognitieve-tests/reactiesnelheid-test) voor pure snelheid. In de Brainura-app is de ‘Stroop-test’ een van de 26 korte spelletjes, met levels die zich aan jou aanpassen.",
+            text: "Probeer ook de [Schulte-tabel](/cognitieve-tests/schulte-tabel) voor visueel zoeken of de [reactiesnelheid test](/cognitieve-tests/reactiesnelheid-test) voor pure snelheid. In de Brainura-app is de ‘Stroop-test’ een van de 27 korte spelletjes, met levels die zich aan jou aanpassen.",
           },
         ],
       },
@@ -626,7 +626,7 @@ export const NL_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Speel de Stroop-test elke dag",
-      body: "Het spel ‘Stroop-test’ in Brainura wordt met je mee moeilijker, en er wachten 25 andere korte spelletjes voor geheugen, aandacht en logica. Zonder advertenties.",
+      body: "Het spel ‘Stroop-test’ in Brainura wordt met je mee moeilijker, en er wachten 26 andere korte spelletjes voor geheugen, aandacht en logica. Zonder advertenties.",
     },
     updated: U,
   },
@@ -803,7 +803,7 @@ export const NL_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Train je geheugen een paar minuten per dag",
-      body: "In Brainura zitten geheugenspellen zoals ‘Kaartparen’ en ‘Geheugenmatrix’ die met je meegroeien, plus 24 andere korte spelletjes voor aandacht, snelheid en logica. Zonder advertenties.",
+      body: "In Brainura zitten geheugenspellen zoals ‘Kaartparen’ en ‘Geheugenmatrix’ die met je meegroeien, plus 25 andere korte spelletjes voor aandacht, snelheid en logica. Zonder advertenties.",
     },
     updated: U,
   },
@@ -951,7 +951,7 @@ export const NL_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Leesspellen die je scherp houden",
-      body: "In Brainura vind je vier leesspellen, van ‘Bedekte tekst’ tot ‘Spiegellezen’, met vragen over begrip, plus 22 andere korte spelletjes voor geheugen, aandacht en logica. Zonder advertenties.",
+      body: "In Brainura vind je vier leesspellen, van ‘Bedekte tekst’ tot ‘Spiegellezen’, met vragen over begrip, plus 23 andere korte spelletjes voor geheugen, aandacht en logica. Zonder advertenties.",
     },
     updated: U,
   },

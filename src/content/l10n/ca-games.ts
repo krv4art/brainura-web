@@ -440,7 +440,7 @@ export const CA_GAMES: LocalizedGame[] = [
         { q: "Quines són les regles del sudoku?", a: "Una graella de 9×9 dividida en nou quadres de 3×3. A cada fila, columna i quadre, cada xifra de l'1 al 9 ha d'aparèixer exactament una vegada." },
         { q: "Com es resol un sudoku de pressa?", a: "Omple primer totes les caselles amb un sol candidat i després busca solitaris amagats xifra per xifra. Les notes t'estalvien haver de recordar candidats, i el botó de desfer, la por d'equivocar-te." },
         { q: "Com es juga al sudoku si comences?", a: "Tria sudokus fàcils amb moltes xifres donades, avança xifra per xifra i no endevinis. Els primers nivells de Brainura no tenen temporitzador, així que aprens les tècniques sense presses." },
-        { q: "Hi ha una app de sudoku sense anuncis?", a: "Brainura no té anuncis. El sudoku és gratuït, com 12 jocs més; Premium desbloqueja la resta dels 26 jocs." },
+        { q: "Hi ha una app de sudoku sense anuncis?", a: "Brainura no té anuncis. El sudoku és gratuït, com 12 jocs més; Premium desbloqueja la resta dels 27 jocs." },
         { q: "Què és el sudoku diagonal?", a: "Una variant en què, a més de files, columnes i quadres, cada xifra de l'1 al 9 també ha d'aparèixer exactament una vegada a les dues diagonals principals." },
         { q: "Cada sudoku té una sola solució?", a: "Sí, cada trencaclosques té exactament una solució i la trobes amb lògica." },
       ],

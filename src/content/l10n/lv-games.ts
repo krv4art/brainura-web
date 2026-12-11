@@ -440,7 +440,7 @@ export const LV_GAMES: LocalizedGame[] = [
         { q: "Kādi ir sudoku noteikumi?", a: "9×9 režģis sadalīts deviņos 3×3 kvadrātos. Katrā rindā, kolonnā un kvadrātā katram ciparam no 1 līdz 9 jābūt tieši vienu reizi." },
         { q: "Kā ātri atrisināt sudoku?", a: "Vispirms aizpildiet visas rūtiņas ar vienu kandidātu, tad ciparu pa ciparam meklējiet slēptos vieniniekus. Piezīmes atbrīvo no kandidātu iegaumēšanas, bet atsaukšanas poga – no bailēm kļūdīties." },
         { q: "Kā sākt risināt sudoku iesācējam?", a: "Izvēlieties vieglu uzdevumu ar daudziem dotiem cipariem, ejiet ciparu pa ciparam un neminiet. Pirmajiem Brainura līmeņiem nav taimera, tāpēc metodes apgūstat bez steigas." },
-        { q: "Vai ir sudoku lietotne bez reklāmām?", a: "Brainura nav reklāmu. Sudoku ir bez maksas, tāpat kā vēl 12 spēles; Premium atbloķē pārējās no 26 spēlēm." },
+        { q: "Vai ir sudoku lietotne bez reklāmām?", a: "Brainura nav reklāmu. Sudoku ir bez maksas, tāpat kā vēl 12 spēles; Premium atbloķē pārējās no 27 spēlēm." },
         { q: "Kas ir diagonālais sudoku?", a: "Variants, kurā papildus rindām, kolonnām un kvadrātiem katram ciparam no 1 līdz 9 tieši vienu reizi jābūt arī abās galvenajās diagonālēs." },
         { q: "Vai katram sudoku ir viens atrisinājums?", a: "Jā, katram uzdevumam ir tieši viens atrisinājums, un to atradīsiet ar loģiku." },
       ],

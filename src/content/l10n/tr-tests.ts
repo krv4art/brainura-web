@@ -175,7 +175,7 @@ export const TR_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Hızlı tepkinin güvenilir temeli uyku, düzenli hareket ve daha az dikkat dağınıklığıdır. Bu tür meydan okumaları seviyorsan Brainura'da “Refleks” oyunu ve hafıza, dikkat, hız ve mantık için 25 kısa oyun daha var; zorluk sana göre ayarlanır.",
+            text: "Hızlı tepkinin güvenilir temeli uyku, düzenli hareket ve daha az dikkat dağınıklığıdır. Bu tür meydan okumaları seviyorsan Brainura'da “Refleks” oyunu ve hafıza, dikkat, hız ve mantık için 26 kısa oyun daha var; zorluk sana göre ayarlanır.",
           },
         ],
       },
@@ -228,7 +228,7 @@ export const TR_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Reflekslerini her gün çalıştır",
-      body: "Brainura'da “Refleks” oyunu ve hafıza, dikkat ve mantık için 25 kısa oyun daha var. Günde beş dakika, reklamsız.",
+      body: "Brainura'da “Refleks” oyunu ve hafıza, dikkat ve mantık için 26 kısa oyun daha var. Günde beş dakika, reklamsız.",
     },
     updated: U,
   },
@@ -389,7 +389,7 @@ export const TR_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Görsel arama için [Schulte tablosunu](/beyin-testleri/schulte-tablosu), saf hız için [refleks testini](/beyin-testleri/refleks-testi) de dene. Brainura uygulamasında “Stroop Testi”, seviyesi sana göre ayarlanan 26 kısa oyundan biridir.",
+            text: "Görsel arama için [Schulte tablosunu](/beyin-testleri/schulte-tablosu), saf hız için [refleks testini](/beyin-testleri/refleks-testi) de dene. Brainura uygulamasında “Stroop Testi”, seviyesi sana göre ayarlanan 27 kısa oyundan biridir.",
           },
         ],
       },
@@ -436,7 +436,7 @@ export const TR_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Stroop Testi'ni her gün oyna",
-      body: "Brainura'daki “Stroop Testi” oyunu seninle birlikte zorlaşır; hafıza, dikkat ve mantık için 25 kısa oyun daha seni bekliyor. Reklamsız.",
+      body: "Brainura'daki “Stroop Testi” oyunu seninle birlikte zorlaşır; hafıza, dikkat ve mantık için 26 kısa oyun daha seni bekliyor. Reklamsız.",
     },
     updated: U,
   },
@@ -584,7 +584,7 @@ export const TR_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Zihni keskin tutan okuma oyunları",
-      body: "Brainura'da “Maskeli Metin”den “Ayna Okuma”ya kadar anlama sorulu dört okuma oyunu ve hafıza, dikkat ve mantık için 22 kısa oyun daha var. Reklamsız.",
+      body: "Brainura'da “Maskeli Metin”den “Ayna Okuma”ya kadar anlama sorulu dört okuma oyunu ve hafıza, dikkat ve mantık için 23 kısa oyun daha var. Reklamsız.",
     },
     updated: U,
   },
@@ -773,7 +773,7 @@ export const TR_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Schulte tabloları her gün, cebinde",
-      body: "Brainura'daki “Schulte Tabloları” oyunu seviye seviye seninle büyür; hafıza, dikkat ve mantık için 25 kısa oyun daha var. Reklamsız.",
+      body: "Brainura'daki “Schulte Tabloları” oyunu seviye seviye seninle büyür; hafıza, dikkat ve mantık için 26 kısa oyun daha var. Reklamsız.",
     },
     updated: U,
   },
@@ -950,7 +950,7 @@ export const TR_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Günde birkaç dakika hafıza antrenmanı",
-      body: "Brainura'da seninle büyüyen “Kart Eşleştirme” ve “Zihin Matrisi” gibi hafıza oyunları ve dikkat, hız ve mantık için 24 kısa oyun daha var. Reklamsız.",
+      body: "Brainura'da seninle büyüyen “Kart Eşleştirme” ve “Zihin Matrisi” gibi hafıza oyunları ve dikkat, hız ve mantık için 25 kısa oyun daha var. Reklamsız.",
     },
     updated: U,
   },

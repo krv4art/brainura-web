@@ -419,7 +419,7 @@ export const CS_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Jaká jsou pravidla sudoku?", a: "Mřížka 9×9 je rozdělena do devíti čtverců 3×3. V každém řádku, sloupci a čtverci musí být každá číslice od 1 do 9 právě jednou." },
         { q: "Jak řešit sudoku rychle?", a: "Nejdřív vyplňte všechna políčka s jedním kandidátem, pak číslici po číslici hledejte skryté singly. Poznámky vám ušetří pamatování kandidátů a tlačítko zpět vezme strach z chyb." },
-        { q: "Existuje aplikace se sudoku bez reklam?", a: "Brainura nemá reklamy. Sudoku je zdarma stejně jako 12 dalších her; Premium odemkne zbytek z 26 her." },
+        { q: "Existuje aplikace se sudoku bez reklam?", a: "Brainura nemá reklamy. Sudoku je zdarma stejně jako 12 dalších her; Premium odemkne zbytek z 27 her." },
         { q: "Co je diagonální sudoku?", a: "Varianta, ve které vedle řádků, sloupců a čtverců obsahují každou číslici od 1 do 9 právě jednou i obě hlavní úhlopříčky." },
         { q: "Má každé sudoku jedno řešení?", a: "Ano, každé zadání má právě jedno řešení a najdete ho logikou." },
       ],

@@ -10,9 +10,9 @@ import { GAMES_ALL, type Skill } from "@/content/games";
 
 // Хаб игр. Кластер: brain games for adults / brain training games / memory games for adults.
 const PATH = "/games";
-const TITLE = "Brain Games for Adults: 26 Short Daily Games";
+const TITLE = "Brain Games for Adults: 27 Short Daily Games";
 const DESCRIPTION =
-  "26 brain games for adults in one app: memory, attention, speed, logic, words and emotions. Five-minute sessions, adaptive levels, no ads.";
+  "27 brain games for adults in one app: memory, attention, speed, logic, words and emotions. Five-minute sessions, adaptive levels, no ads.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -51,7 +51,7 @@ export default function GamesHub() {
         Brain games for adults
       </h1>
       <p className="mt-4 max-w-2xl text-lg leading-relaxed text-[var(--color-text-secondary)]">
-        Brainura has 26 short games, each built around a classic task from cognitive psychology or a well-loved
+        Brainura has 27 short games, each built around a classic task from cognitive psychology or a well-loved
         puzzle. A session takes about five minutes, and most games have up to 80 levels that adjust to how you play.
         13 games are free; the rest are Premium.
       </p>
@@ -111,7 +111,7 @@ export default function GamesHub() {
       <div className="max-w-3xl">
         <DownloadBlock
           campaign="games-hub"
-          title="All 26 games, five minutes a day"
+          title="All 27 games, five minutes a day"
           body="A daily plan picks games for your goals. Streaks, achievements and duels with friends keep it going. No ads."
         />
       </div>

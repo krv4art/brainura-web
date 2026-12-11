@@ -191,7 +191,7 @@ export const VI_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Luyện trí nhớ vài phút mỗi ngày",
-      body: "Brainura có các trò chơi trí nhớ như “Ghép thẻ” và “Ma trận trí nhớ”, khó dần theo tiến bộ của bạn, cùng 24 trò chơi ngắn khác cho sự chú ý, tốc độ và logic. Không quảng cáo.",
+      body: "Brainura có các trò chơi trí nhớ như “Ghép thẻ” và “Ma trận trí nhớ”, khó dần theo tiến bộ của bạn, cùng 25 trò chơi ngắn khác cho sự chú ý, tốc độ và logic. Không quảng cáo.",
     },
     updated: U,
   },
@@ -351,7 +351,7 @@ export const VI_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Hãy thử cả [bảng Schulte](/test/bang-schulte) cho khả năng tìm kiếm bằng mắt hoặc [test phản xạ](/test/test-phan-xa) cho tốc độ thuần túy. Trong ứng dụng Brainura, “Trắc nghiệm Stroop” là một trong 26 trò chơi ngắn, với cấp độ tự điều chỉnh theo bạn.",
+            text: "Hãy thử cả [bảng Schulte](/test/bang-schulte) cho khả năng tìm kiếm bằng mắt hoặc [test phản xạ](/test/test-phan-xa) cho tốc độ thuần túy. Trong ứng dụng Brainura, “Trắc nghiệm Stroop” là một trong 27 trò chơi ngắn, với cấp độ tự điều chỉnh theo bạn.",
           },
         ],
       },
@@ -398,7 +398,7 @@ export const VI_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Chơi test Stroop mỗi ngày",
-      body: "“Trắc nghiệm Stroop” trong Brainura khó dần theo nhịp của bạn, cùng 25 trò chơi ngắn khác cho trí nhớ, sự chú ý và logic. Không quảng cáo.",
+      body: "“Trắc nghiệm Stroop” trong Brainura khó dần theo nhịp của bạn, cùng 26 trò chơi ngắn khác cho trí nhớ, sự chú ý và logic. Không quảng cáo.",
     },
     updated: U,
   },
@@ -554,7 +554,7 @@ export const VI_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Nền tảng chắc chắn cho phản ứng nhanh là ngủ đủ, vận động đều đặn và ít bị phân tâm hơn. Nếu bạn thích thử thách kiểu này, Brainura có trò chơi “Phản xạ” và 25 trò chơi ngắn khác cho trí nhớ, sự chú ý, tốc độ và logic; độ khó tự điều chỉnh theo bạn.",
+            text: "Nền tảng chắc chắn cho phản ứng nhanh là ngủ đủ, vận động đều đặn và ít bị phân tâm hơn. Nếu bạn thích thử thách kiểu này, Brainura có trò chơi “Phản xạ” và 26 trò chơi ngắn khác cho trí nhớ, sự chú ý, tốc độ và logic; độ khó tự điều chỉnh theo bạn.",
           },
         ],
       },
@@ -607,7 +607,7 @@ export const VI_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Luyện phản xạ mỗi ngày",
-      body: "Brainura có trò chơi “Phản xạ” và 25 trò chơi ngắn khác cho trí nhớ, sự chú ý và logic. Năm phút mỗi ngày, không quảng cáo.",
+      body: "Brainura có trò chơi “Phản xạ” và 26 trò chơi ngắn khác cho trí nhớ, sự chú ý và logic. Năm phút mỗi ngày, không quảng cáo.",
     },
     updated: U,
   },
@@ -796,7 +796,7 @@ export const VI_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Bảng Schulte mỗi ngày, ngay trong túi bạn",
-      body: "“Bảng Schulte” trong Brainura khó dần theo từng cấp cùng bạn, thêm 25 trò chơi ngắn khác cho trí nhớ, sự chú ý và logic. Không quảng cáo.",
+      body: "“Bảng Schulte” trong Brainura khó dần theo từng cấp cùng bạn, thêm 26 trò chơi ngắn khác cho trí nhớ, sự chú ý và logic. Không quảng cáo.",
     },
     updated: U,
   },

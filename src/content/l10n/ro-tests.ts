@@ -190,7 +190,7 @@ export const RO_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Antrenați memoria câteva minute pe zi",
-      body: "În Brainura găsiți jocuri de memorie ca „Perechi de cărți” și „Matricea minții”, care cresc odată cu dumneavoastră, plus alte 24 de jocuri scurte pentru atenție, viteză și logică. Fără reclame.",
+      body: "În Brainura găsiți jocuri de memorie ca „Perechi de cărți” și „Matricea minții”, care cresc odată cu dumneavoastră, plus alte 25 de jocuri scurte pentru atenție, viteză și logică. Fără reclame.",
     },
     updated: U,
   },
@@ -351,7 +351,7 @@ export const RO_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Încercați și [tabelul Schulte](/teste-cognitive/tabelul-schulte) pentru căutarea vizuală sau [testul de reacție](/teste-cognitive/test-de-reactie) pentru viteză pură. În aplicația Brainura, „Testul Stroop” este unul dintre cele 26 de jocuri scurte, cu niveluri care se adaptează la dumneavoastră.",
+            text: "Încercați și [tabelul Schulte](/teste-cognitive/tabelul-schulte) pentru căutarea vizuală sau [testul de reacție](/teste-cognitive/test-de-reactie) pentru viteză pură. În aplicația Brainura, „Testul Stroop” este unul dintre cele 27 de jocuri scurte, cu niveluri care se adaptează la dumneavoastră.",
           },
         ],
       },
@@ -398,7 +398,7 @@ export const RO_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Jucați Testul Stroop în fiecare zi",
-      body: "Jocul „Testul Stroop” din Brainura devine mai greu în ritmul dumneavoastră, iar alte 25 de jocuri scurte pentru memorie, atenție și logică vă așteaptă. Fără reclame.",
+      body: "Jocul „Testul Stroop” din Brainura devine mai greu în ritmul dumneavoastră, iar alte 26 de jocuri scurte pentru memorie, atenție și logică vă așteaptă. Fără reclame.",
     },
     updated: U,
   },
@@ -552,7 +552,7 @@ export const RO_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Baza sigură a unei reacții rapide este somnul, mișcarea regulată și mai puține distrageri. Dacă vă plac astfel de provocări, Brainura are jocul „Timp de reacție” și alte 25 de jocuri scurte pentru memorie, atenție, viteză și logică; dificultatea se adaptează la dumneavoastră.",
+            text: "Baza sigură a unei reacții rapide este somnul, mișcarea regulată și mai puține distrageri. Dacă vă plac astfel de provocări, Brainura are jocul „Timp de reacție” și alte 26 de jocuri scurte pentru memorie, atenție, viteză și logică; dificultatea se adaptează la dumneavoastră.",
           },
         ],
       },
@@ -601,7 +601,7 @@ export const RO_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Antrenați-vă reflexele în fiecare zi",
-      body: "În Brainura găsiți jocul „Timp de reacție” și alte 25 de jocuri scurte pentru memorie, atenție și logică. Cinci minute pe zi, fără reclame.",
+      body: "În Brainura găsiți jocul „Timp de reacție” și alte 26 de jocuri scurte pentru memorie, atenție și logică. Cinci minute pe zi, fără reclame.",
     },
     updated: U,
   },
@@ -790,7 +790,7 @@ export const RO_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Tabelele Schulte în fiecare zi, în buzunar",
-      body: "Jocul „Tabelele Schulte” din Brainura crește odată cu dumneavoastră, nivel cu nivel, împreună cu alte 25 de jocuri scurte pentru memorie, atenție și logică. Fără reclame.",
+      body: "Jocul „Tabelele Schulte” din Brainura crește odată cu dumneavoastră, nivel cu nivel, împreună cu alte 26 de jocuri scurte pentru memorie, atenție și logică. Fără reclame.",
     },
     updated: U,
   },

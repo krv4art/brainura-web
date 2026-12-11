@@ -440,7 +440,7 @@ export const MS_GAMES: LocalizedGame[] = [
         { q: "Apakah peraturan sudoku?", a: "Grid 9×9 dibahagi kepada sembilan kotak 3×3. Dalam setiap baris, lajur dan kotak, setiap nombor 1–9 mesti muncul tepat sekali." },
         { q: "Bagaimana menyelesaikan sudoku dengan cepat?", a: "Isi dahulu semua petak yang hanya ada satu calon, kemudian cari tunggal tersembunyi nombor demi nombor. Nota membebaskan anda daripada mengingat calon, butang buat asal pula daripada takut tersilap." },
         { q: "Cara main sudoku untuk pemula?", a: "Pilih teka-teki mudah dengan banyak nombor diberi, bergerak nombor demi nombor dan jangan meneka. Tahap awal Brainura tiada pemasa, jadi anda belajar teknik tanpa tergesa-gesa." },
-        { q: "Adakah aplikasi sudoku tanpa iklan?", a: "Brainura tiada iklan. Sudoku percuma, seperti 12 permainan lain; Premium membuka selebihnya daripada 26 permainan." },
+        { q: "Adakah aplikasi sudoku tanpa iklan?", a: "Brainura tiada iklan. Sudoku percuma, seperti 12 permainan lain; Premium membuka selebihnya daripada 27 permainan." },
         { q: "Apakah sudoku pepenjuru?", a: "Variasi di mana, selain baris, lajur dan kotak, setiap nombor 1–9 juga mesti muncul tepat sekali pada kedua-dua pepenjuru utama." },
         { q: "Adakah setiap sudoku ada satu penyelesaian?", a: "Ya, setiap teka-teki ada tepat satu penyelesaian dan anda menemuinya dengan logik." },
       ],

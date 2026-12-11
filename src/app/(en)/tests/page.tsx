@@ -95,7 +95,7 @@ export default function TestsHub() {
       <div className="max-w-3xl">
         <DownloadBlock
           campaign="tests-hub"
-          title="26 brain games in one app"
+          title="27 brain games in one app"
           body="Brainura turns these tasks and many more into short daily games for memory, attention, speed and logic, with levels that adapt to you. No ads."
         />
       </div>

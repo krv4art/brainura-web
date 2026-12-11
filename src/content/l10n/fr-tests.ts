@@ -220,7 +220,7 @@ export const FR_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Les tables de Schulte chaque jour, dans votre poche",
-      body: "Le jeu « Tables de Schulte » de Brainura progresse avec vous niveau après niveau, avec 25 autres courts jeux pour la mémoire, l'attention et la logique. Sans publicité.",
+      body: "Le jeu « Tables de Schulte » de Brainura progresse avec vous niveau après niveau, avec 26 autres courts jeux pour la mémoire, l'attention et la logique. Sans publicité.",
     },
     updated: U,
   },
@@ -374,7 +374,7 @@ export const FR_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Les bases fiables d'une bonne réactivité sont le sommeil, une activité physique régulière et moins de distractions. Si ce genre de défi vous plaît, Brainura propose le jeu « Réflexe » et 25 autres courts jeux pour la mémoire, l'attention, la rapidité et la logique ; la difficulté s'adapte à vous.",
+            text: "Les bases fiables d'une bonne réactivité sont le sommeil, une activité physique régulière et moins de distractions. Si ce genre de défi vous plaît, Brainura propose le jeu « Réflexe » et 26 autres courts jeux pour la mémoire, l'attention, la rapidité et la logique ; la difficulté s'adapte à vous.",
           },
         ],
       },
@@ -427,7 +427,7 @@ export const FR_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Entraînez vos réflexes chaque jour",
-      body: "Brainura propose le jeu « Réflexe » et 25 autres courts jeux pour la mémoire, l'attention et la logique. Cinq minutes par jour, sans publicité.",
+      body: "Brainura propose le jeu « Réflexe » et 26 autres courts jeux pour la mémoire, l'attention et la logique. Cinq minutes par jour, sans publicité.",
     },
     updated: U,
   },
@@ -588,7 +588,7 @@ export const FR_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Essayez aussi la [table de Schulte](/tests-cognitifs/table-de-schulte) pour la recherche visuelle ou le [test de réaction](/tests-cognitifs/test-de-reaction) pour la vitesse pure. Dans l'application Brainura, le « Test de Stroop » est l'un des 26 courts jeux, avec des niveaux qui s'adaptent à vous.",
+            text: "Essayez aussi la [table de Schulte](/tests-cognitifs/table-de-schulte) pour la recherche visuelle ou le [test de réaction](/tests-cognitifs/test-de-reaction) pour la vitesse pure. Dans l'application Brainura, le « Test de Stroop » est l'un des 27 courts jeux, avec des niveaux qui s'adaptent à vous.",
           },
         ],
       },
@@ -639,7 +639,7 @@ export const FR_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Jouez au test de Stroop chaque jour",
-      body: "Le jeu « Test de Stroop » de Brainura devient plus difficile avec vous, et 25 autres courts jeux attendent pour la mémoire, l'attention et la logique. Sans publicité.",
+      body: "Le jeu « Test de Stroop » de Brainura devient plus difficile avec vous, et 26 autres courts jeux attendent pour la mémoire, l'attention et la logique. Sans publicité.",
     },
     updated: U,
   },
@@ -815,7 +815,7 @@ export const FR_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Entraînez votre mémoire quelques minutes par jour",
-      body: "Brainura propose des jeux de mémoire comme « Paires de cartes » et « Matrice mentale » qui progressent avec vous, plus 24 autres courts jeux pour l'attention, la rapidité et la logique. Sans publicité.",
+      body: "Brainura propose des jeux de mémoire comme « Paires de cartes » et « Matrice mentale » qui progressent avec vous, plus 25 autres courts jeux pour l'attention, la rapidité et la logique. Sans publicité.",
     },
     updated: U,
   },
@@ -963,7 +963,7 @@ export const FR_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Des jeux de lecture pour rester en forme",
-      body: "Brainura propose quatre jeux de lecture, de « Texte masqué » à « Lecture en miroir », avec des questions de compréhension, plus 22 autres courts jeux pour la mémoire, l'attention et la logique. Sans publicité.",
+      body: "Brainura propose quatre jeux de lecture, de « Texte masqué » à « Lecture en miroir », avec des questions de compréhension, plus 23 autres courts jeux pour la mémoire, l'attention et la logique. Sans publicité.",
     },
     updated: U,
   },

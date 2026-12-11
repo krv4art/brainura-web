@@ -442,7 +442,7 @@ export const SL_GAMES: LocalizedGame[] = [
         { q: "Kakšna so pravila sudokuja?", a: "Mreža 9×9 je razdeljena na devet kvadratov 3×3. V vsaki vrstici, stolpcu in kvadratu mora biti vsaka števka od 1 do 9 natanko enkrat." },
         { q: "Kako hitro rešiti sudoku?", a: "Najprej izpolni vsa polja z enim kandidatom, nato števko za števko išči skrite samce. Opombe te razbremenijo pomnjenja kandidatov, gumb nazaj pa strahu pred napakami." },
         { q: "Kako začeti s sudokujem kot začetnik?", a: "Izberi lahko nalogo z veliko danimi števkami, pojdi števko za števko in ne ugibaj. Prve ravni v Brainuri nimajo štoparice, zato se tehnik učiš brez naglice." },
-        { q: "Ali obstaja aplikacija za sudoku brez oglasov?", a: "Brainura nima oglasov. Sudoku je brezplačen, kot še 12 drugih iger; Premium odklene preostanek od 26 iger." },
+        { q: "Ali obstaja aplikacija za sudoku brez oglasov?", a: "Brainura nima oglasov. Sudoku je brezplačen, kot še 12 drugih iger; Premium odklene preostanek od 27 iger." },
         { q: "Kaj je diagonalni sudoku?", a: "Različica, v kateri poleg vrstic, stolpcev in kvadratov vsako števko od 1 do 9 natanko enkrat vsebujeta tudi obe glavni diagonali." },
         { q: "Ima vsak sudoku eno rešitev?", a: "Da, vsaka naloga ima natanko eno rešitev in najdeš jo z logiko." },
       ],

@@ -189,7 +189,7 @@ export const LT_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Atminties treniruotė per kelias minutes per dieną",
-      body: "Brainura siūlo atminties žaidimus, tokius kaip „Rask porą“ ir „Atminties matrica“, kurie auga kartu su jumis, ir dar 24 trumpus žaidimus dėmesiui, greičiui ir logikai. Be reklamų.",
+      body: "Brainura siūlo atminties žaidimus, tokius kaip „Rask porą“ ir „Atminties matrica“, kurie auga kartu su jumis, ir dar 25 trumpus žaidimus dėmesiui, greičiui ir logikai. Be reklamų.",
     },
     updated: U,
   },
@@ -350,7 +350,7 @@ export const LT_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Regimajai paieškai išbandykite [Šultės lentelę](/kognityviniai-testai/sultes-lentele), grynam greičiui – [reakcijos laiko testą](/kognityviniai-testai/reakcijos-laikas). Programėlėje Brainura to paties pavadinimo žaidimas – vienas iš 26 trumpų žaidimų su lygiais, kurie prisitaiko prie jūsų.",
+            text: "Regimajai paieškai išbandykite [Šultės lentelę](/kognityviniai-testai/sultes-lentele), grynam greičiui – [reakcijos laiko testą](/kognityviniai-testai/reakcijos-laikas). Programėlėje Brainura to paties pavadinimo žaidimas – vienas iš 27 trumpų žaidimų su lygiais, kurie prisitaiko prie jūsų.",
           },
         ],
       },
@@ -397,7 +397,7 @@ export const LT_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Žaiskite Stroopo testą kasdien",
-      body: "Žaidimas „Stroopo testas“ programėlėje Brainura palaipsniui sunkėja kartu su jumis, o dar laukia 25 trumpi žaidimai atminčiai, dėmesiui ir logikai. Be reklamų.",
+      body: "Žaidimas „Stroopo testas“ programėlėje Brainura palaipsniui sunkėja kartu su jumis, o dar laukia 26 trumpi žaidimai atminčiai, dėmesiui ir logikai. Be reklamų.",
     },
     updated: U,
   },
@@ -551,7 +551,7 @@ export const LT_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Geras reakcijos testas parodo, kokia jūsų forma šiandien, o ne kiek esate vertas. Patikimas greito atsako pagrindas – miegas, reguliarus judėjimas ir mažiau trukdžių. Jei tokie iššūkiai patinka, Brainura siūlo žaidimą „Refleksas“ ir dar 25 trumpus žaidimus atminčiai, dėmesiui, greičiui ir logikai; sunkumas prisitaiko prie jūsų.",
+            text: "Geras reakcijos testas parodo, kokia jūsų forma šiandien, o ne kiek esate vertas. Patikimas greito atsako pagrindas – miegas, reguliarus judėjimas ir mažiau trukdžių. Jei tokie iššūkiai patinka, Brainura siūlo žaidimą „Refleksas“ ir dar 26 trumpus žaidimus atminčiai, dėmesiui, greičiui ir logikai; sunkumas prisitaiko prie jūsų.",
           },
         ],
       },
@@ -604,7 +604,7 @@ export const LT_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Treniruokite refleksus kasdien",
-      body: "Programėlėje Brainura laukia žaidimas „Refleksas“ ir dar 25 trumpi žaidimai atminčiai, dėmesiui ir logikai. Penkios minutės per dieną, be reklamų.",
+      body: "Programėlėje Brainura laukia žaidimas „Refleksas“ ir dar 26 trumpi žaidimai atminčiai, dėmesiui ir logikai. Penkios minutės per dieną, be reklamų.",
     },
     updated: U,
   },
@@ -793,7 +793,7 @@ export const LT_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Šultės lentelės kasdien kišenėje",
-      body: "Žaidimas „Šultės lentelės“ programėlėje Brainura auga kartu su jumis lygis po lygio, o kartu – dar 25 trumpi žaidimai atminčiai, dėmesiui ir logikai. Be reklamų.",
+      body: "Žaidimas „Šultės lentelės“ programėlėje Brainura auga kartu su jumis lygis po lygio, o kartu – dar 26 trumpi žaidimai atminčiai, dėmesiui ir logikai. Be reklamų.",
     },
     updated: U,
   },

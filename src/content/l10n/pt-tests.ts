@@ -215,7 +215,7 @@ export const PT_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Um exercício de atenção por dia, no seu bolso",
-      body: "O jogo “Tabelas de Schulte” do Brainura cresce com você nível a nível, junto com outros 25 jogos curtos para memória, atenção e lógica. Sem anúncios.",
+      body: "O jogo “Tabelas de Schulte” do Brainura cresce com você nível a nível, junto com outros 26 jogos curtos para memória, atenção e lógica. Sem anúncios.",
     },
     updated: U,
   },
@@ -363,7 +363,7 @@ export const PT_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "A base confiável de um reflexo rápido é dormir bem, mexer o corpo com regularidade e ter menos distrações. Se você gosta desse tipo de desafio, o Brainura tem um jogo de reflexo e outros 25 jogos curtos para memória, atenção, velocidade e lógica; a dificuldade se ajusta a você.",
+            text: "A base confiável de um reflexo rápido é dormir bem, mexer o corpo com regularidade e ter menos distrações. Se você gosta desse tipo de desafio, o Brainura tem um jogo de reflexo e outros 26 jogos curtos para memória, atenção, velocidade e lógica; a dificuldade se ajusta a você.",
           },
         ],
       },
@@ -416,7 +416,7 @@ export const PT_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Treine seus reflexos todos os dias",
-      body: "O Brainura tem um jogo de reflexo e outros 25 jogos curtos para memória, atenção e lógica. Cinco minutos por dia, sem anúncios.",
+      body: "O Brainura tem um jogo de reflexo e outros 26 jogos curtos para memória, atenção e lógica. Cinco minutos por dia, sem anúncios.",
     },
     updated: U,
   },
@@ -577,7 +577,7 @@ export const PT_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Experimente também a [tabela de Schulte](/testes-cognitivos/tabela-de-schulte) para a busca visual ou o [teste de reflexo](/testes-cognitivos/teste-de-reflexo) para a velocidade pura. No app Brainura, o “Teste de Stroop” é um dos 26 jogos curtos, e os níveis se ajustam a você.",
+            text: "Experimente também a [tabela de Schulte](/testes-cognitivos/tabela-de-schulte) para a busca visual ou o [teste de reflexo](/testes-cognitivos/teste-de-reflexo) para a velocidade pura. No app Brainura, o “Teste de Stroop” é um dos 27 jogos curtos, e os níveis se ajustam a você.",
           },
         ],
       },
@@ -624,7 +624,7 @@ export const PT_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Jogue o teste de Stroop todos os dias",
-      body: "O jogo “Teste de Stroop” do Brainura fica mais difícil junto com você, e ainda há outros 25 jogos curtos para memória, atenção e lógica. Sem anúncios.",
+      body: "O jogo “Teste de Stroop” do Brainura fica mais difícil junto com você, e ainda há outros 26 jogos curtos para memória, atenção e lógica. Sem anúncios.",
     },
     updated: U,
   },
@@ -797,7 +797,7 @@ export const PT_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Treine a memória alguns minutos por dia",
-      body: "O Brainura tem jogos de memória, “Pares de cartas” e “Matriz mental”, que crescem com você, e outros 24 jogos curtos para atenção, velocidade e lógica. Sem anúncios.",
+      body: "O Brainura tem jogos de memória, “Pares de cartas” e “Matriz mental”, que crescem com você, e outros 25 jogos curtos para atenção, velocidade e lógica. Sem anúncios.",
     },
     updated: U,
   },
@@ -945,7 +945,7 @@ export const PT_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Jogos de leitura para manter a forma",
-      body: "O Brainura tem quatro jogos de leitura, de “Texto mascarado” a “Leitura espelhada”, com perguntas de compreensão, e outros 22 jogos curtos para memória, atenção e lógica. Sem anúncios.",
+      body: "O Brainura tem quatro jogos de leitura, de “Texto mascarado” a “Leitura espelhada”, com perguntas de compreensão, e outros 23 jogos curtos para memória, atenção e lógica. Sem anúncios.",
     },
     updated: U,
   },

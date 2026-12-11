@@ -194,7 +194,7 @@ export const FI_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Harjoita muistia muutama minuutti päivässä",
-      body: "Brainurassa on muistipelejä, kuten ”Muistipeli” ja ”Muistiruudukko”, jotka kasvavat kanssasi, sekä 24 muuta lyhyttä peliä keskittymiselle, nopeudelle ja logiikalle. Ei mainoksia.",
+      body: "Brainurassa on muistipelejä, kuten ”Muistipeli” ja ”Muistiruudukko”, jotka kasvavat kanssasi, sekä 25 muuta lyhyttä peliä keskittymiselle, nopeudelle ja logiikalle. Ei mainoksia.",
     },
     updated: U,
   },
@@ -348,7 +348,7 @@ export const FI_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Nopean reaktion luotettava perusta on uni, säännöllinen liikunta ja vähemmän häiriöitä. Jos pidät tällaisista haasteista, Brainurassa on peli ”Refleksi” ja 25 muuta lyhyttä peliä muistille, keskittymiselle, nopeudelle ja logiikalle; vaikeustaso mukautuu sinuun.",
+            text: "Nopean reaktion luotettava perusta on uni, säännöllinen liikunta ja vähemmän häiriöitä. Jos pidät tällaisista haasteista, Brainurassa on peli ”Refleksi” ja 26 muuta lyhyttä peliä muistille, keskittymiselle, nopeudelle ja logiikalle; vaikeustaso mukautuu sinuun.",
           },
         ],
       },
@@ -401,7 +401,7 @@ export const FI_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Harjoita refleksejä joka päivä",
-      body: "Brainurassa on peli ”Refleksi” ja 25 muuta lyhyttä peliä muistille, keskittymiselle ja logiikalle. Viisi minuuttia päivässä, ei mainoksia.",
+      body: "Brainurassa on peli ”Refleksi” ja 26 muuta lyhyttä peliä muistille, keskittymiselle ja logiikalle. Viisi minuuttia päivässä, ei mainoksia.",
     },
     updated: U,
   },
@@ -562,7 +562,7 @@ export const FI_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Kokeile myös [Schulten taulukkoa](/kognitiiviset-testit/schulten-taulukko) visuaaliseen hakuun tai [reaktiotestiä](/kognitiiviset-testit/reaktiotesti) puhtaaseen nopeuteen. Brainura-sovelluksessa ”Stroopin testi” on yksi 26 lyhyestä pelistä, ja tasot mukautuvat sinuun.",
+            text: "Kokeile myös [Schulten taulukkoa](/kognitiiviset-testit/schulten-taulukko) visuaaliseen hakuun tai [reaktiotestiä](/kognitiiviset-testit/reaktiotesti) puhtaaseen nopeuteen. Brainura-sovelluksessa ”Stroopin testi” on yksi 27 lyhyestä pelistä, ja tasot mukautuvat sinuun.",
           },
         ],
       },
@@ -613,7 +613,7 @@ export const FI_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Pelaa Stroopin testiä joka päivä",
-      body: "Brainuran ”Stroopin testi” vaikeutuu sinun tahdissasi, ja 25 muuta lyhyttä peliä muistille, keskittymiselle ja logiikalle odottaa. Ei mainoksia.",
+      body: "Brainuran ”Stroopin testi” vaikeutuu sinun tahdissasi, ja 26 muuta lyhyttä peliä muistille, keskittymiselle ja logiikalle odottaa. Ei mainoksia.",
     },
     updated: U,
   },
@@ -777,7 +777,7 @@ export const FI_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Lukupelejä, jotka pitävät terävänä",
-      body: "Brainurassa on neljä lukupeliä ”Peitetystä tekstistä” ”Peililukemiseen”, ymmärrystä mittaavine kysymyksineen, sekä 22 muuta lyhyttä peliä muistille, keskittymiselle ja logiikalle. Ei mainoksia.",
+      body: "Brainurassa on neljä lukupeliä ”Peitetystä tekstistä” ”Peililukemiseen”, ymmärrystä mittaavine kysymyksineen, sekä 23 muuta lyhyttä peliä muistille, keskittymiselle ja logiikalle. Ei mainoksia.",
     },
     updated: U,
   },
@@ -966,7 +966,7 @@ export const FI_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Schulten taulukot joka päivä taskussa",
-      body: "Brainuran peli ”Schulten taulukot” kasvaa kanssasi taso tasolta, yhdessä 25 muun lyhyen pelin kanssa muistille, keskittymiselle ja logiikalle. Ei mainoksia.",
+      body: "Brainuran peli ”Schulten taulukot” kasvaa kanssasi taso tasolta, yhdessä 26 muun lyhyen pelin kanssa muistille, keskittymiselle ja logiikalle. Ei mainoksia.",
     },
     updated: U,
   },

@@ -190,7 +190,7 @@ export const HU_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Edzze a memóriáját napi néhány percben",
-      body: "A Brainurában olyan memóriajátékokat talál, mint a „Kártyapárosító” és a „Memóriamátrix”, amelyek Önnel együtt nehezednek, és további 24 rövid játékot a figyelemhez, a gyorsasághoz és a logikához. Reklám nélkül.",
+      body: "A Brainurában olyan memóriajátékokat talál, mint a „Kártyapárosító” és a „Memóriamátrix”, amelyek Önnel együtt nehezednek, és további 25 rövid játékot a figyelemhez, a gyorsasághoz és a logikához. Reklám nélkül.",
     },
     updated: U,
   },
@@ -351,7 +351,7 @@ export const HU_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Próbálja ki a [Schulte-táblát](/kognitiv-tesztek/schulte-tabla) is a vizuális kereséshez, vagy a [reakcióidő-tesztet](/kognitiv-tesztek/reakcioido-teszt) a tiszta sebességhez. A Brainura alkalmazásban a „Stroop-teszt” a 26 rövid játék egyike, Önhöz igazodó szintekkel.",
+            text: "Próbálja ki a [Schulte-táblát](/kognitiv-tesztek/schulte-tabla) is a vizuális kereséshez, vagy a [reakcióidő-tesztet](/kognitiv-tesztek/reakcioido-teszt) a tiszta sebességhez. A Brainura alkalmazásban a „Stroop-teszt” a 27 rövid játék egyike, Önhöz igazodó szintekkel.",
           },
         ],
       },
@@ -398,7 +398,7 @@ export const HU_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Játssza a Stroop-tesztet minden nap",
-      body: "A Brainura „Stroop-teszt” játéka az Ön tempójában nehezedik, és további 25 rövid játék várja a memóriához, a figyelemhez és a logikához. Reklám nélkül.",
+      body: "A Brainura „Stroop-teszt” játéka az Ön tempójában nehezedik, és további 26 rövid játék várja a memóriához, a figyelemhez és a logikához. Reklám nélkül.",
     },
     updated: U,
   },
@@ -552,7 +552,7 @@ export const HU_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "A gyors reakció biztos alapja az alvás, a rendszeres mozgás és a kevesebb zavaró tényező. Ha szereti az ilyen kihívásokat, a Brainurában ott a „Reakcióidő” játék és további 25 rövid játék a memóriához, a figyelemhez, a gyorsasághoz és a logikához; a nehézség Önhöz igazodik.",
+            text: "A gyors reakció biztos alapja az alvás, a rendszeres mozgás és a kevesebb zavaró tényező. Ha szereti az ilyen kihívásokat, a Brainurában ott a „Reakcióidő” játék és további 26 rövid játék a memóriához, a figyelemhez, a gyorsasághoz és a logikához; a nehézség Önhöz igazodik.",
           },
         ],
       },
@@ -601,7 +601,7 @@ export const HU_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Edzze a reflexeit minden nap",
-      body: "A Brainurában ott a „Reakcióidő” játék és további 25 rövid játék a memóriához, a figyelemhez és a logikához. Napi öt perc, reklám nélkül.",
+      body: "A Brainurában ott a „Reakcióidő” játék és további 26 rövid játék a memóriához, a figyelemhez és a logikához. Napi öt perc, reklám nélkül.",
     },
     updated: U,
   },
@@ -790,7 +790,7 @@ export const HU_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Schulte-táblák minden nap, a zsebében",
-      body: "A Brainura „Schulte-táblák” játéka szintről szintre Önnel együtt nehezedik, további 25 rövid játékkal a memóriához, a figyelemhez és a logikához. Reklám nélkül.",
+      body: "A Brainura „Schulte-táblák” játéka szintről szintre Önnel együtt nehezedik, további 26 rövid játékkal a memóriához, a figyelemhez és a logikához. Reklám nélkül.",
     },
     updated: U,
   },

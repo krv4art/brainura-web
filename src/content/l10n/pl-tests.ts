@@ -216,7 +216,7 @@ export const PL_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Tablice Schultego codziennie, w kieszeni",
-      body: "Gra „Tablice Schulte'a” w Brainura rośnie razem z tobą poziom po poziomie — obok 25 innych krótkich gier na pamięć, uwagę i logikę. Bez reklam.",
+      body: "Gra „Tablice Schulte'a” w Brainura rośnie razem z tobą poziom po poziomie — obok 26 innych krótkich gier na pamięć, uwagę i logikę. Bez reklam.",
     },
     updated: U,
   },
@@ -370,7 +370,7 @@ export const PL_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Solidne podstawy szybkiej reakcji to sen, regularny ruch i mniej rozpraszaczy. Jeśli lubisz takie wyzwania, w Brainura jest gra „Refleks” i 25 innych krótkich gier na pamięć, uwagę, szybkość i logikę; trudność dopasowuje się do ciebie.",
+            text: "Solidne podstawy szybkiej reakcji to sen, regularny ruch i mniej rozpraszaczy. Jeśli lubisz takie wyzwania, w Brainura jest gra „Refleks” i 26 innych krótkich gier na pamięć, uwagę, szybkość i logikę; trudność dopasowuje się do ciebie.",
           },
         ],
       },
@@ -423,7 +423,7 @@ export const PL_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Ćwicz refleks codziennie",
-      body: "W Brainura jest gra „Refleks” i 25 innych krótkich gier na pamięć, uwagę i logikę. Pięć minut dziennie, bez reklam.",
+      body: "W Brainura jest gra „Refleks” i 26 innych krótkich gier na pamięć, uwagę i logikę. Pięć minut dziennie, bez reklam.",
     },
     updated: U,
   },
@@ -584,7 +584,7 @@ export const PL_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Spróbuj też [tablicy Schultego](/testy-kognitywne/tablica-schultego) do wyszukiwania wzrokowego albo [testu reakcji](/testy-kognitywne/test-reakcji) do czystej szybkości. W aplikacji Brainura „Test Stroopa” to jedna z 26 krótkich gier, z poziomami, które dopasowują się do ciebie.",
+            text: "Spróbuj też [tablicy Schultego](/testy-kognitywne/tablica-schultego) do wyszukiwania wzrokowego albo [testu reakcji](/testy-kognitywne/test-reakcji) do czystej szybkości. W aplikacji Brainura „Test Stroopa” to jedna z 27 krótkich gier, z poziomami, które dopasowują się do ciebie.",
           },
         ],
       },
@@ -635,7 +635,7 @@ export const PL_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Graj w test Stroopa codziennie",
-      body: "Gra „Test Stroopa” w Brainura robi się trudniejsza razem z tobą, a obok czeka 25 innych krótkich gier na pamięć, uwagę i logikę. Bez reklam.",
+      body: "Gra „Test Stroopa” w Brainura robi się trudniejsza razem z tobą, a obok czeka 26 innych krótkich gier na pamięć, uwagę i logikę. Bez reklam.",
     },
     updated: U,
   },
@@ -812,7 +812,7 @@ export const PL_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Ćwicz pamięć kilka minut dziennie",
-      body: "W Brainura są gry pamięciowe, takie jak „Pary kart” i „Matryca pamięci”, które rosną razem z tobą, i 24 inne krótkie gry na uwagę, szybkość i logikę. Bez reklam.",
+      body: "W Brainura są gry pamięciowe, takie jak „Pary kart” i „Matryca pamięci”, które rosną razem z tobą, i 25 innych krótkich gier na uwagę, szybkość i logikę. Bez reklam.",
     },
     updated: U,
   },
@@ -960,7 +960,7 @@ export const PL_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Gry na czytanie, które trzymają w formie",
-      body: "W Brainura są cztery gry na czytanie, od „Zamaskowanego tekstu” po „Czytanie w lustrze”, z pytaniami o rozumienie, i 22 inne krótkie gry na pamięć, uwagę i logikę. Bez reklam.",
+      body: "W Brainura są cztery gry na czytanie, od „Zamaskowanego tekstu” po „Czytanie w lustrze”, z pytaniami o rozumienie, i 23 inne krótkie gry na pamięć, uwagę i logikę. Bez reklam.",
     },
     updated: U,
   },

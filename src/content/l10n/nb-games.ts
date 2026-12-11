@@ -425,7 +425,7 @@ export const NB_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Hva er reglene i sudoku?", a: "Rutenettet på 9×9 er delt i ni bokser på 3×3. I hver rad, hver kolonne og hver boks skal hvert tall fra 1 til 9 stå nøyaktig én gang." },
         { q: "Hvordan løser man sudoku raskt?", a: "Fyll først alle ruter med én enkelt kandidat, og se så etter skjulte singler, tall for tall. Notater sparer deg for å huske kandidatene, og angreknappen tar bort frykten for feil." },
-        { q: "Finnes det en sudoku-app uten reklame?", a: "Brainura har ingen reklame. Sudoku er gratis, akkurat som 12 andre spill; Premium låser opp resten av de 26 spillene." },
+        { q: "Finnes det en sudoku-app uten reklame?", a: "Brainura har ingen reklame. Sudoku er gratis, akkurat som 12 andre spill; Premium låser opp resten av de 27 spillene." },
         { q: "Hva er diagonal sudoku?", a: "En variant der ikke bare rader, kolonner og bokser, men også de to hoveddiagonalene inneholder hvert tall fra 1 til 9 nøyaktig én gang." },
         { q: "Har hver sudoku en løsning?", a: "Ja, hver oppgave har nøyaktig én løsning, og den finner du med logikk." },
       ],

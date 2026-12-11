@@ -420,7 +420,7 @@ export const SV_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Vilka är reglerna i sudoku?", a: "Rutnätet på 9×9 är delat i nio rutor på 3×3. I varje rad, varje kolumn och varje ruta ska varje siffra från 1 till 9 förekomma exakt en gång." },
         { q: "Hur löser man sudoku snabbt?", a: "Fyll först i alla rutor med en enda kandidat och leta sedan efter dolda singlar, siffra för siffra. Anteckningar besparar dig att minnas kandidaterna, och ångraknappen tar bort rädslan för fel." },
-        { q: "Finns det en sudokuapp utan reklam?", a: "Brainura har ingen reklam. Sudoku är gratis, liksom 12 andra spel; Premium låser upp resten av de 26 spelen." },
+        { q: "Finns det en sudokuapp utan reklam?", a: "Brainura har ingen reklam. Sudoku är gratis, liksom 12 andra spel; Premium låser upp resten av de 27 spelen." },
         { q: "Vad är diagonal sudoku?", a: "En variant där, utöver rader, kolumner och rutor, även de två huvuddiagonalerna innehåller varje siffra från 1 till 9 exakt en gång." },
         { q: "Har varje sudoku en lösning?", a: "Ja, varje pussel har exakt en lösning, och den hittar du med logik." },
       ],

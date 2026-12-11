@@ -137,7 +137,7 @@ export const CA_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Per a l'atenció, prova la [taula de Schulte](/tests-cognitius/taula-de-schulte); com gestiones les interferències t'ho mostra el [test de Stroop](/tests-cognitius/test-de-stroop). Què ajuda de debò la memòria, ho trobaràs a l'article [com millorar la memòria](/articles/com-millorar-la-memoria). Si vols posar a prova la ment amb més tasques, l'app Brainura té 26 jocs curts.",
+            text: "Per a l'atenció, prova la [taula de Schulte](/tests-cognitius/taula-de-schulte); com gestiones les interferències t'ho mostra el [test de Stroop](/tests-cognitius/test-de-stroop). Què ajuda de debò la memòria, ho trobaràs a l'article [com millorar la memòria](/articles/com-millorar-la-memoria). Si vols posar a prova la ment amb més tasques, l'app Brainura té 27 jocs curts.",
           },
         ],
       },
@@ -189,7 +189,7 @@ export const CA_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Entrena la memòria uns minuts al dia",
-      body: "Brainura té jocs de memòria com «Parelles de cartes» i «Matriu mental» que creixen amb tu, i 24 jocs curts més per a l'atenció, la rapidesa i la lògica. Sense anuncis.",
+      body: "Brainura té jocs de memòria com «Parelles de cartes» i «Matriu mental» que creixen amb tu, i 25 jocs curts més per a l'atenció, la rapidesa i la lògica. Sense anuncis.",
     },
     updated: U,
   },
@@ -350,7 +350,7 @@ export const CA_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Per a la cerca visual, prova la [taula de Schulte](/tests-cognitius/taula-de-schulte); per a la rapidesa pura, el [test de reflexos](/tests-cognitius/test-de-reflexos). A l'app Brainura, el joc «Test de Stroop» és un dels 26 jocs curts amb nivells que s'adapten a tu; un altre test d'atenció és el «Test de Bourdon».",
+            text: "Per a la cerca visual, prova la [taula de Schulte](/tests-cognitius/taula-de-schulte); per a la rapidesa pura, el [test de reflexos](/tests-cognitius/test-de-reflexos). A l'app Brainura, el joc «Test de Stroop» és un dels 27 jocs curts amb nivells que s'adapten a tu; un altre test d'atenció és el «Test de Bourdon».",
           },
         ],
       },
@@ -397,7 +397,7 @@ export const CA_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Juga al Test de Stroop cada dia",
-      body: "El joc «Test de Stroop» de l'app Brainura es fa més difícil a poc a poc amb tu, i t'hi esperen 25 jocs curts més per a la memòria, l'atenció i la lògica. Sense anuncis.",
+      body: "El joc «Test de Stroop» de l'app Brainura es fa més difícil a poc a poc amb tu, i t'hi esperen 26 jocs curts més per a la memòria, l'atenció i la lògica. Sense anuncis.",
     },
     updated: U,
   },
@@ -557,7 +557,7 @@ export const CA_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Un test com aquest mostra com estàs avui, no què vals. La base sòlida per a respostes ràpides és el son, l'exercici regular i menys distraccions. Si t'agraden aquests reptes, Brainura ofereix el joc «Reflexos» i 25 jocs curts més per a la memòria, l'atenció, la rapidesa i la lògica; la dificultat s'adapta a tu.",
+            text: "Un test com aquest mostra com estàs avui, no què vals. La base sòlida per a respostes ràpides és el son, l'exercici regular i menys distraccions. Si t'agraden aquests reptes, Brainura ofereix el joc «Reflexos» i 26 jocs curts més per a la memòria, l'atenció, la rapidesa i la lògica; la dificultat s'adapta a tu.",
           },
         ],
       },
@@ -610,7 +610,7 @@ export const CA_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Entrena els reflexos cada dia",
-      body: "A l'app Brainura t'esperen el joc «Reflexos» i 25 jocs curts més per a la memòria, l'atenció i la lògica. Cinc minuts al dia, sense anuncis.",
+      body: "A l'app Brainura t'esperen el joc «Reflexos» i 26 jocs curts més per a la memòria, l'atenció i la lògica. Cinc minuts al dia, sense anuncis.",
     },
     updated: U,
   },
@@ -799,7 +799,7 @@ export const CA_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "La taula de Schulte cada dia a la butxaca",
-      body: "El joc «Taules de Schulte» de l'app Brainura creix amb tu nivell a nivell, al costat de 25 jocs curts més per a la memòria, l'atenció i la lògica. Sense anuncis.",
+      body: "El joc «Taules de Schulte» de l'app Brainura creix amb tu nivell a nivell, al costat de 26 jocs curts més per a la memòria, l'atenció i la lògica. Sense anuncis.",
     },
     updated: U,
   },

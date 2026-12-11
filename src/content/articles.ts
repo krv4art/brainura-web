@@ -662,7 +662,7 @@ export const ARTICLES_ALL: Article[] = [
     related: [
       { href: "/tests/memory-test", title: "Memory test", body: "Find your digit and visual memory span." },
       { href: "/games/card-match", title: "Card Match", body: "The classic pairs game, up to 32 pairs." },
-      { href: "/games", title: "All 26 brain games", body: "Memory, attention, speed, logic, words and emotions." },
+      { href: "/games", title: "All 27 brain games", body: "Memory, attention, speed, logic, words and emotions." },
     ],
     published: "2026-11-11",
     updated: "2026-11-12",

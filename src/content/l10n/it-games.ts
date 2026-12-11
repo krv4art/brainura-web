@@ -327,7 +327,7 @@ export const IT_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Quali sono le regole del sudoku?", a: "La griglia 9×9 è divisa in nove quadrati 3×3. In ogni riga, ogni colonna e ogni quadrato ogni cifra da 1 a 9 deve comparire esattamente una volta." },
         { q: "Come si risolve un sudoku velocemente?", a: "Inserisci prima tutte le caselle con un solo candidato, poi cerca i singoli nascosti, cifra per cifra. Le note evitano di tenere i candidati a mente, e il tasto annulla toglie la paura di sbagliare." },
-        { q: "Esiste un'app di sudoku senza pubblicità?", a: "Brainura non ha pubblicità. Il sudoku è gratis, come altri 12 giochi; Premium sblocca il resto dei 26 giochi." },
+        { q: "Esiste un'app di sudoku senza pubblicità?", a: "Brainura non ha pubblicità. Il sudoku è gratis, come altri 12 giochi; Premium sblocca il resto dei 27 giochi." },
         { q: "Che cos'è il sudoku diagonale?", a: "Una variante in cui, oltre a righe, colonne e quadrati, anche le due diagonali principali contengono una volta sola ciascuna cifra da 1 a 9." },
         { q: "Ogni sudoku ha una sola soluzione?", a: "Sì, ogni rompicapo ha esattamente una soluzione, e la si trova con la logica." },
       ],

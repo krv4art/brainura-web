@@ -214,7 +214,7 @@ export const DE_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Schulte-Tabellen jeden Tag – in Ihrer Tasche",
-      body: "Das Spiel „Schulte-Tabellen“ in Brainura wächst Level für Level mit Ihnen, dazu 25 weitere kurze Spiele für Gedächtnis, Aufmerksamkeit und Logik. Ohne Werbung.",
+      body: "Das Spiel „Schulte-Tabellen“ in Brainura wächst Level für Level mit Ihnen, dazu 26 weitere kurze Spiele für Gedächtnis, Aufmerksamkeit und Logik. Ohne Werbung.",
     },
     updated: U,
   },
@@ -362,7 +362,7 @@ export const DE_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Die verlässlichen Grundlagen für die Reaktionsgeschwindigkeit sind Schlaf, regelmäßige Bewegung und weniger Ablenkung. Wenn Ihnen diese Art Herausforderung gefällt: Brainura hat ein Reaktionsspiel und 25 weitere kurze Spiele für Gedächtnis, Aufmerksamkeit, Tempo und Logik; die Schwierigkeit passt sich Ihnen an.",
+            text: "Die verlässlichen Grundlagen für die Reaktionsgeschwindigkeit sind Schlaf, regelmäßige Bewegung und weniger Ablenkung. Wenn Ihnen diese Art Herausforderung gefällt: Brainura hat ein Reaktionsspiel und 26 weitere kurze Spiele für Gedächtnis, Aufmerksamkeit, Tempo und Logik; die Schwierigkeit passt sich Ihnen an.",
           },
         ],
       },
@@ -415,7 +415,7 @@ export const DE_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Trainieren Sie Ihre Reaktion jeden Tag",
-      body: "Brainura hat ein Reaktionsspiel und 25 weitere kurze Denkspiele für Gedächtnis, Aufmerksamkeit und Logik. Fünf Minuten am Tag, ohne Werbung.",
+      body: "Brainura hat ein Reaktionsspiel und 26 weitere kurze Denkspiele für Gedächtnis, Aufmerksamkeit und Logik. Fünf Minuten am Tag, ohne Werbung.",
     },
     updated: U,
   },
@@ -576,7 +576,7 @@ export const DE_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Probieren Sie auch die [Schulte-Tabelle](/gehirntests/schulte-tabelle) für die visuelle Suche oder den [Reaktionstest](/gehirntests/reaktionstest) für reines Tempo. In der App Brainura ist der „Stroop-Test“ eines von 26 kurzen Spielen, die Level passen sich Ihnen an.",
+            text: "Probieren Sie auch die [Schulte-Tabelle](/gehirntests/schulte-tabelle) für die visuelle Suche oder den [Reaktionstest](/gehirntests/reaktionstest) für reines Tempo. In der App Brainura ist der „Stroop-Test“ eines von 27 kurzen Spielen, die Level passen sich Ihnen an.",
           },
         ],
       },
@@ -623,7 +623,7 @@ export const DE_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Spielen Sie den Stroop-Test jeden Tag",
-      body: "Das Spiel „Stroop-Test“ in Brainura wird mit Ihnen schwieriger, dazu kommen 25 weitere kurze Spiele für Gedächtnis, Aufmerksamkeit und Logik. Ohne Werbung.",
+      body: "Das Spiel „Stroop-Test“ in Brainura wird mit Ihnen schwieriger, dazu kommen 26 weitere kurze Spiele für Gedächtnis, Aufmerksamkeit und Logik. Ohne Werbung.",
     },
     updated: U,
   },
@@ -796,7 +796,7 @@ export const DE_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Trainieren Sie Ihr Gedächtnis ein paar Minuten am Tag",
-      body: "Brainura hat Gedächtnisspiele – „Kartenpaare“ und „Gedächtnismatrix“ –, die mit Ihnen wachsen, und 24 weitere kurze Spiele für Aufmerksamkeit, Tempo und Logik. Ohne Werbung.",
+      body: "Brainura hat Gedächtnisspiele – „Kartenpaare“ und „Gedächtnismatrix“ –, die mit Ihnen wachsen, und 25 weitere kurze Spiele für Aufmerksamkeit, Tempo und Logik. Ohne Werbung.",
     },
     updated: U,
   },
@@ -943,7 +943,7 @@ export const DE_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Lesespiele, die Sie in Form halten",
-      body: "Brainura hat vier Lesespiele – von „Verdeckter Text“ bis „Spiegelschrift lesen“ – mit Verständnisfragen, dazu 22 weitere kurze Spiele für Gedächtnis, Aufmerksamkeit und Logik. Ohne Werbung.",
+      body: "Brainura hat vier Lesespiele – von „Verdeckter Text“ bis „Spiegelschrift lesen“ – mit Verständnisfragen, dazu 23 weitere kurze Spiele für Gedächtnis, Aufmerksamkeit und Logik. Ohne Werbung.",
     },
     updated: U,
   },

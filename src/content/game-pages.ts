@@ -972,7 +972,7 @@ export const GAME_PAGE_CONTENT: Record<string, GamePageContent> = {
     faq: [
       {
         q: "Is there a sudoku app without ads?",
-        a: "Brainura has no ads at all. Sudoku is free, along with 12 other games; Premium unlocks the rest of the 26 games.",
+        a: "Brainura has no ads at all. Sudoku is free, along with 12 other games; Premium unlocks the rest of the 27 games.",
       },
       {
         q: "What is diagonal sudoku?",
