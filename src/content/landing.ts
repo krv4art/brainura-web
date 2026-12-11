@@ -48,9 +48,9 @@ const EN: Landing = {
   meta: {
     title: "Brainura — Brain Training in 5 Minutes a Day",
     description:
-      "Train your brain in 5 minutes a day. 26 short games for memory, focus, processing speed and logic. 41 languages, daily plan, streaks, no ads.",
+      "Train your brain in 5 minutes a day. 27 short games for memory, focus, processing speed and logic. 41 languages, daily plan, streaks, no ads.",
   },
-  badge: "26 brain games · No ads",
+  badge: "27 brain games · No ads",
   h1: { before: "Give your brain a ", nowrap: "5-minute", accent: " workout", after: " every day." },
   lead:
     "Brainura is a collection of short brain games for memory, attention, speed and logic. Play solo or challenge a friend, follow a daily plan and watch your streak grow. No ads.",
@@ -68,11 +68,10 @@ const EN: Landing = {
     title: "See it in action",
     lead: "A look inside the Android app: your daily workout, the Arena, the game catalog and your rewards.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Your daily 5-minute workout" },
-      { src: "/screenshots/shot-2.jpg", caption: "Duel your friends live" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 games, one for every skill" },
-      { src: "/screenshots/shot-4.jpg", caption: "Levels that adapt as you improve" },
-      { src: "/screenshots/shot-5.jpg", caption: "Earn XP, unlock achievements" },
+      { src: "/screenshots/en/1_hero.jpg", caption: "Your daily 5-minute workout" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "27 games, one for every skill" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "Duel your friends live" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "Earn XP, unlock achievements" },
     ],
   },
   features: {
@@ -83,7 +82,7 @@ const EN: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 Brain Games",
+        title: "27 Brain Games",
         body:
           "Stroop Test, Schulte Tables, Memory Matrix, Sudoku, Anagrams, Mood Swipe and more. Each one trains memory, attention, speed, logic or emotional intelligence. 13 are free and stay free; the rest are Premium.",
       },
@@ -168,9 +167,9 @@ const RU: Landing = {
   meta: {
     title: "Brainura — тренировка мозга за 5 минут в день",
     description:
-      "Тренируйте мозг по пять минут в день. 26 коротких игр для памяти, внимания, скорости мышления и логики. 41 язык, ежедневный план, серии, без рекламы.",
+      "Тренируйте мозг по пять минут в день. 27 коротких игр для памяти, внимания, скорости мышления и логики. 41 язык, ежедневный план, серии, без рекламы.",
   },
-  badge: "26 игр для мозга · Без рекламы",
+  badge: "27 игр для мозга · Без рекламы",
   h1: { before: "Тренируйте мозг ", accent: " в день", nowrap: "по 5 минут", after: "." },
   lead:
     "Brainura — набор коротких игр для тренировки памяти, внимания, скорости мышления и логики. Играйте сами или бросайте вызов другу, занимайтесь по ежедневному плану и следите, как растёт ваша серия. Без рекламы.",
@@ -190,7 +189,7 @@ const RU: Landing = {
     // Русский набор стора (герой → каталог → Арена → награды, порядок стора с 22.10).
     shots: [
       { src: "/screenshots/ru/1_hero.jpg", caption: "Ежедневная 5-минутная тренировка" },
-      { src: "/screenshots/ru/2_catalog.jpg", caption: "26 игр — на каждый навык" },
+      { src: "/screenshots/ru/2_catalog.jpg", caption: "27 игр — на каждый навык" },
       { src: "/screenshots/ru/3_arena.jpg", caption: "Дуэли с друзьями в реальном времени" },
       { src: "/screenshots/ru/4_reward.jpg", caption: "Копите опыт, открывайте достижения" },
     ],
@@ -203,7 +202,7 @@ const RU: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 игр для мозга",
+        title: "27 игр для мозга",
         body:
           "Тест Струпа, Таблицы Шульте, Матрица памяти, Судоку, Анаграммы, Эмпат и другие. Каждая тренирует память, внимание, скорость, логику или эмоциональный интеллект. 13 игр бесплатны и останутся бесплатными, остальные — в Premium.",
       },
@@ -293,9 +292,9 @@ const UK: Landing = {
   meta: {
     title: "Brainura — тренування мозку за 5 хвилин на день",
     description:
-      "Тренуйте мозок по п’ять хвилин на день. 26 коротких ігор для пам’яті, уваги, швидкості мислення та логіки. 41 мова, щоденний план, серії, без реклами.",
+      "Тренуйте мозок по п’ять хвилин на день. 27 коротких ігор для пам’яті, уваги, швидкості мислення та логіки. 41 мова, щоденний план, серії, без реклами.",
   },
-  badge: "26 ігор для мозку · Без реклами",
+  badge: "27 ігор для мозку · Без реклами",
   h1: { before: "Тренуйте мозок ", accent: " на день", nowrap: "по 5 хвилин", after: "." },
   lead:
     "Brainura — набір коротких ігор для тренування пам’яті, уваги, швидкості мислення та логіки. Грайте самі або киньте виклик другові, займайтеся за щоденним планом і стежте, як зростає ваша серія. Без реклами.",
@@ -315,7 +314,7 @@ const UK: Landing = {
     // Український набір стора (герой → каталог → Арена → нагороди).
     shots: [
       { src: "/screenshots/uk/1_hero.jpg", caption: "Щоденне 5-хвилинне тренування" },
-      { src: "/screenshots/uk/2_catalog.jpg", caption: "26 ігор — на кожну навичку" },
+      { src: "/screenshots/uk/2_catalog.jpg", caption: "27 ігор — на кожну навичку" },
       { src: "/screenshots/uk/3_arena.jpg", caption: "Дуелі з друзями в реальному часі" },
       { src: "/screenshots/uk/4_reward.jpg", caption: "Збирайте досвід, відкривайте досягнення" },
     ],
@@ -328,7 +327,7 @@ const UK: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 ігор для мозку",
+        title: "27 ігор для мозку",
         body:
           "Тест Струпа, Таблиці Шульте, Матриця пам’яті, Судоку, Анаграми, Емпат та інші. Кожна тренує пам’ять, увагу, швидкість, логіку або емоційний інтелект. 13 ігор безкоштовні й залишаться безкоштовними, решта — у Premium.",
       },
@@ -419,9 +418,9 @@ const DE: Landing = {
   meta: {
     title: "Brainura – Gehirnjogging in 5 Minuten am Tag",
     description:
-      "Trainieren Sie Ihr Gehirn in fünf Minuten am Tag: 26 kurze Spiele für Gedächtnis, Konzentration, Denktempo und Logik. 41 Sprachen, Tagesplan, Serien, ohne Werbung.",
+      "Trainieren Sie Ihr Gehirn in fünf Minuten am Tag: 27 kurze Spiele für Gedächtnis, Konzentration, Denktempo und Logik. 41 Sprachen, Tagesplan, Serien, ohne Werbung.",
   },
-  badge: "26 Denkspiele · Ohne Werbung",
+  badge: "27 Denkspiele · Ohne Werbung",
   h1: { before: "Trainieren Sie Ihr Gehirn ", nowrap: "5 Minuten", accent: " am Tag", after: "." },
   lead:
     "Brainura ist eine Sammlung kurzer Denkspiele für Gedächtnis, Konzentration, Tempo und Logik. Spielen Sie allein oder fordern Sie Freunde heraus, folgen Sie einem Tagesplan und sehen Sie zu, wie Ihre Serie wächst. Ohne Werbung.",
@@ -439,11 +438,10 @@ const DE: Landing = {
     title: "So sieht es aus",
     lead: "Ein Blick in die Android-App: Ihr tägliches Training, die Arena, der Spielekatalog und Ihre Belohnungen.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Ihr tägliches 5-Minuten-Training" },
-      { src: "/screenshots/shot-2.jpg", caption: "Live-Duelle mit Freunden" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 Spiele – für jede Fähigkeit eines" },
-      { src: "/screenshots/shot-4.jpg", caption: "Level, die mit Ihnen mitwachsen" },
-      { src: "/screenshots/shot-5.jpg", caption: "XP sammeln, Erfolge freischalten" },
+      { src: "/screenshots/de/1_hero.jpg", caption: "Ihr tägliches 5-Minuten-Training" },
+      { src: "/screenshots/de/2_catalog.jpg", caption: "27 Spiele – für jede Fähigkeit eines" },
+      { src: "/screenshots/de/3_arena.jpg", caption: "Live-Duelle mit Freunden" },
+      { src: "/screenshots/de/4_reward.jpg", caption: "XP sammeln, Erfolge freischalten" },
     ],
   },
   features: {
@@ -454,7 +452,7 @@ const DE: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 Denkspiele",
+        title: "27 Denkspiele",
         body:
           "Stroop-Test, Schulte-Tabellen, Gedächtnismatrix, Sudoku, Anagramme, Gesichter lesen und viele mehr. Jedes trainiert Gedächtnis, Konzentration, Tempo, Logik oder emotionale Intelligenz. 13 Spiele sind kostenlos und bleiben es, der Rest gehört zu Premium.",
       },
@@ -543,9 +541,9 @@ const ES: Landing = {
   meta: {
     title: "Brainura: juegos mentales en 5 minutos al día",
     description:
-      "Entrena tu cerebro cinco minutos al día: 26 juegos cortos para la memoria, la atención, la velocidad mental y la lógica. 41 idiomas, plan diario, rachas y sin anuncios.",
+      "Entrena tu cerebro cinco minutos al día: 27 juegos cortos para la memoria, la atención, la velocidad mental y la lógica. 41 idiomas, plan diario, rachas y sin anuncios.",
   },
-  badge: "26 juegos mentales · Sin anuncios",
+  badge: "27 juegos mentales · Sin anuncios",
   h1: { before: "Entrena tu cerebro ", nowrap: "5 minutos", accent: " al día", after: "." },
   lead:
     "Brainura es una colección de juegos mentales cortos para la memoria, la atención, la velocidad y la lógica. Juega solo o reta a tus amigos, sigue un plan diario y mira cómo crece tu racha. Sin anuncios.",
@@ -563,11 +561,10 @@ const ES: Landing = {
     title: "Así se ve",
     lead: "Un vistazo a la app de Android: tu entrenamiento diario, la Arena, el catálogo de juegos y tus recompensas.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Tu entrenamiento diario de 5 minutos" },
-      { src: "/screenshots/shot-2.jpg", caption: "Duelos en directo con amigos" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 juegos, uno para cada habilidad" },
-      { src: "/screenshots/shot-4.jpg", caption: "Niveles que crecen contigo" },
-      { src: "/screenshots/shot-5.jpg", caption: "Gana XP y desbloquea logros" },
+      { src: "/screenshots/es/1_hero.jpg", caption: "Tu entrenamiento diario de 5 minutos" },
+      { src: "/screenshots/es/2_catalog.jpg", caption: "27 juegos, uno para cada habilidad" },
+      { src: "/screenshots/es/3_arena.jpg", caption: "Duelos en directo con amigos" },
+      { src: "/screenshots/es/4_reward.jpg", caption: "Gana XP y desbloquea logros" },
     ],
   },
   features: {
@@ -578,7 +575,7 @@ const ES: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 juegos mentales",
+        title: "27 juegos mentales",
         body:
           "Test de Stroop, Tablas de Schulte, Matriz Mental, sudoku, anagramas, Lee el rostro y muchos más. Cada uno entrena la memoria, la atención, la velocidad, la lógica o la inteligencia emocional. 13 juegos son gratis y lo seguirán siendo; el resto forma parte de Premium.",
       },
@@ -668,9 +665,9 @@ const PT: Landing = {
   meta: {
     title: "Brainura: jogos para o cérebro em 5 minutos por dia",
     description:
-      "Treine o cérebro cinco minutos por dia: 26 jogos curtos para memória, atenção, velocidade de raciocínio e lógica. 41 idiomas, plano diário, sequências e sem anúncios.",
+      "Treine o cérebro cinco minutos por dia: 27 jogos curtos para memória, atenção, velocidade de raciocínio e lógica. 41 idiomas, plano diário, sequências e sem anúncios.",
   },
-  badge: "26 jogos para o cérebro · Sem anúncios",
+  badge: "27 jogos para o cérebro · Sem anúncios",
   h1: { before: "Treine o cérebro ", nowrap: "5 minutos", accent: " por dia", after: "." },
   lead:
     "O Brainura é uma coleção de jogos curtos para memória, atenção, velocidade e lógica. Jogue sozinho ou desafie os amigos, siga um plano diário e veja sua sequência crescer. Sem anúncios.",
@@ -688,11 +685,10 @@ const PT: Landing = {
     title: "Veja como é",
     lead: "Uma olhada no app para Android: seu treino diário, a Arena, o catálogo de jogos e suas recompensas.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Seu treino diário de 5 minutos" },
-      { src: "/screenshots/shot-2.jpg", caption: "Duelos ao vivo com amigos" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 jogos, um para cada habilidade" },
-      { src: "/screenshots/shot-4.jpg", caption: "Níveis que crescem com você" },
-      { src: "/screenshots/shot-5.jpg", caption: "Ganhe XP e desbloqueie conquistas" },
+      { src: "/screenshots/pt/1_hero.jpg", caption: "Seu treino diário de 5 minutos" },
+      { src: "/screenshots/pt/2_catalog.jpg", caption: "27 jogos, um para cada habilidade" },
+      { src: "/screenshots/pt/3_arena.jpg", caption: "Duelos ao vivo com amigos" },
+      { src: "/screenshots/pt/4_reward.jpg", caption: "Ganhe XP e desbloqueie conquistas" },
     ],
   },
   features: {
@@ -703,7 +699,7 @@ const PT: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 jogos para o cérebro",
+        title: "27 jogos para o cérebro",
         body:
           "Teste de Stroop, Tabelas de Schulte, Matriz mental, sudoku, anagramas, Leia o rosto e muitos outros. Cada um treina memória, atenção, velocidade, lógica ou inteligência emocional. 13 jogos são grátis e vão continuar sendo; os demais fazem parte do Premium.",
       },
@@ -793,9 +789,9 @@ const IT: Landing = {
   meta: {
     title: "Brainura – Allena la mente in 5 minuti al giorno",
     description:
-      "Allena la mente in cinque minuti al giorno: 26 brevi giochi per memoria, concentrazione, velocità di pensiero e logica. 41 lingue, piano giornaliero, serie, senza pubblicità.",
+      "Allena la mente in cinque minuti al giorno: 27 brevi giochi per memoria, concentrazione, velocità di pensiero e logica. 41 lingue, piano giornaliero, serie, senza pubblicità.",
   },
-  badge: "26 giochi per la mente · Senza pubblicità",
+  badge: "27 giochi per la mente · Senza pubblicità",
   h1: { before: "Allena la mente ", nowrap: "5 minuti", accent: " al giorno", after: "." },
   lead:
     "Brainura è una raccolta di brevi giochi per la mente che allenano memoria, concentrazione, velocità e logica. Gioca per conto tuo o sfida gli amici, segui un piano giornaliero e guarda crescere la tua serie. Senza pubblicità.",
@@ -813,11 +809,10 @@ const IT: Landing = {
     title: "Ecco come appare",
     lead: "Uno sguardo all'app Android: il tuo allenamento quotidiano, l'Arena, il catalogo dei giochi e le tue ricompense.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Il tuo allenamento quotidiano di 5 minuti" },
-      { src: "/screenshots/shot-2.jpg", caption: "Duelli dal vivo con gli amici" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 giochi, uno per ogni abilità" },
-      { src: "/screenshots/shot-4.jpg", caption: "Livelli che crescono con te" },
-      { src: "/screenshots/shot-5.jpg", caption: "Guadagna XP, sblocca obiettivi" },
+      { src: "/screenshots/it/1_hero.jpg", caption: "Il tuo allenamento quotidiano di 5 minuti" },
+      { src: "/screenshots/it/2_catalog.jpg", caption: "27 giochi, uno per ogni abilità" },
+      { src: "/screenshots/it/3_arena.jpg", caption: "Duelli dal vivo con gli amici" },
+      { src: "/screenshots/it/4_reward.jpg", caption: "Guadagna XP, sblocca obiettivi" },
     ],
   },
   features: {
@@ -828,7 +823,7 @@ const IT: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 giochi per la mente",
+        title: "27 giochi per la mente",
         body:
           "Test di Stroop, tabelle di Schulte, Matrice mentale, sudoku, anagrammi, Leggi il volto e molti altri. Ognuno allena memoria, concentrazione, velocità, logica o intelligenza emotiva. 13 giochi sono gratis e lo resteranno, il resto fa parte di Premium.",
       },
@@ -917,9 +912,9 @@ const FR: Landing = {
   meta: {
     title: "Brainura – Entraînez votre cerveau 5 minutes par jour",
     description:
-      "Entraînez votre cerveau cinq minutes par jour : 26 courts jeux pour la mémoire, la concentration, la rapidité de pensée et la logique. 41 langues, programme quotidien, séries, sans publicité.",
+      "Entraînez votre cerveau cinq minutes par jour : 27 courts jeux pour la mémoire, la concentration, la rapidité de pensée et la logique. 41 langues, programme quotidien, séries, sans publicité.",
   },
-  badge: "26 jeux cérébraux · Sans publicité",
+  badge: "27 jeux cérébraux · Sans publicité",
   h1: { before: "Entraînez votre cerveau ", nowrap: "5 minutes", accent: " par jour", after: "." },
   lead:
     "Brainura réunit de courts jeux cérébraux qui entraînent la mémoire, la concentration, la rapidité et la logique. Jouez en solo ou défiez vos amis, suivez un programme quotidien et regardez votre série grandir. Sans publicité.",
@@ -937,11 +932,10 @@ const FR: Landing = {
     title: "À quoi ça ressemble",
     lead: "Un aperçu de l'application Android : votre entraînement du jour, l'Arène, le catalogue des jeux et vos récompenses.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Votre entraînement quotidien de 5 minutes" },
-      { src: "/screenshots/shot-2.jpg", caption: "Des duels en direct avec vos amis" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 jeux, un pour chaque capacité" },
-      { src: "/screenshots/shot-4.jpg", caption: "Des niveaux qui progressent avec vous" },
-      { src: "/screenshots/shot-5.jpg", caption: "Gagnez de l'XP, débloquez des succès" },
+      { src: "/screenshots/fr/1_hero.jpg", caption: "Votre entraînement quotidien de 5 minutes" },
+      { src: "/screenshots/fr/2_catalog.jpg", caption: "27 jeux, un pour chaque capacité" },
+      { src: "/screenshots/fr/3_arena.jpg", caption: "Des duels en direct avec vos amis" },
+      { src: "/screenshots/fr/4_reward.jpg", caption: "Gagnez de l'XP, débloquez des succès" },
     ],
   },
   features: {
@@ -952,7 +946,7 @@ const FR: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 jeux cérébraux",
+        title: "27 jeux cérébraux",
         body:
           "Test de Stroop, tables de Schulte, Matrice mentale, sudoku, anagrammes, Lire les visages et bien d'autres. Chacun entraîne la mémoire, la concentration, la rapidité, la logique ou l'intelligence émotionnelle. 13 jeux sont gratuits et le resteront, les autres font partie de Premium.",
       },
@@ -1041,9 +1035,9 @@ const PL: Landing = {
   meta: {
     title: "Brainura – Trenuj umysł 5 minut dziennie",
     description:
-      "Trenuj umysł pięć minut dziennie: 26 krótkich gier na pamięć, koncentrację, szybkość myślenia i logikę. 41 języków, codzienny plan, serie, bez reklam.",
+      "Trenuj umysł pięć minut dziennie: 27 krótkich gier na pamięć, koncentrację, szybkość myślenia i logikę. 41 języków, codzienny plan, serie, bez reklam.",
   },
-  badge: "26 gier logicznych · Bez reklam",
+  badge: "27 gier logicznych · Bez reklam",
   h1: { before: "Trenuj umysł ", nowrap: "5 minut", accent: " dziennie", after: "." },
   lead:
     "Brainura to zbiór krótkich gier logicznych, które ćwiczą pamięć, koncentrację, szybkość i logikę. Graj w pojedynkę albo rzuć wyzwanie znajomym, trzymaj się codziennego planu i patrz, jak rośnie twoja seria. Bez reklam.",
@@ -1061,11 +1055,10 @@ const PL: Landing = {
     title: "Tak to wygląda",
     lead: "Rzut oka na aplikację na Androida: twój codzienny trening, Arena, katalog gier i nagrody.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Twój codzienny trening na 5 minut" },
-      { src: "/screenshots/shot-2.jpg", caption: "Pojedynki na żywo ze znajomymi" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 gier, każda na inną umiejętność" },
-      { src: "/screenshots/shot-4.jpg", caption: "Poziomy, które rosną razem z tobą" },
-      { src: "/screenshots/shot-5.jpg", caption: "Zbieraj XP, odblokowuj osiągnięcia" },
+      { src: "/screenshots/pl/1_hero.jpg", caption: "Twój codzienny trening na 5 minut" },
+      { src: "/screenshots/pl/2_catalog.jpg", caption: "27 gier, każda na inną umiejętność" },
+      { src: "/screenshots/pl/3_arena.jpg", caption: "Pojedynki na żywo ze znajomymi" },
+      { src: "/screenshots/pl/4_reward.jpg", caption: "Zbieraj XP, odblokowuj osiągnięcia" },
     ],
   },
   features: {
@@ -1076,7 +1069,7 @@ const PL: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 gier logicznych",
+        title: "27 gier logicznych",
         body:
           "Test Stroopa, tablice Schultego, Matryca pamięci, sudoku, anagramy, Empata i wiele innych. Każda gra ćwiczy pamięć, koncentrację, szybkość, logikę albo inteligencję emocjonalną. 13 gier jest darmowych i takie zostanie, reszta należy do Premium.",
       },
@@ -1165,9 +1158,9 @@ const NL: Landing = {
   meta: {
     title: "Brainura – Train je brein 5 minuten per dag",
     description:
-      "Train je brein vijf minuten per dag: 26 korte spelletjes voor geheugen, concentratie, denksnelheid en logica. 41 talen, dagplan, reeksen, zonder advertenties.",
+      "Train je brein vijf minuten per dag: 27 korte spelletjes voor geheugen, concentratie, denksnelheid en logica. 41 talen, dagplan, reeksen, zonder advertenties.",
   },
-  badge: "26 denkspelletjes · Zonder advertenties",
+  badge: "27 denkspelletjes · Zonder advertenties",
   h1: { before: "Train je brein ", nowrap: "5 minuten", accent: " per dag", after: "." },
   lead:
     "Brainura is een verzameling korte denkspelletjes die je geheugen, concentratie, snelheid en logica trainen. Speel alleen of daag vrienden uit, volg een dagplan en zie je reeks groeien. Zonder advertenties.",
@@ -1185,11 +1178,10 @@ const NL: Landing = {
     title: "Zo ziet het eruit",
     lead: "Een kijkje in de Android-app: je dagelijkse training, de Arena, de spelcatalogus en je beloningen.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Je dagelijkse training van 5 minuten" },
-      { src: "/screenshots/shot-2.jpg", caption: "Live duels met vrienden" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 spellen, één voor elke vaardigheid" },
-      { src: "/screenshots/shot-4.jpg", caption: "Levels die met je meegroeien" },
-      { src: "/screenshots/shot-5.jpg", caption: "Verdien XP, ontgrendel prestaties" },
+      { src: "/screenshots/nl/1_hero.jpg", caption: "Je dagelijkse training van 5 minuten" },
+      { src: "/screenshots/nl/2_catalog.jpg", caption: "27 spellen, één voor elke vaardigheid" },
+      { src: "/screenshots/nl/3_arena.jpg", caption: "Live duels met vrienden" },
+      { src: "/screenshots/nl/4_reward.jpg", caption: "Verdien XP, ontgrendel prestaties" },
     ],
   },
   features: {
@@ -1200,7 +1192,7 @@ const NL: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 denkspelletjes",
+        title: "27 denkspelletjes",
         body:
           "Stroop-test, Schulte-tabellen, Geheugenmatrix, sudoku, anagrammen, Gezichten lezen en nog veel meer. Elk spel traint geheugen, concentratie, snelheid, logica of emotionele intelligentie. 13 spellen zijn gratis en blijven dat; de rest hoort bij Premium.",
       },
@@ -1288,9 +1280,9 @@ const JA: Landing = {
   meta: {
     title: "Brainura – 1日5分の脳トレアプリ",
     description:
-      "1日5分の脳トレ。記憶力・集中力・思考のスピード・論理を鍛える26種類の短いゲーム。41言語対応、毎日のプラン、連続記録、広告なし。",
+      "1日5分の脳トレ。記憶力・集中力・思考のスピード・論理を鍛える22種類の短いゲーム。41言語対応、毎日のプラン、連続記録、広告なし。",
   },
-  badge: "脳トレゲーム26種類・広告なし",
+  badge: "脳トレゲーム22種類・広告なし",
   h1: { before: "1日", nowrap: "5分", accent: "の脳トレ", after: "" },
   lead:
     "Brainura は、記憶力・集中力・スピード・論理を鍛える短い脳トレゲームを集めたアプリです。ひとりで遊ぶことも、友だちに挑戦することもできます。毎日のプランに沿って続ければ、連続記録が伸びていきます。広告はありません。",
@@ -1301,18 +1293,17 @@ const JA: Landing = {
     appleName: "App Store",
     chromeTop: "Chrome に追加",
     chromeName: "Chrome 拡張機能",
-    note: "インストール無料・13種類のゲームはずっと無料",
+    note: "インストール無料・11種類のゲームはずっと無料",
   },
   areas: ["記憶力", "集中力", "思考のスピード", "論理", "感情の知性"],
   screenshots: {
     title: "アプリの画面",
     lead: "Android 版の画面です。毎日のトレーニング、アリーナ、ゲーム一覧、ごほうび。",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "毎日5分のトレーニング" },
-      { src: "/screenshots/shot-2.jpg", caption: "友だちとリアルタイムで対戦" },
-      { src: "/screenshots/shot-3.jpg", caption: "26種類のゲームで、それぞれの力を" },
-      { src: "/screenshots/shot-4.jpg", caption: "腕前に合わせて上がるレベル" },
-      { src: "/screenshots/shot-5.jpg", caption: "XP を集めて実績を解除" },
+      { src: "/screenshots/ja/1_hero.jpg", caption: "毎日5分のトレーニング" },
+      { src: "/screenshots/ja/2_catalog.jpg", caption: "22種類のゲームで、それぞれの力を" },
+      { src: "/screenshots/ja/3_arena.jpg", caption: "友だちとリアルタイムで対戦" },
+      { src: "/screenshots/ja/4_reward.jpg", caption: "XP を集めて実績を解除" },
     ],
   },
   features: {
@@ -1323,9 +1314,9 @@ const JA: Landing = {
     items: [
       {
         icon: "brain",
-        title: "脳トレゲーム26種類",
+        title: "脳トレゲーム22種類",
         body:
-          "ストループテスト、シュルテ表、マインドマトリックス、数独、感情当てなど。どのゲームも記憶力・集中力・スピード・論理・感情の知性のどれかを鍛えます。13種類はずっと無料で、残りはプレミアムです。",
+          "ストループテスト、シュルテ表、マインドマトリックス、数独、感情当てなど。どのゲームも記憶力・集中力・スピード・論理・感情の知性のどれかを鍛えます。11種類はずっと無料で、残りはプレミアムです。",
       },
       {
         icon: "timer",
@@ -1372,7 +1363,7 @@ const JA: Landing = {
       },
       {
         q: "料金はかかりますか？",
-        a: "インストールは無料です。13種類のゲームはずっと無料です。残りは Android で月額または年額のプレミアムに含まれます。料金は国によって異なり、ストアに表示されます（たとえばアメリカでは月額5.99ドル、年額21.99ドル）。iPhone 版は現在無料です。",
+        a: "インストールは無料です。11種類のゲームはずっと無料です。残りは Android で月額または年額のプレミアムに含まれます。料金は国によって異なり、ストアに表示されます（たとえばアメリカでは月額5.99ドル、年額21.99ドル）。iPhone 版は現在無料です。",
       },
       {
         q: "アカウント登録は必要ですか？",
@@ -1394,7 +1385,7 @@ const JA: Landing = {
   },
   cta: {
     title: "今日から5分のセッションを始めましょう",
-    body: "インストールは無料。13種類のゲームはずっと無料です。",
+    body: "インストールは無料。11種類のゲームはずっと無料です。",
     play: "Google Play で手に入れよう",
     apple: "App Store からダウンロード",
     chrome: "Chrome 拡張機能を追加",
@@ -1411,9 +1402,9 @@ const TR: Landing = {
   meta: {
     title: "Brainura – Günde 5 dakikada beynini çalıştır",
     description:
-      "Günde beş dakika beyin egzersizi: hafıza, dikkat, düşünme hızı ve mantık için 26 kısa zeka oyunu. 41 dil, günlük plan, seriler, reklam yok.",
+      "Günde beş dakika beyin egzersizi: hafıza, dikkat, düşünme hızı ve mantık için 27 kısa zeka oyunu. 41 dil, günlük plan, seriler, reklam yok.",
   },
-  badge: "26 zeka oyunu · Reklamsız",
+  badge: "27 zeka oyunu · Reklamsız",
   h1: { before: "Beynini ", nowrap: "günde 5 dakika", accent: " çalıştır", after: "." },
   lead:
     "Brainura; hafızanı, dikkatini, hızını ve mantığını çalıştıran kısa zeka oyunlarından oluşan bir koleksiyon. Tek başına oyna ya da arkadaşlarına meydan oku, günlük plana uy ve serinin büyüdüğünü gör. Reklam yok.",
@@ -1431,11 +1422,10 @@ const TR: Landing = {
     title: "Uygulamaya göz at",
     lead: "Android uygulamasından görüntüler: günlük antrenman, Arena, oyun kataloğu ve ödüller.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Günlük 5 dakikalık antrenmanın" },
-      { src: "/screenshots/shot-2.jpg", caption: "Arkadaşlarınla canlı düellolar" },
-      { src: "/screenshots/shot-3.jpg", caption: "Her beceri için bir oyun, toplam 26" },
-      { src: "/screenshots/shot-4.jpg", caption: "Seninle birlikte yükselen seviyeler" },
-      { src: "/screenshots/shot-5.jpg", caption: "XP kazan, başarımların kilidini aç" },
+      { src: "/screenshots/tr/1_hero.jpg", caption: "Günlük 5 dakikalık antrenmanın" },
+      { src: "/screenshots/tr/2_catalog.jpg", caption: "Her beceri için bir oyun, toplam 27" },
+      { src: "/screenshots/tr/3_arena.jpg", caption: "Arkadaşlarınla canlı düellolar" },
+      { src: "/screenshots/tr/4_reward.jpg", caption: "XP kazan, başarımların kilidini aç" },
     ],
   },
   features: {
@@ -1446,7 +1436,7 @@ const TR: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 zeka oyunu",
+        title: "27 zeka oyunu",
         body:
           "Stroop Testi, Schulte Tabloları, Zihin Matrisi, sudoku, anagramlar, Duyguyu Bil ve daha fazlası. Her oyun hafızayı, dikkati, hızı, mantığı ya da duygusal zekayı çalıştırır. 13 oyun ücretsiz ve öyle kalacak; diğerleri Premium'a dahil.",
       },
@@ -1534,9 +1524,9 @@ const CS: Landing = {
   meta: {
     title: "Brainura – Trénujte mozek 5 minut denně",
     description:
-      "Trénujte mozek pět minut denně: 26 krátkých logických her na paměť, pozornost, rychlost myšlení a logiku. 41 jazyků, denní plán, série, bez reklam.",
+      "Trénujte mozek pět minut denně: 27 krátkých logických her na paměť, pozornost, rychlost myšlení a logiku. 41 jazyků, denní plán, série, bez reklam.",
   },
-  badge: "26 logických her · Bez reklam",
+  badge: "27 logických her · Bez reklam",
   h1: { before: "Trénujte mozek ", nowrap: "5 minut", accent: " denně", after: "." },
   lead:
     "Brainura je sbírka krátkých logických her, které trénují paměť, pozornost, rychlost a logiku. Hrajte sami nebo vyzvěte přátele, držte se denního plánu a sledujte, jak roste vaše série. Bez reklam.",
@@ -1554,11 +1544,10 @@ const CS: Landing = {
     title: "Jak to vypadá",
     lead: "Pohled do aplikace pro Android: denní trénink, Aréna, katalog her a odměny.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Váš denní pětiminutový trénink" },
-      { src: "/screenshots/shot-2.jpg", caption: "Živé souboje s přáteli" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 her, na každou dovednost jedna" },
-      { src: "/screenshots/shot-4.jpg", caption: "Úrovně, které rostou s vámi" },
-      { src: "/screenshots/shot-5.jpg", caption: "Získávejte XP a odemykejte úspěchy" },
+      { src: "/screenshots/cs/1_hero.jpg", caption: "Váš denní pětiminutový trénink" },
+      { src: "/screenshots/cs/2_catalog.jpg", caption: "27 her, na každou dovednost jedna" },
+      { src: "/screenshots/cs/3_arena.jpg", caption: "Živé souboje s přáteli" },
+      { src: "/screenshots/cs/4_reward.jpg", caption: "Získávejte XP a odemykejte úspěchy" },
     ],
   },
   features: {
@@ -1569,7 +1558,7 @@ const CS: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 logických her",
+        title: "27 logických her",
         body:
           "Stroopův test, Schulteho tabulky, Paměťová matice, sudoku, přesmyčky, Uhodni emoci a mnoho dalších. Každá hra trénuje paměť, pozornost, rychlost, logiku nebo emoční inteligenci. 13 her je zdarma a zdarma zůstane, ostatní patří k Premium.",
       },
@@ -1657,9 +1646,9 @@ const SV: Landing = {
   meta: {
     title: "Brainura – Träna hjärnan 5 minuter om dagen",
     description:
-      "Träna hjärnan fem minuter om dagen: 26 korta hjärngympaspel för minne, koncentration, tankesnabbhet och logik. 41 språk, dagsplan, streaks, utan reklam.",
+      "Träna hjärnan fem minuter om dagen: 27 korta hjärngympaspel för minne, koncentration, tankesnabbhet och logik. 41 språk, dagsplan, streaks, utan reklam.",
   },
-  badge: "26 hjärngympaspel · Utan reklam",
+  badge: "27 hjärngympaspel · Utan reklam",
   h1: { before: "Träna hjärnan ", nowrap: "5 minuter", accent: " om dagen", after: "." },
   lead:
     "Brainura är en samling korta hjärngympaspel som tränar minne, koncentration, snabbhet och logik. Spela själv eller utmana vänner, följ en dagsplan och se din streak växa. Utan reklam.",
@@ -1677,11 +1666,10 @@ const SV: Landing = {
     title: "Så ser det ut",
     lead: "En titt i Android-appen: daglig träning, Arenan, spelkatalogen och belöningar.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Din dagliga träning på 5 minuter" },
-      { src: "/screenshots/shot-2.jpg", caption: "Livedueller med vänner" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 spel, ett för varje förmåga" },
-      { src: "/screenshots/shot-4.jpg", caption: "Nivåer som växer med dig" },
-      { src: "/screenshots/shot-5.jpg", caption: "Samla XP, lås upp prestationer" },
+      { src: "/screenshots/sv/1_hero.jpg", caption: "Din dagliga träning på 5 minuter" },
+      { src: "/screenshots/sv/2_catalog.jpg", caption: "27 spel, ett för varje förmåga" },
+      { src: "/screenshots/sv/3_arena.jpg", caption: "Livedueller med vänner" },
+      { src: "/screenshots/sv/4_reward.jpg", caption: "Samla XP, lås upp prestationer" },
     ],
   },
   features: {
@@ -1692,7 +1680,7 @@ const SV: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 hjärngympaspel",
+        title: "27 hjärngympaspel",
         body:
           "Stroop-test, Schulte-tabeller, Minnesmatris, sudoku, anagram, Gissa känslan och många fler. Varje spel tränar minne, koncentration, snabbhet, logik eller emotionell intelligens. 13 spel är gratis och förblir det; resten ingår i Premium.",
       },
@@ -1780,9 +1768,9 @@ const RO: Landing = {
   meta: {
     title: "Brainura – Antrenați-vă mintea 5 minute pe zi",
     description:
-      "Antrenați-vă mintea cinci minute pe zi: 26 de jocuri scurte pentru memorie, atenție, viteza gândirii și logică. 41 de limbi, plan zilnic, serii, fără reclame.",
+      "Antrenați-vă mintea cinci minute pe zi: 27 de jocuri scurte pentru memorie, atenție, viteza gândirii și logică. 41 de limbi, plan zilnic, serii, fără reclame.",
   },
-  badge: "26 de jocuri pentru minte · Fără reclame",
+  badge: "27 de jocuri pentru minte · Fără reclame",
   h1: { before: "Antrenați-vă mintea ", nowrap: "5 minute", accent: " pe zi", after: "." },
   lead:
     "Brainura este o colecție de jocuri scurte pentru minte care antrenează memoria, atenția, viteza și logica. Jucați în ritmul dumneavoastră sau provocați-vă prietenii, urmați un plan zilnic și vedeți cum crește seria. Fără reclame.",
@@ -1800,11 +1788,10 @@ const RO: Landing = {
     title: "Cum arată",
     lead: "O privire în aplicația pentru Android: antrenamentul zilnic, Arena, catalogul de jocuri și recompensele.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Antrenamentul zilnic de 5 minute" },
-      { src: "/screenshots/shot-2.jpg", caption: "Dueluri live cu prietenii" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 de jocuri, câte unul pentru fiecare abilitate" },
-      { src: "/screenshots/shot-4.jpg", caption: "Niveluri care cresc odată cu dumneavoastră" },
-      { src: "/screenshots/shot-5.jpg", caption: "Câștigați XP, deblocați realizări" },
+      { src: "/screenshots/ro/1_hero.jpg", caption: "Antrenamentul zilnic de 5 minute" },
+      { src: "/screenshots/ro/2_catalog.jpg", caption: "27 de jocuri, câte unul pentru fiecare abilitate" },
+      { src: "/screenshots/ro/3_arena.jpg", caption: "Dueluri live cu prietenii" },
+      { src: "/screenshots/ro/4_reward.jpg", caption: "Câștigați XP, deblocați realizări" },
     ],
   },
   features: {
@@ -1815,7 +1802,7 @@ const RO: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 de jocuri pentru minte",
+        title: "27 de jocuri pentru minte",
         body:
           "Testul Stroop, Tabelele Schulte, Matricea minții, sudoku, anagrame, Ghicește emoția și multe altele. Fiecare joc antrenează memoria, atenția, viteza, logica sau inteligența emoțională. 13 jocuri sunt gratuite și vor rămâne așa; restul fac parte din Premium.",
       },
@@ -1903,9 +1890,9 @@ const HU: Landing = {
   meta: {
     title: "Brainura – Edzze az agyát napi 5 percben",
     description:
-      "Edzze az agyát napi öt percben: 26 rövid játék a memóriához, a figyelemhez, a gondolkodás gyorsaságához és a logikához. 41 nyelv, napi terv, sorozatok, reklám nélkül.",
+      "Edzze az agyát napi öt percben: 27 rövid játék a memóriához, a figyelemhez, a gondolkodás gyorsaságához és a logikához. 41 nyelv, napi terv, sorozatok, reklám nélkül.",
   },
-  badge: "26 logikai játék · Reklám nélkül",
+  badge: "27 logikai játék · Reklám nélkül",
   h1: { before: "Edzze az agyát ", nowrap: "napi 5", accent: " percben", after: "." },
   lead:
     "A Brainura rövid logikai játékok gyűjteménye, amely a memóriát, a figyelmet, a gyorsaságot és a logikát edzi. Játsszon a saját tempójában, vagy hívja ki a barátait, kövesse a napi tervet, és nézze, ahogy nő a sorozata. Reklámok nélkül.",
@@ -1923,11 +1910,10 @@ const HU: Landing = {
     title: "Így néz ki",
     lead: "Bepillantás az androidos alkalmazásba: a napi edzés, az Aréna, a játékkatalógus és a jutalmak.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Napi 5 perces edzés" },
-      { src: "/screenshots/shot-2.jpg", caption: "Élő párbajok a barátokkal" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 játék, minden képességre" },
-      { src: "/screenshots/shot-4.jpg", caption: "Önnel együtt növő szintek" },
-      { src: "/screenshots/shot-5.jpg", caption: "XP-t gyűjt, eredményeket old fel" },
+      { src: "/screenshots/hu/1_hero.jpg", caption: "Napi 5 perces edzés" },
+      { src: "/screenshots/hu/2_catalog.jpg", caption: "27 játék, minden képességre" },
+      { src: "/screenshots/hu/3_arena.jpg", caption: "Élő párbajok a barátokkal" },
+      { src: "/screenshots/hu/4_reward.jpg", caption: "XP-t gyűjt, eredményeket old fel" },
     ],
   },
   features: {
@@ -1938,7 +1924,7 @@ const HU: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 logikai játék",
+        title: "27 logikai játék",
         body:
           "Stroop-teszt, Schulte-táblák, Memóriamátrix, sudoku, anagrammák, Érzelemfelismerés és még sok más. Minden játék a memóriát, a figyelmet, a gyorsaságot, a logikát vagy az érzelmi intelligenciát edzi. 13 játék ingyenes, és az is marad; a többi a Prémium része.",
       },
@@ -2026,9 +2012,9 @@ const EL: Landing = {
   meta: {
     title: "Brainura – Εξασκήστε το μυαλό σας 5 λεπτά τη μέρα",
     description:
-      "Εξασκήστε το μυαλό σας πέντε λεπτά τη μέρα: 26 σύντομα παιχνίδια για τη μνήμη, την προσοχή, την ταχύτητα σκέψης και τη λογική. 41 γλώσσες, καθημερινό πρόγραμμα, σερί, χωρίς διαφημίσεις.",
+      "Εξασκήστε το μυαλό σας πέντε λεπτά τη μέρα: 27 σύντομα παιχνίδια για τη μνήμη, την προσοχή, την ταχύτητα σκέψης και τη λογική. 41 γλώσσες, καθημερινό πρόγραμμα, σερί, χωρίς διαφημίσεις.",
   },
-  badge: "26 παιχνίδια λογικής · Χωρίς διαφημίσεις",
+  badge: "27 παιχνίδια λογικής · Χωρίς διαφημίσεις",
   h1: { before: "Εξασκήστε το μυαλό σας ", nowrap: "5 λεπτά", accent: " τη μέρα", after: "." },
   lead:
     "Το Brainura είναι μια συλλογή από σύντομα παιχνίδια λογικής που εξασκούν τη μνήμη, την προσοχή, την ταχύτητα και τη λογική. Παίξτε με τον δικό σας ρυθμό ή προκαλέστε φίλους, ακολουθήστε το καθημερινό πρόγραμμα και δείτε το σερί σας να μεγαλώνει. Χωρίς διαφημίσεις.",
@@ -2046,11 +2032,10 @@ const EL: Landing = {
     title: "Πώς είναι",
     lead: "Μια ματιά στην εφαρμογή για Android: η καθημερινή προπόνηση, η Αρένα, ο κατάλογος παιχνιδιών και οι ανταμοιβές.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Καθημερινή προπόνηση 5 λεπτών" },
-      { src: "/screenshots/shot-2.jpg", caption: "Ζωντανές μονομαχίες με φίλους" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 παιχνίδια για κάθε δεξιότητα" },
-      { src: "/screenshots/shot-4.jpg", caption: "Επίπεδα που προσαρμόζονται σε εσάς" },
-      { src: "/screenshots/shot-5.jpg", caption: "Μαζέψτε XP, ξεκλειδώστε επιτεύγματα" },
+      { src: "/screenshots/el/1_hero.jpg", caption: "Καθημερινή προπόνηση 5 λεπτών" },
+      { src: "/screenshots/el/2_catalog.jpg", caption: "27 παιχνίδια για κάθε δεξιότητα" },
+      { src: "/screenshots/el/3_arena.jpg", caption: "Ζωντανές μονομαχίες με φίλους" },
+      { src: "/screenshots/el/4_reward.jpg", caption: "Μαζέψτε XP, ξεκλειδώστε επιτεύγματα" },
     ],
   },
   features: {
@@ -2061,7 +2046,7 @@ const EL: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 παιχνίδια λογικής",
+        title: "27 παιχνίδια λογικής",
         body:
           "Τεστ Stroop, πίνακες Schulte, Πλέγμα μνήμης, sudoku, αναγραμματισμοί, «Μάντεψε το συναίσθημα» και πολλά ακόμη. Κάθε παιχνίδι εξασκεί τη μνήμη, την προσοχή, την ταχύτητα, τη λογική ή τη συναισθηματική νοημοσύνη. 13 παιχνίδια είναι δωρεάν για πάντα· τα υπόλοιπα ανήκουν στο Premium.",
       },
@@ -2149,9 +2134,9 @@ const ID: Landing = {
   meta: {
     title: "Brainura – Latih otak Anda 5 menit sehari",
     description:
-      "Latih otak Anda lima menit sehari: 26 game singkat untuk daya ingat, perhatian, kecepatan berpikir, dan logika. 41 bahasa, program harian, streak, tanpa iklan.",
+      "Latih otak Anda lima menit sehari: 27 game singkat untuk daya ingat, perhatian, kecepatan berpikir, dan logika. 41 bahasa, program harian, streak, tanpa iklan.",
   },
-  badge: "26 game asah otak · Tanpa iklan",
+  badge: "27 game asah otak · Tanpa iklan",
   h1: { before: "Latih otak Anda ", nowrap: "5 menit", accent: " sehari", after: "." },
   lead:
     "Brainura adalah kumpulan game asah otak singkat untuk melatih daya ingat, perhatian, kecepatan, dan logika. Bermain dengan ritme Anda sendiri atau tantang teman, ikuti program harian, dan lihat streak Anda bertambah. Tanpa iklan.",
@@ -2169,11 +2154,10 @@ const ID: Landing = {
     title: "Tampilannya",
     lead: "Sekilas aplikasi Android: latihan harian, Arena, katalog game, dan hadiah.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Latihan harian 5 menit" },
-      { src: "/screenshots/shot-2.jpg", caption: "Duel langsung dengan teman" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 game untuk setiap kemampuan" },
-      { src: "/screenshots/shot-4.jpg", caption: "Level yang menyesuaikan diri dengan Anda" },
-      { src: "/screenshots/shot-5.jpg", caption: "Kumpulkan XP, buka pencapaian" },
+      { src: "/screenshots/id/1_hero.jpg", caption: "Latihan harian 5 menit" },
+      { src: "/screenshots/id/2_catalog.jpg", caption: "27 game untuk setiap kemampuan" },
+      { src: "/screenshots/id/3_arena.jpg", caption: "Duel langsung dengan teman" },
+      { src: "/screenshots/id/4_reward.jpg", caption: "Kumpulkan XP, buka pencapaian" },
     ],
   },
   features: {
@@ -2184,7 +2168,7 @@ const ID: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 game asah otak",
+        title: "27 game asah otak",
         body:
           "Tes Stroop, tabel Schulte, Matriks Pikiran, sudoku, anagram, «Tebak Emosi», dan banyak lagi. Setiap game melatih daya ingat, perhatian, kecepatan, logika, atau kecerdasan emosional. 13 game gratis selamanya; sisanya termasuk Premium.",
       },
@@ -2272,9 +2256,9 @@ const VI: Landing = {
   meta: {
     title: "Brainura – Luyện não 5 phút mỗi ngày",
     description:
-      "Luyện não năm phút mỗi ngày: 26 trò chơi ngắn cho trí nhớ, sự chú ý, tốc độ tư duy và logic. 41 ngôn ngữ, chương trình mỗi ngày, chuỗi ngày, không quảng cáo.",
+      "Luyện não năm phút mỗi ngày: 27 trò chơi ngắn cho trí nhớ, sự chú ý, tốc độ tư duy và logic. 41 ngôn ngữ, chương trình mỗi ngày, chuỗi ngày, không quảng cáo.",
   },
-  badge: "26 game trí tuệ · Không quảng cáo",
+  badge: "27 game trí tuệ · Không quảng cáo",
   h1: { before: "Luyện não ", nowrap: "5 phút", accent: " mỗi ngày", after: "." },
   lead:
     "Brainura là bộ sưu tập game trí tuệ ngắn để rèn trí nhớ, sự chú ý, tốc độ và tư duy logic. Chơi theo nhịp của riêng bạn hoặc thách đấu bạn bè, theo chương trình mỗi ngày và nhìn chuỗi ngày của bạn dài thêm. Không quảng cáo.",
@@ -2292,11 +2276,10 @@ const VI: Landing = {
     title: "Giao diện",
     lead: "Lướt qua ứng dụng Android: bài luyện mỗi ngày, Đấu trường, kho trò chơi và phần thưởng.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Bài luyện 5 phút mỗi ngày" },
-      { src: "/screenshots/shot-2.jpg", caption: "Đấu trực tiếp với bạn bè" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 trò chơi cho mọi kỹ năng" },
-      { src: "/screenshots/shot-4.jpg", caption: "Cấp độ tự điều chỉnh theo bạn" },
-      { src: "/screenshots/shot-5.jpg", caption: "Tích XP, mở khóa thành tích" },
+      { src: "/screenshots/vi/1_hero.jpg", caption: "Bài luyện 5 phút mỗi ngày" },
+      { src: "/screenshots/vi/2_catalog.jpg", caption: "27 trò chơi cho mọi kỹ năng" },
+      { src: "/screenshots/vi/3_arena.jpg", caption: "Đấu trực tiếp với bạn bè" },
+      { src: "/screenshots/vi/4_reward.jpg", caption: "Tích XP, mở khóa thành tích" },
     ],
   },
   features: {
@@ -2307,7 +2290,7 @@ const VI: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 game trí tuệ",
+        title: "27 game trí tuệ",
         body:
           "Test Stroop, bảng Schulte, Ma trận trí nhớ, sudoku, đảo chữ, “Đoán cảm xúc” và nhiều trò khác. Mỗi trò rèn trí nhớ, sự chú ý, tốc độ, logic hoặc trí tuệ cảm xúc. 13 trò miễn phí mãi mãi; số còn lại thuộc Premium.",
       },
@@ -2395,9 +2378,9 @@ const DA: Landing = {
   meta: {
     title: "Brainura – Træn hjernen 5 minutter om dagen",
     description:
-      "Træn hjernen fem minutter om dagen: 26 korte spil til hjernetræning for hukommelse, koncentration, tænkehastighed og logik. 41 sprog, dagsplan, streaks, uden reklamer.",
+      "Træn hjernen fem minutter om dagen: 27 korte spil til hjernetræning for hukommelse, koncentration, tænkehastighed og logik. 41 sprog, dagsplan, streaks, uden reklamer.",
   },
-  badge: "26 spil til hjernetræning · Uden reklamer",
+  badge: "27 spil til hjernetræning · Uden reklamer",
   h1: { before: "Træn hjernen ", nowrap: "5 minutter", accent: " om dagen", after: "." },
   lead:
     "Brainura er en samling korte spil til hjernetræning, der træner hukommelse, koncentration, hurtighed og logik. Spil selv eller udfordr dine venner, følg en dagsplan, og se din streak vokse. Uden reklamer.",
@@ -2415,11 +2398,10 @@ const DA: Landing = {
     title: "Sådan ser det ud",
     lead: "Et kig ind i Android-appen: daglig træning, Arenaen, spilkataloget og belønninger.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Din daglige træning på 5 minutter" },
-      { src: "/screenshots/shot-2.jpg", caption: "Live-dueller med venner" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 spil, et til hver evne" },
-      { src: "/screenshots/shot-4.jpg", caption: "Niveauer, der vokser med dig" },
-      { src: "/screenshots/shot-5.jpg", caption: "Saml XP, lås præstationer op" },
+      { src: "/screenshots/da/1_hero.jpg", caption: "Din daglige træning på 5 minutter" },
+      { src: "/screenshots/da/2_catalog.jpg", caption: "27 spil, et til hver evne" },
+      { src: "/screenshots/da/3_arena.jpg", caption: "Live-dueller med venner" },
+      { src: "/screenshots/da/4_reward.jpg", caption: "Saml XP, lås præstationer op" },
     ],
   },
   features: {
@@ -2430,7 +2412,7 @@ const DA: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 spil til hjernetræning",
+        title: "27 spil til hjernetræning",
         body:
           "Stroop-test, Schulte-tavler, Huskegitter, sudoku, anagrammer, Gæt følelsen og mange flere. Hvert spil træner hukommelse, koncentration, hurtighed, logik eller følelsesmæssig intelligens. 13 spil er gratis og bliver ved med at være det; resten hører til Premium.",
       },
@@ -2518,9 +2500,9 @@ const NB: Landing = {
   meta: {
     title: "Brainura – Tren hjernen 5 minutter om dagen",
     description:
-      "Tren hjernen fem minutter om dagen: 26 korte hjernetrimspill for hukommelse, konsentrasjon, tenkehastighet og logikk. 41 språk, dagsplan, daglige rekker, uten reklame.",
+      "Tren hjernen fem minutter om dagen: 27 korte hjernetrimspill for hukommelse, konsentrasjon, tenkehastighet og logikk. 41 språk, dagsplan, daglige rekker, uten reklame.",
   },
-  badge: "26 hjernetrimspill · Uten reklame",
+  badge: "27 hjernetrimspill · Uten reklame",
   h1: { before: "Tren hjernen ", nowrap: "5 minutter", accent: " om dagen", after: "." },
   lead:
     "Brainura er en samling korte hjernetrimspill som trener hukommelse, konsentrasjon, hurtighet og logikk. Spill alene eller utfordre vennene dine, følg en dagsplan og se den daglige rekken din vokse. Uten reklame.",
@@ -2538,11 +2520,10 @@ const NB: Landing = {
     title: "Slik ser det ut",
     lead: "Et blikk inn i Android-appen: daglig trening, Arenaen, spillkatalogen og belønninger.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Den daglige treningen din på 5 minutter" },
-      { src: "/screenshots/shot-2.jpg", caption: "Direkte dueller med venner" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 spill, ett for hver ferdighet" },
-      { src: "/screenshots/shot-4.jpg", caption: "Nivåer som vokser med deg" },
-      { src: "/screenshots/shot-5.jpg", caption: "Samle XP, lås opp prestasjoner" },
+      { src: "/screenshots/nb/1_hero.jpg", caption: "Den daglige treningen din på 5 minutter" },
+      { src: "/screenshots/nb/2_catalog.jpg", caption: "27 spill, ett for hver ferdighet" },
+      { src: "/screenshots/nb/3_arena.jpg", caption: "Direkte dueller med venner" },
+      { src: "/screenshots/nb/4_reward.jpg", caption: "Samle XP, lås opp prestasjoner" },
     ],
   },
   features: {
@@ -2553,7 +2534,7 @@ const NB: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 hjernetrimspill",
+        title: "27 hjernetrimspill",
         body:
           "Stroop-test, Schulte-tabeller, Minnematrise, sudoku, anagrammer, Gjett følelsen og mange flere. Hvert spill trener hukommelse, konsentrasjon, hurtighet, logikk eller emosjonell intelligens. 13 spill er gratis og blir ved å være det; resten hører til Premium.",
       },
@@ -2641,9 +2622,9 @@ const FI: Landing = {
   meta: {
     title: "Brainura – Treenaa aivoja 5 minuuttia päivässä",
     description:
-      "Treenaa aivoja viisi minuuttia päivässä: 26 lyhyttä aivojumppapeliä muistille, keskittymiselle, ajattelun nopeudelle ja logiikalle. 41 kieltä, päivän suunnitelma, putket, ei mainoksia.",
+      "Treenaa aivoja viisi minuuttia päivässä: 27 lyhyttä aivojumppapeliä muistille, keskittymiselle, ajattelun nopeudelle ja logiikalle. 41 kieltä, päivän suunnitelma, putket, ei mainoksia.",
   },
-  badge: "26 aivopeliä · Ei mainoksia",
+  badge: "27 aivopeliä · Ei mainoksia",
   h1: { before: "Treenaa aivoja ", nowrap: "5 minuuttia", accent: " päivässä", after: "." },
   lead:
     "Brainura on kokoelma lyhyitä aivopelejä, jotka harjoittavat muistia, keskittymistä, nopeutta ja logiikkaa. Pelaa yksin tai haasta ystäväsi, seuraa päivän suunnitelmaa ja katso, kuinka päivittäinen putkesi kasvaa. Ei mainoksia.",
@@ -2661,11 +2642,10 @@ const FI: Landing = {
     title: "Tältä se näyttää",
     lead: "Kurkistus Android-sovellukseen: päivän harjoitus, Areena, pelikatalogi ja palkinnot.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Päivän harjoitus viidessä minuutissa" },
-      { src: "/screenshots/shot-2.jpg", caption: "Suorat kaksintaistelut ystävien kanssa" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 peliä, yksi joka taidolle" },
-      { src: "/screenshots/shot-4.jpg", caption: "Tasot, jotka kasvavat kanssasi" },
-      { src: "/screenshots/shot-5.jpg", caption: "Kerää XP:tä ja avaa saavutuksia" },
+      { src: "/screenshots/fi/1_hero.jpg", caption: "Päivän harjoitus viidessä minuutissa" },
+      { src: "/screenshots/fi/2_catalog.jpg", caption: "27 peliä, yksi joka taidolle" },
+      { src: "/screenshots/fi/3_arena.jpg", caption: "Suorat kaksintaistelut ystävien kanssa" },
+      { src: "/screenshots/fi/4_reward.jpg", caption: "Kerää XP:tä ja avaa saavutuksia" },
     ],
   },
   features: {
@@ -2676,7 +2656,7 @@ const FI: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 aivopeliä",
+        title: "27 aivopeliä",
         body:
           "Stroopin testi, Schulten taulukot, Muistiruudukko, sudoku, anagrammit, Arvaa tunne ja paljon muuta. Jokainen peli harjoittaa muistia, keskittymistä, nopeutta, logiikkaa tai tunneälyä. 13 peliä on ilmaisia ja pysyvät ilmaisina; loput kuuluvat Premiumiin.",
       },
@@ -2764,9 +2744,9 @@ const SK: Landing = {
   meta: {
     title: "Brainura – Trénujte mozog 5 minút denne",
     description:
-      "Trénujte mozog päť minút denne: 26 krátkych logických hier na pamäť, pozornosť, rýchlosť myslenia a logiku. 41 jazykov, denný plán, série, bez reklám.",
+      "Trénujte mozog päť minút denne: 27 krátkych logických hier na pamäť, pozornosť, rýchlosť myslenia a logiku. 41 jazykov, denný plán, série, bez reklám.",
   },
-  badge: "26 logických hier · Bez reklám",
+  badge: "27 logických hier · Bez reklám",
   h1: { before: "Trénujte mozog ", nowrap: "5 minút", accent: " denne", after: "." },
   lead:
     "Brainura je zbierka krátkych logických hier, ktoré trénujú pamäť, pozornosť, rýchlosť a logiku. Hrajte sami alebo vyzvite priateľov, držte sa denného plánu a sledujte, ako rastie vaša séria. Bez reklám.",
@@ -2784,11 +2764,10 @@ const SK: Landing = {
     title: "Ako to vyzerá",
     lead: "Pohľad do aplikácie pre Android: denný tréning, Aréna, katalóg hier a odmeny.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Váš denný päťminútový tréning" },
-      { src: "/screenshots/shot-2.jpg", caption: "Živé súboje s priateľmi" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 hier, na každú zručnosť jedna" },
-      { src: "/screenshots/shot-4.jpg", caption: "Úrovne, ktoré rastú s vami" },
-      { src: "/screenshots/shot-5.jpg", caption: "Získavajte XP a odomykajte úspechy" },
+      { src: "/screenshots/sk/1_hero.jpg", caption: "Váš denný päťminútový tréning" },
+      { src: "/screenshots/sk/2_catalog.jpg", caption: "27 hier, na každú zručnosť jedna" },
+      { src: "/screenshots/sk/3_arena.jpg", caption: "Živé súboje s priateľmi" },
+      { src: "/screenshots/sk/4_reward.jpg", caption: "Získavajte XP a odomykajte úspechy" },
     ],
   },
   features: {
@@ -2799,7 +2778,7 @@ const SK: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 logických hier",
+        title: "27 logických hier",
         body:
           "Stroopov test, Schulteho tabuľky, Pamäťová matica, sudoku, prešmyčky, Uhádni emóciu a mnoho ďalších. Každá hra trénuje pamäť, pozornosť, rýchlosť, logiku alebo emočnú inteligenciu. 13 hier je zadarmo a zadarmo zostane, ostatné patria k Premium.",
       },
@@ -2887,9 +2866,9 @@ const HR: Landing = {
   meta: {
     title: "Brainura – Vježbajte mozak 5 minuta dnevno",
     description:
-      "Vježbajte mozak pet minuta dnevno: 26 kratkih logičkih igara za pamćenje, pažnju, brzinu razmišljanja i logiku. 41 jezik, dnevni plan, nizovi, bez oglasa.",
+      "Vježbajte mozak pet minuta dnevno: 27 kratkih logičkih igara za pamćenje, pažnju, brzinu razmišljanja i logiku. 41 jezik, dnevni plan, nizovi, bez oglasa.",
   },
-  badge: "26 logičkih igara · Bez oglasa",
+  badge: "27 logičkih igara · Bez oglasa",
   h1: { before: "Vježbajte mozak ", nowrap: "5 minuta", accent: " dnevno", after: "." },
   lead:
     "Brainura je zbirka kratkih logičkih igara koje vježbaju pamćenje, pažnju, brzinu i logiku. Igrajte sami ili izazovite prijatelje, držite se dnevnog plana i pratite kako vaš niz raste. Bez oglasa.",
@@ -2907,11 +2886,10 @@ const HR: Landing = {
     title: "Kako izgleda",
     lead: "Pogled u aplikaciju za Android: dnevni trening, Arena, katalog igara i nagrade.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Vaš dnevni petominutni trening" },
-      { src: "/screenshots/shot-2.jpg", caption: "Dvoboji uživo s prijateljima" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 igara, za svaku vještinu po jedna" },
-      { src: "/screenshots/shot-4.jpg", caption: "Razine koje rastu s vama" },
-      { src: "/screenshots/shot-5.jpg", caption: "Skupljajte XP i otključavajte postignuća" },
+      { src: "/screenshots/hr/1_hero.jpg", caption: "Vaš dnevni petominutni trening" },
+      { src: "/screenshots/hr/2_catalog.jpg", caption: "27 igara, za svaku vještinu po jedna" },
+      { src: "/screenshots/hr/3_arena.jpg", caption: "Dvoboji uživo s prijateljima" },
+      { src: "/screenshots/hr/4_reward.jpg", caption: "Skupljajte XP i otključavajte postignuća" },
     ],
   },
   features: {
@@ -2922,7 +2900,7 @@ const HR: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 logičkih igara",
+        title: "27 logičkih igara",
         body:
           "Stroopov test, Schulteove tablice, Matrica pamćenja, sudoku, anagrami, Pogodi emociju i mnoge druge. Svaka igra vježba pamćenje, pažnju, brzinu, logiku ili emocionalnu inteligenciju. 13 igara je besplatno i ostat će besplatno, ostale su dio Premiuma.",
       },
@@ -3010,9 +2988,9 @@ const BG: Landing = {
   meta: {
     title: "Brainura – Тренирайте мозъка си 5 минути на ден",
     description:
-      "Тренирайте мозъка си пет минути на ден: 26 кратки логически игри за памет, внимание, бързина на мисленето и логика. 41 езика, дневен план, серии, без реклами.",
+      "Тренирайте мозъка си пет минути на ден: 27 кратки логически игри за памет, внимание, бързина на мисленето и логика. 41 езика, дневен план, серии, без реклами.",
   },
-  badge: "26 логически игри · Без реклами",
+  badge: "27 логически игри · Без реклами",
   h1: { before: "Тренирайте мозъка си ", nowrap: "5 минути", accent: " на ден", after: "." },
   lead:
     "Brainura е сборник от кратки логически игри, които тренират паметта, вниманието, бързината и логиката. Играйте сами или предизвикайте приятели, следвайте дневния план и гледайте как расте серията ви. Без реклами.",
@@ -3030,11 +3008,10 @@ const BG: Landing = {
     title: "Как изглежда",
     lead: "Поглед в приложението за Android: дневна тренировка, Арена, каталог с игри и награди.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Вашата дневна петминутна тренировка" },
-      { src: "/screenshots/shot-2.jpg", caption: "Двубои на живо с приятели" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 игри, за всяко умение по една" },
-      { src: "/screenshots/shot-4.jpg", caption: "Нива, които растат с вас" },
-      { src: "/screenshots/shot-5.jpg", caption: "Трупайте XP и отключвайте постижения" },
+      { src: "/screenshots/bg/1_hero.jpg", caption: "Вашата дневна петминутна тренировка" },
+      { src: "/screenshots/bg/2_catalog.jpg", caption: "27 игри, за всяко умение по една" },
+      { src: "/screenshots/bg/3_arena.jpg", caption: "Двубои на живо с приятели" },
+      { src: "/screenshots/bg/4_reward.jpg", caption: "Трупайте XP и отключвайте постижения" },
     ],
   },
   features: {
@@ -3045,7 +3022,7 @@ const BG: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 логически игри",
+        title: "27 логически игри",
         body:
           "Тест на Струп, таблици на Шулте, Матрица на паметта, судоку, анаграми, Познай емоцията и много други. Всяка игра тренира памет, внимание, бързина, логика или емоционална интелигентност. 13 игри са безплатни и ще останат безплатни, останалите са част от Premium.",
       },
@@ -3132,9 +3109,9 @@ const SR: Landing = {
   meta: {
     title: "Brainura – Тренирајте мозак 5 минута дневно",
     description:
-      "Тренирајте мозак пет минута дневно: 26 кратких игара за памћење, пажњу, брзину размишљања и логику. 41 језик, дневни план, низови, без реклама.",
+      "Тренирајте мозак пет минута дневно: 27 кратких игара за памћење, пажњу, брзину размишљања и логику. 41 језик, дневни план, низови, без реклама.",
   },
-  badge: "26 игара за мозак · Без реклама",
+  badge: "27 игара за мозак · Без реклама",
   h1: { before: "Тренирајте мозак ", nowrap: "5 минута", accent: " дневно", after: "." },
   lead:
     "Brainura је збирка кратких игара за мозак које тренирају памћење, пажњу, брзину и логику. Играјте сами или изазовите пријатеље, пратите дневни план и гледајте како расте ваш низ. Без реклама.",
@@ -3152,11 +3129,10 @@ const SR: Landing = {
     title: "Како изгледа",
     lead: "Поглед у апликацију за Android: дневни тренинг, Арена, каталог игара и награде.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Ваш дневни петоминутни тренинг" },
-      { src: "/screenshots/shot-2.jpg", caption: "Двобоји уживо са пријатељима" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 игара, за сваку вештину по нешто" },
-      { src: "/screenshots/shot-4.jpg", caption: "Нивои који расту са вама" },
-      { src: "/screenshots/shot-5.jpg", caption: "Скупљајте XP и откључавајте достигнућа" },
+      { src: "/screenshots/sr/1_hero.jpg", caption: "Ваш дневни петоминутни тренинг" },
+      { src: "/screenshots/sr/2_catalog.jpg", caption: "27 игара, за сваку вештину по нешто" },
+      { src: "/screenshots/sr/3_arena.jpg", caption: "Двобоји уживо са пријатељима" },
+      { src: "/screenshots/sr/4_reward.jpg", caption: "Скупљајте XP и откључавајте достигнућа" },
     ],
   },
   features: {
@@ -3167,7 +3143,7 @@ const SR: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 игара за мозак",
+        title: "27 игара за мозак",
         body:
           "Струпов тест, Шултеове таблице, Матрица памћења, судоку, анаграми, Погоди емоцију и многе друге. Свака игра тренира памћење, пажњу, брзину, логику или емоционалну интелигенцију. 13 игара је бесплатно и остаће бесплатно, остале су део Premium-а.",
       },
@@ -3254,9 +3230,9 @@ const SL: Landing = {
   meta: {
     title: "Brainura – Treniraj možgane 5 minut na dan",
     description:
-      "Treniraj možgane pet minut na dan: 26 kratkih iger za spomin, pozornost, hitrost razmišljanja in logiko. 41 jezikov, dnevni načrt, nizi, brez oglasov.",
+      "Treniraj možgane pet minut na dan: 27 kratkih iger za spomin, pozornost, hitrost razmišljanja in logiko. 41 jezikov, dnevni načrt, nizi, brez oglasov.",
   },
-  badge: "26 miselnih iger · Brez oglasov",
+  badge: "27 miselnih iger · Brez oglasov",
   h1: { before: "Treniraj možgane ", nowrap: "5 minut", accent: " na dan", after: "." },
   lead:
     "Brainura je zbirka kratkih miselnih iger, ki trenirajo spomin, pozornost, hitrost in logiko. Igraj samostojno ali izzovi prijatelje, sledi dnevnemu načrtu in opazuj, kako raste tvoj niz. Brez oglasov.",
@@ -3274,11 +3250,10 @@ const SL: Landing = {
     title: "Kako je videti",
     lead: "Pogled v aplikacijo za Android: dnevni trening, Arena, katalog iger in nagrade.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Tvoj dnevni petminutni trening" },
-      { src: "/screenshots/shot-2.jpg", caption: "Dvoboji v živo s prijatelji" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 iger, za vsako veščino nekaj" },
-      { src: "/screenshots/shot-4.jpg", caption: "Ravni, ki rastejo s tabo" },
-      { src: "/screenshots/shot-5.jpg", caption: "Zbiraj XP in odklepaj dosežke" },
+      { src: "/screenshots/sl/1_hero.jpg", caption: "Tvoj dnevni petminutni trening" },
+      { src: "/screenshots/sl/2_catalog.jpg", caption: "27 iger, za vsako veščino nekaj" },
+      { src: "/screenshots/sl/3_arena.jpg", caption: "Dvoboji v živo s prijatelji" },
+      { src: "/screenshots/sl/4_reward.jpg", caption: "Zbiraj XP in odklepaj dosežke" },
     ],
   },
   features: {
@@ -3289,7 +3264,7 @@ const SL: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 miselnih iger",
+        title: "27 miselnih iger",
         body:
           "Stroopov test, Schultejeve tabele, Miselna matrika, sudoku, anagrami, Ugani čustvo in še veliko drugih. Vsaka igra trenira spomin, pozornost, hitrost, logiko ali čustveno inteligenco. 13 iger je brezplačnih in bodo ostale brezplačne, druge so del paketa Premium.",
       },
@@ -3376,9 +3351,9 @@ const LT: Landing = {
   meta: {
     title: "Brainura – smegenų treniruotė 5 minutes per dieną",
     description:
-      "Treniruokite smegenis penkias minutes per dieną: 26 trumpi žaidimai atminčiai, dėmesiui, mąstymo greičiui ir logikai. 41 kalba, dienos planas, serijos, be reklamų.",
+      "Treniruokite smegenis penkias minutes per dieną: 27 trumpi žaidimai atminčiai, dėmesiui, mąstymo greičiui ir logikai. 41 kalba, dienos planas, serijos, be reklamų.",
   },
-  badge: "26 loginiai žaidimai · Be reklamų",
+  badge: "27 loginiai žaidimai · Be reklamų",
   h1: { before: "Treniruokite smegenis ", nowrap: "5 minutes", accent: " per dieną", after: "." },
   lead:
     "Brainura – tai trumpų loginių žaidimų rinkinys atminčiai, dėmesiui, greičiui ir logikai lavinti. Žaiskite savarankiškai arba meskite iššūkį draugams, sekite dienos planą ir stebėkite, kaip auga jūsų serija. Be reklamų.",
@@ -3396,11 +3371,10 @@ const LT: Landing = {
     title: "Kaip tai atrodo",
     lead: "Žvilgsnis į „Android“ programėlę: dienos treniruotė, Arena, žaidimų katalogas ir apdovanojimai.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Jūsų kasdienė penkių minučių treniruotė" },
-      { src: "/screenshots/shot-2.jpg", caption: "Gyvos dvikovos su draugais" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 žaidimai – kiekvienam įgūdžiui" },
-      { src: "/screenshots/shot-4.jpg", caption: "Lygiai, kurie auga kartu su jumis" },
-      { src: "/screenshots/shot-5.jpg", caption: "Rinkite XP ir atrakinkite pasiekimus" },
+      { src: "/screenshots/lt/1_hero.jpg", caption: "Jūsų kasdienė penkių minučių treniruotė" },
+      { src: "/screenshots/lt/2_catalog.jpg", caption: "27 žaidimai – kiekvienam įgūdžiui" },
+      { src: "/screenshots/lt/3_arena.jpg", caption: "Gyvos dvikovos su draugais" },
+      { src: "/screenshots/lt/4_reward.jpg", caption: "Rinkite XP ir atrakinkite pasiekimus" },
     ],
   },
   features: {
@@ -3411,7 +3385,7 @@ const LT: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 loginiai žaidimai",
+        title: "27 loginiai žaidimai",
         body:
           "Stroopo testas, Šultės lentelės, Atminties matrica, sudoku, anagramos, Atspėk emociją ir daug kitų. Kiekvienas žaidimas lavina atmintį, dėmesį, greitį, logiką arba emocinį intelektą. 13 žaidimų nemokami ir tokie liks, kiti priklauso Premium paketui.",
       },
@@ -3498,9 +3472,9 @@ const LV: Landing = {
   meta: {
     title: "Brainura – smadzeņu treniņš 5 minūtes dienā",
     description:
-      "Trenējiet smadzenes piecas minūtes dienā: 26 īsas spēles atmiņai, uzmanībai, domāšanas ātrumam un loģikai. 41 valoda, dienas plāns, sērijas, bez reklāmām.",
+      "Trenējiet smadzenes piecas minūtes dienā: 27 īsas spēles atmiņai, uzmanībai, domāšanas ātrumam un loģikai. 41 valoda, dienas plāns, sērijas, bez reklāmām.",
   },
-  badge: "26 prāta spēles · Bez reklāmām",
+  badge: "27 prāta spēles · Bez reklāmām",
   h1: { before: "Trenējiet smadzenes ", nowrap: "5 minūtes", accent: " dienā", after: "." },
   lead:
     "Brainura – tā ir īsu prāta spēļu kolekcija atmiņas, uzmanības, ātruma un loģikas attīstīšanai. Spēlējiet vienatnē vai izaiciniet draugus, sekojiet dienas plānam un vērojiet, kā aug jūsu sērija. Bez reklāmām.",
@@ -3518,11 +3492,10 @@ const LV: Landing = {
     title: "Kā tas izskatās",
     lead: "Ieskats Android lietotnē: dienas treniņš, Arēna, spēļu katalogs un apbalvojumi.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Jūsu ikdienas piecu minūšu treniņš" },
-      { src: "/screenshots/shot-2.jpg", caption: "Dzīvi dueļi ar draugiem" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 spēles – katrai prasmei" },
-      { src: "/screenshots/shot-4.jpg", caption: "Līmeņi, kas aug līdz ar jums" },
-      { src: "/screenshots/shot-5.jpg", caption: "Krājiet XP un atbloķējiet sasniegumus" },
+      { src: "/screenshots/lv/1_hero.jpg", caption: "Jūsu ikdienas piecu minūšu treniņš" },
+      { src: "/screenshots/lv/2_catalog.jpg", caption: "27 spēles – katrai prasmei" },
+      { src: "/screenshots/lv/3_arena.jpg", caption: "Dzīvi dueļi ar draugiem" },
+      { src: "/screenshots/lv/4_reward.jpg", caption: "Krājiet XP un atbloķējiet sasniegumus" },
     ],
   },
   features: {
@@ -3533,7 +3506,7 @@ const LV: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 prāta spēles",
+        title: "27 prāta spēles",
         body:
           "Strūpa tests, Šultes tabulas, Atmiņas matrica, sudoku, anagrammas, Atmini emociju un daudzas citas. Katra spēle trenē atmiņu, uzmanību, ātrumu, loģiku vai emocionālo inteliģenci. 13 spēles ir un paliks bezmaksas, pārējās ietilpst Premium.",
       },
@@ -3620,9 +3593,9 @@ const ET: Landing = {
   meta: {
     title: "Brainura – ajutreening 5 minutit päevas",
     description:
-      "Treeni aju viis minutit päevas: 26 lühikest mängu mälule, tähelepanule, mõtlemiskiirusele ja loogikale. 41 keelt, päevaplaan, seeriad, reklaamideta.",
+      "Treeni aju viis minutit päevas: 27 lühikest mängu mälule, tähelepanule, mõtlemiskiirusele ja loogikale. 41 keelt, päevaplaan, seeriad, reklaamideta.",
   },
-  badge: "26 loogikamängu · Reklaamideta",
+  badge: "27 loogikamängu · Reklaamideta",
   h1: { before: "Treeni aju ", nowrap: "5 minutit", accent: " päevas", after: "." },
   lead:
     "Brainura on lühikeste loogikamängude kogu mälu, tähelepanu, kiiruse ja loogika arendamiseks. Mängi üksi või esita sõpradele väljakutse, järgi päevaplaani ja vaata, kuidas su seeria kasvab. Reklaamideta.",
@@ -3640,11 +3613,10 @@ const ET: Landing = {
     title: "Kuidas see välja näeb",
     lead: "Pilk Androidi rakendusse: päevatreening, Areen, mängude kataloog ja auhinnad.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Sinu igapäevane viieminutiline treening" },
-      { src: "/screenshots/shot-2.jpg", caption: "Otseduellid sõpradega" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 mängu – igale oskusele" },
-      { src: "/screenshots/shot-4.jpg", caption: "Tasemed, mis kasvavad koos sinuga" },
-      { src: "/screenshots/shot-5.jpg", caption: "Kogu XP-d ja ava saavutusi" },
+      { src: "/screenshots/et/1_hero.jpg", caption: "Sinu igapäevane viieminutiline treening" },
+      { src: "/screenshots/et/2_catalog.jpg", caption: "27 mängu – igale oskusele" },
+      { src: "/screenshots/et/3_arena.jpg", caption: "Otseduellid sõpradega" },
+      { src: "/screenshots/et/4_reward.jpg", caption: "Kogu XP-d ja ava saavutusi" },
     ],
   },
   features: {
@@ -3655,7 +3627,7 @@ const ET: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 loogikamängu",
+        title: "27 loogikamängu",
         body:
           "Stroopi test, Schulte tabelid, Mälumaatriks, sudoku, anagrammid, Arva emotsioon ja palju muud. Iga mäng treenib mälu, tähelepanu, kiirust, loogikat või emotsionaalset intelligentsust. 13 mängu on ja jäävad tasuta, ülejäänud kuuluvad Premiumi.",
       },
@@ -3742,9 +3714,9 @@ const MS: Landing = {
   meta: {
     title: "Brainura – latihan otak 5 minit sehari",
     description:
-      "Latih otak lima minit sehari: 26 permainan pendek untuk ingatan, tumpuan, kelajuan berfikir dan logik. 41 bahasa, pelan harian, rentetan hari, tanpa iklan.",
+      "Latih otak lima minit sehari: 27 permainan pendek untuk ingatan, tumpuan, kelajuan berfikir dan logik. 41 bahasa, pelan harian, rentetan hari, tanpa iklan.",
   },
-  badge: "26 permainan minda · Tanpa iklan",
+  badge: "27 permainan minda · Tanpa iklan",
   h1: { before: "Latih otak ", nowrap: "5 minit", accent: " sehari", after: "." },
   lead:
     "Brainura ialah koleksi permainan minda yang pendek untuk melatih ingatan, tumpuan, kelajuan dan logik. Main sendiri atau cabar rakan, ikut pelan harian dan lihat rentetan hari anda bertambah. Tanpa iklan.",
@@ -3762,11 +3734,10 @@ const MS: Landing = {
     title: "Rupanya",
     lead: "Sekilas pandang aplikasi Android: latihan harian, Arena, katalog permainan dan ganjaran.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Latihan harian lima minit anda" },
-      { src: "/screenshots/shot-2.jpg", caption: "Duel langsung dengan rakan" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 permainan – untuk setiap kemahiran" },
-      { src: "/screenshots/shot-4.jpg", caption: "Tahap yang berkembang bersama anda" },
-      { src: "/screenshots/shot-5.jpg", caption: "Kumpul XP dan buka pencapaian" },
+      { src: "/screenshots/ms/1_hero.jpg", caption: "Latihan harian lima minit anda" },
+      { src: "/screenshots/ms/2_catalog.jpg", caption: "27 permainan – untuk setiap kemahiran" },
+      { src: "/screenshots/ms/3_arena.jpg", caption: "Duel langsung dengan rakan" },
+      { src: "/screenshots/ms/4_reward.jpg", caption: "Kumpul XP dan buka pencapaian" },
     ],
   },
   features: {
@@ -3777,7 +3748,7 @@ const MS: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 permainan minda",
+        title: "27 permainan minda",
         body:
           "Ujian Stroop, Jadual Schulte, Matriks Minda, sudoku, anagram, Teka Emosi dan banyak lagi. Setiap permainan melatih ingatan, tumpuan, kelajuan, logik atau kecerdasan emosi. 13 permainan percuma selamanya, selebihnya dalam Premium.",
       },
@@ -3861,14 +3832,14 @@ const MS: Landing = {
   },
 };
 // العربية (05.12.2026): في التطبيق بالعربية 21 لعبة من 26 (ألعاب الحروف والقراءة مخفية للكتابة المتصلة)، منها 11 مجانية.
-// الصور الحالية بالإنجليزية (public/screenshots/shot-*.jpg) — لقطات عربية لاحقًا (capture_web.py --lang ar).
+// Скриншоты — арабский набор стора (public/screenshots/ar/, 11.12.2026).
 const AR: Landing = {
   meta: {
     title: "Brainura – تمارين للعقل 5 دقائق يوميًا",
     description:
       "درّب عقلك خمس دقائق يوميًا: ألعاب ذكاء قصيرة للذاكرة والتركيز وسرعة التفكير والمنطق. 41 لغة، خطة يومية، سلسلة أيام، بلا إعلانات.",
   },
-  badge: "21 لعبة ذكاء بالعربية · بلا إعلانات",
+  badge: "22 لعبة ذكاء بالعربية · بلا إعلانات",
   h1: { before: "درّب عقلك ", nowrap: "5 دقائق", accent: " يوميًا", after: "." },
   lead:
     "Brainura مجموعة من ألعاب الذكاء القصيرة لتدريب الذاكرة والتركيز والسرعة والمنطق. العب وحدك أو تحدَّ أصدقاءك، واتبع الخطة اليومية، وشاهد سلسلة أيامك تكبر. بلا إعلانات.",
@@ -3886,11 +3857,10 @@ const AR: Landing = {
     title: "كيف يبدو التطبيق",
     lead: "لمحة سريعة عن تطبيق Android: التمرين اليومي، والساحة، وقائمة الألعاب، والمكافآت.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "تمرينك اليومي في خمس دقائق" },
-      { src: "/screenshots/shot-2.jpg", caption: "مبارزة مباشرة مع صديق" },
-      { src: "/screenshots/shot-3.jpg", caption: "ألعاب لكل مهارة" },
-      { src: "/screenshots/shot-4.jpg", caption: "مستويات تنمو معك" },
-      { src: "/screenshots/shot-5.jpg", caption: "اجمع نقاط الخبرة وافتح الإنجازات" },
+      { src: "/screenshots/ar/1_hero.jpg", caption: "تمرينك اليومي في خمس دقائق" },
+      { src: "/screenshots/ar/2_catalog.jpg", caption: "ألعاب لكل مهارة" },
+      { src: "/screenshots/ar/3_arena.jpg", caption: "مبارزة مباشرة مع صديق" },
+      { src: "/screenshots/ar/4_reward.jpg", caption: "اجمع نقاط الخبرة وافتح الإنجازات" },
     ],
   },
   features: {
@@ -3901,7 +3871,7 @@ const AR: Landing = {
     items: [
       {
         icon: "brain",
-        title: "21 لعبة ذكاء بالعربية",
+        title: "22 لعبة ذكاء بالعربية",
         body:
           "اختبار ستروب، وجداول شولته، ومصفوفة الذهن، والسودوكو، والتقاطع الحسابي، وخمّن الشعور وغيرها. كل لعبة تدرّب الذاكرة أو التركيز أو السرعة أو المنطق أو الذكاء العاطفي. 11 لعبة مجانية إلى الأبد، والباقي في Premium.",
       },
@@ -3985,15 +3955,15 @@ const AR: Landing = {
   },
 };
 
-// Filipino (05.12.2026): 26 na laro sa app, 13 libre. Mga pangalan ng laro mula sa exercise_names/fil.dart.
-// Ingles pa ang mga screenshot (public/screenshots/shot-*.jpg) — Filipino na kuha mamaya (capture_web.py --lang fil).
+// Filipino (05.12.2026): 27 na laro sa app (+Duet, 11.12), 13 libre magpakailanman. Mga pangalan ng laro mula sa exercise_names/fil.dart.
+// Mga screenshot — Filipino na set ng store (public/screenshots/fil/, 11.12.2026).
 const FIL: Landing = {
   meta: {
     title: "Brainura – brain training 5 minuto sa isang araw",
     description:
-      "Sanayin ang utak limang minuto sa isang araw: 26 na maiikling laro para sa memorya, focus, bilis ng pag-iisip at lohika. 41 wika, daily plan, streak, walang ads.",
+      "Sanayin ang utak limang minuto sa isang araw: 27 na maiikling laro para sa memorya, focus, bilis ng pag-iisip at lohika. 41 wika, daily plan, streak, walang ads.",
   },
-  badge: "26 na brain games · Walang ads",
+  badge: "27 na brain games · Walang ads",
   h1: { before: "Sanayin ang utak ", nowrap: "5 minuto", accent: " sa isang araw", after: "." },
   lead:
     "Ang Brainura ay koleksyon ng maiikling brain games para sanayin ang memorya, focus, bilis at lohika. Maglaro nang mag-isa o hamunin ang kaibigan, sundan ang daily plan at panoorin ang paghaba ng streak mo. Walang ads.",
@@ -4011,11 +3981,10 @@ const FIL: Landing = {
     title: "Ganito ang itsura",
     lead: "Silip sa Android app: daily workout, Arena, katalogo ng mga laro at mga gantimpala.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "Ang limang minutong daily workout mo" },
-      { src: "/screenshots/shot-2.jpg", caption: "Live na duel kasama ang kaibigan" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 na laro – para sa bawat kakayahan" },
-      { src: "/screenshots/shot-4.jpg", caption: "Mga level na sumasabay sa iyo" },
-      { src: "/screenshots/shot-5.jpg", caption: "Mag-ipon ng XP at mag-unlock ng achievements" },
+      { src: "/screenshots/fil/1_hero.jpg", caption: "Ang limang minutong daily workout mo" },
+      { src: "/screenshots/fil/2_catalog.jpg", caption: "27 na laro – para sa bawat kakayahan" },
+      { src: "/screenshots/fil/3_arena.jpg", caption: "Live na duel kasama ang kaibigan" },
+      { src: "/screenshots/fil/4_reward.jpg", caption: "Mag-ipon ng XP at mag-unlock ng achievements" },
     ],
   },
   features: {
@@ -4026,7 +3995,7 @@ const FIL: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 na brain games",
+        title: "27 na brain games",
         body:
           "Stroop Test, Schulte Table, Matrix ng Memorya, sudoku, anagram, Hulaan ang Emosyon at marami pa. Bawat laro ay nagsasanay ng memorya, focus, bilis, lohika o emotional intelligence. 13 laro ang libre habambuhay, ang iba ay nasa Premium.",
       },
@@ -4110,14 +4079,14 @@ const FIL: Landing = {
   },
 };
 // Català (05.12.2026): 26 jocs a l'app, 13 gratuïts. Noms dels jocs d'exercise_names/ca.dart.
-// Les captures encara són en anglès (public/screenshots/shot-*.jpg) — captures en català més endavant (capture_web.py --lang ca).
+// Скриншоты — каталанский набор стора (public/screenshots/ca/, 11.12.2026).
 const CA: Landing = {
   meta: {
     title: "Brainura – entrenament mental de 5 minuts al dia",
     description:
-      "Entrena el cervell cinc minuts al dia: 26 jocs curts per a la memòria, l'atenció, la rapidesa mental i la lògica. 41 idiomes, pla diari, ratxes, sense anuncis.",
+      "Entrena el cervell cinc minuts al dia: 27 jocs curts per a la memòria, l'atenció, la rapidesa mental i la lògica. 41 idiomes, pla diari, ratxes, sense anuncis.",
   },
-  badge: "26 jocs per a la ment · Sense anuncis",
+  badge: "27 jocs per a la ment · Sense anuncis",
   h1: { before: "Entrena el cervell ", nowrap: "5 minuts", accent: " al dia", after: "." },
   lead:
     "Brainura és una col·lecció de jocs curts per entrenar la memòria, l'atenció, la rapidesa i la lògica. Juga sol o repta els amics, segueix el pla diari i mira com creix la teva ratxa. Sense anuncis.",
@@ -4135,11 +4104,10 @@ const CA: Landing = {
     title: "Com és",
     lead: "Un cop d'ull a l'app d'Android: entrenament diari, Arena, catàleg de jocs i recompenses.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "El teu entrenament diari de cinc minuts" },
-      { src: "/screenshots/shot-2.jpg", caption: "Duels en directe amb amics" },
-      { src: "/screenshots/shot-3.jpg", caption: "26 jocs – per a cada habilitat" },
-      { src: "/screenshots/shot-4.jpg", caption: "Nivells que creixen amb tu" },
-      { src: "/screenshots/shot-5.jpg", caption: "Guanya XP i desbloqueja assoliments" },
+      { src: "/screenshots/ca/1_hero.jpg", caption: "El teu entrenament diari de cinc minuts" },
+      { src: "/screenshots/ca/2_catalog.jpg", caption: "27 jocs – per a cada habilitat" },
+      { src: "/screenshots/ca/3_arena.jpg", caption: "Duels en directe amb amics" },
+      { src: "/screenshots/ca/4_reward.jpg", caption: "Guanya XP i desbloqueja assoliments" },
     ],
   },
   features: {
@@ -4150,7 +4118,7 @@ const CA: Landing = {
     items: [
       {
         icon: "brain",
-        title: "26 jocs per a la ment",
+        title: "27 jocs per a la ment",
         body:
           "Test de Stroop, Taules de Schulte, Matriu mental, sudoku, anagrames, Endevina l'emoció i molts més. Cada joc entrena la memòria, l'atenció, la rapidesa, la lògica o la intel·ligència emocional. 13 jocs són gratuïts per sempre, la resta són a Premium.",
       },
@@ -4234,14 +4202,14 @@ const CA: Landing = {
   },
 };
 // עברית (05.12.2026): באפליקציה בעברית 24 משחקים מתוך 26 (טקסט מוסתר וטקסט מעורבב מוסתרים לתמיד), 13 מהם בחינם.
-// צילומי המסך עדיין באנגלית (public/screenshots/shot-*.jpg) — צילומים בעברית בהמשך (capture_web.py --lang he).
+// Скриншоты — набор стора на иврите (public/screenshots/he/, 11.12.2026).
 const HE: Landing = {
   meta: {
     title: "Brainura – אימון מוח של 5 דקות ביום",
     description:
-      "אימון מוח חמש דקות ביום: 24 משחקים קצרים לזיכרון, לקשב, למהירות חשיבה ולהיגיון. 41 שפות, תוכנית יומית, רצפים, בלי פרסומות.",
+      "אימון מוח חמש דקות ביום: 25 משחקים קצריםלזיכרון, לקשב, למהירות חשיבה ולהיגיון. 41 שפות, תוכנית יומית, רצפים, בלי פרסומות.",
   },
-  badge: "24 משחקי חשיבה · בלי פרסומות",
+  badge: "25 משחקי חשיבה · בלי פרסומות",
   h1: { before: "אימון מוח של ", nowrap: "5 דקות", accent: " ביום", after: "." },
   lead:
     "Brainura היא אוסף של משחקי חשיבה קצרים לאימון הזיכרון, הקשב, המהירות וההיגיון. אפשר לשחק לבד או לאתגר חברים, לעקוב אחרי התוכנית היומית ולראות את הרצף גדל. בלי פרסומות.",
@@ -4259,11 +4227,10 @@ const HE: Landing = {
     title: "ככה זה נראה",
     lead: "הצצה לאפליקציית Android: אימון יומי, הזירה, קטלוג המשחקים והפרסים.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "האימון היומי של חמש דקות" },
-      { src: "/screenshots/shot-2.jpg", caption: "דו-קרב חי עם חברים" },
-      { src: "/screenshots/shot-3.jpg", caption: "משחקים לכל מיומנות" },
-      { src: "/screenshots/shot-4.jpg", caption: "רמות שגדלות איתך" },
-      { src: "/screenshots/shot-5.jpg", caption: "צוברים XP ופותחים הישגים" },
+      { src: "/screenshots/he/1_hero.jpg", caption: "האימון היומי של חמש דקות" },
+      { src: "/screenshots/he/2_catalog.jpg", caption: "משחקים לכל מיומנות" },
+      { src: "/screenshots/he/3_arena.jpg", caption: "דו-קרב חי עם חברים" },
+      { src: "/screenshots/he/4_reward.jpg", caption: "צוברים XP ופותחים הישגים" },
     ],
   },
   features: {
@@ -4274,7 +4241,7 @@ const HE: Landing = {
     items: [
       {
         icon: "brain",
-        title: "24 משחקי חשיבה",
+        title: "25 משחקי חשיבה",
         body:
           "מבחן סטרופ, טבלאות שולטה, מטריצת זיכרון, סודוקו, אנגרמות, נחשו את הרגש ועוד. כל משחק מאמן זיכרון, קשב, מהירות, היגיון או אינטליגנציה רגשית. 13 משחקים בחינם לתמיד, השאר ב-Premium.",
       },
@@ -4363,9 +4330,9 @@ const FA: Landing = {
   meta: {
     title: "Brainura – تمرین ذهن روزی 5 دقیقه",
     description:
-      "ذهنتان را روزی پنج دقیقه تمرین دهید: 21 بازی کوتاه برای حافظه، تمرکز، سرعت فکر و منطق. 41 زبان، برنامه‌ی روزانه، زنجیره‌ی روزها، بدون تبلیغ.",
+      "ذهنتان را روزی پنج دقیقه تمرین دهید: 22 بازی کوتاه برای حافظه، تمرکز، سرعت فکر و منطق. 41 زبان، برنامه‌ی روزانه، زنجیره‌ی روزها، بدون تبلیغ.",
   },
-  badge: "21 بازی فکری · بدون تبلیغ",
+  badge: "22 بازی فکری · بدون تبلیغ",
   h1: { before: "تمرین ذهن ", nowrap: "5 دقیقه", accent: " در روز", after: "." },
   lead:
     "Brainura مجموعه‌ای از بازی‌های فکری کوتاه برای تمرین حافظه، تمرکز، سرعت و منطق است. تنها بازی کنید یا دوستانتان را به چالش بکشید، برنامه‌ی روزانه را دنبال کنید و ببینید زنجیره‌ی روزهایتان بلندتر می‌شود. بدون تبلیغ.",
@@ -4383,11 +4350,10 @@ const FA: Landing = {
     title: "این‌طور است",
     lead: "نگاهی به اپلیکیشن Android: تمرین روزانه، میدان، فهرست بازی‌ها و جایزه‌ها.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "تمرین روزانه‌ی پنج‌دقیقه‌ای شما" },
-      { src: "/screenshots/shot-2.jpg", caption: "رقابت زنده با دوستان" },
-      { src: "/screenshots/shot-3.jpg", caption: "بازی‌هایی برای هر مهارت" },
-      { src: "/screenshots/shot-4.jpg", caption: "سطح‌هایی که با شما رشد می‌کنند" },
-      { src: "/screenshots/shot-5.jpg", caption: "امتیاز جمع کنید و دستاورد باز کنید" },
+      { src: "/screenshots/fa/1_hero.jpg", caption: "تمرین روزانه‌ی پنج‌دقیقه‌ای شما" },
+      { src: "/screenshots/fa/2_catalog.jpg", caption: "بازی‌هایی برای هر مهارت" },
+      { src: "/screenshots/fa/3_arena.jpg", caption: "رقابت زنده با دوستان" },
+      { src: "/screenshots/fa/4_reward.jpg", caption: "امتیاز جمع کنید و دستاورد باز کنید" },
     ],
   },
   features: {
@@ -4398,7 +4364,7 @@ const FA: Landing = {
     items: [
       {
         icon: "brain",
-        title: "21 بازی فکری",
+        title: "22 بازی فکری",
         body:
           "«تست استروپ»، «جدول‌های شولته»، «ماتریس ذهن»، سودوکو، «تشخیص احساس» و بازی‌های دیگر. هر بازی حافظه، تمرکز، سرعت، منطق یا هوش هیجانی را تمرین می‌دهد. 11 بازی برای همیشه رایگان است و بقیه در Premium.",
       },
@@ -4487,9 +4453,9 @@ const UR: Landing = {
   meta: {
     title: "Brainura – روزانہ 5 منٹ دماغی ورزش",
     description:
-      "روزانہ پانچ منٹ دماغ کی ورزش: یادداشت، توجہ، سوچ کی رفتار اور منطق کے 21 مختصر گیمز۔ 41 زبانیں، روزانہ پروگرام، اسٹریک، اشتہارات کے بغیر۔",
+      "روزانہ پانچ منٹ دماغ کی ورزش: یادداشت، توجہ، سوچ کی رفتار اور منطق کے 22 مختصر گیمز۔ 41 زبانیں، روزانہ پروگرام، اسٹریک، اشتہارات کے بغیر۔",
   },
-  badge: "21 دماغی کھیل · اشتہارات کے بغیر",
+  badge: "22 دماغی کھیل · اشتہارات کے بغیر",
   h1: { before: "دماغی ورزش، ", nowrap: "5 منٹ", accent: " روزانہ", after: "۔" },
   lead:
     "Brainura یادداشت، توجہ، رفتار اور منطق کی ورزش کے لیے مختصر دماغی کھیلوں کا مجموعہ ہے۔ اکیلے کھیلیں یا دوستوں کو چیلنج دیں، روزانہ پروگرام پر چلیں اور اپنی اسٹریک بڑھتی دیکھیں۔ اشتہارات کے بغیر۔",
@@ -4507,11 +4473,10 @@ const UR: Landing = {
     title: "یہ ایسا دکھتا ہے",
     lead: "Android ایپ کی ایک جھلک: روزانہ ورزش، ارینا، گیمز کی فہرست اور انعامات۔",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "آپ کی روزانہ پانچ منٹ کی ورزش" },
-      { src: "/screenshots/shot-2.jpg", caption: "دوستوں سے براہِ راست مقابلہ" },
-      { src: "/screenshots/shot-3.jpg", caption: "ہر مہارت کے لیے گیمز" },
-      { src: "/screenshots/shot-4.jpg", caption: "لیولز جو آپ کے ساتھ بڑھتے ہیں" },
-      { src: "/screenshots/shot-5.jpg", caption: "پوائنٹس جمع کریں، کامیابیاں کھولیں" },
+      { src: "/screenshots/ur/1_hero.jpg", caption: "آپ کی روزانہ پانچ منٹ کی ورزش" },
+      { src: "/screenshots/ur/2_catalog.jpg", caption: "ہر مہارت کے لیے گیمز" },
+      { src: "/screenshots/ur/3_arena.jpg", caption: "دوستوں سے براہِ راست مقابلہ" },
+      { src: "/screenshots/ur/4_reward.jpg", caption: "پوائنٹس جمع کریں، کامیابیاں کھولیں" },
     ],
   },
   features: {
@@ -4522,7 +4487,7 @@ const UR: Landing = {
     items: [
       {
         icon: "brain",
-        title: "21 دماغی کھیل",
+        title: "22 دماغی کھیل",
         body:
           "«اسٹروپ ٹیسٹ»، «شلٹے ٹیبل»، «میموری میٹرکس»، سڈوکو، «جذبہ پہچانیں» اور بہت کچھ۔ ہر گیم یادداشت، توجہ، رفتار، منطق یا جذباتی ذہانت کی ورزش کرواتا ہے۔ 11 گیمز ہمیشہ مفت ہیں، باقی پریمیم میں۔",
       },
@@ -4611,9 +4576,9 @@ const HI: Landing = {
   meta: {
     title: "Brainura – रोज़ 5 मिनट की ब्रेन ट्रेनिंग",
     description:
-      "रोज़ पाँच मिनट दिमाग़ की कसरत: याददाश्त, ध्यान, सोचने की गति और तर्क के 21 छोटे गेम। 41 भाषाएँ, रोज़ का प्लान, स्ट्रीक, बिना विज्ञापन।",
+      "रोज़ पाँच मिनट दिमाग़ की कसरत: याददाश्त, ध्यान, सोचने की गति और तर्क के 22 छोटे गेम। 41भाषाएँ, रोज़ का प्लान, स्ट्रीक, बिना विज्ञापन।",
   },
-  badge: "21 ब्रेन गेम · बिना विज्ञापन",
+  badge: "22 ब्रेन गेम · बिना विज्ञापन",
   h1: { before: "ब्रेन ट्रेनिंग, ", nowrap: "5 मिनट", accent: " रोज़", after: "।" },
   lead:
     "Brainura याददाश्त, ध्यान, गति और तर्क की कसरत के लिए छोटे ब्रेन गेम का संग्रह है। अकेले खेलें या दोस्तों को चुनौती दें, रोज़ के प्लान पर चलें और अपनी स्ट्रीक बढ़ती देखें। बिना विज्ञापन।",
@@ -4631,11 +4596,10 @@ const HI: Landing = {
     title: "ऐसा दिखता है",
     lead: "Android ऐप की एक झलक: रोज़ की ट्रेनिंग, एरीना, गेम की सूची और इनाम।",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "आपकी रोज़ की पाँच मिनट की ट्रेनिंग" },
-      { src: "/screenshots/shot-2.jpg", caption: "दोस्तों से लाइव मुक़ाबला" },
-      { src: "/screenshots/shot-3.jpg", caption: "हर कौशल के लिए गेम" },
-      { src: "/screenshots/shot-4.jpg", caption: "लेवल जो आपके साथ बढ़ते हैं" },
-      { src: "/screenshots/shot-5.jpg", caption: "पॉइंट जमा करें, उपलब्धियाँ खोलें" },
+      { src: "/screenshots/hi/1_hero.jpg", caption: "आपकी रोज़ की पाँच मिनट की ट्रेनिंग" },
+      { src: "/screenshots/hi/2_catalog.jpg", caption: "हर कौशल के लिए गेम" },
+      { src: "/screenshots/hi/3_arena.jpg", caption: "दोस्तों से लाइव मुक़ाबला" },
+      { src: "/screenshots/hi/4_reward.jpg", caption: "पॉइंट जमा करें, उपलब्धियाँ खोलें" },
     ],
   },
   features: {
@@ -4646,7 +4610,7 @@ const HI: Landing = {
     items: [
       {
         icon: "brain",
-        title: "21 ब्रेन गेम",
+        title: "22 ब्रेन गेम",
         body:
           "«स्ट्रूप टेस्ट», «शुल्टे टेबल», «मेमोरी मैट्रिक्स», सुडोकू, «भावना पहचानें» और बहुत कुछ। हर गेम याददाश्त, ध्यान, गति, तर्क या भावनात्मक बुद्धि की कसरत कराता है। 11 गेम हमेशा मुफ़्त हैं, बाक़ी Premium में।",
       },
@@ -4735,9 +4699,9 @@ const MR: Landing = {
   meta: {
     title: "Brainura – रोज 5 मिनिटांचे ब्रेन ट्रेनिंग",
     description:
-      "रोज पाच मिनिटे मेंदूचा व्यायाम: स्मरणशक्ती, लक्ष, विचारांचा वेग आणि तर्क यांचे 21 छोटे गेम. 41 भाषा, रोजची योजना, स्ट्रीक, जाहिरातींशिवाय.",
+      "रोज पाच मिनिटे मेंदूचा व्यायाम: स्मरणशक्ती, लक्ष, विचारांचा वेग आणि तर्क यांचे 22 छोटे गेम. 41भाषा, रोजची योजना, स्ट्रीक, जाहिरातींशिवाय.",
   },
-  badge: "21 मेंदूचे खेळ · जाहिरातींशिवाय",
+  badge: "22 मेंदूचे खेळ · जाहिरातींशिवाय",
   h1: { before: "ब्रेन ट्रेनिंग, ", nowrap: "5 मिनिटे", accent: " रोज", after: "." },
   lead:
     "Brainura हा स्मरणशक्ती, लक्ष, वेग आणि तर्क यांच्या व्यायामासाठी छोट्या मेंदूच्या खेळांचा संग्रह आहे. एकटे खेळा किंवा मित्रांना आव्हान द्या, रोजच्या योजनेनुसार चला आणि तुमची स्ट्रीक वाढताना पाहा. जाहिरातींशिवाय.",
@@ -4755,11 +4719,10 @@ const MR: Landing = {
     title: "असे दिसते",
     lead: "Android ॲपची एक झलक: रोजचे ट्रेनिंग, अरेना, गेमची यादी आणि बक्षिसे.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "तुमचे रोजचे पाच मिनिटांचे ट्रेनिंग" },
-      { src: "/screenshots/shot-2.jpg", caption: "मित्रांशी थेट सामना" },
-      { src: "/screenshots/shot-3.jpg", caption: "प्रत्येक कौशल्यासाठी गेम" },
-      { src: "/screenshots/shot-4.jpg", caption: "तुमच्यासोबत वाढणारे लेव्हल" },
-      { src: "/screenshots/shot-5.jpg", caption: "गुण मिळवा, यश अनलॉक करा" },
+      { src: "/screenshots/mr/1_hero.jpg", caption: "तुमचे रोजचे पाच मिनिटांचे ट्रेनिंग" },
+      { src: "/screenshots/mr/2_catalog.jpg", caption: "प्रत्येक कौशल्यासाठी गेम" },
+      { src: "/screenshots/mr/3_arena.jpg", caption: "मित्रांशी थेट सामना" },
+      { src: "/screenshots/mr/4_reward.jpg", caption: "गुण मिळवा, यश अनलॉक करा" },
     ],
   },
   features: {
@@ -4770,7 +4733,7 @@ const MR: Landing = {
     items: [
       {
         icon: "brain",
-        title: "21 मेंदूचे खेळ",
+        title: "22 मेंदूचे खेळ",
         body:
           "«स्ट्रूप टेस्ट», «शुल्टे टेबल», «मेमरी मॅट्रिक्स», सुडोकू, «भावना ओळखा» आणि बरेच काही. प्रत्येक गेम स्मरणशक्ती, लक्ष, वेग, तर्क किंवा भावनिक बुद्धिमत्तेचा व्यायाम करतो. 11 गेम कायम मोफत आहेत, बाकी Premium मध्ये.",
       },
@@ -4859,9 +4822,9 @@ const NE: Landing = {
   meta: {
     title: "Brainura – दिनको 5 मिनेट ब्रेन ट्रेनिङ",
     description:
-      "दिनको पाँच मिनेट दिमागको व्यायाम: स्मरण शक्ति, ध्यान, सोचको गति र तर्कका 21 छोटा गेम। 41 भाषा, दैनिक योजना, स्ट्रिक, विज्ञापनबिना।",
+      "दिनको पाँच मिनेट दिमागको व्यायाम: स्मरण शक्ति, ध्यान, सोचको गति र तर्कका 22 छोटा गेम। 41भाषा, दैनिक योजना, स्ट्रिक, विज्ञापनबिना।",
   },
-  badge: "21 दिमागी खेल · विज्ञापनबिना",
+  badge: "22 दिमागी खेल · विज्ञापनबिना",
   h1: { before: "ब्रेन ट्रेनिङ, ", nowrap: "5 मिनेट", accent: " दिनमा", after: "।" },
   lead:
     "Brainura स्मरण शक्ति, ध्यान, गति र तर्कको व्यायामका लागि छोटा दिमागी खेलहरूको सङ्ग्रह हो। एक्लै खेल्नुहोस् वा साथीहरूलाई चुनौती दिनुहोस्, दैनिक योजना पछ्याउनुहोस् र आफ्नो स्ट्रिक बढेको हेर्नुहोस्। विज्ञापनबिना।",
@@ -4879,11 +4842,10 @@ const NE: Landing = {
     title: "यस्तो देखिन्छ",
     lead: "Android एपको एक झलक: दैनिक अभ्यास, एरिना, गेमको सूची र पुरस्कार।",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "तपाईंको दैनिक पाँच मिनेटको अभ्यास" },
-      { src: "/screenshots/shot-2.jpg", caption: "साथीहरूसँग प्रत्यक्ष प्रतिस्पर्धा" },
-      { src: "/screenshots/shot-3.jpg", caption: "हरेक सीपका लागि गेम" },
-      { src: "/screenshots/shot-4.jpg", caption: "तपाईंसँगै बढ्ने लेभल" },
-      { src: "/screenshots/shot-5.jpg", caption: "अङ्क जम्मा गर्नुहोस्, उपलब्धि खोल्नुहोस्" },
+      { src: "/screenshots/ne/1_hero.jpg", caption: "तपाईंको दैनिक पाँच मिनेटको अभ्यास" },
+      { src: "/screenshots/ne/2_catalog.jpg", caption: "हरेक सीपका लागि गेम" },
+      { src: "/screenshots/ne/3_arena.jpg", caption: "साथीहरूसँग प्रत्यक्ष प्रतिस्पर्धा" },
+      { src: "/screenshots/ne/4_reward.jpg", caption: "अङ्क जम्मा गर्नुहोस्, उपलब्धि खोल्नुहोस्" },
     ],
   },
   features: {
@@ -4894,7 +4856,7 @@ const NE: Landing = {
     items: [
       {
         icon: "brain",
-        title: "21 दिमागी खेल",
+        title: "22 दिमागी खेल",
         body:
           "«स्ट्रुप टेस्ट», «शुल्टे तालिका», «मेमोरी म्याट्रिक्स», सुडोकु, «भावना पहिचान» र अरू धेरै। हरेक गेमले स्मरण शक्ति, ध्यान, गति, तर्क वा भावनात्मक बुद्धिको अभ्यास गराउँछ। 11 गेम सधैं नि:शुल्क छन्, बाँकी Premium मा।",
       },
@@ -4983,9 +4945,9 @@ const BN: Landing = {
   meta: {
     title: "Brainura – দিনে 5 মিনিটের ব্রেন ট্রেনিং",
     description:
-      "দিনে পাঁচ মিনিট মস্তিষ্কের ব্যায়াম: স্মৃতি, মনোযোগ, চিন্তার গতি আর যুক্তির 21টি ছোট গেম। 41টি ভাষা, দৈনিক পরিকল্পনা, স্ট্রিক, বিজ্ঞাপন ছাড়া।",
+      "দিনে পাঁচ মিনিট মস্তিষ্কের ব্যায়াম: স্মৃতি, মনোযোগ, চিন্তার গতি আর যুক্তির 22টি ছোট গেম। 41টি ভাষা, দৈনিক পরিকল্পনা, স্ট্রিক, বিজ্ঞাপন ছাড়া।",
   },
-  badge: "21টি বুদ্ধির খেলা · বিজ্ঞাপন ছাড়া",
+  badge: "22টি বুদ্ধির খেলা · বিজ্ঞাপন ছাড়া",
   h1: { before: "ব্রেন ট্রেনিং, ", nowrap: "5 মিনিট", accent: " প্রতিদিন", after: "।" },
   lead:
     "Brainura স্মৃতি, মনোযোগ, গতি আর যুক্তির ব্যায়ামের জন্য ছোট বুদ্ধির খেলার সংগ্রহ। একা খেলুন বা বন্ধুদের চ্যালেঞ্জ দিন, দৈনিক পরিকল্পনা মেনে চলুন আর আপনার স্ট্রিক বাড়তে দেখুন। বিজ্ঞাপন ছাড়া।",
@@ -5003,11 +4965,10 @@ const BN: Landing = {
     title: "দেখতে এমন",
     lead: "Android অ্যাপের এক ঝলক: দৈনিক ট্রেনিং, এরিনা, গেমের তালিকা আর পুরস্কার।",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "আপনার দৈনিক পাঁচ মিনিটের ট্রেনিং" },
-      { src: "/screenshots/shot-2.jpg", caption: "বন্ধুদের সঙ্গে সরাসরি প্রতিযোগিতা" },
-      { src: "/screenshots/shot-3.jpg", caption: "প্রতিটি দক্ষতার জন্য গেম" },
-      { src: "/screenshots/shot-4.jpg", caption: "আপনার সঙ্গে বাড়তে থাকা লেভেল" },
-      { src: "/screenshots/shot-5.jpg", caption: "পয়েন্ট জমান, অর্জন খুলুন" },
+      { src: "/screenshots/bn/1_hero.jpg", caption: "আপনার দৈনিক পাঁচ মিনিটের ট্রেনিং" },
+      { src: "/screenshots/bn/2_catalog.jpg", caption: "প্রতিটি দক্ষতার জন্য গেম" },
+      { src: "/screenshots/bn/3_arena.jpg", caption: "বন্ধুদের সঙ্গে সরাসরি প্রতিযোগিতা" },
+      { src: "/screenshots/bn/4_reward.jpg", caption: "পয়েন্ট জমান, অর্জন খুলুন" },
     ],
   },
   features: {
@@ -5018,7 +4979,7 @@ const BN: Landing = {
     items: [
       {
         icon: "brain",
-        title: "21টি বুদ্ধির খেলা",
+        title: "22টি বুদ্ধির খেলা",
         body:
           "«স্ট্রুপ টেস্ট», «শুল্টে টেবিল», «মেমোরি ম্যাট্রিক্স», সুডোকু, «আবেগ চিনুন» আর আরও অনেক কিছু। প্রতিটি গেম স্মৃতি, মনোযোগ, গতি, যুক্তি বা আবেগীয় বুদ্ধিমত্তার ব্যায়াম করায়। 11টি গেম সবসময় বিনামূল্যে, বাকিগুলো Premium-এ।",
       },
@@ -5107,9 +5068,9 @@ const TA: Landing = {
   meta: {
     title: "Brainura – நாளொன்றுக்கு 5 நிமிட மூளைப் பயிற்சி",
     description:
-      "நாளொன்றுக்கு ஐந்து நிமிட மூளைப் பயிற்சி: நினைவு, கவனம், சிந்தனை வேகம், தர்க்கம் ஆகியவற்றுக்கான 21 சிறிய விளையாட்டுகள். 41 மொழிகள், தினசரித் திட்டம், தொடர்நாட்கள், விளம்பரமின்றி.",
+      "நாளொன்றுக்கு ஐந்து நிமிட மூளைப் பயிற்சி: நினைவு, கவனம், சிந்தனை வேகம், தர்க்கம் ஆகியவற்றுக்கான 22 சிறிய விளையாட்டுகள். 41 மொழிகள், தினசரித் திட்டம், தொடர்நாட்கள், விளம்பரமின்றி.",
   },
-  badge: "21 மூளை விளையாட்டுகள் · விளம்பரமின்றி",
+  badge: "22 மூளை விளையாட்டுகள் · விளம்பரமின்றி",
   h1: { before: "மூளைப் பயிற்சி, ", nowrap: "5 நிமிடம்", accent: " தினமும்", after: "." },
   lead:
     "Brainura என்பது நினைவு, கவனம், வேகம், தர்க்கம் ஆகியவற்றைப் பயிற்றுவிக்கும் சிறிய மூளை விளையாட்டுகளின் தொகுப்பு. தனியாக விளையாடுங்கள் அல்லது நண்பர்களுக்குச் சவால் விடுங்கள், தினசரித் திட்டத்தைப் பின்பற்றுங்கள், உங்கள் தொடர்நாட்கள் வளர்வதைப் பாருங்கள். விளம்பரமின்றி.",
@@ -5127,11 +5088,10 @@ const TA: Landing = {
     title: "இப்படித் தோன்றும்",
     lead: "Android செயலியின் ஒரு பார்வை: தினசரிப் பயிற்சி, அரங்கம், விளையாட்டுப் பட்டியல், வெகுமதிகள்.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "உங்கள் தினசரி ஐந்து நிமிடப் பயிற்சி" },
-      { src: "/screenshots/shot-2.jpg", caption: "நண்பர்களுடன் நேரடிப் போட்டி" },
-      { src: "/screenshots/shot-3.jpg", caption: "ஒவ்வொரு திறனுக்கும் விளையாட்டுகள்" },
-      { src: "/screenshots/shot-4.jpg", caption: "உங்களுடன் வளரும் நிலைகள்" },
-      { src: "/screenshots/shot-5.jpg", caption: "புள்ளிகளைச் சேருங்கள், சாதனைகளைத் திறவுங்கள்" },
+      { src: "/screenshots/ta/1_hero.jpg", caption: "உங்கள் தினசரி ஐந்து நிமிடப் பயிற்சி" },
+      { src: "/screenshots/ta/2_catalog.jpg", caption: "ஒவ்வொரு திறனுக்கும் விளையாட்டுகள்" },
+      { src: "/screenshots/ta/3_arena.jpg", caption: "நண்பர்களுடன் நேரடிப் போட்டி" },
+      { src: "/screenshots/ta/4_reward.jpg", caption: "புள்ளிகளைச் சேருங்கள், சாதனைகளைத் திறவுங்கள்" },
     ],
   },
   features: {
@@ -5142,7 +5102,7 @@ const TA: Landing = {
     items: [
       {
         icon: "brain",
-        title: "21 மூளை விளையாட்டுகள்",
+        title: "22 மூளை விளையாட்டுகள்",
         body:
           "«ஸ்ட்ரூப் சோதனை», «ஷுல்ட் அட்டவணை», «நினைவுக் கட்டம்», சுடோகு, «உணர்ச்சியைக் கண்டுபிடி» மற்றும் பல. ஒவ்வொரு விளையாட்டும் நினைவு, கவனம், வேகம், தர்க்கம் அல்லது உணர்ச்சி நுண்ணறிவைப் பயிற்றுவிக்கிறது. 11 விளையாட்டுகள் எப்போதும் இலவசம், மற்றவை Premium-இல்.",
       },
@@ -5232,9 +5192,9 @@ const TE: Landing = {
   meta: {
     title: "Brainura – రోజుకు 5 నిమిషాల మెదడు శిక్షణ",
     description:
-      "రోజుకు ఐదు నిమిషాల మెదడు శిక్షణ: జ్ఞాపకశక్తి, ఏకాగ్రత, ఆలోచనా వేగం, తర్కం కోసం 21 చిన్న ఆటలు. రోజువారీ ప్రణాళిక, వరుస రోజులు, ప్రకటనలు లేవు.",
+      "రోజుకు ఐదు నిమిషాల మెదడు శిక్షణ: జ్ఞాపకశక్తి, ఏకాగ్రత, ఆలోచనా వేగం, తర్కం కోసం 22 చిన్న ఆటలు. రోజువారీ ప్రణాళిక, వరుస రోజులు, ప్రకటనలు లేవు.",
   },
-  badge: "21 మెదడు ఆటలు · ప్రకటనలు లేవు",
+  badge: "22 మెదడు ఆటలు · ప్రకటనలు లేవు",
   h1: { before: "మెదడుకు వ్యాయామం, ", nowrap: "5 నిమిషాలు", accent: " ప్రతిరోజూ", after: "." },
   lead:
     "Brainura జ్ఞాపకశక్తి, శ్రద్ధ, వేగం, తర్కం కోసం చిన్న మెదడు ఆటల సంకలనం. ఒంటరిగా ఆడండి లేదా స్నేహితుడికి సవాల్ విసరండి, రోజువారీ ప్రణాళికను అనుసరించండి, మీ వరుస రోజులు పెరగడం చూడండి. ప్రకటనలు లేవు.",
@@ -5252,11 +5212,10 @@ const TE: Landing = {
     title: "ఎలా పనిచేస్తుందో చూడండి",
     lead: "Android యాప్ లోపలి దృశ్యం: మీ రోజువారీ వ్యాయామం, అరీనా, ఆటల జాబితా, మీ బహుమతులు.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "మీ రోజువారీ ఐదు నిమిషాల వ్యాయామం" },
-      { src: "/screenshots/shot-2.jpg", caption: "స్నేహితులతో ప్రత్యక్ష పోటీ" },
-      { src: "/screenshots/shot-3.jpg", caption: "ప్రతి నైపుణ్యానికీ ఆటలు" },
-      { src: "/screenshots/shot-4.jpg", caption: "మీతో పాటు పెరిగే స్థాయిలు" },
-      { src: "/screenshots/shot-5.jpg", caption: "XP సంపాదించండి, ఘనతలు అన్‌లాక్ చేయండి" },
+      { src: "/screenshots/te/1_hero.jpg", caption: "మీ రోజువారీ ఐదు నిమిషాల వ్యాయామం" },
+      { src: "/screenshots/te/2_catalog.jpg", caption: "ప్రతి నైపుణ్యానికీ ఆటలు" },
+      { src: "/screenshots/te/3_arena.jpg", caption: "స్నేహితులతో ప్రత్యక్ష పోటీ" },
+      { src: "/screenshots/te/4_reward.jpg", caption: "XP సంపాదించండి, ఘనతలు అన్‌లాక్ చేయండి" },
     ],
   },
   features: {
@@ -5267,7 +5226,7 @@ const TE: Landing = {
     items: [
       {
         icon: "brain",
-        title: "21 మెదడు ఆటలు",
+        title: "22 మెదడు ఆటలు",
         body:
           "«స్ట్రూప్ పరీక్ష», «షుల్టే పట్టికలు», «జ్ఞాపక గడులు», «సుడోకు», «పద సమూహాలు», «ముఖం చదవండి» ఇంకా మరెన్నో. ప్రతి ఆట జ్ఞాపకశక్తి, శ్రద్ధ, వేగం, తర్కం లేదా భావోద్వేగ మేధస్సుకు శిక్షణ ఇస్తుంది. 11 ఆటలు ఎప్పటికీ ఉచితం; మిగతావి Premium.",
       },
@@ -5355,9 +5314,9 @@ const GU: Landing = {
   meta: {
     title: "Brainura – રોજ 5 મિનિટની મગજની તાલીમ",
     description:
-      "રોજ પાંચ મિનિટની મગજની તાલીમ: યાદશક્તિ, એકાગ્રતા, વિચારની ઝડપ અને તર્ક માટે 21 ટૂંકી રમતો. રોજની યોજના, સળંગ દિવસોની સ્ટ્રીક, જાહેરાત વગર.",
+      "રોજ પાંચ મિનિટની મગજની તાલીમ: યાદશક્તિ, એકાગ્રતા, વિચારની ઝડપ અને તર્ક માટે 22 ટૂંકી રમતો. રોજની યોજના, સળંગ દિવસોની સ્ટ્રીક, જાહેરાત વગર.",
   },
-  badge: "21 મગજની રમતો · જાહેરાત નહીં",
+  badge: "22 મગજની રમતો · જાહેરાત નહીં",
   h1: { before: "મગજની કસરત, ", nowrap: "5 મિનિટ", accent: " રોજ", after: "." },
   lead:
     "Brainura યાદશક્તિ, એકાગ્રતા, ઝડપ અને તર્ક માટે ટૂંકી મગજની રમતોનો સંગ્રહ છે. એકલા રમો અથવા મિત્રને પડકાર આપો, રોજની યોજના અનુસરો અને તમારી સ્ટ્રીક વધતી જુઓ. જાહેરાત નહીં.",
@@ -5375,11 +5334,10 @@ const GU: Landing = {
     title: "કેવી રીતે કામ કરે છે તે જુઓ",
     lead: "Android ઍપની અંદરની ઝલક: તમારી રોજની કસરત, અરેના, રમતોની યાદી અને તમારી સિદ્ધિઓ.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "તમારી રોજની પાંચ મિનિટની કસરત" },
-      { src: "/screenshots/shot-2.jpg", caption: "મિત્રો સાથે લાઇવ મુકાબલો" },
-      { src: "/screenshots/shot-3.jpg", caption: "દરેક કૌશલ્ય માટે રમતો" },
-      { src: "/screenshots/shot-4.jpg", caption: "તમારી સાથે વધતાં સ્તરો" },
-      { src: "/screenshots/shot-5.jpg", caption: "XP મેળવો, સિદ્ધિઓ ખોલો" },
+      { src: "/screenshots/gu/1_hero.jpg", caption: "તમારી રોજની પાંચ મિનિટની કસરત" },
+      { src: "/screenshots/gu/2_catalog.jpg", caption: "દરેક કૌશલ્ય માટે રમતો" },
+      { src: "/screenshots/gu/3_arena.jpg", caption: "મિત્રો સાથે લાઇવ મુકાબલો" },
+      { src: "/screenshots/gu/4_reward.jpg", caption: "XP મેળવો, સિદ્ધિઓ ખોલો" },
     ],
   },
   features: {
@@ -5390,7 +5348,7 @@ const GU: Landing = {
     items: [
       {
         icon: "brain",
-        title: "21 મગજની રમતો",
+        title: "22 મગજની રમતો",
         body:
           "«સ્ટ્રૂપ કસોટી», «શુલ્ટે કોઠા», «સ્મૃતિનાં ખાનાં», «સુડોકુ», «શબ્દ સમૂહો», «ચહેરો વાંચો» અને બીજી ઘણી. દરેક રમત યાદશક્તિ, એકાગ્રતા, ઝડપ, તર્ક કે ભાવનાત્મક બુદ્ધિની તાલીમ આપે છે. 11 રમતો હંમેશાં મફત; બાકીની Premium.",
       },
@@ -5478,9 +5436,9 @@ const KN: Landing = {
   meta: {
     title: "Brainura – ದಿನಕ್ಕೆ 5 ನಿಮಿಷದ ಮೆದುಳಿನ ತರಬೇತಿ",
     description:
-      "ದಿನಕ್ಕೆ ಐದು ನಿಮಿಷದ ಮೆದುಳಿನ ತರಬೇತಿ: ನೆನಪು, ಏಕಾಗ್ರತೆ, ಯೋಚನೆಯ ವೇಗ ಮತ್ತು ತರ್ಕಕ್ಕಾಗಿ 21 ಸಣ್ಣ ಆಟಗಳು. ದೈನಂದಿನ ಯೋಜನೆ, ಸತತ ದಿನಗಳ ಸ್ಟ್ರೀಕ್, ಜಾಹೀರಾತುಗಳಿಲ್ಲ.",
+      "ದಿನಕ್ಕೆ ಐದು ನಿಮಿಷದ ಮೆದುಳಿನ ತರಬೇತಿ: ನೆನಪು, ಏಕಾಗ್ರತೆ, ಯೋಚನೆಯ ವೇಗ ಮತ್ತು ತರ್ಕಕ್ಕಾಗಿ 22 ಸಣ್ಣ ಆಟಗಳು. ದೈನಂದಿನ ಯೋಜನೆ, ಸತತ ದಿನಗಳ ಸ್ಟ್ರೀಕ್, ಜಾಹೀರಾತುಗಳಿಲ್ಲ.",
   },
-  badge: "21 ಮೆದುಳಿನ ಆಟಗಳು · ಜಾಹೀರಾತುಗಳಿಲ್ಲ",
+  badge: "22 ಮೆದುಳಿನ ಆಟಗಳು · ಜಾಹೀರಾತುಗಳಿಲ್ಲ",
   h1: { before: "ಮೆದುಳಿಗೆ ವ್ಯಾಯಾಮ, ", nowrap: "5 ನಿಮಿಷ", accent: " ಪ್ರತಿದಿನ", after: "." },
   lead:
     "Brainura ನೆನಪು, ಏಕಾಗ್ರತೆ, ವೇಗ ಮತ್ತು ತರ್ಕಕ್ಕಾಗಿ ಸಣ್ಣ ಮೆದುಳಿನ ಆಟಗಳ ಸಂಗ್ರಹ. ಒಬ್ಬರೇ ಆಡಿ ಅಥವಾ ಸ್ನೇಹಿತರಿಗೆ ಸವಾಲು ಹಾಕಿ, ದೈನಂದಿನ ಯೋಜನೆಯನ್ನು ಅನುಸರಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಸ್ಟ್ರೀಕ್ ಬೆಳೆಯುವುದನ್ನು ನೋಡಿ. ಜಾಹೀರಾತುಗಳಿಲ್ಲ.",
@@ -5498,11 +5456,10 @@ const KN: Landing = {
     title: "ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ ನೋಡಿ",
     lead: "Android ಆ್ಯಪ್‌ನ ಒಳನೋಟ: ನಿಮ್ಮ ದೈನಂದಿನ ವ್ಯಾಯಾಮ, ಅರೇನಾ, ಆಟಗಳ ಪಟ್ಟಿ ಮತ್ತು ನಿಮ್ಮ ಸಾಧನೆಗಳು.",
     shots: [
-      { src: "/screenshots/shot-1.jpg", caption: "ನಿಮ್ಮ ದೈನಂದಿನ ಐದು ನಿಮಿಷದ ವ್ಯಾಯಾಮ" },
-      { src: "/screenshots/shot-2.jpg", caption: "ಸ್ನೇಹಿತರೊಂದಿಗೆ ನೇರ ಮುಖಾಮುಖಿ" },
-      { src: "/screenshots/shot-3.jpg", caption: "ಪ್ರತಿ ಕೌಶಲಕ್ಕೂ ಆಟಗಳು" },
-      { src: "/screenshots/shot-4.jpg", caption: "ನಿಮ್ಮೊಂದಿಗೆ ಬೆಳೆಯುವ ಹಂತಗಳು" },
-      { src: "/screenshots/shot-5.jpg", caption: "XP ಗಳಿಸಿ, ಸಾಧನೆಗಳನ್ನು ತೆರೆಯಿರಿ" },
+      { src: "/screenshots/kn/1_hero.jpg", caption: "ನಿಮ್ಮ ದೈನಂದಿನ ಐದು ನಿಮಿಷದ ವ್ಯಾಯಾಮ" },
+      { src: "/screenshots/kn/2_catalog.jpg", caption: "ಪ್ರತಿ ಕೌಶಲಕ್ಕೂ ಆಟಗಳು" },
+      { src: "/screenshots/kn/3_arena.jpg", caption: "ಸ್ನೇಹಿತರೊಂದಿಗೆ ನೇರ ಮುಖಾಮುಖಿ" },
+      { src: "/screenshots/kn/4_reward.jpg", caption: "XP ಗಳಿಸಿ, ಸಾಧನೆಗಳನ್ನು ತೆರೆಯಿರಿ" },
     ],
   },
   features: {
@@ -5513,7 +5470,7 @@ const KN: Landing = {
     items: [
       {
         icon: "brain",
-        title: "21 ಮೆದುಳಿನ ಆಟಗಳು",
+        title: "22 ಮೆದುಳಿನ ಆಟಗಳು",
         body:
           "«ಸ್ಟ್ರೂಪ್ ಪರೀಕ್ಷೆ», «ಶುಲ್ಟೆ ಕೋಷ್ಟಕಗಳು», «ಸ್ಮರಣೆಯ ಚೌಕಗಳು», «ಸುಡೋಕು», «ಪದ ಗುಂಪುಗಳು», «ಮುಖ ಓದಿ» ಮತ್ತು ಇನ್ನೂ ಹಲವು. ಪ್ರತಿ ಆಟ ನೆನಪು, ಏಕಾಗ್ರತೆ, ವೇಗ, ತರ್ಕ ಅಥವಾ ಭಾವನಾತ್ಮಕ ಬುದ್ಧಿಮತ್ತೆಗೆ ತರಬೇತಿ ನೀಡುತ್ತದೆ. 11 ಆಟಗಳು ಯಾವಾಗಲೂ ಉಚಿತ; ಉಳಿದವು Premium.",
       },
