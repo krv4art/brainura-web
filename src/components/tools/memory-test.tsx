@@ -1863,7 +1863,44 @@ const KO: Strings = {
     `맞힐 때마다 ${m === "grid" ? "칸이" : "숫자가"} 하나씩 늘어나요. 길이마다 기회는 두 번이고, 연속으로 두 번 틀리면 테스트가 끝나요. 최고 기록은 이 기기에 저장돼요.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO};
+const PA: Strings = {
+  modes: { digits: "ਅੰਕ", backwards: "ਉਲਟੇ ਅੰਕ", grid: "ਖ਼ਾਨਿਆਂ ਦੀ ਤਰਤੀਬ" },
+  modeGroup: "ਟੈਸਟ ਦੀ ਕਿਸਮ",
+  best: "ਰਿਕਾਰਡ:",
+  length: "ਲੰਬਾਈ",
+  lastTry: " · ਆਖ਼ਰੀ ਕੋਸ਼ਿਸ਼",
+  unit: (m, n) => `${n} ${m === "grid" ? "ਖ਼ਾਨੇ" : "ਅੰਕ"}`,
+  unitWord: (m) => (m === "grid" ? "ਖ਼ਾਨੇ" : "ਅੰਕ"),
+  cell: (n) => `ਖ਼ਾਨਾ ${n}`,
+  typeInOrder: "ਅੰਕ ਉਸੇ ਤਰਤੀਬ ਵਿੱਚ ਲਿਖੋ",
+  typeReverse: "ਅੰਕ ਉਲਟੀ ਤਰਤੀਬ ਵਿੱਚ ਲਿਖੋ",
+  check: "ਜਾਂਚੋ",
+  tapInOrder: (d, t) => `ਖ਼ਾਨੇ ਉਸੇ ਤਰਤੀਬ ਵਿੱਚ ਦਬਾਓ (${d}/${t})`,
+  intro: {
+    grid: "ਖ਼ਾਨੇ ਇੱਕ-ਇੱਕ ਕਰਕੇ ਚਮਕਣਗੇ। ਫਿਰ ਉਨ੍ਹਾਂ ਨੂੰ ਉਸੇ ਤਰਤੀਬ ਵਿੱਚ ਦਬਾਓ।",
+    backwards: "ਅੰਕ ਇੱਕ-ਇੱਕ ਕਰਕੇ ਦਿਸਣਗੇ। ਫਿਰ ਉਨ੍ਹਾਂ ਨੂੰ ਉਲਟੀ ਤਰਤੀਬ ਵਿੱਚ ਲਿਖੋ: 4 7 1 ਆਵੇ ਤਾਂ 174 ਲਿਖੋ।",
+    digits: "ਅੰਕ ਇੱਕ-ਇੱਕ ਕਰਕੇ ਦਿਸਣਗੇ। ਫਿਰ ਉਨ੍ਹਾਂ ਨੂੰ ਉਸੇ ਤਰਤੀਬ ਵਿੱਚ ਲਿਖੋ।",
+  },
+  start: "ਸ਼ੁਰੂ ਕਰੋ",
+  correct: "ਸਹੀ!",
+  notQuite: "ਥੋੜ੍ਹਾ ਜਿਹਾ ਖੁੰਝ ਗਿਆ",
+  next: (w) => `ਹੁਣ: ${w}।`,
+  sequenceWas: "ਤਰਤੀਬ ਇਹ ਸੀ:",
+  cellsOrder: " (ਖ਼ਾਨਿਆਂ ਦੇ ਨੰਬਰ ਖੱਬੇ ਤੋਂ ਸੱਜੇ, ਉੱਪਰ ਤੋਂ ਹੇਠਾਂ)",
+  oneMore: (w) => `। ਇੱਕ ਕੋਸ਼ਿਸ਼ ਹੋਰ: ${w}।`,
+  cont: "ਜਾਰੀ ਰੱਖੋ",
+  yourSpan: "ਤੁਹਾਡੀ ਯਾਦਦਾਸ਼ਤ ਦੀ ਸਮਰੱਥਾ",
+  tryAgain: "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
+  typical: {
+    digits: "ਜ਼ਿਆਦਾਤਰ ਬਾਲਗ 6 ਤੋਂ 8 ਅੰਕ ਤਰਤੀਬ ਨਾਲ ਯਾਦ ਰੱਖਦੇ ਹਨ।",
+    backwards: "ਉਲਟਾ ਦੁਹਰਾਉਣਾ ਔਖਾ ਹੈ: ਜ਼ਿਆਦਾਤਰ ਬਾਲਗ 4 ਤੋਂ 6 ਅੰਕ ਪਿੱਛੇ ਵੱਲ ਦੁਹਰਾਉਂਦੇ ਹਨ।",
+    grid: "ਅਜਿਹੇ ਕੰਮਾਂ ਵਿੱਚ ਜ਼ਿਆਦਾਤਰ ਬਾਲਗ 5 ਤੋਂ 7 ਖ਼ਾਨੇ ਸਹੀ ਦੁਹਰਾਉਂਦੇ ਹਨ।",
+  },
+  note: (m) =>
+    `ਹਰ ਸਹੀ ਜਵਾਬ ਨਾਲ ${m === "grid" ? "ਇੱਕ ਖ਼ਾਨਾ" : "ਇੱਕ ਅੰਕ"} ਵਧਦਾ ਹੈ। ਹਰ ਲੰਬਾਈ ਲਈ ਦੋ ਕੋਸ਼ਿਸ਼ਾਂ; ਲਗਾਤਾਰ ਦੋ ਗ਼ਲਤੀਆਂ ਤੋਂ ਬਾਅਦ ਟੈਸਟ ਖ਼ਤਮ ਹੋ ਜਾਂਦਾ ਹੈ। ਸਭ ਤੋਂ ਵਧੀਆ ਨਤੀਜਾ ਸਿਰਫ਼ ਇਸ ਡਿਵਾਈਸ ਉੱਤੇ ਰਹਿੰਦਾ ਹੈ।`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

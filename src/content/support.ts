@@ -1664,7 +1664,41 @@ const KO: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO };
+const PA: Support = {
+  meta: { title: "ਮਦਦ", description: "Brainura ਮਦਦ: ਸਾਨੂੰ ਈਮੇਲ ਕਰੋ ਜਾਂ ਆਮ ਸਵਾਲ ਵੇਖੋ। ਗਾਹਕੀ ਰੱਦ ਕਰਨਾ, ਖ਼ਰੀਦਾਂ ਬਹਾਲ ਕਰਨਾ, ਡਾਟਾ ਅਤੇ ਰਿਫ਼ੰਡ।" },
+  h1: { before: "ਅਸੀਂ ", accent: "ਮਦਦ ਲਈ ਹਾਜ਼ਰ ਹਾਂ" },
+  lead: "ਜ਼ਿਆਦਾਤਰ ਜਵਾਬ ਹੇਠਾਂ ਹਨ। ਜੋ ਚਾਹੀਦਾ ਹੈ ਉਹ ਨਾ ਮਿਲੇ ਤਾਂ ਸਾਨੂੰ ਈਮੇਲ ਕਰੋ: ਇੱਕ ਕੰਮਕਾਜੀ ਦਿਨ ਵਿੱਚ ਜਵਾਬ ਦਿੰਦੇ ਹਾਂ।",
+  email: { title: "ਈਮੇਲ ਰਾਹੀਂ ਮਦਦ", body: "ਕਿਸੇ ਵੀ ਵੇਲੇ ਹੇਠਲੇ ਪਤੇ ਉੱਤੇ ਲਿਖੋ: ਹਰ ਸੁਨੇਹਾ ਅਸੀਂ ਪੜ੍ਹਦੇ ਹਾਂ।" },
+  faqTitle: "ਆਮ ਪੁੱਛੇ ਜਾਂਦੇ ਸਵਾਲ",
+  items: [
+    {
+      q: "ਗਾਹਕੀ ਕਿਵੇਂ ਰੱਦ ਕਰੀਏ?",
+      a: "ਗਾਹਕੀਆਂ App Store (iOS) ਅਤੇ Google Play (Android) ਸੰਭਾਲਦੇ ਹਨ। iPhone ਉੱਤੇ: Settings → ਤੁਹਾਡਾ ਨਾਂ → Subscriptions → Brainura → Cancel Subscription। Android ਉੱਤੇ: Google Play → ਪ੍ਰੋਫ਼ਾਈਲ ਤਸਵੀਰ → ਭੁਗਤਾਨ ਅਤੇ ਗਾਹਕੀਆਂ → ਗਾਹਕੀਆਂ → Brainura → ਗਾਹਕੀ ਰੱਦ ਕਰੋ। ਮੌਜੂਦਾ ਬਿਲਿੰਗ ਮਿਆਦ ਖ਼ਤਮ ਹੋਣ ਤੱਕ Premium ਮਿਲਦਾ ਰਹੇਗਾ।",
+    },
+    {
+      q: "Premium ਖ਼ਰੀਦਿਆ, ਪਰ ਐਪ ਵਿੱਚ ਚੱਲ ਨਹੀਂ ਰਿਹਾ।",
+      a: `Brainura ਐਪ ਵਿੱਚ Premium ਸਕਰੀਨ ਖੋਲ੍ਹੋ ਅਤੇ “ਖ਼ਰੀਦਾਂ ਮੁੜ-ਬਹਾਲ ਕਰੋ” ਦਬਾਓ। ਜੇ ਗੱਲ ਨਾ ਬਣੇ ਤਾਂ ਐਪ ਪੂਰੀ ਤਰ੍ਹਾਂ ਬੰਦ ਕਰਕੇ ਮੁੜ ਖੋਲ੍ਹੋ। ਫਿਰ ਵੀ ਨਾ ਹੋਵੇ ਤਾਂ ਖ਼ਰੀਦ ਦੀ ਰਸੀਦ ਸਮੇਤ ਇਸ ਪਤੇ ਉੱਤੇ ਲਿਖੋ: ${SUPPORT_EMAIL}। 24 ਘੰਟਿਆਂ ਵਿੱਚ ਜਾਂਚ ਕਰਾਂਗੇ।`,
+    },
+    {
+      q: "ਕੀ iPhone ਅਤੇ Android ਵਿਚਕਾਰ ਤਰੱਕੀ ਲਿਜਾਈ ਜਾ ਸਕਦੀ ਹੈ?",
+      a: "ਹਾਲੇ ਨਹੀਂ। Brainura ਐਪ ਵਿੱਚ ਖਾਤੇ ਨਹੀਂ ਹਨ, ਇਸ ਲਈ ਤਰੱਕੀ ਉਸੇ ਡਿਵਾਈਸ ਉੱਤੇ ਰਹਿੰਦੀ ਹੈ ਜਿੱਥੇ ਹੋਈ। ਗਾਹਕੀ Apple ਜਾਂ Google ਰਾਹੀਂ ਖ਼ਰੀਦੀ ਜਾਂਦੀ ਹੈ, ਇਸ ਲਈ ਇੱਕ ਪਲੇਟਫ਼ਾਰਮ ਦੀ ਖ਼ਰੀਦ ਦੂਜੇ ਉੱਤੇ ਆਪਣੇ-ਆਪ ਨਹੀਂ ਜਾਂਦੀ।",
+    },
+    {
+      q: "ਐਪ ਹਟਾਉਣ ਨਾਲ ਮੇਰੇ ਡਾਟੇ ਦਾ ਕੀ ਹੁੰਦਾ ਹੈ?",
+      a: `ਐਪ ਹਟਾਉਣ ਨਾਲ ਡਿਵਾਈਸ ਉੱਤੇ ਸੰਭਾਲਿਆ ਸਭ ਕੁਝ ਮਿਟ ਜਾਂਦਾ ਹੈ। ਐਪ ਰੱਖ ਕੇ ਸਿਰਫ਼ ਤਰੱਕੀ ਮਿਟਾਉਣੀ ਹੋਵੇ ਤਾਂ: ਸੈਟਿੰਗਾਂ → “ਖ਼ਤਰੇ ਵਾਲਾ ਹਿੱਸਾ” → “ਤਰੱਕੀ ਰੀਸੈੱਟ ਕਰੋ”। ਸਾਡੇ ਸਰਵਰ ਨਾਲ ਸਿੰਕ ਹੋਇਆ ਡਾਟਾ ਵੀ ਮਿਟਾਉਣਾ ਹੋਵੇ ਤਾਂ “Data Deletion Request” ਵਿਸ਼ੇ ਨਾਲ ਇਸ ਪਤੇ ਉੱਤੇ ਲਿਖੋ: ${SUPPORT_EMAIL}। 30 ਦਿਨਾਂ ਵਿੱਚ ਮਿਟਾ ਦਿਆਂਗੇ। Brainura ਐਪ ਵਿੱਚ ਖਾਤੇ ਨਹੀਂ ਹਨ, ਇਸ ਲਈ ਤੁਹਾਡਾ ਡਾਟਾ ਲੱਭਣ ਲਈ ਐਪ ਵਾਲਾ ਉਪਨਾਮ ਵੀ ਲਿਖੋ, ਜੇ ਰੱਖਿਆ ਹੋਵੇ।`,
+    },
+    {
+      q: "ਰਿਫ਼ੰਡ ਕਿਵੇਂ ਮਿਲਦਾ ਹੈ?",
+      a: "ਗਾਹਕੀ ਦੇ ਰਿਫ਼ੰਡ ਦਾ ਫ਼ੈਸਲਾ Apple ਅਤੇ Google ਸਿੱਧਾ ਕਰਦੇ ਹਨ: reportaproblem.apple.com (iOS) ਜਾਂ play.google.com/store/account (Android)। ਆਮ ਤੌਰ ਤੇ ਨਾ ਵਰਤੀ ਮਿਆਦ ਦਾ ਰਿਫ਼ੰਡ ਮਨਜ਼ੂਰ ਹੋ ਜਾਂਦਾ ਹੈ। App Store / Google Play ਦੀਆਂ ਖ਼ਰੀਦਾਂ ਦਾ ਰਿਫ਼ੰਡ ਅਸੀਂ ਖ਼ੁਦ ਨਹੀਂ ਕਰ ਸਕਦੇ।",
+    },
+    {
+      q: "ਕੀ Brainura ਬਜ਼ੁਰਗਾਂ ਜਾਂ ਡਿਮੈਂਸ਼ੀਆ ਵਾਲਿਆਂ ਲਈ ਠੀਕ ਹੈ?",
+      a: "Brainura ਅਭਿਆਸ ਅਤੇ ਮਨੋਰੰਜਨ ਲਈ ਐਪ ਹੈ, ਮੈਡੀਕਲ ਉਪਕਰਨ ਨਹੀਂ। ਇਹ ਕਿਸੇ ਬੋਧਾਤਮਕ ਸਮੱਸਿਆ ਦੀ ਪਛਾਣ, ਇਲਾਜ ਜਾਂ ਠੀਕ ਕਰਨ ਲਈ ਨਹੀਂ ਬਣੀ। ਯਾਦਦਾਸ਼ਤ ਜਾਂ ਸੋਚ ਘਟਣ ਦੀ ਚਿੰਤਾ ਹੋਵੇ ਤਾਂ ਕਿਸੇ ਯੋਗ ਡਾਕਟਰ ਨਾਲ ਗੱਲ ਕਰੋ।",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

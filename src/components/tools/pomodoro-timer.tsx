@@ -1297,7 +1297,33 @@ const KO: Strings = {
   note: "이 탭에서 오프라인으로 작동하고 가입이 필요 없어요. 설정과 오늘 기록은 내 브라우저에만 저장돼요.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO};
+const PA: Strings = {
+  phase: { focus: "ਧਿਆਨ", short: "ਛੋਟੀ ਬ੍ਰੇਕ", long: "ਲੰਮੀ ਬ੍ਰੇਕ" },
+  tab: { focus: "ਕੰਮ", short: "ਬ੍ਰੇਕ", long: "ਲੰਮੀ ਬ੍ਰੇਕ" },
+  start: "ਸ਼ੁਰੂ ਕਰੋ",
+  pause: "ਰੋਕੋ",
+  resume: "ਜਾਰੀ ਰੱਖੋ",
+  reset: "ਮੁੜ ਸ਼ੁਰੂ",
+  skip: "ਛੱਡੋ",
+  settings: "ਸੈਟਿੰਗਾਂ",
+  done: "ਹੋ ਗਿਆ",
+  focusMin: "ਕੰਮ, ਮਿੰਟ",
+  shortMin: "ਛੋਟੀ ਬ੍ਰੇਕ, ਮਿੰਟ",
+  longMin: "ਲੰਮੀ ਬ੍ਰੇਕ, ਮਿੰਟ",
+  longEvery: "ਇੰਨੇ ਪੋਮੋਡੋਰੋ ਤੋਂ ਬਾਅਦ ਲੰਮੀ ਬ੍ਰੇਕ",
+  sound: "ਅਖ਼ੀਰ ਵਿੱਚ ਆਵਾਜ਼",
+  restore: "25 / 5 / 15 ਉੱਤੇ ਵਾਪਸ",
+  today: (n) => `ਅੱਜ ਦੇ ਪੋਮੋਡੋਰੋ: ${n}`,
+  cycle: (i, n) => `ਪੋਮੋਡੋਰੋ ${i}/${n}`,
+  ended: {
+    focus: "ਪੋਮੋਡੋਰੋ ਪੂਰਾ ਹੋਇਆ। ਹੁਣ ਬ੍ਰੇਕ ਦਾ ਸਮਾਂ।",
+    short: "ਬ੍ਰੇਕ ਖ਼ਤਮ। ਅਗਲਾ ਪੋਮੋਡੋਰੋ ਸ਼ੁਰੂ ਕਰੀਏ?",
+    long: "ਲੰਮੀ ਬ੍ਰੇਕ ਖ਼ਤਮ। ਚਾਹੋ ਤਾਂ ਨਵਾਂ ਗੇੜ ਸ਼ੁਰੂ ਕਰੋ।",
+  },
+  note: "ਇਸੇ ਟੈਬ ਵਿੱਚ, ਇੰਟਰਨੈੱਟ ਅਤੇ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਤੋਂ ਬਿਨਾਂ ਚੱਲਦਾ ਹੈ। ਸੈਟਿੰਗਾਂ ਅਤੇ ਅੱਜ ਦੀ ਗਿਣਤੀ ਸਿਰਫ਼ ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਰਹਿੰਦੀਆਂ ਹਨ।",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

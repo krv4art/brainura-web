@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Cairo, Manrope, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Hebrew, Noto_Sans_Tamil, Noto_Sans_Telugu, Noto_Sans_Gujarati, Noto_Sans_Kannada, Noto_Sans_Malayalam, Noto_Sans_Thai } from "next/font/google";
+import { Cairo, Manrope, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Hebrew, Noto_Sans_Tamil, Noto_Sans_Telugu, Noto_Sans_Gujarati, Noto_Sans_Kannada, Noto_Sans_Malayalam, Noto_Sans_Thai, Noto_Sans_Gurmukhi } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SiteAnalytics } from "@/components/site-analytics";
 import { SiteHeader } from "@/components/site-header";
@@ -46,6 +46,8 @@ const notoKannada = Noto_Sans_Kannada({ subsets: ["kannada", "latin"], variable:
 const notoMalayalam = Noto_Sans_Malayalam({ subsets: ["malayalam", "latin"], variable: "--font-malayalam", display: "swap", preload: false });
 // Тайский (th, 17.12.2026): Noto Sans Thai, как фолбэк в приложении.
 const notoThai = Noto_Sans_Thai({ subsets: ["thai", "latin"], variable: "--font-thai", display: "swap", preload: false });
+// Панджаби (pa, 17.12.2026): гурмукхи — Noto Sans Gurmukhi, как фолбэк в приложении.
+const notoGurmukhi = Noto_Sans_Gurmukhi({ subsets: ["gurmukhi", "latin"], variable: "--font-gurmukhi", display: "swap", preload: false });
 
 /** Шрифт письма языка поверх Manrope: класс next/font и имя CSS-переменной. Нет в таблице — только Manrope. */
 const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>> = {
@@ -63,6 +65,7 @@ const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>
   kn: { className: notoKannada.variable, cssVar: "--font-kannada" },
   ml: { className: notoMalayalam.variable, cssVar: "--font-malayalam" },
   th: { className: notoThai.variable, cssVar: "--font-thai" },
+  pa: { className: notoGurmukhi.variable, cssVar: "--font-gurmukhi" },
 };
 
 export const dynamicParams = false;

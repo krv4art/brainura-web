@@ -869,7 +869,24 @@ const KO: Strings = {
   challenge: "이길 수 있어요?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO};
+const PA: Strings = {
+  size: "ਕਾਰਡ:",
+  pairs: (n) => `${n} ਜੋੜੇ`,
+  moves: (n) => `${n} ਚਾਲਾਂ`,
+  found: (d, t) => `ਜੋੜੇ ${d}/${t}`,
+  best: "ਰਿਕਾਰਡ:",
+  start: "ਸ਼ੁਰੂ ਕਰੋ",
+  result: (m, s) => `${m} ਚਾਲਾਂ · ${s} ਸਕਿੰਟ – ਦੁਬਾਰਾ ਖੇਡੋ`,
+  hint: "ਕਾਰਡ ਦੋ-ਦੋ ਕਰਕੇ ਖੋਲ੍ਹੋ। ਇੱਕੋ ਜਿਹੀਆਂ ਤਸਵੀਰਾਂ ਖੁੱਲ੍ਹੀਆਂ ਰਹਿੰਦੀਆਂ ਹਨ, ਬਾਕੀ ਫਿਰ ਬੰਦ ਹੋ ਜਾਂਦੀਆਂ ਹਨ। ਹਰ ਤਸਵੀਰ ਦੀ ਥਾਂ ਯਾਦ ਰੱਖੋ ਅਤੇ ਜਿੰਨੀਆਂ ਘੱਟ ਚਾਲਾਂ ਵਿੱਚ ਹੋ ਸਕੇ, ਬੋਰਡ ਖ਼ਾਲੀ ਕਰੋ।",
+  card: "ਕਾਰਡ",
+  sec: "ਸਕਿੰ.",
+  name: "ਮੈਮਰੀ ਗੇਮ",
+  stat: (m, s) => `${m} ਚਾਲਾਂ · ${s} ਸਕਿੰਟ`,
+  share: (m, s) => `ਮੈਮਰੀ ਗੇਮ: ਸਾਰੇ ਜੋੜੇ ${m} ਚਾਲਾਂ ਵਿੱਚ, ${s} ਸਕਿੰਟ ਵਿੱਚ 🧠 ਕੀ ਇਸ ਤੋਂ ਵਧੀਆ ਹੋ ਸਕਦਾ ਹੈ?`,
+  challenge: "ਕੀ ਇਸ ਤੋਂ ਵਧੀਆ ਹੋ ਸਕਦਾ ਹੈ?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

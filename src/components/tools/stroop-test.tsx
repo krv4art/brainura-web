@@ -1193,7 +1193,30 @@ const KO: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO};
+const PA: Strings = {
+  colors: {
+    red: { label: "ਲਾਲ", hotkey: "1" },
+    green: { label: "ਹਰਾ", hotkey: "2" },
+    blue: { label: "ਨੀਲਾ", hotkey: "3" },
+    yellow: { label: "ਪੀਲਾ", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "ਰੰਗਾਂ ਦੇ ਨਾਂ ਰੰਗਦਾਰ ਸਿਆਹੀ ਵਿੱਚ ਲਿਖੇ ਹਨ। ",
+    "ਸਿਆਹੀ ਦੇ ਰੰਗ ਉੱਤੇ",
+    ` ਕਲਿੱਕ ਕਰੋ, ਸ਼ਬਦ ਉੱਤੇ ਨਹੀਂ। ${n} ਸ਼ਬਦ, ਜਿੰਨੀ ਛੇਤੀ ਅਤੇ ਸਹੀ ਹੋ ਸਕੇ। ਕੀਬੋਰਡ: ${keys}।`,
+  ],
+  start: "ਸਟ੍ਰੂਪ ਟੈਸਟ ਸ਼ੁਰੂ ਕਰੋ",
+  effect: "ਤੁਹਾਡਾ ਸਟ੍ਰੂਪ ਪ੍ਰਭਾਵ",
+  matching: "ਮਿਲਦੇ",
+  mismatched: "ਨਾ ਮਿਲਦੇ",
+  accuracy: "ਸਟੀਕਤਾ",
+  again: "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
+  explain: "ਸਟ੍ਰੂਪ ਪ੍ਰਭਾਵ ਦੱਸਦਾ ਹੈ ਕਿ ਜਦੋਂ ਸ਼ਬਦ ਅਤੇ ਸਿਆਹੀ ਦਾ ਰੰਗ ਨਹੀਂ ਮਿਲਦੇ ਤਾਂ ਜਵਾਬ ਕਿੰਨਾ ਹੌਲੀ ਹੋ ਜਾਂਦਾ ਹੈ। ਸਿਰਫ਼ ਸਹੀ ਜਵਾਬ ਗਿਣੇ ਜਾਂਦੇ ਹਨ।",
+  smallest: "ਹੁਣ ਤੱਕ ਤੁਹਾਡਾ ਸਭ ਤੋਂ ਘੱਟ ਪ੍ਰਭਾਵ:",
+  ms: "ਮਿਲੀਸਕਿੰਟ",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
