@@ -1698,7 +1698,42 @@ const PA: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA };
+// ខ្មែរ (17.12.2026): ឈ្មោះប៊ូតុងដូចក្នុងកម្មវិធី (premium.json / settings.json)។ Флаг `khmerLocale` пока OFF.
+const KM: Support = {
+  meta: { title: "ជំនួយ", description: "ជំនួយ Brainura៖ សរសេរមកយើងតាមអ៊ីមែល ឬមើលសំណួរដែលសួរញឹកញាប់។ ការបោះបង់ការជាវ ការស្ដារការទិញ ទិន្នន័យ និងការសងប្រាក់វិញ។" },
+  h1: { before: "យើងរួចរាល់", accent: "ជួយអ្នក" },
+  lead: "ចម្លើយភាគច្រើននៅខាងក្រោម។ បើរកមិនឃើញអ្វីដែលអ្នកត្រូវការ សូមសរសេរមកយើង៖ យើងឆ្លើយក្នុងរយៈពេលមួយថ្ងៃធ្វើការ។",
+  email: { title: "ជំនួយតាមអ៊ីមែល", body: "សរសេរមកអាសយដ្ឋានខាងក្រោមនៅពេលណាក៏បាន៖ យើងអានរាល់សារ។" },
+  faqTitle: "សំណួរដែលសួរញឹកញាប់",
+  items: [
+    {
+      q: "តើបោះបង់ការជាវយ៉ាងដូចម្ដេច?",
+      a: "ការជាវត្រូវបានគ្រប់គ្រងដោយ App Store (iOS) និង Google Play (Android)។ នៅលើ iPhone៖ Settings → ឈ្មោះរបស់អ្នក → Subscriptions → Brainura → Cancel Subscription។ នៅលើ Android៖ Google Play → រូបប្រវត្តិរូប → ការទូទាត់ និងការជាវ → ការជាវ → Brainura → បោះបង់ការជាវ។ Premium នៅតែប្រើបានរហូតដល់ចុងរយៈពេលបង់ប្រាក់បច្ចុប្បន្ន។",
+    },
+    {
+      q: "ខ្ញុំបានទិញ Premium ប៉ុន្តែវាមិនដំណើរការក្នុងកម្មវិធីទេ។",
+      a: `ក្នុងកម្មវិធី Brainura សូមបើកអេក្រង់ Premium ហើយចុច «ស្ដារការទិញឡើងវិញ»។ បើនៅតែមិនបាន សូមបិទកម្មវិធីទាំងស្រុង រួចបើកវាម្ដងទៀត។ បើនៅតែមិនដំណើរការ សូមសរសេរមក ${SUPPORT_EMAIL} ជាមួយបង្កាន់ដៃនៃការទិញ។ យើងនឹងពិនិត្យក្នុងរយៈពេល 24 ម៉ោង។`,
+    },
+    {
+      q: "តើអាចផ្ទេរវឌ្ឍនភាពរវាង iPhone និង Android បានទេ?",
+      a: "មិនទាន់បានទេ។ កម្មវិធី Brainura មិនមានគណនី ដូច្នេះវឌ្ឍនភាពនៅលើឧបករណ៍ដែលអ្នកលេង។ ការជាវត្រូវទិញតាម Apple ឬ Google ដូច្នេះការទិញលើប្រព័ន្ធមួយមិនផ្ទេរទៅប្រព័ន្ធមួយទៀតដោយស្វ័យប្រវត្តិទេ។",
+    },
+    {
+      q: "តើទិន្នន័យរបស់ខ្ញុំទៅណា បើខ្ញុំលុបកម្មវិធី?",
+      a: `ការលុបកម្មវិធីលុបអ្វីៗទាំងអស់ដែលរក្សាទុកលើឧបករណ៍។ បើចង់ទុកកម្មវិធី ហើយលុបតែវឌ្ឍនភាព៖ ការកំណត់ → «តំបន់គ្រោះថ្នាក់» → «កំណត់វឌ្ឍនភាពឡើងវិញ»។ បើចង់លុបទិន្នន័យដែលបានធ្វើសមកាលកម្មជាមួយម៉ាស៊ីនមេរបស់យើងផងដែរ សូមសរសេរមក ${SUPPORT_EMAIL} ដោយដាក់ប្រធានបទ «Data Deletion Request»។ យើងនឹងលុបវាក្នុងរយៈពេល 30 ថ្ងៃ។ កម្មវិធី Brainura មិនមានគណនី ដូច្នេះសូមសរសេរឈ្មោះហៅក្រៅរបស់អ្នកក្នុងកម្មវិធីផង បើអ្នកបានដាក់ ដើម្បីឱ្យយើងរកទិន្នន័យឃើញ។`,
+    },
+    {
+      q: "តើទទួលបានការសងប្រាក់វិញយ៉ាងដូចម្ដេច?",
+      a: "ការសងប្រាក់វិញសម្រាប់ការជាវ ត្រូវបានសម្រេចដោយ Apple និង Google ផ្ទាល់៖ reportaproblem.apple.com (iOS) ឬ play.google.com/store/account (Android)។ ជាធម្មតា ការសងប្រាក់សម្រាប់រយៈពេលដែលមិនទាន់ប្រើត្រូវបានអនុម័ត។ យើងមិនអាចសងប្រាក់វិញដោយខ្លួនឯងសម្រាប់ការទិញតាម App Store / Google Play បានទេ។",
+    },
+    {
+      q: "តើ Brainura សមរម្យសម្រាប់មនុស្សចាស់ ឬអ្នកមានជំងឺវង្វេងទេ?",
+      a: "Brainura ជាកម្មវិធីសម្រាប់ហ្វឹកហាត់ និងកម្សាន្ត មិនមែនជាឧបករណ៍វេជ្ជសាស្ត្រទេ។ វាមិនត្រូវបានបង្កើតឡើងដើម្បីធ្វើរោគវិនិច្ឆ័យ ព្យាបាល ឬបំបាត់បញ្ហាការយល់ដឹងណាមួយទេ។ បើអ្នកបារម្ភថាការចងចាំ ឬការគិតកំពុងធ្លាក់ចុះ សូមពិគ្រោះជាមួយគ្រូពេទ្យដែលមានជំនាញ។",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

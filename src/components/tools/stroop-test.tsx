@@ -1216,7 +1216,30 @@ const PA: Strings = {
   ms: "ਮਿਲੀਸਕਿੰਟ",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA};
+const KM: Strings = {
+  colors: {
+    red: { label: "ក្រហម", hotkey: "1" },
+    green: { label: "បៃតង", hotkey: "2" },
+    blue: { label: "ខៀវ", hotkey: "3" },
+    yellow: { label: "លឿង", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "ឈ្មោះពណ៌មួយលេចឡើង ដោយសរសេរជាទឹកខ្មៅពណ៌។ ចុច",
+    "ពណ៌ទឹកខ្មៅ",
+    ` មិនមែនពាក្យទេ។ ${n} ពាក្យ ឱ្យលឿន និងត្រឹមត្រូវតាមដែលអាចធ្វើបាន។ ក្ដារចុច៖ ${keys}។`,
+  ],
+  start: "ចាប់ផ្ដើមតេស្ត Stroop",
+  effect: "ឥទ្ធិពល Stroop របស់អ្នក",
+  matching: "ត្រូវគ្នា",
+  mismatched: "មិនត្រូវគ្នា",
+  accuracy: "ភាពត្រឹមត្រូវ",
+  again: "ព្យាយាមម្ដងទៀត",
+  explain: "ឥទ្ធិពល Stroop បង្ហាញថាអ្នកឆ្លើយយឺតជាងប៉ុណ្ណា នៅពេលពាក្យ និងពណ៌ទឹកខ្មៅមិនត្រូវគ្នា។ គិតតែចម្លើយត្រឹមត្រូវប៉ុណ្ណោះ។",
+  smallest: "ឥទ្ធិពលតូចបំផុតរបស់អ្នករហូតមកដល់ពេលនេះ៖",
+  ms: "មិល្លីវិនាទី",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

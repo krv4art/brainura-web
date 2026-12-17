@@ -408,5 +408,15 @@ export function countWords(sections: BlockSection[]): number {
       }
     }
   }
-  return texts.join(" ").split(/\s+/).filter(Boolean).length;
+  // Кхмерский (km, 17.12.2026) пишется без пробелов между словами: «слово» по пробелам — целая фраза, и время чтения
+  // выходило в разы меньше. Кхмерский отрезок считаем по знакам: в среднем ~6 кодовых точек на слово.
+  const KHMER = /[\u1780-\u17FF\u19E0-\u19FF]/g;
+  return texts
+    .join(" ")
+    .split(/\s+/)
+    .filter(Boolean)
+    .reduce((n, w) => {
+      const km = w.match(KHMER)?.length ?? 0;
+      return n + (km ? Math.max(1, Math.round(km / 6)) : 1);
+    }, 0);
 }

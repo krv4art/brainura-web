@@ -1900,7 +1900,44 @@ const PA: Strings = {
     `ਹਰ ਸਹੀ ਜਵਾਬ ਨਾਲ ${m === "grid" ? "ਇੱਕ ਖ਼ਾਨਾ" : "ਇੱਕ ਅੰਕ"} ਵਧਦਾ ਹੈ। ਹਰ ਲੰਬਾਈ ਲਈ ਦੋ ਕੋਸ਼ਿਸ਼ਾਂ; ਲਗਾਤਾਰ ਦੋ ਗ਼ਲਤੀਆਂ ਤੋਂ ਬਾਅਦ ਟੈਸਟ ਖ਼ਤਮ ਹੋ ਜਾਂਦਾ ਹੈ। ਸਭ ਤੋਂ ਵਧੀਆ ਨਤੀਜਾ ਸਿਰਫ਼ ਇਸ ਡਿਵਾਈਸ ਉੱਤੇ ਰਹਿੰਦਾ ਹੈ।`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA};
+const KM: Strings = {
+  modes: { digits: "លេខ", backwards: "លេខបញ្ច្រាស", grid: "លំដាប់ក្រឡា" },
+  modeGroup: "ប្រភេទតេស្ត",
+  best: "កំណត់ត្រា៖",
+  length: "ប្រវែង",
+  lastTry: " · ការសាកល្បងចុងក្រោយ",
+  unit: (m, n) => `${n} ${m === "grid" ? "ក្រឡា" : "ខ្ទង់"}`,
+  unitWord: (m) => (m === "grid" ? "ក្រឡា" : "ខ្ទង់"),
+  cell: (n) => `ក្រឡា ${n}`,
+  typeInOrder: "វាយលេខតាមលំដាប់ដដែល",
+  typeReverse: "វាយលេខតាមលំដាប់បញ្ច្រាស",
+  check: "ពិនិត្យ",
+  tapInOrder: (d, t) => `ចុចក្រឡាតាមលំដាប់ដដែល (${d}/${t})`,
+  intro: {
+    grid: "ក្រឡាភ្លឺម្ដងមួយៗ។ បន្ទាប់មក ចុចវាតាមលំដាប់ដដែល។",
+    backwards: "លេខលេចឡើងម្ដងមួយៗ។ បន្ទាប់មក វាយវាតាមលំដាប់បញ្ច្រាស៖ បើឃើញ 4 7 1 ត្រូវវាយ 174។",
+    digits: "លេខលេចឡើងម្ដងមួយៗ។ បន្ទាប់មក វាយវាតាមលំដាប់ដដែល។",
+  },
+  start: "ចាប់ផ្ដើម",
+  correct: "ត្រឹមត្រូវ!",
+  notQuite: "ខុសបន្តិច",
+  next: (w) => `បន្ទាប់៖ ${w}។`,
+  sequenceWas: "លំដាប់គឺ៖",
+  cellsOrder: " (លេខក្រឡារាប់ពីឆ្វេងទៅស្ដាំ ពីលើចុះក្រោម)",
+  oneMore: (w) => `។ សាកម្ដងទៀត៖ ${w}។`,
+  cont: "បន្ត",
+  yourSpan: "វិសាលភាពនៃការចងចាំរបស់អ្នក",
+  tryAgain: "ព្យាយាមម្ដងទៀត",
+  typical: {
+    digits: "មនុស្សពេញវ័យភាគច្រើនចងចាំលេខបាន 6 ដល់ 8 ខ្ទង់តាមលំដាប់។",
+    backwards: "ការនិយាយបញ្ច្រាសពិបាកជាង៖ មនុស្សពេញវ័យភាគច្រើននិយាយបញ្ច្រាសបាន 4 ដល់ 6 ខ្ទង់។",
+    grid: "ក្នុងកិច្ចការបែបនេះ មនុស្សពេញវ័យភាគច្រើនចុចឡើងវិញបាន 5 ដល់ 7 ក្រឡា។",
+  },
+  note: (m) =>
+    `ចម្លើយត្រឹមត្រូវនីមួយៗបន្ថែម${m === "grid" ? "ក្រឡាមួយ" : "លេខមួយខ្ទង់"}។ ប្រវែងនីមួយៗមានការសាកល្បងពីរដង ហើយតេស្តបញ្ចប់បន្ទាប់ពីខុសពីរដងជាប់គ្នា។ លទ្ធផលល្អបំផុតរក្សាទុកតែលើឧបករណ៍នេះប៉ុណ្ណោះ។`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

@@ -757,7 +757,22 @@ const PA: Strings = {
   ms: "ਮਿਲੀਸਕਿੰਟ",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA};
+const KM: Strings = {
+  idle: ["តេស្តល្បឿនប្រតិកម្ម", "ចុចនៅទីនេះ (ឬចុចគ្រាប់ចុច Space) ដើម្បីចាប់ផ្ដើម។ រង់ចាំពណ៌បៃតង ហើយចុចឱ្យលឿនបំផុត។"],
+  wait: "រង់ចាំពណ៌បៃតង…",
+  go: "ឥឡូវនេះ!",
+  early: ["លឿនពេក!", "អ្នកបានចុចមុនពេលពណ៌បៃតងលេចឡើង។ ចុចដើម្បីលេងជុំនេះម្ដងទៀត។"],
+  shown: (a, t) => `ការសាកល្បង ${a}/${t}។ ចុចដើម្បីបន្ត។`,
+  doneTitle: (avg) => `មធ្យម ${avg} មិល្លីវិនាទី`,
+  doneSub: "ចុចដើម្បីសាកម្ដងទៀត។",
+  bestAvg: "មធ្យមល្អបំផុតរបស់អ្នក៖",
+  fastest: "លឿនបំផុត៖",
+  slowest: "យឺតបំផុត៖",
+  deviceNote: "ឧបករណ៍របស់អ្នកក៏បន្ថែមការពន្យារពេលបន្តិចដែរ។ ដូច្នេះប្រៀបធៀបពេលវេលាលើឧបករណ៍តែមួយ មិនមែនជាមួយលទ្ធផលអ្នកដទៃទេ។",
+  ms: "មិល្លីវិនាទី",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

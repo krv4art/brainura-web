@@ -679,7 +679,19 @@ const PA: Strings = {
   board: "ਅੰਕਾਂ ਦਾ ਬੋਰਡ। ਟਾਈਲਾਂ ਤੀਰ ਵਾਲੀਆਂ ਕੁੰਜੀਆਂ ਨਾਲ ਖਿਸਕਾਓ।",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA};
+const KM: Strings = {
+  score: "ពិន្ទុ",
+  best: "កំណត់ត្រា",
+  start: "ចាប់ផ្ដើម",
+  newGame: "ហ្គេមថ្មី",
+  over: (s) => `គ្មានជំហានទៀតទេ · ${s} ពិន្ទុ – លេងម្ដងទៀត`,
+  won: "បាន 2048 ហើយ!",
+  keepGoing: "លេងបន្ត",
+  hint: "រំកិលក្រឡាទាំងអស់ព្រមគ្នាដោយគ្រាប់ចុចព្រួញ ឬអូសម្រាមដៃ។ ក្រឡាពីរដែលមានលេខដូចគ្នាផ្គុំចូលគ្នា។ គិតទុកមុនពីរបីជំហាន៖ ទុកក្រឡាធំបំផុតនៅជ្រុងមួយ ហើយសង់ជុំវិញវា។",
+  board: "ក្ដារលេខ។ រំកិលក្រឡាដោយគ្រាប់ចុចព្រួញ។",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

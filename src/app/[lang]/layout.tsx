@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Cairo, Manrope, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Hebrew, Noto_Sans_Tamil, Noto_Sans_Telugu, Noto_Sans_Gujarati, Noto_Sans_Kannada, Noto_Sans_Malayalam, Noto_Sans_Thai, Noto_Sans_Gurmukhi } from "next/font/google";
+import { Cairo, Manrope, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Hebrew, Noto_Sans_Tamil, Noto_Sans_Telugu, Noto_Sans_Gujarati, Noto_Sans_Kannada, Noto_Sans_Malayalam, Noto_Sans_Thai, Noto_Sans_Gurmukhi, Noto_Sans_Khmer } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SiteAnalytics } from "@/components/site-analytics";
 import { SiteHeader } from "@/components/site-header";
@@ -48,6 +48,8 @@ const notoMalayalam = Noto_Sans_Malayalam({ subsets: ["malayalam", "latin"], var
 const notoThai = Noto_Sans_Thai({ subsets: ["thai", "latin"], variable: "--font-thai", display: "swap", preload: false });
 // Панджаби (pa, 17.12.2026): гурмукхи — Noto Sans Gurmukhi, как фолбэк в приложении.
 const notoGurmukhi = Noto_Sans_Gurmukhi({ subsets: ["gurmukhi", "latin"], variable: "--font-gurmukhi", display: "swap", preload: false });
+// Кхмерское письмо (km, 17.12.2026): Noto Sans Khmer, как фолбэк в приложении.
+const notoKhmer = Noto_Sans_Khmer({ subsets: ["khmer", "latin"], variable: "--font-khmer", display: "swap", preload: false });
 
 /** Шрифт письма языка поверх Manrope: класс next/font и имя CSS-переменной. Нет в таблице — только Manrope. */
 const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>> = {
@@ -66,6 +68,7 @@ const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>
   ml: { className: notoMalayalam.variable, cssVar: "--font-malayalam" },
   th: { className: notoThai.variable, cssVar: "--font-thai" },
   pa: { className: notoGurmukhi.variable, cssVar: "--font-gurmukhi" },
+  km: { className: notoKhmer.variable, cssVar: "--font-khmer" },
 };
 
 export const dynamicParams = false;
