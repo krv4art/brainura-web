@@ -1121,6 +1121,28 @@ const KN: Strings = {
   smallest: "ಇದುವರೆಗಿನ ನಿಮ್ಮ ಅತಿ ಕಡಿಮೆ ಪರಿಣಾಮ:",
   ms: "ಮಿಲಿಸೆಕೆಂಡ್",
 };
+const MY: Strings = {
+  colors: {
+    red: { label: "နီ", hotkey: "1" },
+    green: { label: "စိမ်း", hotkey: "2" },
+    blue: { label: "ပြာ", hotkey: "3" },
+    yellow: { label: "ဝါ", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "အရောင်နာမည်တွေကို အရောင်ခြယ်ထားတဲ့ မင်နဲ့ ရေးထားပါတယ်။ စကားလုံးကို မဟုတ်ဘဲ ",
+    "မင်ရဲ့ အရောင်",
+    `ကို နှိပ်ပါ။ စကားလုံး ${n} လုံး၊ တတ်နိုင်သမျှ မြန်မြန်နဲ့ တိတိကျကျ။ ကီးဘုတ်: ${keys}။`,
+  ],
+  start: "Stroop စစ်ဆေးမှု စတင်ရန်",
+  effect: "Stroop သက်ရောက်မှု",
+  matching: "ကိုက်ညီ",
+  mismatched: "မကိုက်ညီ",
+  accuracy: "တိကျမှု",
+  again: "ထပ်ကြိုးစားရန်",
+  explain: "Stroop သက်ရောက်မှုဆိုတာ စကားလုံးနဲ့ မင်အရောင် မကိုက်ညီတဲ့အခါ အဖြေ ဘယ်လောက် နှေးသွားလဲ ဆိုတာပါ။ အဖြေမှန်တွေကိုပဲ တွက်ပါတယ်။",
+  smallest: "အခုထိ အနည်းဆုံး သက်ရောက်မှု:",
+  ms: "မီလီစက္ကန့်",
+};
 
 const ML: Strings = {
   colors: {
@@ -1262,7 +1284,7 @@ const KY: Strings = {
   ms: "мс",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -628,6 +628,17 @@ const KN: Strings = {
   hint: "ಬಾಣದ ಕೀಲಿಗಳು ಅಥವಾ ಬೆರಳಿನ ಸ್ವೈಪ್‌ನಿಂದ ಎಲ್ಲ ಟೈಲ್‌ಗಳನ್ನು ಒಟ್ಟಿಗೆ ಸರಿಸಿ. ಒಂದೇ ಸಂಖ್ಯೆಯ ಎರಡು ಟೈಲ್‌ಗಳು ಸೇರಿಕೊಳ್ಳುತ್ತವೆ. ಕೆಲವು ನಡೆ ಮುಂದೆ ಯೋಚಿಸಿ: ದೊಡ್ಡ ಟೈಲ್ ಅನ್ನು ಒಂದು ಮೂಲೆಯಲ್ಲಿಟ್ಟು ಅದರ ಸುತ್ತ ಕಟ್ಟಿ.",
   board: "ಸಂಖ್ಯೆಗಳ ಬೋರ್ಡ್. ಟೈಲ್‌ಗಳನ್ನು ಬಾಣದ ಕೀಲಿಗಳಿಂದ ಸರಿಸಿ.",
 };
+const MY: Strings = {
+  score: "ရမှတ်",
+  best: "အကောင်းဆုံး",
+  start: "စတင်ရန်",
+  newGame: "ဂိမ်းအသစ်",
+  over: (s) => `ရွှေ့စရာ မရှိတော့ပါ · ${s} မှတ် – ထပ်ကစားရန်`,
+  won: "2048 ရပါပြီ!",
+  keepGoing: "ဆက်ကစားရန်",
+  hint: "မြှားခလုတ်တွေ ဒါမှမဟုတ် လက်ချောင်းပွတ်ဆွဲပြီး အကွက်အားလုံးကို တပြိုင်နက် ရွှေ့ပါ။ ဂဏန်းတူ အကွက်နှစ်ခု ပေါင်းသွားပါတယ်။ ရှေ့ ရွှေ့ကွက် အနည်းငယ်ကို ကြိုတွေးပါ: အကြီးဆုံး အကွက်ကို ထောင့်တစ်ထောင့်မှာ ထားပြီး အဲဒီအနားမှာ တည်ဆောက်ပါ။",
+  board: "ဂဏန်းဘုတ်။ အကွက်တွေကို မြှားခလုတ်နဲ့ ရွှေ့ပါ။",
+};
 
 const ML: Strings = {
   score: "സ്കോർ",
@@ -703,7 +714,7 @@ const KY: Strings = {
   board: "Сандар талаасы. Плиткаларды жебелер менен жылдырыңыз.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

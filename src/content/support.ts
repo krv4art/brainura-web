@@ -1561,6 +1561,40 @@ const KN: Support = {
     },
   ],
 };
+// မြန်မာ (17.12.2026): Google Play / iPhone မီနူးအမည်များ — မြန်မာ Android/iOS အတိုင်း။
+const MY: Support = {
+  meta: { title: "အကူအညီ", description: "Brainura အကူအညီ: email ပို့ပါ သို့မဟုတ် မေးလေ့ရှိသော မေးခွန်းများကို ဖတ်ပါ။ စာရင်းသွင်းမှု ပယ်ဖျက်ခြင်း၊ ဝယ်ယူမှု ပြန်ယူခြင်း၊ ဒေတာ နှင့် ငွေပြန်အမ်းခြင်း။" },
+  h1: { before: "ကူညီဖို့ ", accent: "အဆင်သင့်ပါ" },
+  lead: "အဖြေ အများစုကို အောက်မှာ တွေ့နိုင်ပါတယ်။ လိုချင်တာ မတွေ့ရင် email ပို့ပါ: အလုပ်ရက် တစ်ရက်အတွင်း ပြန်ဖြေပါမယ်။",
+  email: { title: "Email ဖြင့် အကူအညီ", body: "အောက်က လိပ်စာကို အချိန်မရွေး ရေးပို့ပါ: စာတိုင်းကို ဖတ်ပါတယ်။" },
+  faqTitle: "မေးလေ့ရှိသော မေးခွန်းများ",
+  items: [
+    {
+      q: "စာရင်းသွင်းမှုကို ဘယ်လို ပယ်ဖျက်မလဲ။",
+      a: "စာရင်းသွင်းမှုကို App Store (iOS) နှင့် Google Play (Android) က စီမံပါတယ်။ iPhone မှာ: Settings → ကိုယ့်နာမည် → Subscriptions → Brainura → Cancel Subscription။ Android မှာ: Google Play → ပရိုဖိုင် ပုံ → ငွေပေးချေမှုနှင့် စာရင်းသွင်းမှုများ → စာရင်းသွင်းမှုများ → Brainura → စာရင်းသွင်းမှု ပယ်ဖျက်ရန်။ Premium ကို လက်ရှိ ငွေပေးကာလ ကုန်တဲ့အထိ ဆက်သုံးနိုင်ပါတယ်။",
+    },
+    {
+      q: "Premium ဝယ်ပြီးပေမယ့် အက်ပ်ထဲမှာ မဖွင့်ပေးသေးပါ။",
+      a: `Brainura ထဲက Premium စာမျက်နှာကို ဖွင့်ပြီး «ဝယ်ယူမှုများ ပြန်ယူရန်» ကို နှိပ်ပါ။ မရသေးရင် အက်ပ်ကို အပြီးပိတ်ပြီး ပြန်ဖွင့်ပါ။ ဒါတောင် မရရင် ဝယ်ယူမှု ပြေစာနဲ့အတူ ${SUPPORT_EMAIL} ကို email ပို့ပါ: 24 နာရီအတွင်း စစ်ဆေးပေးပါမယ်။`,
+    },
+    {
+      q: "iPhone နဲ့ Android ကြား တိုးတက်မှုကို ချိတ်ဆက်လို့ ရလား။",
+      a: "အခုထိ မရသေးပါ။ Brainura မှာ အကောင့် မရှိလို့ တိုးတက်မှုက ကစားခဲ့တဲ့ စက်ထဲမှာပဲ ကျန်ပါတယ်။ စာရင်းသွင်းမှုကို Apple သို့မဟုတ် Google ကနေ ဝယ်တာမို့ ပလက်ဖောင်း တစ်ခုမှာ ဝယ်ထားတာ နောက်တစ်ခုဆီ အလိုအလျောက် မရောက်ပါ။",
+    },
+    {
+      q: "အက်ပ်ကို ဖျက်လိုက်ရင် ဒေတာ ဘာဖြစ်မလဲ။",
+      a: `အက်ပ်ကို ဖျက်ရင် စက်ထဲမှာ သိမ်းထားတာ အားလုံး ပျက်သွားပါတယ်။ အက်ပ်ကို မဖျက်ဘဲ တိုးတက်မှုကို ရှင်းချင်ရင် ဆက်တင်များ → အန္တရာယ်ရှိ ဇုန် → ဒေတာ အားလုံး ပြန်စရန် ကို ဖွင့်ပါ။ ဆာဗာပေါ် ချိတ်ဆက်ထားတဲ့ ဒေတာကိုပါ ဖျက်ချင်ရင် ခေါင်းစဉ် "Data Deletion Request" နဲ့ ${SUPPORT_EMAIL} ကို email ပို့ပါ: ရက် 30 အတွင်း ဖျက်ပေးပါမယ်။ Brainura မှာ အကောင့် မရှိလို့ ဒေတာ ရှာနိုင်အောင် အက်ပ်ထဲက နာမည်ပြောင် (သတ်မှတ်ထားရင်) ကို ထည့်ရေးပါ။`,
+    },
+    {
+      q: "ငွေပြန်အမ်းဖို့ ဘယ်လို တောင်းဆိုမလဲ။",
+      a: "စာရင်းသွင်းမှု ငွေပြန်အမ်းခြင်းကို Apple/Google က တိုက်ရိုက် ဆောင်ရွက်ပါတယ်: reportaproblem.apple.com (iOS) သို့မဟုတ် play.google.com/store/account (Android)။ မသုံးရသေးတဲ့ ငွေပေးကာလအတွက် များသောအားဖြင့် ပြန်အမ်းပေးကြပါတယ်။ App Store / Play Store ဝယ်ယူမှုတွေအတွက် ငွေပြန်အမ်းခြင်းကို ကျွန်ုပ်တို့ကိုယ်တိုင် မလုပ်ပေးနိုင်ပါ။",
+    },
+    {
+      q: "Brainura က သက်ကြီးရွယ်အိုတွေ / dementia ရှိသူတွေအတွက် သင့်တော်လား။",
+      a: "Brainura က ကျန်းမာရေး ဆေးပစ္စည်း မဟုတ်ဘဲ ကိုယ်စိတ် ကျန်းမာရေးအတွက် ထုတ်ကုန်တစ်ခုပါ။ အသိဉာဏ် ရောဂါ တစ်ခုခုကို ရှာဖွေဖို့၊ ကုသဖို့ သို့မဟုတ် ပျောက်ကင်းစေဖို့ မရည်ရွယ်ပါ။ မှတ်ဉာဏ် ကျဆင်းမှုအတွက် စိုးရိမ်ရင် အရည်အချင်းရှိ ဆရာဝန်နဲ့ တိုင်ပင်ပါ။",
+    },
+  ],
+};
 
 const ML: Support = {
   meta: { title: "സഹായം", description: "Brainura സഹായം: ഞങ്ങൾക്ക് ഇമെയിൽ അയയ്ക്കുക അല്ലെങ്കിൽ പതിവ് ചോദ്യങ്ങൾ നോക്കുക. സബ്സ്ക്രിപ്ഷൻ റദ്ദാക്കൽ, വാങ്ങലുകൾ പുനഃസ്ഥാപിക്കൽ, ഡാറ്റ, റീഫണ്ട്." },
@@ -1767,7 +1801,7 @@ const KY: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY };
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

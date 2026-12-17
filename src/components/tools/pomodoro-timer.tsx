@@ -1216,6 +1216,31 @@ const KN: Strings = {
   },
   note: "ಈ ಟ್ಯಾಬ್‌ನಲ್ಲೇ ಇಂಟರ್ನೆಟ್ ಮತ್ತು ನೋಂದಣಿ ಇಲ್ಲದೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಇಂದಿನ ಎಣಿಕೆ ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಮಾತ್ರ ಇರುತ್ತವೆ.",
 };
+const MY: Strings = {
+  phase: { focus: "အာရုံစိုက်ချိန်", short: "အနားယူချိန် တို", long: "အနားယူချိန် ရှည်" },
+  tab: { focus: "အလုပ်", short: "အနားယူ", long: "အနားယူ ရှည်" },
+  start: "စတင်ရန်",
+  pause: "ခဏရပ်ရန်",
+  resume: "ဆက်လုပ်ရန်",
+  reset: "အစမှ ပြန်စရန်",
+  skip: "ကျော်ရန်",
+  settings: "ဆက်တင်များ",
+  done: "ပြီးပါပြီ",
+  focusMin: "အလုပ်ချိန်၊ မိနစ်",
+  shortMin: "အနားယူချိန် တို၊ မိနစ်",
+  longMin: "အနားယူချိန် ရှည်၊ မိနစ်",
+  longEvery: "Pomodoro ဘယ်နှစ်ခုပြီးရင် အနားယူချိန် ရှည်",
+  sound: "အဆုံးမှာ အသံမြည်ရန်",
+  restore: "25 / 5 / 15 သို့ ပြန်ထားရန်",
+  today: (n) => `ယနေ့ Pomodoro: ${n}`,
+  cycle: (i, n) => `Pomodoro ${i}/${n}`,
+  ended: {
+    focus: "Pomodoro ပြီးပါပြီ။ အနားယူချိန် ရောက်ပါပြီ။",
+    short: "အနားယူချိန် ပြီးပါပြီ။ နောက် Pomodoro စမလား။",
+    long: "အနားယူချိန် ရှည် ပြီးပါပြီ။ အဆင်သင့်ဖြစ်ရင် အချီသစ် စပါ။",
+  },
+  note: "ဒီ tab ထဲမှာပဲ အင်တာနက်မလို၊ စာရင်းသွင်းစရာမလိုဘဲ အလုပ်လုပ်ပါတယ်။ ဆက်တင်များနှင့် ယနေ့ အရေအတွက်ကို ဘရောက်ဇာထဲမှာပဲ သိမ်းထားပါတယ်။",
+};
 
 const ML: Strings = {
   phase: { focus: "ശ്രദ്ധ", short: "ചെറിയ ഇടവേള", long: "നീണ്ട ഇടവേള" },
@@ -1375,7 +1400,7 @@ const KY: Strings = {
   note: "Бул өтмөктө интернетсиз жана каттоосуз иштейт. Жөндөөлөр жана бүгүнкү эсептегич браузериңизде гана сакталат.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

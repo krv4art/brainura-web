@@ -694,6 +694,20 @@ const KN: Strings = {
   deviceNote: "ನಿಮ್ಮ ಸಾಧನವೂ ಸ್ವಲ್ಪ ವಿಳಂಬ ಸೇರಿಸುತ್ತದೆ. ಆದ್ದರಿಂದ ಸಮಯವನ್ನು ಒಂದೇ ಸಾಧನದಲ್ಲಿ ಹೋಲಿಸಿ, ಇತರರ ಫಲಿತಾಂಶಗಳೊಂದಿಗೆ ಅಲ್ಲ.",
   ms: "ಮಿಲಿಸೆಕೆಂಡ್",
 };
+const MY: Strings = {
+  idle: ["တုံ့ပြန်ချိန် စစ်ဆေးမှု", "စတင်ဖို့ ဒီနေရာကို နှိပ်ပါ (ဒါမှမဟုတ် Space ခလုတ်)။ အစိမ်းရောင် ပြောင်းတာကို စောင့်ပြီး တတ်နိုင်သမျှ မြန်မြန် နှိပ်ပါ။"],
+  wait: "အစိမ်းရောင်ကို စောင့်ပါ …",
+  go: "အခု!",
+  early: ["စောလွန်းပါတယ်!", "အစိမ်းရောင် မပေါ်ခင် နှိပ်မိသွားပါတယ်။ ဒီအချီကို ပြန်ကစားဖို့ နှိပ်ပါ။"],
+  shown: (a, t) => `ကြိုးစားမှု ${a}/${t}။ ဆက်ဖို့ နှိပ်ပါ။`,
+  doneTitle: (avg) => `ပျမ်းမျှ ${avg} မီလီစက္ကန့်`,
+  doneSub: "ထပ်ကြိုးစားဖို့ နှိပ်ပါ။",
+  bestAvg: "အကောင်းဆုံး ပျမ်းမျှ:",
+  fastest: "အမြန်ဆုံး:",
+  slowest: "အနှေးဆုံး:",
+  deviceNote: "စက်ကိုယ်တိုင်ကလည်း နှောင့်နှေးချိန် အနည်းငယ် ထည့်ပါတယ်။ ဒါကြောင့် အချိန်တွေကို တခြားသူတွေရဲ့ ရလဒ်နဲ့ မဟုတ်ဘဲ စက်တစ်ခုတည်းမှာ နှိုင်းယှဉ်ပါ။",
+  ms: "မီလီစက္ကန့်",
+};
 
 const ML: Strings = {
   idle: ["പ്രതികരണ സമയ ടെസ്റ്റ്", "ആരംഭിക്കാൻ ഇവിടെ ക്ലിക്ക് ചെയ്യുക അല്ലെങ്കിൽ ടാപ്പ് ചെയ്യുക (അല്ലെങ്കിൽ സ്പേസ് അമർത്തുക). പച്ച നിറം വരുന്നതുവരെ കാത്തിരുന്ന്, കഴിയുന്നത്ര വേഗത്തിൽ ക്ലിക്ക് ചെയ്യുക."],
@@ -787,7 +801,7 @@ const KY: Strings = {
   ms: "мс",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

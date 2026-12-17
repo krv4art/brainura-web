@@ -571,6 +571,17 @@ const KN: Strings = {
     `1 ರಿಂದ ${total} ವರೆಗಿನ ಸಂಖ್ಯೆಗಳನ್ನು ಕ್ರಮವಾಗಿ ಒತ್ತಿ. ನೋಟವನ್ನು ಕೋಷ್ಟಕದ ಮಧ್ಯದಲ್ಲಿಟ್ಟು ಮುಂದಿನ ಸಂಖ್ಯೆಯನ್ನು ಪಕ್ಕದ ನೋಟದಿಂದ ಹುಡುಕಿ.`,
   sec: "ಸೆ.",
 };
+const MY: Strings = {
+  grid: "ဇယား:",
+  find: "ရှာရန်",
+  errors: (n) => `အမှား: ${n}`,
+  best: (n) => `အကောင်းဆုံး ${n}×${n}:`,
+  result: (secs, e) => `${secs} စက္ကန့် · အမှား: ${e} – ထပ်ကစားရန်`,
+  start: (n) => `${n}×${n} စတင်ရန်`,
+  hint: (total) =>
+    `1 မှ ${total} အထိ ဂဏန်းတွေကို အစဉ်လိုက် နှိပ်ပါ။ အကြည့်ကို ဇယားအလယ်မှာ ထားပြီး နောက်ဂဏန်းကို ဘေးကြည့်နဲ့ ရှာပါ။`,
+  sec: "စက္ကန့်",
+};
 
 const ML: Strings = {
   grid: "പട്ടിക:",
@@ -646,7 +657,7 @@ const KY: Strings = {
   sec: "сек",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

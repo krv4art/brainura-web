@@ -1749,6 +1749,42 @@ const KN: Strings = {
   note: (m) =>
     `ಪ್ರತಿ ಸರಿಯಾದ ಉತ್ತರದೊಂದಿಗೆ ${m === "grid" ? "ಒಂದು ಚೌಕ" : "ಒಂದು ಅಂಕಿ"} ಸೇರುತ್ತದೆ. ಪ್ರತಿ ಉದ್ದಕ್ಕೆ ಎರಡು ಪ್ರಯತ್ನಗಳು; ಸತತ ಎರಡು ತಪ್ಪುಗಳ ನಂತರ ಪರೀಕ್ಷೆ ಮುಗಿಯುತ್ತದೆ. ಉತ್ತಮ ಫಲಿತಾಂಶ ಈ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಉಳಿಯುತ್ತದೆ.`,
 };
+const MY: Strings = {
+  modes: { digits: "ဂဏန်းများ", backwards: "ပြောင်းပြန် ဂဏန်းများ", grid: "အကွက် အစဉ်" },
+  modeGroup: "စစ်ဆေးမှု အမျိုးအစား",
+  best: "အကောင်းဆုံး:",
+  length: "အရှည်",
+  lastTry: " · နောက်ဆုံး ကြိုးစားမှု",
+  unit: (m, n) => (m === "grid" ? `အကွက် ${n} ကွက်` : `ဂဏန်း ${n} လုံး`),
+  unitWord: (m) => (m === "grid" ? "အကွက်" : "ဂဏန်း"),
+  cell: (n) => `အကွက် ${n}`,
+  typeInOrder: "ဂဏန်းတွေကို အစဉ်အတိုင်း ရိုက်ထည့်ပါ",
+  typeReverse: "ဂဏန်းတွေကို ပြောင်းပြန် အစဉ်နဲ့ ရိုက်ထည့်ပါ",
+  check: "စစ်ရန်",
+  tapInOrder: (d, t) => `အကွက်တွေကို အစဉ်အတိုင်း နှိပ်ပါ (${d}/${t})`,
+  intro: {
+    grid: "အကွက်တွေ တစ်ခုပြီးတစ်ခု လင်းလာပါမယ်။ ပြီးရင် အဲဒီ အစဉ်အတိုင်း ပြန်နှိပ်ပါ။",
+    backwards: "ဂဏန်းတွေ တစ်လုံးပြီးတစ်လုံး ပေါ်လာပါမယ်။ ပြီးရင် ပြောင်းပြန် ရိုက်ထည့်ပါ: 4 7 1 ဆိုရင် 174 လို့ ရိုက်ပါ။",
+    digits: "ဂဏန်းတွေ တစ်လုံးပြီးတစ်လုံး ပေါ်လာပါမယ်။ ပြီးရင် အဲဒီ အစဉ်အတိုင်း ရိုက်ထည့်ပါ။",
+  },
+  start: "စတင်ရန်",
+  correct: "မှန်ပါတယ်!",
+  notQuite: "နည်းနည်းလေး လွဲသွားပါတယ်",
+  next: (w) => `နောက်တစ်ခု: ${w}။`,
+  sequenceWas: "အစဉ်က ဒီလိုပါ:",
+  cellsOrder: " (အကွက် နံပါတ်များ ဘယ်မှ ညာ၊ အပေါ်မှ အောက်)",
+  oneMore: (w) => `။ နောက်တစ်ကြိမ် ကြိုးစားပါ: ${w}။`,
+  cont: "ဆက်လုပ်ရန်",
+  yourSpan: "မှတ်ဉာဏ် အတိုင်းအတာ",
+  tryAgain: "ထပ်ကြိုးစားရန်",
+  typical: {
+    digits: "လူကြီး အများစုက ဂဏန်း 6 လုံးမှ 8 လုံးအထိ အစဉ်အတိုင်း မှတ်မိကြပါတယ်။",
+    backwards: "ပြောင်းပြန် ပြန်ပြောရတာ ပိုခက်ပါတယ်: လူကြီး အများစုက ဂဏန်း 4 လုံးမှ 6 လုံးအထိ ပြောင်းပြန် ပြန်ပြောနိုင်ကြပါတယ်။",
+    grid: "ဒီလို လေ့ကျင့်ခန်းမှာ လူကြီး အများစုက အကွက် 5 ကွက်မှ 7 ကွက်အထိ ပြန်နှိပ်နိုင်ကြပါတယ်။",
+  },
+  note: (m) =>
+    `အဖြေမှန်တိုင်း ${m === "grid" ? "အကွက် တစ်ကွက်" : "ဂဏန်း တစ်လုံး"} တိုးလာပါတယ်။ အရှည်တစ်ခုစီအတွက် နှစ်ကြိမ် ကြိုးစားခွင့် ရှိပြီး ဆက်တိုက် နှစ်ကြိမ် မှားရင် စစ်ဆေးမှု ပြီးဆုံးပါတယ်။ အကောင်းဆုံး ရလဒ်ကို ဒီစက်ထဲမှာပဲ သိမ်းထားပါတယ်။`,
+};
 
 const ML: Strings = {
   modes: { digits: "അക്കങ്ങൾ", backwards: "തിരിച്ചുള്ള അക്കങ്ങൾ", grid: "കളങ്ങളുടെ ക്രമം" },
@@ -1974,7 +2010,7 @@ const KY: Strings = {
     `Ар бир туура жооп ${m === "grid" ? "дагы бир уячаны" : "дагы бир санды"} кошот. Ар бир узундукка эки аракет берилет; катары менен эки катадан кийин тест бүтөт. Эң жакшы жыйынтык ушул түзмөктө сакталат.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

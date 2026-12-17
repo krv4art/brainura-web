@@ -815,6 +815,22 @@ const KN: Strings = {
   share: (m, s) => `ಮೆಮೊರಿ ಗೇಮ್: ಎಲ್ಲ ಜೋಡಿಗಳು ${m} ನಡೆಗಳಲ್ಲಿ, ${s} ಸೆಕೆಂಡ್‌ನಲ್ಲಿ 🧠 ನೀವು ಇದಕ್ಕಿಂತ ಚೆನ್ನಾಗಿ ಮಾಡಬಲ್ಲಿರಾ?`,
   challenge: "ನೀವು ಇದಕ್ಕಿಂತ ಚೆನ್ನಾಗಿ ಮಾಡಬಲ್ಲಿರಾ?",
 };
+const MY: Strings = {
+  size: "ကတ်:",
+  pairs: (n) => `${n} တွဲ`,
+  moves: (n) => `${n} ကြိမ်`,
+  found: (d, t) => `တွဲ ${d}/${t}`,
+  best: "အကောင်းဆုံး:",
+  start: "စတင်ရန်",
+  result: (m, s) => `${m} ကြိမ် · ${s} စက္ကန့် – ထပ်ကစားရန်`,
+  hint: "ကတ်တွေကို နှစ်ကတ်စီ လှန်ပါ။ ပုံတူ အတွဲတွေ ပွင့်လျက် ကျန်ပြီး ကျန်တာတွေ ပြန်မှောက်သွားပါတယ်။ ပုံတစ်ပုံစီ ဘယ်မှာ ရှိလဲ မှတ်ထားပြီး အလှန် အနည်းဆုံးနဲ့ ဘုတ်ကို ရှင်းပါ။",
+  card: "ကတ်",
+  sec: "စက္ကန့်",
+  name: "ကတ်တွဲ",
+  stat: (m, s) => `${m} ကြိမ် · ${s} စက္ကန့်`,
+  share: (m, s) => `ကတ်တွဲ: အတွဲအားလုံးကို ${m} ကြိမ်၊ ${s} စက္ကန့်နဲ့ ရှာတွေ့ပါပြီ 🧠 ဒီထက် ကောင်းအောင် လုပ်နိုင်မလား။`,
+  challenge: "ဒီထက် ကောင်းအောင် လုပ်နိုင်မလား။",
+};
 
 const ML: Strings = {
   size: "കാർഡുകൾ:",
@@ -920,7 +936,7 @@ const KY: Strings = {
   challenge: "Мындан жакшы жасай аласызбы?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
