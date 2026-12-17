@@ -1169,7 +1169,31 @@ const TH: Strings = {
   ms: "มิลลิวินาที",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH};
+// 한국어 (ko.brainura.app), 17.12.2026: 빨강/초록/파랑/노랑, 한글 키 대신 1–4
+const KO: Strings = {
+  colors: {
+    red: { label: "빨강", hotkey: "1" },
+    green: { label: "초록", hotkey: "2" },
+    blue: { label: "파랑", hotkey: "3" },
+    yellow: { label: "노랑", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "색 이름이 여러 색 잉크로 나타나요. 단어가 아니라 ",
+    "잉크 색",
+    `을 클릭하세요. 모두 ${n}단어, 최대한 빠르고 정확하게. 키보드: ${keys}.`,
+  ],
+  start: "스트룹 테스트 시작",
+  effect: "나의 스트룹 효과",
+  matching: "일치",
+  mismatched: "불일치",
+  accuracy: "정확도",
+  again: "다시 하기",
+  explain: "스트룹 효과는 단어와 잉크 색이 다를 때 대답이 얼마나 느려지는지예요. 정답만 계산해요.",
+  smallest: "지금까지 가장 작은 효과:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

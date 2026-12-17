@@ -597,7 +597,20 @@ const TH: Strings = {
   sec: "วิ",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH};
+// 한국어 (ko.brainura.app), 17.12.2026: 앱 이름 «슐테 표»
+const KO: Strings = {
+  grid: "표:",
+  find: "찾기",
+  errors: (n) => `실수 ${n}`,
+  best: (n) => `${n}×${n} 최고 기록:`,
+  result: (secs, e) => `${secs}초 · 실수 ${e}번 — 다시 하기`,
+  start: (n) => `${n}×${n} 시작`,
+  hint: (total) =>
+    `1부터 ${total}까지 순서대로 숫자를 클릭하세요. 눈은 표 가운데에 두고, 다음 숫자는 주변 시야로 찾아보세요.`,
+  sec: "초",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -851,7 +851,25 @@ const TH: Strings = {
   challenge: "ทำได้ดีกว่านี้ไหม?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH};
+// 한국어 (ko.brainura.app), 17.12.2026: 앱과 같은 해요체, 게임 이름은 앱 그대로 «카드 매치»
+const KO: Strings = {
+  size: "카드:",
+  pairs: (n) => `${n}쌍`,
+  moves: (n) => `${n}번`,
+  found: (d, t) => `찾은 쌍 ${d}/${t}`,
+  best: "최고 기록:",
+  start: "시작",
+  result: (m, s) => `${m}번 · ${s}초 — 다시 하기`,
+  hint: "카드를 두 장씩 뒤집어요. 그림이 같으면 열린 채로 남고, 다르면 다시 덮여요. 어떤 그림이 어디 있었는지 기억해서 최소 횟수로 모든 쌍을 찾아보세요.",
+  card: "카드",
+  sec: "초",
+  name: "카드 매치",
+  stat: (m, s) => `${m}번 · ${s}초`,
+  share: (m, s) => `카드 매치: ${m}번 만에 ${s}초 걸려 모든 쌍을 찾았어요 🧠 이길 수 있어요?`,
+  challenge: "이길 수 있어요?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

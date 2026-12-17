@@ -1825,7 +1825,45 @@ const TH: Strings = {
     `ตอบถูกหนึ่งครั้ง ลำดับจะยาวขึ้นอีกหนึ่ง${m === "grid" ? "ช่อง" : "หลัก"} แต่ละความยาวมีโอกาสสองครั้ง ถ้าผิดติดกันสองครั้งแบบทดสอบจะจบ ผลที่ดีที่สุดจะบันทึกไว้ในอุปกรณ์นี้`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH};
+// 한국어 (ko.brainura.app), 17.12.2026: «기억력 테스트»
+const KO: Strings = {
+  modes: { digits: "숫자", backwards: "숫자 거꾸로", grid: "칸 순서" },
+  modeGroup: "테스트 모드",
+  best: "최고 기록:",
+  length: "길이",
+  lastTry: " · 마지막 기회",
+  unit: (m, n) => `${n}${m === "grid" ? "칸" : "자리"}`,
+  unitWord: (m) => (m === "grid" ? "칸" : "자리"),
+  cell: (n) => `${n}번 칸`,
+  typeInOrder: "숫자를 순서대로 입력하세요",
+  typeReverse: "숫자를 거꾸로 입력하세요",
+  check: "확인",
+  tapInOrder: (d, t) => `같은 순서로 칸을 누르세요 (${d}/${t})`,
+  intro: {
+    grid: "칸이 하나씩 켜져요. 그다음 같은 순서로 누르세요.",
+    backwards: "숫자가 하나씩 나와요. 그다음 거꾸로 입력하세요: 4 7 1이면 174.",
+    digits: "숫자가 하나씩 나와요. 그다음 같은 순서로 입력하세요.",
+  },
+  start: "시작",
+  correct: "정답!",
+  notQuite: "아쉬워요",
+  next: (w) => `다음: ${w}.`,
+  sequenceWas: "정답 순서는",
+  cellsOrder: " (칸은 왼쪽에서 오른쪽, 위에서 아래로 셌어요)",
+  oneMore: (w) => `. ${w}에서 한 번 더 기회가 있어요.`,
+  cont: "계속",
+  yourSpan: "나의 기억 폭",
+  tryAgain: "다시 하기",
+  typical: {
+    digits: "성인은 보통 숫자 6~8자리를 순서대로 기억해요.",
+    backwards: "숫자를 거꾸로 따라 하기는 더 어려워요. 성인은 보통 4~6자리를 해내요.",
+    grid: "이런 순서 과제에서 성인은 보통 5~7칸을 기억해요.",
+  },
+  note: (m) =>
+    `맞힐 때마다 ${m === "grid" ? "칸이" : "숫자가"} 하나씩 늘어나요. 길이마다 기회는 두 번이고, 연속으로 두 번 틀리면 테스트가 끝나요. 최고 기록은 이 기기에 저장돼요.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

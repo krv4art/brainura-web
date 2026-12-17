@@ -654,7 +654,20 @@ const TH: Strings = {
   board: "กระดานตัวเลข ใช้ปุ่มลูกศรเพื่อเลื่อนแผ่นป้าย",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH};
+// 한국어 (ko.brainura.app), 17.12.2026
+const KO: Strings = {
+  score: "점수",
+  best: "최고",
+  start: "시작",
+  newGame: "새 게임",
+  over: (s) => `더 이상 움직일 수 없어요 · ${s}점 — 다시 하기`,
+  won: "2048을 만들었어요!",
+  keepGoing: "계속하기",
+  hint: "방향키를 누르거나 화면을 밀어서 모든 타일을 한쪽으로 움직여요. 같은 숫자 두 개가 부딪히면 하나로 합쳐져요. 몇 수 앞을 생각하세요: 가장 큰 타일을 한 모서리에 두고 그쪽으로 쌓아 가면 좋아요.",
+  board: "숫자 판. 방향키로 타일을 움직여요.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

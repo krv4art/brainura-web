@@ -1270,7 +1270,34 @@ const TH: Strings = {
   note: "ใช้งานได้แบบออฟไลน์ในแท็บนี้ ไม่ต้องสมัครสมาชิก การตั้งค่าและจำนวนรอบของวันนี้เก็บไว้ในเบราว์เซอร์ของคุณเท่านั้น",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH};
+// 한국어 (ko.brainura.app), 17.12.2026: «뽀모도로» (KP 한국 5 400)
+const KO: Strings = {
+  phase: { focus: "집중", short: "짧은 휴식", long: "긴 휴식" },
+  tab: { focus: "집중", short: "휴식", long: "긴 휴식" },
+  start: "시작",
+  pause: "일시정지",
+  resume: "계속",
+  reset: "초기화",
+  skip: "건너뛰기",
+  settings: "설정",
+  done: "완료",
+  focusMin: "집중 (분)",
+  shortMin: "짧은 휴식 (분)",
+  longMin: "긴 휴식 (분)",
+  longEvery: "긴 휴식 간격",
+  sound: "끝날 때 소리",
+  restore: "25 / 5 / 15로 되돌리기",
+  today: (n) => `오늘 뽀모도로 ${n}개`,
+  cycle: (i, n) => `뽀모도로 ${n}개 중 ${i}번째`,
+  ended: {
+    focus: "뽀모도로 하나 끝! 쉴 시간이에요.",
+    short: "휴식이 끝났어요. 다음 뽀모도로를 시작할까요?",
+    long: "긴 휴식이 끝났어요. 준비되면 새 라운드를 시작하세요.",
+  },
+  note: "이 탭에서 오프라인으로 작동하고 가입이 필요 없어요. 설정과 오늘 기록은 내 브라우저에만 저장돼요.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

@@ -34,6 +34,12 @@ h1, h2, h3 {
   overflow-wrap: break-word;
 }
 
+/* Корейский (ko, 17.12.2026): по умолчанию браузер рвёт строку между любыми слогами хангыля («두|뇌»).
+   keep-all переносит только по пробелам, как принято в корейской типографике. */
+:lang(ko) {
+  word-break: keep-all;
+}
+
 /* Появление новой плитки в «Слиянии чисел» (components/tools/merge-numbers-game.tsx). */
 @keyframes pop {
   from { transform: scale(0.6); opacity: 0.4; }

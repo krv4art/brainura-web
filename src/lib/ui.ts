@@ -3140,6 +3140,72 @@ const TH: Ui = {
   },
 };
 
+// 한국어 (ko.brainura.app), 17.12.2026. 앱과 같은 해요체, 버튼은 짧은 명사형 (시작, 다시 하기).
+// 앱에는 22개 게임 (CJK 게이트: 애너그램·글자 섞기·읽기 게임 숨김), 무료 11개.
+const KO: Ui = {
+  nav: { home: "홈", features: "기능", games: "게임", tests: "테스트", learn: "읽을거리", support: "도움말", download: "다운로드", menu: "메뉴" },
+  footer: {
+    brainGames: "두뇌 게임",
+    brainTests: "두뇌 테스트",
+    learn: "읽을거리",
+    privacy: "개인정보처리방침",
+    terms: "이용약관",
+    support: "도움말",
+    rights: "All rights reserved.",
+  },
+  faq: "자주 묻는 질문",
+  sources: "출처",
+  tryNext: "다음에 해 볼 것",
+  store: { play: "Google Play에서 받기", appStore: "App Store에서 다운로드", chrome: "Chrome에 추가", note: "무료 설치 · 광고 없음 · 계정 필요 없음" },
+  article: {
+    team: "Brainura 팀",
+    minRead: (n) => `${n}분 분량`,
+    toc: "이 글의 내용",
+    takeaways: "핵심 요약",
+    updated: "업데이트",
+  },
+  blocks: { callout: { tip: "팁", note: "알아 두세요", warning: "주의" }, myth: "오해", fact: "연구 결과" },
+  hub: {
+    homeTitle: "두뇌 게임과 두뇌 테스트",
+    homeLead: "무료 온라인 테스트, 짧은 두뇌 게임, 기억력·집중력·읽기에 관한 쉬운 글.",
+    testsTitle: "무료 온라인 두뇌 테스트",
+    testsLead: "인지심리학의 고전 과제로 만든 짧은 테스트: 기억력 테스트, 반응속도 테스트, 스트룹 테스트, 슐테 표. 계정 없이, 최고 기록은 이 기기에 저장돼요.",
+    gamesTitle: "어른을 위한 두뇌 게임",
+    gamesLead: "Brainura 앱에서 매일 짧게 하는 기억력·집중력·속도·논리 두뇌 게임. 일부는 하는 법과 함께 여기서 무료로 바로 해 볼 수 있어요.",
+    learnTitle: "읽을거리",
+    learnLead: "기억력, 집중력, 읽기에 관한 쉬운 글. 모든 주장에 연구 근거를 달았어요: 속독, 작업 기억, 더닝 크루거 효과, 뽀모도로 공부법.",
+    takeTest: "테스트 시작",
+    read: "읽기",
+    about: "자세히",
+  },
+  game: {
+    free: "앱에서 무료",
+    premium: "Premium 게임",
+    howToPlay: (n) => `${n} 하는 법`,
+    playIn: (n) => `Brainura에서 ${n} 하기`,
+    playInBody: "실력에 맞춰 레벨이 바뀌는 22개 짧은 두뇌 게임 중 하나예요. 하루 5분, 광고도 계정도 없어요.",
+    playHere: (n) => `${n}: 여기서 바로 온라인으로`,
+  },
+  skills: { Memory: "기억력", Attention: "집중력", Speed: "속도", Logic: "논리", Language: "언어", Emotions: "감정" },
+  download: {
+    title: "하루 5분 두뇌 게임",
+    body: "Brainura에는 기억력·집중력·속도·논리를 위한 22개의 짧은 게임이 있어요. 과장된 약속도 광고도 없어요.",
+  },
+  promo: {
+    title: "앱에는 두뇌 게임이 더 많아요",
+    body: "Brainura에는 기억력·집중력·속도·논리를 위한 22개의 짧은 게임, 매일 플랜, 실력에 맞춰 바뀌는 레벨이 있어요. 11개 게임은 무료예요.",
+  },
+  notFound: { title: "페이지를 찾을 수 없어요", body: "이 페이지는 없거나 다른 곳으로 옮겨졌어요.", home: "홈으로 가기" },
+  consent: {
+    text: "어떤 페이지가 유용한지 알아보려고 Google Analytics 쿠키를 사용해요. 광고에는 쓰지 않아요.",
+    accept: "동의",
+    decline: "거부",
+    more: "개인정보처리방침",
+    settings: "쿠키 설정",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -3185,6 +3251,6 @@ export const UI: Record<Locale, Ui> = {
   ta: TA,
   te: TE,
   gu: GU,
-  kn: KN, ml: ML, th: TH,
+  kn: KN, ml: ML, th: TH, ko: KO,
   qa: EN,
 };

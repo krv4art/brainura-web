@@ -1699,7 +1699,43 @@ const TH: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH};
+// 한국어 (ko.brainura.app), 17.12.2026: 가격은 원, 이름은 한국식
+const KO: Strings = {
+  title: "직접 해 보기: 먼저 점수를 예상해 보세요",
+  intro: "논리와 상식 문제 10개예요. 시작하기 전에 몇 개를 맞힐지 예상해 보세요. 마지막에 예상과 실제 점수의 차이를 보여 드려요.",
+  start: "시작",
+  estimateQ: "10문제 중 몇 개를 맞힐 것 같아요?",
+  estimateHint: "숫자를 고르세요. 틀린 예상은 없어요.",
+  progress: (i, n) => `${n}문제 중 ${i}번`,
+  resultTitle: "예상과 실제 점수",
+  guessed: "예상",
+  scored: "실제",
+  verdict: {
+    over: (d) => `자신을 ${d}문제만큼 과대평가했어요.`,
+    under: (d) => `자신을 ${d}문제만큼 과소평가했어요.`,
+    close: "예상이 실제 점수와 한 문제 이내로 맞았어요. 자기 평가가 정확한 편이에요.",
+  },
+  why: "퀴즈 한 번으로 알 수 있는 건 많지 않아요. 이 효과는 많은 사람의 평균을 설명하는 것이고, 10문제는 오차가 큰 측정이에요. 쓸모 있는 건 자신감이라는 느낌을 결과와 맞춰 보는 습관이에요.",
+  review: "정답",
+  yourAnswer: "내 답",
+  correct: "정답",
+  again: "다시 풀기",
+  privacy: "답은 어디에도 전송되거나 저장되지 않아요.",
+  questions: [
+    { q: "공책과 펜을 합쳐서 1,100원이에요. 공책이 펜보다 1,000원 비싸요. 펜은 얼마일까요?", options: ["100원", "50원", "10원", "150원"], answer: 1 },
+    { q: "프린터 5대가 5분에 5장을 인쇄해요. 프린터 100대가 100장을 인쇄하려면 몇 분이 걸릴까요?", options: ["100분", "20분", "5분", "1분"], answer: 2 },
+    { q: "연못의 녹조가 매일 두 배로 늘어나서 48일째에 연못 전체를 덮어요. 연못의 절반을 덮은 건 며칠째일까요?", options: ["24일째", "47일째", "36일째", "46일째"], answer: 1 },
+    { q: "태양에 가장 가까운 행성은?", options: ["금성", "화성", "수성", "지구"], answer: 2 },
+    { q: "“모든 장미는 꽃이다. 어떤 꽃은 빨리 시든다. 그러므로 어떤 장미는 빨리 시든다.” 이 결론은 논리적으로 맞을까요?", options: ["네, 반드시 참이에요", "아니요, 따라 나오지 않아요", "여름에만 맞아요", "장미가 많으면 맞아요"], answer: 1 },
+    { q: "다음에 올 숫자는? 2, 6, 12, 20, 30, …", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "지민이의 엄마에게는 자녀가 넷 있어요. 봄이, 여름이, 가을이. 넷째의 이름은?", options: ["겨울이", "지민이", "계절이", "알 수 없어요"], answer: 1 },
+    { q: "시계가 3시 15분을 가리켜요. 시침과 분침 사이의 각도는?", options: ["0°", "7.5°", "15°", "30°"], answer: 1 },
+    { q: "공정한 동전을 던져 다섯 번 연속 앞면이 나왔어요. 다음에 앞면이 나올 확률은?", options: ["50%보다 낮다", "정확히 50%", "50%보다 높다", "약 3%"], answer: 1 },
+    { q: "광년은 무엇의 단위일까요?", options: ["시간", "거리", "속도", "밝기"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

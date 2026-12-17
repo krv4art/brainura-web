@@ -5794,7 +5794,128 @@ const TH: Landing = {
   catalog: { title: "แบบทดสอบ เกม และบทความ", lead: "ลองฝึกสมองในเบราว์เซอร์ได้ทันที แล้วดูว่าเป็นอย่างไร" },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH };
+// 한국어 (17.12.2026): 앱에는 27개 중 22개 게임 (CJK 게이트), 무료 11개. 한국어는 앱에서 이미 켜져 있어요.
+// Скриншоты пока английские: корейских снимков в public/screenshots нет (capture_web.py --lang ko).
+const KO: Landing = {
+  meta: {
+    title: "Brainura – 하루 5분 두뇌 트레이닝",
+    description:
+      "하루 5분 두뇌 트레이닝. 기억력, 집중력, 처리 속도, 논리를 위한 22개의 짧은 게임. 매일 플랜, 연속 기록, 한국어 지원, 광고 없음.",
+  },
+  badge: "두뇌 게임 22개 · 광고 없음",
+  h1: { before: "매일 ", nowrap: "5분", accent: " 두뇌 운동", after: "" },
+  lead:
+    "Brainura는 기억력, 집중력, 속도, 논리를 위한 짧은 두뇌 게임 모음이에요. 혼자 하거나 친구에게 도전하고, 매일 플랜을 따라가며 연속 기록을 늘려 보세요. 광고는 없어요.",
+  stores: {
+    playTop: "다운로드하기",
+    playName: "Google Play",
+    appleTop: "다운로드하기",
+    appleName: "App Store",
+    chromeTop: "Chrome에 추가",
+    chromeName: "Chrome 확장 프로그램",
+    note: "무료 설치 · 11개 게임은 계속 무료",
+  },
+  areas: ["기억력", "집중력", "처리 속도", "논리", "감정 지능"],
+  screenshots: {
+    title: "실제 화면",
+    lead: "Android 앱 내부: 매일 트레이닝, 아레나, 게임 목록, 보상.",
+    shots: [
+      { src: "/screenshots/en/1_hero.jpg", caption: "매일 5분 트레이닝" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "능력별 게임" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "친구와 실시간 대결" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "XP를 모으고 업적을 열어요" },
+    ],
+  },
+  features: {
+    title: "안에 무엇이",
+    accent: "있을까요",
+    lead:
+      "인지심리학의 고전 과제를 바탕으로 만든 짧은 게임을 훈련하는 능력별로 나눴어요: 기억력, 집중력, 처리 속도, 논리, 감정 지능.",
+    items: [
+      {
+        icon: "brain",
+        title: "두뇌 게임 22개",
+        body:
+          "스트룹 테스트, 슐테 표, 마인드 매트릭스, 스도쿠, 단어 그룹, 표정 스와이프 등. 게임마다 기억력, 집중력, 속도, 논리, 감정 지능 중 하나를 훈련해요. 11개는 계속 무료이고 나머지는 Premium이에요.",
+      },
+      {
+        icon: "timer",
+        title: "매일 플랜, 5분",
+        body: "짧은 세션, 매일 프로그램, 직접 정하는 알림. 저녁 시간을 통째로 쓰지 않고도 연속 기록을 쌓을 수 있어요.",
+      },
+      {
+        icon: "users",
+        title: "친구와 대결",
+        body:
+          "아레나의 오늘의 도전에서는 모두가 같은 판을 풀고, 실시간 대결로 친구와 일대일 승부를 겨룰 수 있어요. Android에서 이용할 수 있어요.",
+      },
+      {
+        icon: "target",
+        title: "실력에 맞춰 바뀌는 난이도",
+        body:
+          "대부분의 게임은 최대 80레벨이에요. 잘하면 레벨이 오르고, 어려워하면 내려가요: 재미있을 만큼 어렵지만 벽처럼 느껴지지는 않아요.",
+      },
+      {
+        icon: "trophy",
+        title: "연속 기록, XP, 업적",
+        body: "100개가 넘는 업적, 매일 연속 기록, XP로 꾸준함을 눈으로 확인할 수 있어요.",
+      },
+      {
+        icon: "shield",
+        title: "광고 없음, 41개 언어",
+        body:
+          "게임 사이에 광고가 없어요. 앱은 한국어를 포함해 영어, 스페인어부터 핀란드어, 힌디어, 태국어까지 41개 언어를 지원해요.",
+      },
+    ],
+  },
+  faq: {
+    title: "궁금하실 만한 질문",
+    lead: "짧게 답해 드려요. 그래도 궁금한 점이 있으면 {support}에서 더 알아보세요.",
+    supportLink: "도움말 페이지",
+    items: [
+      {
+        q: "시간이 얼마나 걸려요?",
+        a: "한 세션은 5분 정도예요. 아무 게임이나 고르거나 매일 플랜을 따라가면 돼요. 더 하고 싶을 때는 계속해도 좋아요.",
+      },
+      {
+        q: "정말 과학에 근거한 건가요?",
+        a: "게임은 인지심리학의 고전 과제를 바탕으로 만들었어요: 스트룹 테스트, 슐테 표, 반응 시간과 작업 기억 과제 등. Brainura는 훈련과 즐거움을 위한 앱이며 의료 기기가 아니에요. 어떤 질환을 진단하거나 치료하거나 예방한다고 주장하지 않아요.",
+      },
+      {
+        q: "비용은 얼마예요?",
+        a: "설치는 무료이고 11개 게임은 계속 무료예요. 나머지 게임은 Premium, 즉 구독이에요. Android에서는 월간 또는 연간이며 가격은 나라마다 다르고 스토어에 표시돼요(예: 미국은 월 $5.99, 연 $21.99). iPhone 앱은 현재 무료예요.",
+      },
+      {
+        q: "계정이 필요해요?",
+        a: "아니요. 가입 없이 앱을 열고 바로 시작하면 돼요. 대부분의 게임은 오프라인으로 할 수 있고, 아레나와 일부 기능은 인터넷 연결이 필요해요.",
+      },
+      {
+        q: "iPhone과 Android 사이에 진행 상황이 동기화되나요?",
+        a: "아직은 아니에요. Brainura에는 계정이 없어서 진행 상황은 기록한 기기에 남아요. 구독은 Apple이나 Google을 통해 구매하므로, 한쪽에서 산 것이 다른 쪽으로 자동으로 옮겨지지 않아요.",
+      },
+      {
+        q: "누구를 위한 앱이에요?",
+        a: "매일 짧게 두뇌 운동을 하고 싶은 모든 사람이요. 난이도는 쉬움부터 아주 어려움까지 있어서 처음 하는 사람도 퍼즐 마니아도 맞는 레벨을 찾을 수 있어요.",
+      },
+      {
+        q: "Chrome 확장 프로그램은 뭐예요?",
+        a: "일하는 중간에 잠깐 머리를 식힐 수 있는 6개 게임이 든 무료 확장 프로그램이에요. 위의 버튼을 눌러 Chrome 웹 스토어에서 설치하세요.",
+      },
+    ],
+  },
+  cta: {
+    title: "오늘 첫 5분 세션을 시작하세요",
+    body: "무료 설치. 11개 게임은 계속 무료예요.",
+    play: "Google Play에서 받기",
+    apple: "App Store에서 다운로드",
+    chrome: "Chrome 확장 프로그램 추가",
+    help: "도움이 필요하세요? {link}.",
+    helpLink: "고객 지원에 문의하기",
+  },
+  catalog: { title: "테스트, 게임, 읽을거리", lead: "브라우저에서 바로 두뇌 트레이닝을 해 보고 어떤지 확인해 보세요." },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

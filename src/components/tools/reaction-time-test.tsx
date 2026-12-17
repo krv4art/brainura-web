@@ -726,7 +726,23 @@ const TH: Strings = {
   ms: "มิลลิวินาที",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH};
+// 한국어 (ko.brainura.app), 17.12.2026: «반응속도 테스트» (KP 한국 90 500)
+const KO: Strings = {
+  idle: ["반응속도 테스트", "여기를 클릭하거나 탭하면(또는 스페이스바) 시작해요. 초록색이 되면 최대한 빨리 클릭하세요."],
+  wait: "초록색을 기다리세요…",
+  go: "클릭!",
+  early: ["너무 빨라요!", "초록색이 되기 전에 클릭했어요. 클릭해서 이번 라운드를 다시 하세요."],
+  shown: (a, t) => `${t}번 중 ${a}번째. 클릭해서 계속하세요.`,
+  doneTitle: (avg) => `평균 ${avg}ms`,
+  doneSub: "클릭해서 다시 하기",
+  bestAvg: "내 최고 평균:",
+  fastest: "가장 빠름:",
+  slowest: "가장 느림:",
+  deviceNote: "기기마다 자체 지연이 있어서, 다른 사람과 비교하기보다 같은 기기에서 내 기록끼리 비교하는 게 좋아요.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

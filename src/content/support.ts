@@ -1630,7 +1630,41 @@ const TH: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH };
+const KO: Support = {
+  meta: { title: "도움말", description: "Brainura 고객 지원: 이메일을 보내거나 자주 묻는 질문을 확인하세요. 구독 취소, 구매 복원, 기기 간 진행 상황, 데이터 삭제, 환불까지." },
+  h1: { before: "언제든 ", accent: "도와드릴게요" },
+  lead: "대부분의 답은 아래에 있어요. 원하는 답이 없으면 이메일을 보내 주세요. 영업일 기준 하루 안에 답장해요.",
+  email: { title: "이메일 문의", body: "언제든 아래 주소로 보내 주세요. 모든 메시지를 직접 읽어요." },
+  faqTitle: "자주 묻는 질문",
+  items: [
+    {
+      q: "구독은 어떻게 취소해요?",
+      a: "구독은 App Store(iOS)와 Google Play(Android)에서 관리해요. iPhone: 설정 → 내 이름 → 구독 → Brainura → 구독 취소. Android: Google Play → 프로필 사진 → 결제 및 정기 결제 → 정기 결제 → Brainura → 정기 결제 취소. 현재 결제 기간이 끝날 때까지는 Premium을 계속 쓸 수 있어요.",
+    },
+    {
+      q: "Premium을 샀는데 앱에서 적용되지 않아요.",
+      a: `Brainura 앱에서 Premium 화면을 열고 “구매 복원”을 누르세요. 그래도 안 되면 앱을 완전히 종료했다가 다시 여세요. 그래도 해결되지 않으면 구매 영수증을 첨부해 ${SUPPORT_EMAIL}로 보내 주세요. 24시간 안에 확인할게요.`,
+    },
+    {
+      q: "iPhone과 Android 사이에 진행 상황을 옮길 수 있어요?",
+      a: "지금은 안 돼요. Brainura에는 계정이 없어서 진행 상황은 기록한 기기에 남아요. 구독은 Apple이나 Google을 통해 구매하므로, 한쪽에서 산 것이 다른 쪽으로 자동으로 옮겨지지 않아요.",
+    },
+    {
+      q: "앱을 삭제하면 내 데이터는 어떻게 돼요?",
+      a: `앱을 삭제하면 기기에 저장된 모든 것이 지워져요. 앱은 그대로 두고 진행 상황만 지우려면: 설정 → “위험 구역” → “이 기기의 진행 상황 초기화”. 서버와 동기화된 데이터까지 지우려면 제목을 “Data Deletion Request”로 해서 ${SUPPORT_EMAIL}로 보내 주세요. 30일 안에 삭제해요. Brainura에는 계정이 없으니 데이터를 찾을 수 있도록 앱에서 쓰는 닉네임이 있다면 함께 적어 주세요.`,
+    },
+    {
+      q: "환불은 어떻게 받아요?",
+      a: "구독 환불은 Apple과 Google이 직접 결정해요: reportaproblem.apple.com(iOS) 또는 play.google.com/store/account(Android). 사용하지 않은 기간은 보통 환불돼요. App Store나 Google Play 구매는 저희가 직접 환불할 수 없어요.",
+    },
+    {
+      q: "Brainura는 어르신이나 치매가 있는 분께 맞나요?",
+      a: "Brainura는 훈련과 즐거움을 위한 앱이며 의료 기기가 아니에요. 어떤 인지 문제도 진단하거나 치료하도록 만들어지지 않았어요. 기억력이나 사고력이 달라진 것 같아 걱정된다면 의사와 상담하세요.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];
