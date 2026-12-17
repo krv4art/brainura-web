@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Cairo, Manrope, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Hebrew, Noto_Sans_Tamil, Noto_Sans_Telugu, Noto_Sans_Gujarati, Noto_Sans_Kannada, Noto_Sans_Malayalam, Noto_Sans_Thai, Noto_Sans_Gurmukhi, Noto_Sans_Khmer } from "next/font/google";
+import { Cairo, Inter, Manrope, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Hebrew, Noto_Sans_Tamil, Noto_Sans_Telugu, Noto_Sans_Gujarati, Noto_Sans_Kannada, Noto_Sans_Malayalam, Noto_Sans_Thai, Noto_Sans_Gurmukhi, Noto_Sans_Khmer } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SiteAnalytics } from "@/components/site-analytics";
 import { SiteHeader } from "@/components/site-header";
@@ -51,6 +51,10 @@ const notoGurmukhi = Noto_Sans_Gurmukhi({ subsets: ["gurmukhi", "latin"], variab
 // Кхмерское письмо (km, 17.12.2026): Noto Sans Khmer, как фолбэк в приложении.
 const notoKhmer = Noto_Sans_Khmer({ subsets: ["khmer", "latin"], variable: "--font-khmer", display: "swap", preload: false });
 
+// Киргизский (ky, 17.12.2026): в Manrope нет `Ң ң` (U+04A2/04A3, проверено fontTools по cyrillic-ext) — весь
+// текст на Inter, как в приложении (`appFontFamilyFor`): посимвольный фолбэк смешал бы гарнитуры внутри слова.
+const inter = Inter({ subsets: ["cyrillic", "cyrillic-ext", "latin"], variable: "--font-inter", display: "swap", preload: false });
+
 /** Шрифт письма языка поверх Manrope: класс next/font и имя CSS-переменной. Нет в таблице — только Manrope. */
 const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>> = {
   ar: { className: cairo.variable, cssVar: "--font-cairo" },
@@ -69,6 +73,7 @@ const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>
   th: { className: notoThai.variable, cssVar: "--font-thai" },
   pa: { className: notoGurmukhi.variable, cssVar: "--font-gurmukhi" },
   km: { className: notoKhmer.variable, cssVar: "--font-khmer" },
+  ky: { className: inter.variable, cssVar: "--font-inter" },
 };
 
 export const dynamicParams = false;

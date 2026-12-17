@@ -1937,7 +1937,44 @@ const KM: Strings = {
     `ចម្លើយត្រឹមត្រូវនីមួយៗបន្ថែម${m === "grid" ? "ក្រឡាមួយ" : "លេខមួយខ្ទង់"}។ ប្រវែងនីមួយៗមានការសាកល្បងពីរដង ហើយតេស្តបញ្ចប់បន្ទាប់ពីខុសពីរដងជាប់គ្នា។ លទ្ធផលល្អបំផុតរក្សាទុកតែលើឧបករណ៍នេះប៉ុណ្ណោះ។`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM};
+const KY: Strings = {
+  modes: { digits: "Сандар", backwards: "Сандар тескерисинен", grid: "Уячалардын тартиби" },
+  modeGroup: "Тесттин түрү",
+  best: "Рекорд:",
+  length: "Узундугу",
+  lastTry: " · акыркы аракет",
+  unit: (m, n) => `${n} ${m === "grid" ? "уяча" : "сан"}`,
+  unitWord: (m) => (m === "grid" ? "уяча" : "сан"),
+  cell: (n) => `Уяча ${n}`,
+  typeInOrder: "Сандарды ошол эле тартипте жазыңыз",
+  typeReverse: "Сандарды тескери тартипте жазыңыз",
+  check: "Текшерүү",
+  tapInOrder: (d, t) => `Уячаларды ошол эле тартипте басыңыз (${d}/${t})`,
+  intro: {
+    grid: "Уячалар биринен кийин бири жанат. Андан кийин аларды ошол эле тартипте басыңыз.",
+    backwards: "Сандар биринен кийин бири чыгат. Андан кийин аларды тескерисинен жазыңыз: 4 7 1 болсо, 174.",
+    digits: "Сандар биринен кийин бири чыгат. Андан кийин аларды ошол эле тартипте жазыңыз.",
+  },
+  start: "Баштоо",
+  correct: "Туура!",
+  notQuite: "Аз калды",
+  next: (w) => `Кийинкиси: ${w}.`,
+  sequenceWas: "Катар мындай болчу:",
+  cellsOrder: " (уячалар солдон оңго, жогорудан төмөн номерленген)",
+  oneMore: (w) => `. Ушул эле узундукта (${w}) дагы бир аракет.`,
+  cont: "Улантуу",
+  yourSpan: "Эс тутумуңуздун көлөмү",
+  tryAgain: "Кайра",
+  typical: {
+    digits: "Чоңдордун көбү туура тартипте 6–8 санды эстеп калат.",
+    backwards: "Тескерисинен кыйыныраак: чоңдордун көбү 4–6 санга чейин жетет.",
+    grid: "Мындай тартип тапшырмаларында чоңдордун көбү 5–7 уячаны кайталайт.",
+  },
+  note: (m) =>
+    `Ар бир туура жооп ${m === "grid" ? "дагы бир уячаны" : "дагы бир санды"} кошот. Ар бир узундукка эки аракет берилет; катары менен эки катадан кийин тест бүтөт. Эң жакшы жыйынтык ушул түзмөктө сакталат.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

@@ -691,7 +691,19 @@ const KM: Strings = {
   board: "ក្ដារលេខ។ រំកិលក្រឡាដោយគ្រាប់ចុចព្រួញ។",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM};
+const KY: Strings = {
+  score: "Упай",
+  best: "Рекорд",
+  start: "Баштоо",
+  newGame: "Жаңы оюн",
+  over: (s) => `Жүрүш калган жок · ${s} упай — кайра`,
+  won: "2048 чогулду!",
+  keepGoing: "Андан ары ойноо",
+  hint: "Жебелер же сүрүү менен бардык плиткаларды бир убакта жылдырасыз. Бирдей сандагы эки плитка бирге кошулат. Бир нече жүрүш алдыга ойлонуңуз: эң чоң плитканы бурчта кармап, ага карай чогултуңуз.",
+  board: "Сандар талаасы. Плиткаларды жебелер менен жылдырыңыз.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

@@ -1239,7 +1239,30 @@ const KM: Strings = {
   ms: "មិល្លីវិនាទី",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM};
+const KY: Strings = {
+  colors: {
+    red: { label: "Кызыл", hotkey: "1" },
+    green: { label: "Жашыл", hotkey: "2" },
+    blue: { label: "Көк", hotkey: "3" },
+    yellow: { label: "Сары", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Түстүн аты түстүү сыя менен чыгат. Сөздү эмес, ",
+    "сыянын түсүн",
+    ` басыңыз. ${n} сөз, мүмкүн болушунча тез жана так. Клавиатура: ${keys}.`,
+  ],
+  start: "Струп тестин баштоо",
+  effect: "Сиздин Струп эффектиңиз",
+  matching: "Дал келгендер",
+  mismatched: "Дал келбегендер",
+  accuracy: "Тактык",
+  again: "Кайра",
+  explain: "Струп эффектиси сөз менен сыянын түсү дал келбегенде канчалык жайыраак жооп бергениңизди көрсөтөт. Туура жооптор гана эсептелет.",
+  smallest: "Ушул убакка чейинки эң кичине эффектиңиз:",
+  ms: "мс",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

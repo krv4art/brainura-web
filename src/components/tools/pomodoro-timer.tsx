@@ -1349,7 +1349,33 @@ const KM: Strings = {
   note: "ដំណើរការក្នុងផ្ទាំងនេះផ្ទាល់ ដោយគ្មានអ៊ីនធឺណិត និងមិនបាច់ចុះឈ្មោះ។ ការកំណត់ និងចំនួនថ្ងៃនេះ រក្សាទុកតែក្នុងកម្មវិធីរុករករបស់អ្នកប៉ុណ្ណោះ។",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM};
+const KY: Strings = {
+  phase: { focus: "Топтолуу", short: "Кыска тыныгуу", long: "Узун тыныгуу" },
+  tab: { focus: "Иш", short: "Тыныгуу", long: "Узун тыныгуу" },
+  start: "Баштоо",
+  pause: "Тыным",
+  resume: "Улантуу",
+  reset: "Кайра баштоо",
+  skip: "Өткөрүп жиберүү",
+  settings: "Жөндөөлөр",
+  done: "Бүттү",
+  focusMin: "Иш, мүнөт",
+  shortMin: "Кыска тыныгуу, мүнөт",
+  longMin: "Узун тыныгуу, мүнөт",
+  longEvery: "Узун тыныгуу ушунча помодородон кийин:",
+  sound: "Аягында үн",
+  restore: "Кайра 25 / 5 / 15",
+  today: (n) => `Бүгүн: ${n} помодоро`,
+  cycle: (i, n) => `Помодоро ${i}/${n}`,
+  ended: {
+    focus: "Помодоро бүттү. Тыныгууга убакыт келди.",
+    short: "Тыныгуу бүттү. Кийинки помодорону баштайлыбы?",
+    long: "Узун тыныгуу бүттү. Жаңы серияны каалаган убакта баштаңыз.",
+  },
+  note: "Бул өтмөктө интернетсиз жана каттоосуз иштейт. Жөндөөлөр жана бүгүнкү эсептегич браузериңизде гана сакталат.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));
