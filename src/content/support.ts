@@ -1596,7 +1596,41 @@ const ML: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML };
+const TH: Support = {
+  meta: { title: "ช่วยเหลือ", description: "ฝ่ายช่วยเหลือ Brainura: ส่งอีเมลถึงเราหรือดูคำถามที่พบบ่อย การยกเลิกสมัครสมาชิก การกู้คืนการซื้อ ข้อมูลของคุณ และการขอคืนเงิน" },
+  h1: { before: "เรา", accent: "พร้อมช่วย" },
+  lead: "คำตอบส่วนใหญ่อยู่ด้านล่าง ถ้าไม่เจอสิ่งที่ต้องการ ส่งอีเมลถึงเราได้เลย เราจะตอบภายในหนึ่งวันทำการ",
+  email: { title: "ติดต่อทางอีเมล", body: "เขียนมาที่อีเมลด้านล่างได้ทุกเมื่อ เราอ่านทุกข้อความ" },
+  faqTitle: "คำถามที่พบบ่อย",
+  items: [
+    {
+      q: "ยกเลิกการสมัครสมาชิกได้อย่างไร?",
+      a: "การสมัครสมาชิกจัดการผ่าน App Store (iOS) และ Google Play (Android) บน iPhone: การตั้งค่า → ชื่อของคุณ → การสมัครรับ → Brainura → ยกเลิกการสมัครรับ บน Android: Google Play → รูปโปรไฟล์ → การชำระเงินและการสมัครใช้บริการ → การสมัครใช้บริการ → Brainura → ยกเลิกการสมัครใช้บริการ คุณยังใช้ Premium ได้จนจบรอบบิลปัจจุบัน",
+    },
+    {
+      q: "ซื้อ Premium แล้ว แต่ในแอปยังไม่ทำงาน",
+      a: `เปิดหน้าจอ Premium ในแอป Brainura แล้วแตะ “กู้คืนการซื้อ” ถ้ายังไม่ได้ ให้ปิดแอปให้สนิทแล้วเปิดใหม่ ถ้ายังไม่ได้อีก ส่งใบเสร็จการซื้อมาที่ ${SUPPORT_EMAIL} เราจะตรวจสอบภายใน 24 ชั่วโมง`,
+    },
+    {
+      q: "ย้ายความคืบหน้าระหว่าง iPhone กับ Android ได้ไหม?",
+      a: "ตอนนี้ยังไม่ได้ Brainura ไม่มีบัญชีผู้ใช้ ความคืบหน้าจึงอยู่บนอุปกรณ์ที่คุณเล่น การสมัครสมาชิกซื้อผ่าน Apple หรือ Google ดังนั้นการซื้อบนแพลตฟอร์มหนึ่งจะไม่ย้ายไปอีกแพลตฟอร์มโดยอัตโนมัติ",
+    },
+    {
+      q: "ถ้าลบแอป ข้อมูลของฉันจะเป็นอย่างไร?",
+      a: `เมื่อลบแอป ทุกอย่างที่เก็บไว้ในอุปกรณ์จะหายไป ถ้าอยากเก็บแอปไว้แต่ล้างแค่ความคืบหน้า: การตั้งค่า → “โซนอันตราย” → “รีเซ็ตความคืบหน้าบนอุปกรณ์นี้” ถ้าต้องการลบข้อมูลที่ซิงก์กับเซิร์ฟเวอร์ของเราด้วย ส่งอีเมลหัวข้อ “Data Deletion Request” มาที่ ${SUPPORT_EMAIL} เราจะลบภายใน 30 วัน Brainura ไม่มีบัญชีผู้ใช้ จึงช่วยใส่ชื่อเล่นในแอปของคุณมาด้วย (ถ้าตั้งไว้) เพื่อให้เราหาข้อมูลของคุณเจอ`,
+    },
+    {
+      q: "ขอคืนเงินได้อย่างไร?",
+      a: "การคืนเงินค่าสมัครสมาชิกพิจารณาโดย Apple และ Google โดยตรง: reportaproblem.apple.com (iOS) หรือ play.google.com/store/account (Android) โดยทั่วไปมักคืนเงินให้สำหรับช่วงเวลาที่ยังไม่ได้ใช้ เราไม่สามารถคืนเงินค่าซื้อผ่าน App Store หรือ Google Play ได้เอง",
+    },
+    {
+      q: "Brainura เหมาะกับผู้สูงอายุหรือผู้มีภาวะสมองเสื่อมไหม?",
+      a: "Brainura เป็นแอปสำหรับฝึกและความบันเทิง ไม่ใช่อุปกรณ์ทางการแพทย์ แอปไม่ได้ออกแบบมาเพื่อวินิจฉัย บำบัด หรือรักษาปัญหาด้านการรู้คิดใด ๆ ถ้ากังวลว่าความจำหรือการคิดของคุณเปลี่ยนไป ควรปรึกษาแพทย์",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

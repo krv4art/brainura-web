@@ -1787,7 +1787,45 @@ const ML: Strings = {
     `ഓരോ ശരിയുത്തരത്തിനും ${m === "grid" ? "ഒരു കളം" : "ഒരു അക്കം"} കൂടും. ഓരോ നീളത്തിനും രണ്ട് ശ്രമങ്ങൾ; തുടർച്ചയായി രണ്ട് തെറ്റുകൾ വന്നാൽ ടെസ്റ്റ് അവസാനിക്കും. മികച്ച ഫലം ഈ ഉപകരണത്തിൽ മാത്രമേ സൂക്ഷിക്കൂ.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML};
+// ไทย (th.brainura.app), 17.12.2026: «แบบทดสอบความจำ»
+const TH: Strings = {
+  modes: { digits: "ตัวเลข", backwards: "ตัวเลขย้อนกลับ", grid: "ลำดับช่อง" },
+  modeGroup: "โหมดทดสอบ",
+  best: "ดีที่สุด:",
+  length: "ความยาว",
+  lastTry: " · โอกาสสุดท้าย",
+  unit: (m, n) => `${n} ${m === "grid" ? "ช่อง" : "หลัก"}`,
+  unitWord: (m) => (m === "grid" ? "ช่อง" : "หลัก"),
+  cell: (n) => `ช่อง ${n}`,
+  typeInOrder: "พิมพ์ตัวเลขตามลำดับ",
+  typeReverse: "พิมพ์ตัวเลขย้อนกลับ",
+  check: "ตรวจ",
+  tapInOrder: (d, t) => `แตะช่องตามลำดับเดิม (${d}/${t})`,
+  intro: {
+    grid: "ช่องจะสว่างขึ้นทีละช่อง จากนั้นให้แตะตามลำดับเดิม",
+    backwards: "ตัวเลขจะขึ้นมาทีละตัว จากนั้นให้พิมพ์ย้อนกลับ: 4 7 1 ต้องพิมพ์ว่า 174",
+    digits: "ตัวเลขจะขึ้นมาทีละตัว จากนั้นให้พิมพ์ตามลำดับเดิม",
+  },
+  start: "เริ่ม",
+  correct: "ถูกต้อง!",
+  notQuite: "ยังไม่ถูก",
+  next: (w) => `ต่อไป: ${w}`,
+  sequenceWas: "ลำดับที่ถูกคือ",
+  cellsOrder: " (นับช่องจากซ้ายไปขวา บนลงล่าง)",
+  oneMore: (w) => ` ลองอีกครั้งที่ความยาว ${w}`,
+  cont: "ไปต่อ",
+  yourSpan: "ช่วงความจำของคุณ",
+  tryAgain: "ลองอีกครั้ง",
+  typical: {
+    digits: "ผู้ใหญ่ส่วนใหญ่จำตัวเลขตามลำดับได้ประมาณ 6–8 หลัก",
+    backwards: "การทวนตัวเลขย้อนกลับยากกว่า ผู้ใหญ่ส่วนใหญ่ทำได้ประมาณ 4–6 หลัก",
+    grid: "ในแบบทดสอบลำดับแบบนี้ ผู้ใหญ่ส่วนใหญ่จำได้ประมาณ 5–7 ช่อง",
+  },
+  note: (m) =>
+    `ตอบถูกหนึ่งครั้ง ลำดับจะยาวขึ้นอีกหนึ่ง${m === "grid" ? "ช่อง" : "หลัก"} แต่ละความยาวมีโอกาสสองครั้ง ถ้าผิดติดกันสองครั้งแบบทดสอบจะจบ ผลที่ดีที่สุดจะบันทึกไว้ในอุปกรณ์นี้`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

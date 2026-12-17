@@ -833,7 +833,25 @@ const ML: Strings = {
   challenge: "ഇതിലും നന്നായി ചെയ്യാമോ?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML};
+// ไทย (th.brainura.app), 17.12.2026: ชื่อเกมตามแอป «จับคู่การ์ด»; ไม่มีรูปพหูพจน์
+const TH: Strings = {
+  size: "การ์ด:",
+  pairs: (n) => `${n} คู่`,
+  moves: (n) => `${n} ครั้ง`,
+  found: (d, t) => `คู่ที่เจอ ${d}/${t}`,
+  best: "ดีที่สุด:",
+  start: "เริ่ม",
+  result: (m, s) => `${m} ครั้ง · ${s} วินาที — เล่นอีกครั้ง`,
+  hint: "เปิดการ์ดทีละสองใบ ถ้าภาพตรงกัน การ์ดจะเปิดค้างไว้ ถ้าไม่ตรงก็จะคว่ำกลับ จำให้ได้ว่าภาพไหนอยู่ตรงไหน แล้วเปิดให้ครบทุกคู่โดยใช้จำนวนครั้งน้อยที่สุด",
+  card: "การ์ด",
+  sec: "วิ",
+  name: "จับคู่การ์ด",
+  stat: (m, s) => `${m} ครั้ง · ${s} วินาที`,
+  share: (m, s) => `จับคู่การ์ด: เจอครบทุกคู่ใน ${m} ครั้ง ${s} วินาที 🧠 ทำได้ดีกว่านี้ไหม?`,
+  challenge: "ทำได้ดีกว่านี้ไหม?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

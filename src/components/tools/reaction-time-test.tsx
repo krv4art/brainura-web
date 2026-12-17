@@ -710,7 +710,23 @@ const ML: Strings = {
   ms: "മില്ലിസെക്കൻഡ്",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML};
+// ไทย (th.brainura.app), 17.12.2026: «ทดสอบรีเฟล็กซ์» ตามคำค้น (KP TH 320)
+const TH: Strings = {
+  idle: ["ทดสอบรีเฟล็กซ์", "คลิกหรือแตะตรงนี้ (หรือกด Space) เพื่อเริ่ม รอจนเป็นสีเขียว แล้วคลิกให้เร็วที่สุด"],
+  wait: "รอสีเขียว…",
+  go: "คลิก!",
+  early: ["เร็วเกินไป!", "คุณคลิกก่อนที่จะเป็นสีเขียว คลิกเพื่อเล่นรอบนี้ใหม่"],
+  shown: (a, t) => `ครั้งที่ ${a} จาก ${t} คลิกเพื่อไปต่อ`,
+  doneTitle: (avg) => `เฉลี่ย ${avg} มิลลิวินาที`,
+  doneSub: "คลิกเพื่อลองอีกครั้ง",
+  bestAvg: "ค่าเฉลี่ยที่ดีที่สุดของคุณ:",
+  fastest: "เร็วที่สุด:",
+  slowest: "ช้าที่สุด:",
+  deviceNote: "อุปกรณ์แต่ละเครื่องมีความหน่วงของตัวเอง จึงควรเทียบผลกับตัวเองบนอุปกรณ์เดิม ไม่ใช่เทียบกับคนอื่น",
+  ms: "มิลลิวินาที",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

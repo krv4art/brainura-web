@@ -641,7 +641,20 @@ const ML: Strings = {
   board: "സംഖ്യകളുടെ ബോർഡ്. ടൈലുകൾ ആരോ കീകൾ കൊണ്ട് നീക്കുക.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML};
+// ไทย (th.brainura.app), 17.12.2026
+const TH: Strings = {
+  score: "คะแนน",
+  best: "ดีที่สุด",
+  start: "เริ่ม",
+  newGame: "เกมใหม่",
+  over: (s) => `ไม่มีทางเดินแล้ว · ${s} คะแนน — เล่นอีกครั้ง`,
+  won: "คุณทำได้ 2048 แล้ว!",
+  keepGoing: "เล่นต่อ",
+  hint: "กดปุ่มลูกศรหรือปัดหน้าจอเพื่อเลื่อนแผ่นป้ายทั้งหมด แผ่นป้ายสองแผ่นที่มีเลขเท่ากันจะรวมเป็นแผ่นเดียว คิดล่วงหน้าสักสองสามตา: เก็บแผ่นที่ใหญ่ที่สุดไว้ที่มุม แล้วต่อเลขเข้าหามัน",
+  board: "กระดานตัวเลข ใช้ปุ่มลูกศรเพื่อเลื่อนแผ่นป้าย",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

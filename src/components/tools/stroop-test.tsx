@@ -1145,7 +1145,31 @@ const ML: Strings = {
   ms: "മില്ലിസെക്കൻഡ്",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML};
+// ไทย (th.brainura.app), 17.12.2026: แดง/เขียว/น้ำเงิน/เหลือง — ตัวแรกซ้ำกัน (เ…) จึงใช้ปุ่ม 1–4
+const TH: Strings = {
+  colors: {
+    red: { label: "แดง", hotkey: "1" },
+    green: { label: "เขียว", hotkey: "2" },
+    blue: { label: "น้ำเงิน", hotkey: "3" },
+    yellow: { label: "เหลือง", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "ชื่อสีจะปรากฏขึ้นด้วยหมึกสีต่าง ๆ ให้คลิก",
+    "สีของหมึก",
+    ` ไม่ใช่สีที่คำนั้นบอก มีทั้งหมด ${n} คำ ตอบให้เร็วและแม่นที่สุด แป้นพิมพ์: ${keys}`,
+  ],
+  start: "เริ่มแบบทดสอบสตรูป",
+  effect: "ปรากฏการณ์สตรูปของคุณ",
+  matching: "สีตรงกับคำ",
+  mismatched: "สีไม่ตรงกับคำ",
+  accuracy: "ความแม่นยำ",
+  again: "ลองอีกครั้ง",
+  explain: "ปรากฏการณ์สตรูปคือเวลาที่คุณตอบช้าลงเมื่อคำกับสีหมึกไม่ตรงกัน นับเฉพาะคำตอบที่ถูก",
+  smallest: "ผลที่น้อยที่สุดของคุณ:",
+  ms: "มิลลิวินาที",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

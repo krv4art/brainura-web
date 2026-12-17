@@ -59,6 +59,7 @@ import { TE } from "./te";
 import { GU } from "./gu";
 import { KN } from "./kn";
 import { ML } from "./ml";
+import { TH } from "./th";
 
 /** Инструменты в браузере — у каждого свой словарь строк по языкам. */
 export type ToolKey = "memory-test" | "reading-speed-test" | "reaction-time-test" | "schulte-table" | "stroop-test";
@@ -141,5 +142,6 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   gu: GU,
   kn: KN,
   ml: ML,
+  th: TH,
   qa: QA,
 };

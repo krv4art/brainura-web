@@ -584,7 +584,20 @@ const ML: Strings = {
   sec: "സെ.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML};
+// ไทย (th.brainura.app), 17.12.2026: «ตารางชูลเท» ตามแอป
+const TH: Strings = {
+  grid: "ตาราง:",
+  find: "หา",
+  errors: (n) => `ผิด ${n}`,
+  best: (n) => `ดีที่สุด ${n}×${n}:`,
+  result: (secs, e) => `${secs} วินาที · ผิด ${e} ครั้ง — เล่นอีกครั้ง`,
+  start: (n) => `เริ่ม ${n}×${n}`,
+  hint: (total) =>
+    `คลิกตัวเลขตั้งแต่ 1 ถึง ${total} ตามลำดับ พยายามมองไว้ที่กลางตาราง แล้วหาตัวเลขถัดไปด้วยหางตา`,
+  sec: "วิ",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

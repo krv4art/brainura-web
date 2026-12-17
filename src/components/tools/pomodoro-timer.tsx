@@ -1243,7 +1243,34 @@ const ML: Strings = {
   note: "ഈ ടാബിൽത്തന്നെ, ഇന്റർനെറ്റും രജിസ്ട്രേഷനും ഇല്ലാതെ പ്രവർത്തിക്കും. ക്രമീകരണങ്ങളും ഇന്നത്തെ എണ്ണവും നിങ്ങളുടെ ബ്രൗസറിൽ മാത്രമേ സൂക്ഷിക്കൂ.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML};
+// ไทย (th.brainura.app), 17.12.2026: «เทคนิคโพโมโดโร»; ปุ่มเดียวกับในบทความ
+const TH: Strings = {
+  phase: { focus: "โฟกัส", short: "พักสั้น", long: "พักยาว" },
+  tab: { focus: "โฟกัส", short: "พัก", long: "พักยาว" },
+  start: "เริ่ม",
+  pause: "หยุดชั่วคราว",
+  resume: "ทำต่อ",
+  reset: "รีเซ็ต",
+  skip: "ข้าม",
+  settings: "ตั้งค่า",
+  done: "เสร็จ",
+  focusMin: "โฟกัส (นาที)",
+  shortMin: "พักสั้น (นาที)",
+  longMin: "พักยาว (นาที)",
+  longEvery: "พักยาวหลังจาก",
+  sound: "เสียงเมื่อหมดเวลา",
+  restore: "กลับเป็น 25 / 5 / 15",
+  today: (n) => `วันนี้ ${n} โพโมโดโร`,
+  cycle: (i, n) => `โพโมโดโรที่ ${i} จาก ${n}`,
+  ended: {
+    focus: "ครบหนึ่งโพโมโดโรแล้ว ได้เวลาพัก",
+    short: "หมดเวลาพักแล้ว พร้อมสำหรับโพโมโดโรถัดไปไหม?",
+    long: "หมดเวลาพักยาวแล้ว เริ่มรอบใหม่ได้เมื่อพร้อม",
+  },
+  note: "ใช้งานได้แบบออฟไลน์ในแท็บนี้ ไม่ต้องสมัครสมาชิก การตั้งค่าและจำนวนรอบของวันนี้เก็บไว้ในเบราว์เซอร์ของคุณเท่านั้น",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));
