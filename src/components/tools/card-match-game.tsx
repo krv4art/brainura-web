@@ -816,7 +816,24 @@ const KN: Strings = {
   challenge: "ನೀವು ಇದಕ್ಕಿಂತ ಚೆನ್ನಾಗಿ ಮಾಡಬಲ್ಲಿರಾ?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN};
+const ML: Strings = {
+  size: "കാർഡുകൾ:",
+  pairs: (n) => `${n} ജോഡി`,
+  moves: (n) => `${n} നീക്കങ്ങൾ`,
+  found: (d, t) => `ജോഡികൾ ${d}/${t}`,
+  best: "റെക്കോർഡ്:",
+  start: "ആരംഭിക്കുക",
+  result: (m, s) => `${m} നീക്കങ്ങൾ · ${s} സെക്കൻഡ് – വീണ്ടും കളിക്കുക`,
+  hint: "കാർഡുകൾ രണ്ടെണ്ണം വീതം തുറക്കുക. ഒരേ ചിത്രങ്ങൾ തുറന്നുതന്നെ നിൽക്കും, ബാക്കിയുള്ളവ വീണ്ടും മറിയും. ഓരോ ചിത്രവും എവിടെയാണെന്ന് ഓർത്തുവച്ച്, കഴിയുന്നത്ര കുറച്ച് നീക്കങ്ങളിൽ ബോർഡ് കാലിയാക്കുക.",
+  card: "കാർഡ്",
+  sec: "സെ.",
+  name: "മെമ്മറി ഗെയിം",
+  stat: (m, s) => `${m} നീക്കങ്ങൾ · ${s} സെക്കൻഡ്`,
+  share: (m, s) => `മെമ്മറി ഗെയിം: എല്ലാ ജോഡികളും ${m} നീക്കങ്ങളിൽ, ${s} സെക്കൻഡിൽ 🧠 ഇതിലും നന്നായി ചെയ്യാമോ?`,
+  challenge: "ഇതിലും നന്നായി ചെയ്യാമോ?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

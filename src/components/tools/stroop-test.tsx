@@ -1122,7 +1122,30 @@ const KN: Strings = {
   ms: "ಮಿಲಿಸೆಕೆಂಡ್",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN};
+const ML: Strings = {
+  colors: {
+    red: { label: "ചുവപ്പ്", hotkey: "1" },
+    green: { label: "പച്ച", hotkey: "2" },
+    blue: { label: "നീല", hotkey: "3" },
+    yellow: { label: "മഞ്ഞ", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "നിറങ്ങളുടെ പേരുകൾ നിറമുള്ള മഷിയിൽ എഴുതിയിരിക്കുന്നു. ",
+    "മഷിയുടെ നിറത്തിൽ",
+    ` ക്ലിക്ക് ചെയ്യുക, വാക്കിലല്ല. ${n} വാക്കുകൾ, കഴിയുന്നത്ര വേഗത്തിലും കൃത്യമായും. കീബോർഡ്: ${keys}.`,
+  ],
+  start: "സ്ട്രൂപ്പ് ടെസ്റ്റ് ആരംഭിക്കുക",
+  effect: "നിങ്ങളുടെ സ്ട്രൂപ്പ് പ്രഭാവം",
+  matching: "ചേരുന്നവ",
+  mismatched: "ചേരാത്തവ",
+  accuracy: "കൃത്യത",
+  again: "വീണ്ടും ശ്രമിക്കുക",
+  explain: "വാക്കും മഷിയുടെ നിറവും ചേരാത്തപ്പോൾ ഉത്തരം എത്രത്തോളം വൈകുന്നു എന്നാണ് സ്ട്രൂപ്പ് പ്രഭാവം കാണിക്കുന്നത്. ശരിയായ ഉത്തരങ്ങൾ മാത്രമേ കണക്കിലെടുക്കൂ.",
+  smallest: "ഇതുവരെയുള്ള നിങ്ങളുടെ ഏറ്റവും കുറഞ്ഞ പ്രഭാവം:",
+  ms: "മില്ലിസെക്കൻഡ്",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

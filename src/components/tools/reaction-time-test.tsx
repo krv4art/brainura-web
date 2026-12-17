@@ -695,7 +695,22 @@ const KN: Strings = {
   ms: "ಮಿಲಿಸೆಕೆಂಡ್",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN};
+const ML: Strings = {
+  idle: ["പ്രതികരണ സമയ ടെസ്റ്റ്", "ആരംഭിക്കാൻ ഇവിടെ ക്ലിക്ക് ചെയ്യുക അല്ലെങ്കിൽ ടാപ്പ് ചെയ്യുക (അല്ലെങ്കിൽ സ്പേസ് അമർത്തുക). പച്ച നിറം വരുന്നതുവരെ കാത്തിരുന്ന്, കഴിയുന്നത്ര വേഗത്തിൽ ക്ലിക്ക് ചെയ്യുക."],
+  wait: "പച്ച നിറത്തിനായി കാത്തിരിക്കുക …",
+  go: "ഇപ്പോൾ!",
+  early: ["വളരെ നേരത്തെ!", "പച്ച വരുന്നതിനു മുമ്പേ ക്ലിക്ക് ചെയ്തു. ഈ റൗണ്ട് വീണ്ടും കളിക്കാൻ ക്ലിക്ക് ചെയ്യുക."],
+  shown: (a, t) => `ശ്രമം ${a}/${t}. തുടരാൻ ക്ലിക്ക് ചെയ്യുക.`,
+  doneTitle: (avg) => `ശരാശരി ${avg} മില്ലിസെക്കൻഡ്`,
+  doneSub: "വീണ്ടും ശ്രമിക്കാൻ ക്ലിക്ക് ചെയ്യുക.",
+  bestAvg: "നിങ്ങളുടെ മികച്ച ശരാശരി:",
+  fastest: "ഏറ്റവും വേഗം:",
+  slowest: "ഏറ്റവും പതുക്കെ:",
+  deviceNote: "നിങ്ങളുടെ ഉപകരണവും അൽപം കാലതാമസം കൂട്ടുന്നുണ്ട്. അതുകൊണ്ട് സമയം ഒരേ ഉപകരണത്തിൽ മാത്രം താരതമ്യം ചെയ്യുക, മറ്റുള്ളവരുടെ ഫലങ്ങളുമായി അല്ല.",
+  ms: "മില്ലിസെക്കൻഡ്",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

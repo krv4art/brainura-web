@@ -629,7 +629,19 @@ const KN: Strings = {
   board: "ಸಂಖ್ಯೆಗಳ ಬೋರ್ಡ್. ಟೈಲ್‌ಗಳನ್ನು ಬಾಣದ ಕೀಲಿಗಳಿಂದ ಸರಿಸಿ.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN};
+const ML: Strings = {
+  score: "സ്കോർ",
+  best: "റെക്കോർഡ്",
+  start: "ആരംഭിക്കുക",
+  newGame: "പുതിയ ഗെയിം",
+  over: (s) => `ഇനി നീക്കങ്ങളില്ല · ${s} പോയിന്റ് – വീണ്ടും കളിക്കുക`,
+  won: "2048 കിട്ടി!",
+  keepGoing: "കളി തുടരുക",
+  hint: "ആരോ കീകൾ കൊണ്ടോ വിരൽ സ്വൈപ്പ് ചെയ്തോ എല്ലാ ടൈലുകളും ഒരുമിച്ച് നീക്കുക. ഒരേ സംഖ്യയുള്ള രണ്ട് ടൈലുകൾ ഒന്നായി ചേരും. കുറച്ച് നീക്കങ്ങൾ മുന്നിൽ കണ്ട് കളിക്കുക: വലിയ ടൈൽ ഒരു മൂലയിൽ വച്ച് അതിനു ചുറ്റും പണിയുക.",
+  board: "സംഖ്യകളുടെ ബോർഡ്. ടൈലുകൾ ആരോ കീകൾ കൊണ്ട് നീക്കുക.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

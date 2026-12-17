@@ -1217,7 +1217,33 @@ const KN: Strings = {
   note: "ಈ ಟ್ಯಾಬ್‌ನಲ್ಲೇ ಇಂಟರ್ನೆಟ್ ಮತ್ತು ನೋಂದಣಿ ಇಲ್ಲದೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಇಂದಿನ ಎಣಿಕೆ ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಮಾತ್ರ ಇರುತ್ತವೆ.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN};
+const ML: Strings = {
+  phase: { focus: "ശ്രദ്ധ", short: "ചെറിയ ഇടവേള", long: "നീണ്ട ഇടവേള" },
+  tab: { focus: "ജോലി", short: "ഇടവേള", long: "നീണ്ട ഇടവേള" },
+  start: "ആരംഭിക്കുക",
+  pause: "താൽക്കാലികമായി നിർത്തുക",
+  resume: "തുടരുക",
+  reset: "പുനഃസജ്ജമാക്കുക",
+  skip: "ഒഴിവാക്കുക",
+  settings: "ക്രമീകരണങ്ങൾ",
+  done: "പൂർത്തിയായി",
+  focusMin: "ജോലി, മിനിറ്റ്",
+  shortMin: "ചെറിയ ഇടവേള, മിനിറ്റ്",
+  longMin: "നീണ്ട ഇടവേള, മിനിറ്റ്",
+  longEvery: "ഇത്ര പോമോഡോറോയ്ക്കു ശേഷം നീണ്ട ഇടവേള",
+  sound: "അവസാനം ശബ്ദം",
+  restore: "25 / 5 / 15 ആയി പുനഃസ്ഥാപിക്കുക",
+  today: (n) => `ഇന്നത്തെ പോമോഡോറോകൾ: ${n}`,
+  cycle: (i, n) => `പോമോഡോറോ ${i}/${n}`,
+  ended: {
+    focus: "പോമോഡോറോ കഴിഞ്ഞു. ഇനി ഇടവേളയുടെ സമയം.",
+    short: "ഇടവേള കഴിഞ്ഞു. അടുത്ത പോമോഡോറോ തുടങ്ങട്ടെ?",
+    long: "നീണ്ട ഇടവേള കഴിഞ്ഞു. വേണമെങ്കിൽ പുതിയ റൗണ്ട് ആരംഭിക്കുക.",
+  },
+  note: "ഈ ടാബിൽത്തന്നെ, ഇന്റർനെറ്റും രജിസ്ട്രേഷനും ഇല്ലാതെ പ്രവർത്തിക്കും. ക്രമീകരണങ്ങളും ഇന്നത്തെ എണ്ണവും നിങ്ങളുടെ ബ്രൗസറിൽ മാത്രമേ സൂക്ഷിക്കൂ.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

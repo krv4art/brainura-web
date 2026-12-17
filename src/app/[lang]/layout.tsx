@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Cairo, Manrope, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Hebrew, Noto_Sans_Tamil, Noto_Sans_Telugu, Noto_Sans_Gujarati, Noto_Sans_Kannada } from "next/font/google";
+import { Cairo, Manrope, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Hebrew, Noto_Sans_Tamil, Noto_Sans_Telugu, Noto_Sans_Gujarati, Noto_Sans_Kannada, Noto_Sans_Malayalam } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SiteAnalytics } from "@/components/site-analytics";
 import { SiteHeader } from "@/components/site-header";
@@ -42,6 +42,8 @@ const notoTelugu = Noto_Sans_Telugu({ subsets: ["telugu", "latin"], variable: "-
 const notoGujarati = Noto_Sans_Gujarati({ subsets: ["gujarati", "latin"], variable: "--font-gujarati", display: "swap", preload: false });
 // Каннада (kn, 07.12.2026): Noto Sans Kannada, как фолбэк в приложении.
 const notoKannada = Noto_Sans_Kannada({ subsets: ["kannada", "latin"], variable: "--font-kannada", display: "swap", preload: false });
+// Малаялам (ml, 17.12.2026): Noto Sans Malayalam, как фолбэк в приложении.
+const notoMalayalam = Noto_Sans_Malayalam({ subsets: ["malayalam", "latin"], variable: "--font-malayalam", display: "swap", preload: false });
 
 /** Шрифт письма языка поверх Manrope: класс next/font и имя CSS-переменной. Нет в таблице — только Manrope. */
 const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>> = {
@@ -57,6 +59,7 @@ const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>
   te: { className: notoTelugu.variable, cssVar: "--font-telugu" },
   gu: { className: notoGujarati.variable, cssVar: "--font-gujarati" },
   kn: { className: notoKannada.variable, cssVar: "--font-kannada" },
+  ml: { className: notoMalayalam.variable, cssVar: "--font-malayalam" },
 };
 
 export const dynamicParams = false;
