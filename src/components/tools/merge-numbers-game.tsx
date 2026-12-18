@@ -726,7 +726,18 @@ const AZ: Strings = {
   board: "Rəqəmlər lövhəsi. Kafelləri ox düymələri ilə hərəkət etdirin.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ};
+const BE: Strings = {
+  score: "Балы",
+  best: "Рэкорд",
+  start: "Старт",
+  newGame: "Новая гульня",
+  over: (s) => `Хадоў больш няма · ${s} балаў — яшчэ раз`,
+  won: "У цябе 2048!",
+  keepGoing: "Гуляць далей",
+  hint: "Стрэлкамі або свайпам ты зрушваеш усе пліткі адразу. Дзве пліткі з аднолькавым лікам зліваюцца ў адну. Думай на некалькі хадоў наперад: трымай найбольшую плітку ў куце і будуй вакол яе.",
+  board: "Поле з лікамі. Рухай пліткі стрэлкамі.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE };
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

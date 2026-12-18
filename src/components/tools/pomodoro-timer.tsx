@@ -1426,7 +1426,32 @@ const AZ: Strings = {
   note: "Bu tabda internetsiz də işləyir, qeydiyyat lazım deyil. Ayarlar və bugünkü sayğac yalnız brauzerinizdə qalır.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ};
+const BE: Strings = {
+  phase: { focus: "Праца", short: "Кароткі перапынак", long: "Доўгі перапынак" },
+  tab: { focus: "Праца", short: "Перапынак", long: "Доўгі перапынак" },
+  start: "Старт",
+  pause: "Паўза",
+  resume: "Працягнуць",
+  reset: "Скінуць",
+  skip: "Прапусціць",
+  settings: "Налады",
+  done: "Гатова",
+  focusMin: "Праца, хвілін",
+  shortMin: "Кароткі перапынак, хвілін",
+  longMin: "Доўгі перапынак, хвілін",
+  longEvery: "Доўгі перапынак пасля",
+  sound: "Гук напрыканцы",
+  restore: "Вярнуць 25 / 5 / 15",
+  today: (n) => `Памідораў сёння: ${n}`,
+  cycle: (i, n) => `Памідор ${i} з ${n}`,
+  ended: {
+    focus: "Памідор скончаны. Час перапынку.",
+    short: "Перапынак скончыўся. Можна да наступнага памідора?",
+    long: "Доўгі перапынак скончыўся. Пачні новае кола, калі захочаш.",
+  },
+  note: "Працуе ў гэтай укладцы без рэгістрацыі. Налады і лічыльнік за дзень захоўваюцца толькі ў тваім браўзеры.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE };
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

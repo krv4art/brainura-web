@@ -1835,7 +1835,42 @@ const AZ: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ };
+// Беларуская (be.brainura.app), 18.12.2026. Назвы кнопак — з беларускага перакладу праграмы.
+const BE: Support = {
+  meta: { title: "Падтрымка", description: "Падтрымка Brainura: напішы нам на пошту або паглядзі частыя пытанні. Адмена падпіскі, аднаўленне пакупак, вяртанне грошай і выдаленне дадзеных." },
+  h1: { before: "Мы радыя ", accent: "дапамагчы" },
+  lead: "Большасць адказаў — ніжэй. Калі не знойдзеш свой, напішы нам на пошту: адказваем на працягу аднаго працоўнага дня.",
+  email: { title: "Падтрымка па пошце", body: "Пішы нам у любы час на адрас ніжэй: мы чытаем кожны ліст." },
+  faqTitle: "Частыя пытанні",
+  items: [
+    {
+      q: "Як адмяніць падпіску?",
+      a: "Падпіскай кіруюць App Store (iOS) і Google Play (Android). На iPhone: Settings → тваё імя → Subscriptions → Brainura → Cancel Subscription. На Android: Google Play → значок профілю → «Плацяжы і падпіскі» → «Падпіскі» → Brainura → «Адмяніць падпіску». Premium застаецца актыўным да канца аплачанага перыяду.",
+    },
+    {
+      q: "Premium аплачаны, але ў праграме не працуе.",
+      a: `Адкрый у Brainura экран Premium і націсні «Аднавіць пакупкі». Калі не дапамагло, цалкам закрый праграму і адкрый зноў. Па-ранейшаму нічога? Напішы на ${SUPPORT_EMAIL} і дадай пацвярджэнне пакупкі — вырашым на працягу 24 гадзін.`,
+    },
+    {
+      q: "Ці можна перанесці прагрэс паміж iPhone і Android?",
+      a: "Пакуль не. У Brainura няма акаўнтаў, таму прагрэс застаецца на прыладзе, дзе ён набыты. Падпіска купляецца праз Apple або Google, таму пакупка на адной платформе не пераносіцца аўтаматычна на іншую.",
+    },
+    {
+      q: "Што будзе з маімі дадзенымі, калі я выдалю праграму?",
+      a: `Пры выдаленні праграмы сціраецца ўсё, што захавана на прыладзе. Каб скінуць прагрэс, не выдаляючы праграму, адкрый «Налады» → «Небяспечная зона» → «Скінуць прагрэс». Каб выдаліць і дадзеныя, сінхранізаваныя з нашым серверам, напішы на ${SUPPORT_EMAIL} з тэмай «Data Deletion Request» — выдалім на працягу 30 дзён. У Brainura няма акаўнтаў, таму пазнач свой нік у праграме, калі ён ёсць: так мы знойдзем твае дадзеныя.`,
+    },
+    {
+      q: "Як вярнуць грошы?",
+      a: "Пра вяртанне грошай за падпіскі вырашаюць непасрэдна Apple і Google: reportaproblem.apple.com (iOS) або play.google.com/store/account (Android). Звычайна яны вяртаюць невыкарыстаныя перыяды. Самі вярнуць грошы за пакупкі праз App Store ці Google Play мы не можам.",
+    },
+    {
+      q: "Ці падыходзіць Brainura пажылым людзям або пры дэменцыі?",
+      a: "Brainura — праграма для трэніровак і забавы, а не медыцынскі сродак. Яна не прызначана для выяўлення ці лячэння кагнітыўных парушэнняў. Калі цябе турбуюць памяць або мысленне, парайся з урачом.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

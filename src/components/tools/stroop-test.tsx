@@ -1307,7 +1307,29 @@ const AZ: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ};
+const BE: Strings = {
+  colors: {
+    red: { label: "Чырвоны", hotkey: "1" },
+    green: { label: "Зялёны", hotkey: "2" },
+    blue: { label: "Сіні", hotkey: "3" },
+    yellow: { label: "Жоўты", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Слова — назва колеру — напісана каляровым чарнілам. Націскай на ",
+    "колер чарніла",
+    `, а не на само слова. ${n} слоў — адказвай хутка і дакладна. Клавіятура: ${keys}.`,
+  ],
+  start: "Пачаць тэст Струпа",
+  effect: "Твой эфект Струпа",
+  matching: "Супадаюць",
+  mismatched: "Не супадаюць",
+  accuracy: "Дакладнасць",
+  again: "Яшчэ раз",
+  explain: "Эфект Струпа — наколькі павольней ты адказваеш, калі слова і колер чарніла не супадаюць. Улічваюцца толькі правільныя адказы.",
+  smallest: "Твой найменшы эфект дагэтуль:",
+  ms: "мс",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE };
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

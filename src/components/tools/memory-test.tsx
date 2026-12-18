@@ -2047,7 +2047,46 @@ const AZ: Strings = {
     `Hər düzgün cavab bir ${m === "grid" ? "xana" : "rəqəm"} əlavə edir. Hər uzunluqda iki cəhdiniz var; ardıcıl iki səhvdən sonra test bitir. Ən yaxşı nəticəniz bu cihazda saxlanılır.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ};
+const beUnit = (m: Mode, n: number) =>
+  m === "grid" ? pluralRu(n, "пазіцыя", "пазіцыі", "пазіцый") : pluralRu(n, "лічба", "лічбы", "лічбаў");
+
+const BE: Strings = {
+  modes: { digits: "Лічбы", backwards: "Лічбы задам наперад", grid: "Клеткі на сетцы" },
+  modeGroup: "Рэжым тэсту",
+  best: "Рэкорд:",
+  length: "Даўжыня",
+  lastTry: " · апошняя спроба",
+  unit: (m, n) => `${n} ${beUnit(m, n)}`,
+  unitWord: (m, n) => beUnit(m, n),
+  cell: (n) => `Клетка ${n}`,
+  typeInOrder: "Увядзі лічбы ў тым жа парадку",
+  typeReverse: "Увядзі лічбы ў адваротным парадку",
+  check: "Праверыць",
+  tapInOrder: (d, t) => `Націскай клеткі ў тым жа парадку (${d}/${t})`,
+  intro: {
+    grid: "Клеткі падсвечваюцца па адной. Потым націсні на іх у тым жа парадку.",
+    backwards: "Лічбы з’яўляюцца па адной. Потым увядзі іх задам наперад: 4 7 1 ператвараецца ў 174.",
+    digits: "Лічбы з’яўляюцца па адной. Потым увядзі іх у тым жа парадку.",
+  },
+  start: "Пачаць",
+  correct: "Правільна!",
+  notQuite: "Не зусім",
+  next: (w) => `Далей: ${w}.`,
+  sequenceWas: "Паслядоўнасць была такая",
+  cellsOrder: " (клеткі лічацца злева направа і зверху ўніз)",
+  oneMore: (w) => `. Яшчэ адна спроба: ${w}.`,
+  cont: "Далей",
+  yourSpan: "Твой аб’ём",
+  tryAgain: "Яшчэ раз",
+  typical: {
+    digits: "Большасць дарослых паўтараюць ад 6 да 8 лічбаў запар.",
+    backwards: "Задам наперад цяжэй: большасць дарослых спраўляюцца з 4–6 лічбамі.",
+    grid: "У заданнях на паслядоўнасць большасць дарослых паўтараюць 5–7 пазіцый.",
+  },
+  note: (m) =>
+    `Кожны правільны адказ дадае ${m === "grid" ? "яшчэ адну клетку" : "яшчэ адну лічбу"}. На кожнай даўжыні дзве спробы: тэст заканчваецца пасля дзвюх памылак запар. Рэкорд захоўваецца на тваёй прыладзе.`,
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

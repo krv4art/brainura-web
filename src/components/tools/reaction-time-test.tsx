@@ -816,7 +816,21 @@ const AZ: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ};
+const BE: Strings = {
+  idle: ["Тэст на рэакцыю", "Націсні тут (або прабел), каб пачаць. Чакай зялёнага колеру і тады націскай як мага хутчэй."],
+  wait: "Чакай зялёнага…",
+  go: "ЦІСНІ!",
+  early: ["Зарана!", "Націск быў раней, чым поле пазелянела. Націсні, каб паўтарыць спробу."],
+  shown: (a, t) => `Спроба ${a} з ${t}. Націсні, каб працягнуць.`,
+  doneTitle: (avg) => `У сярэднім ${avg} мс`,
+  doneSub: "Націсні для новай спробы.",
+  bestAvg: "Твой лепшы сярэдні вынік:",
+  fastest: "Найхутчэй:",
+  slowest: "найпавольней:",
+  deviceNote: "Твая прылада дадае ўласную затрымку. Таму параўноўвай свае часы на адной прыладзе, а не з чужымі вынікамі.",
+  ms: "мс",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE };
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
