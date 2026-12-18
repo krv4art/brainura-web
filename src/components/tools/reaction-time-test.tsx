@@ -695,7 +695,22 @@ const KN: Strings = {
   ms: "ಮಿಲಿಸೆಕೆಂಡ್",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN};
+const IS: Strings = {
+  idle: ["Viðbragðspróf", "Smelltu eða pikkaðu hér (eða ýttu á bilslána) til að byrja. Bíddu eftir grænu og smelltu svo eins hratt og þú getur."],
+  wait: "Bíddu eftir grænu…",
+  go: "SMELLTU!",
+  early: ["Of snemma!", "Þú smelltir áður en liturinn varð grænn. Smelltu til að taka umferðina aftur."],
+  shown: (a, t) => `Tilraun ${a} af ${t}. Smelltu til að halda áfram.`,
+  doneTitle: (avg) => `Meðaltal ${avg} ms`,
+  doneSub: "Smelltu til að reyna aftur.",
+  bestAvg: "Besta meðaltalið þitt:",
+  fastest: "Hraðast:",
+  slowest: "hægast:",
+  deviceNote: "Tækið þitt bætir við eigin töf. Berðu því tímana þína saman á sama tæki, ekki við tíma annarra.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, is: IS};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

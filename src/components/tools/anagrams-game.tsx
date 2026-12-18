@@ -344,7 +344,16 @@ const WORDS_HE = [
   "תקווה", "גאווה", "הצלחה", "החלטה", "בחירה", "תשובה", "מדינה", "שחייה", "חגיגה", "מסיבה",
   "ארוחה", "גלידה", "פירות", "ירקות", "בקבוק", "כוסות", "כתובת", "חופשה", "שכונה", "תמונה",
 ];
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE, fa: WORDS_EN, ur: WORDS_EN, hi: WORDS_EN, mr: WORDS_EN, ne: WORDS_EN, bn: WORDS_EN, ta: WORDS_EN, te: WORDS_EN, gu: WORDS_EN, kn: WORDS_EN};
+// Íslenska (17.12.2026): orðin úr orðabanka appsins (létt + miðlungs), sem þar eru valin án annarra stafarugla (GAMAN/MAGNA sleppt).
+const WORDS_IS = [
+  "fjall", "brauð", "skóli", "blóm", "tungl", "skip", "bíll", "húfa", "kaffi", "mjólk",
+  "epli", "lampi", "borð", "stóll", "fugl", "regn", "snjór", "vatn", "eldur", "ljós",
+  "hljóð", "vinur", "brúða", "saga", "dúfa", "hönd", "auga", "kisa", "súpa", "ostur",
+  "hestur", "fiskur", "köttur", "gluggi", "stjarna", "draumur", "friður", "hjarta", "tónlist", "skógur",
+  "eldhús", "spegill", "klukka", "dansari", "söngur", "kennari", "nemandi", "þekking", "fjörður", "jökull",
+  "garður", "leikur", "skyrta", "málverk", "sólskin", "ástríða", "virðing", "hugmynd", "vinátta", "frelsi",
+];
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE, fa: WORDS_EN, ur: WORDS_EN, hi: WORDS_EN, mr: WORDS_EN, ne: WORDS_EN, bn: WORDS_EN, ta: WORDS_EN, te: WORDS_EN, gu: WORDS_EN, kn: WORDS_EN, is: WORDS_IS};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -772,7 +781,18 @@ const HE: Strings = {
   hint: "מסדרים את האותיות המעורבבות כדי לבנות כמה שיותר מילים ב-60 שניות. נוגעים באותיות לפי הסדר או מקלידים את המילה במקלדת. נתקעת? דילוג: הזמן רץ, לא כדאי להיתקע על מילה אחת.",
   sec: "שנ'",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE, fa: EN, ur: EN, hi: EN, mr: EN, ne: EN, bn: EN, ta: EN, te: EN, gu: EN, kn: EN};
+const IS: Strings = {
+  words: (n) => `${n} orð`,
+  best: "Met:",
+  start: "Byrja · 60 sek.",
+  result: (n) => `${n} orð á 60 sek. – aftur`,
+  skip: "Sleppa",
+  clear: "Hreinsa",
+  answerWas: (w) => `Orðið var „${w}“`,
+  hint: "Búðu til eins mörg orð og þú getur úr rugluðu stöfunum á 60 sekúndum. Pikkaðu á stafina í réttri röð eða skrifaðu orðið. Ef þú festist skaltu sleppa því: tíminn heldur áfram, svo ekki eyða of löngum tíma í eitt orð.",
+  sec: "sek.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE, fa: EN, ur: EN, hi: EN, mr: EN, ne: EN, bn: EN, ta: EN, te: EN, gu: EN, kn: EN, is: IS};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

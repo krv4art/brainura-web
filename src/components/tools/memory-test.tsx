@@ -1750,7 +1750,45 @@ const KN: Strings = {
     `ಪ್ರತಿ ಸರಿಯಾದ ಉತ್ತರದೊಂದಿಗೆ ${m === "grid" ? "ಒಂದು ಚೌಕ" : "ಒಂದು ಅಂಕಿ"} ಸೇರುತ್ತದೆ. ಪ್ರತಿ ಉದ್ದಕ್ಕೆ ಎರಡು ಪ್ರಯತ್ನಗಳು; ಸತತ ಎರಡು ತಪ್ಪುಗಳ ನಂತರ ಪರೀಕ್ಷೆ ಮುಗಿಯುತ್ತದೆ. ಉತ್ತಮ ಫಲಿತಾಂಶ ಈ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಉಳಿಯುತ್ತದೆ.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN};
+const IS_ONE = (n: number) => n % 10 === 1 && n % 100 !== 11;
+const IS: Strings = {
+  modes: { digits: "Tölur", backwards: "Tölur afturábak", grid: "Reitir í röð" },
+  modeGroup: "Tegund prófs",
+  best: "Met:",
+  length: "Lengd",
+  lastTry: " · síðasta tilraun",
+  unit: (m, n) => `${n} ${m === "grid" ? (IS_ONE(n) ? "reitur" : "reitir") : (IS_ONE(n) ? "tölustafur" : "tölustafir")}`,
+  unitWord: (m) => (m === "grid" ? "reitir" : "tölustafir"),
+  cell: (n) => `Reitur ${n}`,
+  typeInOrder: "Skrifaðu tölustafina í sömu röð",
+  typeReverse: "Skrifaðu tölustafina í öfugri röð",
+  check: "Athuga",
+  tapInOrder: (d, t) => `Pikkaðu á reitina í sömu röð (${d}/${t})`,
+  intro: {
+    grid: "Reitirnir lýsast upp einn í einu. Pikkaðu svo á þá í sömu röð.",
+    backwards: "Tölustafirnir birtast einn í einu. Skrifaðu þá svo afturábak: 4 7 1 verður 174.",
+    digits: "Tölustafirnir birtast einn í einu. Skrifaðu þá svo í sömu röð.",
+  },
+  start: "Byrja",
+  correct: "Rétt!",
+  notQuite: "Næstum því",
+  next: (w) => `Næst: ${w}.`,
+  sequenceWas: "Röðin var",
+  cellsOrder: " (reitirnir taldir frá vinstri til hægri, ofan frá og niður)",
+  oneMore: (w) => `. Ein tilraun enn: ${w}.`,
+  cont: "Halda áfram",
+  yourSpan: "Minnisspönnin þín",
+  tryAgain: "Reyna aftur",
+  typical: {
+    digits: "Flestir fullorðnir muna 6 til 8 tölustafi í réttri röð.",
+    backwards: "Afturábak er erfiðara: flestir fullorðnir ráða við 4 til 6 tölustafi.",
+    grid: "Í svona raðverkefnum endurtaka flestir fullorðnir 5 til 7 reiti.",
+  },
+  note: (m) =>
+    `Hvert rétt svar bætir við ${m === "grid" ? "einum reit" : "einum tölustaf"}. Þú hefur tvær tilraunir fyrir hverja lengd; tvær villur í röð ljúka prófinu. Besta spönnin þín er vistuð á þessu tæki.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, is: IS};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

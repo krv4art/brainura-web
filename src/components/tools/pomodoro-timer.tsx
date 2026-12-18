@@ -1217,7 +1217,33 @@ const KN: Strings = {
   note: "ಈ ಟ್ಯಾಬ್‌ನಲ್ಲೇ ಇಂಟರ್ನೆಟ್ ಮತ್ತು ನೋಂದಣಿ ಇಲ್ಲದೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಇಂದಿನ ಎಣಿಕೆ ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಮಾತ್ರ ಇರುತ್ತವೆ.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN};
+const IS: Strings = {
+  phase: { focus: "Einbeiting", short: "Stutt hlé", long: "Langt hlé" },
+  tab: { focus: "Vinna", short: "Hlé", long: "Langt hlé" },
+  start: "Byrja",
+  pause: "Gera hlé",
+  resume: "Halda áfram",
+  reset: "Endurstilla",
+  skip: "Sleppa",
+  settings: "Stillingar",
+  done: "Lokið",
+  focusMin: "Vinna, mínútur",
+  shortMin: "Stutt hlé, mínútur",
+  longMin: "Langt hlé, mínútur",
+  longEvery: "Langt hlé eftir",
+  sound: "Hljóð í lokin",
+  restore: "Aftur í 25 / 5 / 15",
+  today: (n) => `Pomodoro í dag: ${n}`,
+  cycle: (i, n) => `Pomodoro ${i} af ${n}`,
+  ended: {
+    focus: "Pomodoro lokið. Tími fyrir hlé.",
+    short: "Hléinu er lokið. Eigum við að taka næstu pomodoro?",
+    long: "Langa hléinu er lokið. Byrjaðu nýja lotu þegar þér hentar.",
+  },
+  note: "Virkar án nettengingar í þessum flipa, án skráningar. Stillingarnar og teljari dagsins geymast í vafranum þínum.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, is: IS};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

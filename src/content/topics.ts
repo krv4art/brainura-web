@@ -1614,6 +1614,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "هل تفيد ألعاب الذكاء الذاكرة؟ هل نستخدم 10% فقط من الدماغ؟ هل توجد أنماط تعلّم؟ نقارن الادعاءات الشائعة بالبيانات.",
     },
   },
+  is: {
+    // 17.12.2026: flokkar eftir aðalleitarorðum greinanna (vinnsluminni, Dunning-Kruger-áhrifin, Pomodoro-tæknin, hraðlestur). Tíðni KP vantar enn.
+    memory: {
+      slug: "minni",
+      name: "Minni",
+      h1: "Minni: hvernig það virkar og hvernig þú nýtir það betur",
+      title: "Minni: greinar um hvernig minnið virkar",
+      description: "Vinnsluminni, skammtíma- og langtímaminni, gleymska og minnistækni, á mannamáli og með rannsóknir á bak við hverja fullyrðingu.",
+    },
+    attention: {
+      slug: "einbeiting",
+      name: "Athygli og einbeiting",
+      h1: "Athygli og einbeiting: það sem raunverulega hjálpar",
+      title: "Athygli og einbeiting: greinar",
+      description: "Hvernig athyglin virkar, hvers vegna fjölverkavinnsla kostar tíma og hvaða einbeitingaraðferðir rannsóknir styðja.",
+    },
+    thinking: {
+      slug: "hvernig-vid-hugsum",
+      name: "Hvernig við hugsum",
+      h1: "Hvernig við hugsum: hugsanavillur, þumalputtareglur og innsæi",
+      title: "Hvernig við hugsum: hugrænar skekkjur útskýrðar",
+      description: "Hugsanavillur, hugrænar flýtileiðir og innsæi: hvað sálfræðin veit, með litlum tilraunum sem þú getur prófað heima.",
+    },
+    reading: {
+      slug: "lestur",
+      name: "Lestur og nám",
+      h1: "Lestur og nám: hraði, skilningur, minni",
+      title: "Hraðlestur, lesskilningur og nám",
+      description: "Virkar hraðlestur, hvernig hreyfast augun eftir línunni og hvernig lærir maður betur, samkvæmt lestrarrannsóknum.",
+    },
+    myths: {
+      slug: "mytur-um-heilann",
+      name: "Mýtur um heilann",
+      h1: "Mýtur um heilann: hvað rannsóknir segja",
+      title: "Mýtur um heilann bornar saman við staðreyndir",
+      description: "Hjálpar heilaþjálfun, notum við bara 10% heilans, eru til námsstílar? Vinsælar fullyrðingar bornar saman við gögn.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",
