@@ -395,6 +395,18 @@ const BG: Strings = {
   hint: "Със стрелките или с плъзгане местите всички плочки наведнъж. Две плочки с едно и също число се сливат в една. Мислете няколко хода напред: дръжте най-голямата плочка в ъгъла и градете към нея.",
   board: "Поле с числа. Местете плочките със стрелките.",
 };
+
+const TG: Strings = {
+  score: "Хол",
+  best: "Рекорд",
+  start: "Оғоз",
+  newGame: "Бозии нав",
+  over: (s) => `Гом дигар нест · ${s} хол — боз як бор`,
+  won: "Шумо 2048 гирифтед!",
+  keepGoing: "Бозиро идома додан",
+  hint: "Бо тирчаҳо ё бо кашидани ангушт ҳамаи плиткаҳоро якбора ҳаракат медиҳед. Ду плиткаи дорои рақами якхела ба як плитка муттаҳид мешаванд. Чанд гом пешакӣ фикр кунед: плиткаи калонтаринро дар кунҷ нигоҳ доред ва ба сӯи он созед.",
+  board: "Майдони рақамҳо. Плиткаҳоро бо тирчаҳо ҳаракат диҳед.",
+};
 const SR: Strings = {
   score: "Поени",
   best: "Рекорд",
@@ -761,7 +773,7 @@ const KK: Strings = {
   board: "Сандар алаңы. Тақташаларды көрсеткі пернелермен жылжытыңыз.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

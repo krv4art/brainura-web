@@ -61,6 +61,8 @@ const notoMyanmar = Noto_Sans_Myanmar({ subsets: ["myanmar", "latin"], variable:
 
 // Казахский (kk, 18.12.2026): тот же Inter, как в приложении — в Manrope нет части казахских букв (Ң, Ұ, Ү, Һ).
 
+// Таджикский (tg, 18.12.2026): в Manrope нет Ғ Ӣ Қ Ӯ Ҳ Ҷ — тот же Inter, как в приложении (`appFontFamilyFor`).
+
 /** Шрифт письма языка поверх Manrope: класс next/font и имя CSS-переменной. Нет в таблице — только Manrope. */
 const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>> = {
   ar: { className: cairo.variable, cssVar: "--font-cairo" },
@@ -83,6 +85,7 @@ const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>
   my: { className: notoMyanmar.variable, cssVar: "--font-myanmar" },
   az: { className: inter.variable, cssVar: "--font-inter" },
   kk: { className: inter.variable, cssVar: "--font-inter" },
+  tg: { className: inter.variable, cssVar: "--font-inter" },
 };
 
 export const dynamicParams = false;

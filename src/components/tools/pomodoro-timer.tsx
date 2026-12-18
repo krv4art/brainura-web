@@ -703,6 +703,32 @@ const BG: Strings = {
   },
   note: "Работи в този раздел и без интернет, без регистрация. Настройките и днешният брояч остават само във вашия браузър.",
 };
+
+const TG: Strings = {
+  phase: { focus: "Тамаркуз", short: "Танаффуси кӯтоҳ", long: "Танаффуси дароз" },
+  tab: { focus: "Кор", short: "Танаффус", long: "Танаффуси дароз" },
+  start: "Оғоз",
+  pause: "Таваққуф",
+  resume: "Идома додан",
+  reset: "Аз нав",
+  skip: "Гузаштан",
+  settings: "Танзимот",
+  done: "Тайёр",
+  focusMin: "Кор, дақиқа",
+  shortMin: "Танаффуси кӯтоҳ, дақиқа",
+  longMin: "Танаффуси дароз, дақиқа",
+  longEvery: "Танаффуси дароз пас аз",
+  sound: "Садо дар охир",
+  restore: "Бозгашт ба 25 / 5 / 15",
+  today: (n) => `Имрӯз ${n} помодоро`,
+  cycle: (i, n) => `Помодоро ${i} аз ${n}`,
+  ended: {
+    focus: "Помодоро тамом шуд. Вақти танаффус аст.",
+    short: "Танаффус тамом шуд. Помодорои навбатиро оғоз мекунем?",
+    long: "Танаффуси дароз тамом шуд. Силсилаи навро ҳар вақте ки хоҳед, оғоз кунед.",
+  },
+  note: "Дар ин варақа бе интернет ва бе бақайдгирӣ кор мекунад. Танзимот ва ҳисобкунаки имрӯза танҳо дар браузери шумо мемонанд.",
+};
 const SR: Strings = {
   phase: { focus: "Фокус", short: "Кратка пауза", long: "Дуга пауза" },
   tab: { focus: "Рад", short: "Пауза", long: "Дуга пауза" },
@@ -1503,7 +1529,7 @@ const KK: Strings = {
   note: "Осы бетте интернетсіз де, тіркелусіз де жұмыс істейді. Баптаулар мен бүгінгі санауыш тек браузеріңізде сақталады.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

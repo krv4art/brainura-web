@@ -1009,6 +1009,43 @@ const BG: Strings = {
   note: (m) =>
     `Всеки верен отговор добавя ${m === "grid" ? "още едно поле" : "още една цифра"}. За всяка дължина имате два опита; след две грешки подред тестът приключва. Най-добрият резултат се пази на това устройство.`,
 };
+
+const TG: Strings = {
+  modes: { digits: "Рақамҳо", backwards: "Рақамҳо баръакс", grid: "Тартиби катакҳо" },
+  modeGroup: "Навъи тест",
+  best: "Рекорд:",
+  length: "Дарозӣ",
+  lastTry: " · кӯшиши охирин",
+  unit: (m, n) => `${n} ${m === "grid" ? "катак" : "рақам"}`,
+  unitWord: (m) => (m === "grid" ? "катак" : "рақам"),
+  cell: (n) => `Катаки ${n}`,
+  typeInOrder: "Рақамҳоро бо ҳамон тартиб ворид кунед",
+  typeReverse: "Рақамҳоро бо тартиби баръакс ворид кунед",
+  check: "Санҷидан",
+  tapInOrder: (d, t) => `Катакҳоро бо ҳамон тартиб пахш кунед (${d}/${t})`,
+  intro: {
+    grid: "Катакҳо яке пас аз дигаре равшан мешаванд. Баъд онҳоро бо ҳамон тартиб пахш кунед.",
+    backwards: "Рақамҳо яке пас аз дигаре пайдо мешаванд. Баъд онҳоро баръакс ворид кунед: аз 4 7 1 мешавад 174.",
+    digits: "Рақамҳо яке пас аз дигаре пайдо мешаванд. Баъд онҳоро бо ҳамон тартиб ворид кунед.",
+  },
+  start: "Оғоз",
+  correct: "Дуруст!",
+  notQuite: "Қариб",
+  next: (w) => `Минбаъд: ${w}.`,
+  sequenceWas: "Пайдарпаӣ чунин буд",
+  cellsOrder: " (катакҳо аз чап ба рост, аз боло ба поён рақамгузорӣ шудаанд)",
+  oneMore: (w) => `. Боз як кӯшиш бо дарозии ${w}.`,
+  cont: "Идома додан",
+  yourSpan: "Ҳаҷми хотираи шумо",
+  tryAgain: "Боз як бор",
+  typical: {
+    digits: "Аксари калонсолон аз 6 то 8 рақамро бо тартиби дуруст дар хотир нигоҳ медоранд.",
+    backwards: "Баръакс душвортар аст: аксари калонсолон 4 то 6 рақамро аз уҳда мебароянд.",
+    grid: "Дар чунин супоришҳо барои тартиб аксари калонсолон 5 то 7 катакро такрор мекунанд.",
+  },
+  note: (m) =>
+    `Ҳар ҷавоби дуруст ${m === "grid" ? "боз як катак" : "боз як рақам"} илова мекунад. Барои ҳар дарозӣ ду кӯшиш доред; пас аз ду хатои пайдарпай тест тамом мешавад. Беҳтарин натиҷа дар ҳамин дастгоҳ нигоҳ дошта мешавад.`,
+};
 const SR: Strings = {
   modes: { digits: "Цифре", backwards: "Цифре уназад", grid: "Редослед поља" },
   modeGroup: "Врста теста",
@@ -2160,7 +2197,7 @@ const KK: Strings = {
     `Әр дұрыс жауап тағы ${m === "grid" ? "бір ұяшық" : "бір сан"} қосады. Әр ұзындыққа екі әрекет беріледі; қатарынан екі қатеден кейін тест аяқталады. Ең жақсы нәтиже осы құрылғыда сақталады.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

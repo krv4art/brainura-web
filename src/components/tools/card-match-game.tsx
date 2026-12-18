@@ -481,6 +481,23 @@ const BG: Strings = {
   share: (m, s) => `Игра за памет: всички двойки за ${m} ${m === 1 ? "ход" : "хода"} и ${s} с 🧠 Можете ли по-добре?`,
   challenge: "Можете ли по-добре?",
 };
+
+const TG: Strings = {
+  size: "Кортҳо:",
+  pairs: (n) => `${n} ҷуфт`,
+  moves: (n) => `${n} гом`,
+  found: (d, t) => `Ҷуфтҳо ${d}/${t}`,
+  best: "Рекорд:",
+  start: "Оғоз",
+  result: (m, s) => `${m} гом · ${s} с — боз як бор`,
+  hint: "Ҳар дафъа ду кортро гардонед. Расмҳои якхела кушода мемонанд, дигарҳо пас мегарданд. Дар хотир гиред, ки ҳар расм куҷост, ва мизро бо камтарин гомҳо тоза кунед.",
+  card: "Корт",
+  sec: "с",
+  name: "Бозӣ барои хотира",
+  stat: (m, s) => `${m} гом · ${s} с`,
+  share: (m, s) => `Бозӣ барои хотира: ҳамаи ҷуфтҳо дар ${m} гом ва ${s} с 🧠 Шумо беҳтар карда метавонед?`,
+  challenge: "Шумо беҳтар карда метавонед?",
+};
 const SR: Strings = {
   size: "Карте:",
   pairs: (n) => `${n} ${pluralRu(n, "пар", "пара", "парова")}`,
@@ -1003,7 +1020,7 @@ const KK: Strings = {
   challenge: "Бұдан жақсы жасай аласыз ба?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

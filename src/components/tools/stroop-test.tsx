@@ -662,6 +662,29 @@ const BG: Strings = {
   smallest: "Вашият най-малък ефект досега:",
   ms: "ms",
 };
+
+const TG: Strings = {
+  colors: {
+    red: { label: "Сурх", hotkey: "1" },
+    green: { label: "Сабз", hotkey: "2" },
+    blue: { label: "Кабуд", hotkey: "3" },
+    yellow: { label: "Зард", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Номи ранг бо ранги дигар навишта мешавад. Клик кунед ба ",
+    "ранги ҳарфҳо",
+    `, на ба калима. ${n} калима, ҳар чӣ зудтар ва дақиқтар. Клавиатура: ${keys}.`,
+  ],
+  start: "Тести Струпро оғоз кардан",
+  effect: "Эффекти Струпи шумо",
+  matching: "Мувофиқ",
+  mismatched: "Номувофиқ",
+  accuracy: "Дақиқӣ",
+  again: "Боз як бор",
+  explain: "Эффекти Струп нишон медиҳад, ки вақте калима ва ранги ҳарфҳо мувофиқ намеоянд, шумо чӣ қадар сусттар ҷавоб медиҳед. Танҳо ҷавобҳои дуруст ҳисоб карда мешаванд.",
+  smallest: "Хурдтарин эффекти шумо то ҳол:",
+  ms: "мс",
+};
 // Српски: Црвена / Зелена / Плава / Жута — тастери 1–4 (ћирилица није на свакој тастатури).
 const SR: Strings = {
   colors: {
@@ -1375,7 +1398,7 @@ const KK: Strings = {
   ms: "мс",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

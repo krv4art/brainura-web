@@ -878,6 +878,40 @@ const BG: Support = {
     },
   ],
 };
+const TG: Support = {
+  meta: { title: "Дастгирӣ", description: "Дастгирии Brainura: ба мо нависед ё саволҳои маъмулро бинед. Бекор кардани обуна, барқарор кардани харидҳо, баргардонидани пул ва нест кардани маълумот." },
+  h1: { before: "Бо хурсандӣ ба шумо ", accent: "кӯмак мекунем" },
+  lead: "Аксари ҷавобҳо дар поён ҳастанд. Агар ҷавоби худро наёбед, ба почтаи электронӣ нависед: дар давоми як рӯзи корӣ ҷавоб медиҳем.",
+  email: { title: "Дастгирӣ тавассути почта", body: "Ҳар вақт ба суроғаи поён нависед: мо ҳар паёмро мехонем." },
+  faqTitle: "Саволҳои маъмул",
+  items: [
+    {
+      q: "Чӣ тавр обунаро бекор кунам?",
+      a: "Обуна дар App Store (iOS) ва Google Play (Android) идора мешавад. Дар iPhone: Танзимот → номи шумо → Обунаҳо → Brainura → Бекор кардани обуна. Дар Android: Google Play → нишонаи профил → Пардохтҳо ва обунаҳо → Обунаҳо → Brainura → Бекор кардани обуна. Premium то охири давраи пардохтшуда фаъол мемонад.",
+    },
+    {
+      q: "Premium пардохт шудааст, вале дар барнома кор намекунад.",
+      a: `Дар Brainura экрани Premium-ро кушоед ва «Барқарор кардани харидҳо»-ро пахш кунед. Агар кӯмак накунад, барномаро пурра пӯшед ва аз нав кушоед. Боз ҳам натиҷа нест? Ба ${SUPPORT_EMAIL} нависед ва тасдиқи харидро замима кунед: дар давоми 24 соат ҳал мекунем.`,
+    },
+    {
+      q: "Оё пешрафтро байни iPhone ва Android интиқол додан мумкин аст?",
+      a: "Ҳоло не. Brainura аккаунт надорад, бинобар ин пешрафт дар ҳамон дастгоҳе мемонад, ки дар он ба даст омадааст. Обуна тавассути Apple ё Google харида мешавад, бинобар ин харид дар як платформа ба дигараш худкор намегузарад.",
+    },
+    {
+      q: "Вақте ки барномаро нест мекунам, бо маълумоти ман чӣ мешавад?",
+      a: `Бо нест кардани барнома ҳама чизе, ки дар дастгоҳ нигоҳ дошта шудааст, нест мешавад. Агар хоҳед пешрафтро бе нест кардани барнома тоза кунед, Танзимот → «Минтақаи хатарнок» → «Аз нав танзим кардани пешрафт»-ро кушоед. Агар маълумоти бо сервери мо ҳамоҳангшударо низ нест кардан хоҳед, ба ${SUPPORT_EMAIL} бо мавзӯи «Data Deletion Request» нависед: дар давоми 30 рӯз нест мекунем. Азбаски Brainura аккаунт надорад, лақаби худро дар барнома, агар дошта бошед, нишон диҳед: ҳамин тавр маълумоти шуморо меёбем.`,
+    },
+    {
+      q: "Чӣ тавр пулро баргардонам?",
+      a: "Баргардонидани пул барои обунаҳоро бевосита Apple ва Google ҳал мекунанд: reportaproblem.apple.com (iOS) ё play.google.com/store/account (Android). Одатан давраҳои истифоданашудаи пардохтро бармегардонанд. Харидҳоро тавассути App Store ё Google Play мо худамон баргардонида наметавонем.",
+    },
+    {
+      q: "Оё Brainura барои одамони калонсол ё ҳангоми деменсия мувофиқ аст?",
+      a: "Brainura барномаи машқ ва вақтхушӣ аст, на асбоби тиббӣ. Он барои муайян, табобат ё шифо додани вайроншавиҳои когнитивӣ пешбинӣ нашудааст. Агар хотира ё тафаккуратон шуморо ташвиш диҳад, бо духтури худ маслиҳат кунед.",
+    },
+  ],
+};
+
 const SR: Support = {
   meta: { title: "Подршка", description: "Подршка Brainura: пишите нам мејлом или погледајте честа питања. Отказивање претплате, враћање куповина, повраћај новца и брисање података." },
   h1: { before: "Радо ћемо вам ", accent: "помоћи" },
@@ -1939,7 +1973,7 @@ const KK: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK };
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];
