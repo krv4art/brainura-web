@@ -3468,6 +3468,70 @@ const MY: Ui = {
   },
 };
 
+const AZ: Ui = {
+  nav: { home: "Ana səhifə", features: "İmkanlar", games: "Oyunlar", tests: "Testlər", learn: "Məqalələr", support: "Dəstək", download: "Yüklə", menu: "Menyu" },
+  footer: {
+    brainGames: "Məntiq oyunları",
+    brainTests: "Beyin testləri",
+    learn: "Məqalələr",
+    privacy: "Məxfilik siyasəti",
+    terms: "İstifadə şərtləri",
+    support: "Dəstək",
+    rights: "Bütün hüquqlar qorunur.",
+  },
+  faq: "Tez-tez verilən suallar",
+  sources: "Mənbələr",
+  tryNext: "Bunu da yoxlayın",
+  store: { play: "Google Play-də əldə edin", appStore: "App Store-dan yükləyin", chrome: "Chrome-a əlavə edin", note: "Pulsuz · reklamsız · hesab lazım deyil" },
+  article: {
+    team: "Brainura komandası",
+    minRead: (n) => `Oxu müddəti: ${n} dəq`,
+    toc: "Bu məqalədə",
+    takeaways: "Qısaca",
+    updated: "Yenilənib",
+  },
+  blocks: { callout: { tip: "Məsləhət", note: "Bilməyə dəyər", warning: "Diqqət" }, myth: "Geniş yayılmış fikir", fact: "Tədqiqatlar nə deyir" },
+  hub: {
+    homeTitle: "Məntiq oyunları və beyin testləri",
+    homeLead: "Pulsuz onlayn testlər, qısa məntiq oyunları, yaddaş, diqqət və oxu haqqında aydın məqalələr.",
+    testsTitle: "Pulsuz onlayn beyin testləri",
+    testsLead: "Koqnitiv psixologiyanın klassik tapşırıqları əsasında qısa testlər: reaksiya, yaddaş, Stroop və Şulte cədvəli. Qeydiyyat yoxdur, rekord cihazda qalır.",
+    gamesTitle: "Böyüklər üçün məntiq oyunları",
+    gamesLead: "Brainura tətbiqində yaddaş, diqqət, sürət və məntiq üçün qısa gündəlik oyunlar. Bəzilərini elə burada oynaya bilərsiniz; qaydalar və məsləhətlər də buradadır.",
+    learnTitle: "Məqalələr",
+    learnLead: "Yaddaş, diqqət və oxu haqqında aydın məqalələr — hər iddianın arxasında tədqiqat var: sürətli oxu, işçi yaddaş, Danninq-Krüger effekti.",
+    takeTest: "Testə başla",
+    read: "Oxu",
+    about: "Ətraflı",
+  },
+  game: {
+    free: "Tətbiqdə pulsuz",
+    premium: "Premium oyun",
+    howToPlay: (n) => `Necə oynamalı: ${n}`,
+    playIn: (n) => `Brainura tətbiqində oynayın: ${n}`,
+    playInBody: "Səviyyəsi sizə uyğunlaşan 27 qısa oyundan biri. Gündə beş dəqiqə, reklamsız və hesabsız.",
+    playHere: (n) => `${n}: burada onlayn oynayın`,
+  },
+  skills: { Memory: "Yaddaş", Attention: "Diqqət", Speed: "Sürət", Logic: "Məntiq", Language: "Dil", Emotions: "Emosiyalar" },
+  download: {
+    title: "Beyniniz üçün gündə beş dəqiqə",
+    body: "Brainura tətbiqində yaddaş, diqqət, sürət və məntiq üçün 27 qısa oyun var — reklam da, böyük vədlər də yoxdur.",
+  },
+  promo: {
+    title: "Tətbiqdə daha çox məntiq oyunu",
+    body: "Brainura tətbiqində yaddaş, diqqət, sürət və məntiq üçün 27 qısa oyun, gündəlik plan və sizə uyğunlaşan səviyyələr var. 13 oyun pulsuzdur.",
+  },
+  notFound: { title: "Səhifə tapılmadı", body: "Bu səhifə yoxdur və ya köçürülüb.", home: "Ana səhifəyə qayıt" },
+  consent: {
+    text: "Hansı səhifələrin faydalı olduğunu görmək üçün Google Analytics kukilərindən istifadə edirik. Reklam üçün istifadə etmirik.",
+    accept: "Qəbul et",
+    decline: "İmtina et",
+    more: "Məxfilik siyasəti",
+    settings: "Kuki ayarları",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -3517,5 +3581,6 @@ export const UI: Record<Locale, Ui> = {
   km: KM,
   ky: KY,
   my: MY,
+  az: AZ,
   qa: EN,
 };

@@ -2041,6 +2041,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "ဦးနှောက် လေ့ကျင့်ခန်းက တကယ် အကျိုးရှိလား။ ဦးနှောက်ရဲ့ 10% ပဲ သုံးတာ မှန်လား။ လူကြိုက်များတဲ့ ယုံကြည်ချက်တွေကို အချက်အလက်နဲ့ ယှဉ်ကြည့်ပါ။",
     },
   },
+  az: {
+    // 18.12.2026: rubrikalar məqalələrin əsas açar sözlərinə görə (yaddaşı gücləndirmək, diqqət, sürətli oxu).
+    memory: {
+      slug: "yaddas",
+      name: "Yaddaş",
+      h1: "Yaddaş: necə işləyir və ondan necə daha yaxşı istifadə etmək olar",
+      title: "Yaddaş necə işləyir: məqalələr",
+      description: "İşçi yaddaş, qısamüddətli və uzunmüddətli yaddaş, unutma və yadda saxlama üsulları — sadə dillə, hər iddianın arxasında tədqiqat.",
+    },
+    attention: {
+      slug: "diqqet",
+      name: "Diqqət və fokus",
+      h1: "Diqqət və fokus: həqiqətən nə kömək edir",
+      title: "Diqqət və diqqəti cəmləmək: məqalələr",
+      description: "Diqqət necə işləyir, bir neçə işi eyni anda görmək niyə vaxt aparır və hansı üsullar tədqiqatlarda özünü doğruldub: Pomodorodan diqqət testlərinə qədər.",
+    },
+    thinking: {
+      slug: "nece-dusunuruk",
+      name: "Necə düşünürük",
+      h1: "Necə düşünürük: təhriflər, zehni qısayollar və intuisiya",
+      title: "Necə düşünürük: koqnitiv təhriflər",
+      description: "Koqnitiv təhriflər, düşüncənin qısayolları və intuisiya: psixologiya bunlar haqqında nə bilir — evdə edə biləcəyiniz kiçik təcrübələrlə.",
+    },
+    reading: {
+      slug: "oxu",
+      name: "Oxu və öyrənmə",
+      h1: "Oxu və öyrənmə: sürət, anlama və yadda saxlama",
+      title: "Oxu, anlama və öyrənmə: məqalələr",
+      description: "Sürətli oxu texnikaları işləyirmi, göz sətir boyunca necə hərəkət edir və biz nə qədər sürətlə oxuyuruq — tədqiqatlara əsaslanaraq.",
+    },
+    myths: {
+      slug: "beyin-haqqinda-mifler",
+      name: "Beyin haqqında miflər",
+      h1: "Beyin haqqında miflər: tədqiqatlar nə deyir",
+      title: "Beyin haqqında miflər və faktlar",
+      description: "Beyin məşqləri kömək edirmi? Beynimizin cəmi 10%-ni işlədirik, öyrənmə üslubları var? Məşhur fikirlərin qarşısında faktlar.",
+    },
+  },
 };
 
 /** Раздел каждой статьи по ключу (`key` = английский слаг). */

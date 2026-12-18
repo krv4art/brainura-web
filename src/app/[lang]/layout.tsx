@@ -53,9 +53,11 @@ const notoKhmer = Noto_Sans_Khmer({ subsets: ["khmer", "latin"], variable: "--fo
 
 // Киргизский (ky, 17.12.2026): в Manrope нет `Ң ң` (U+04A2/04A3, проверено fontTools по cyrillic-ext) — весь
 // текст на Inter, как в приложении (`appFontFamilyFor`): посимвольный фолбэк смешал бы гарнитуры внутри слова.
-const inter = Inter({ subsets: ["cyrillic", "cyrillic-ext", "latin"], variable: "--font-inter", display: "swap", preload: false });
+const inter = Inter({ subsets: ["cyrillic", "cyrillic-ext", "latin", "latin-ext"], variable: "--font-inter", display: "swap", preload: false });
 // Мьянма (my, 17.12.2026): Noto Sans Myanmar, как фолбэк в приложении.
 const notoMyanmar = Noto_Sans_Myanmar({ subsets: ["myanmar", "latin"], variable: "--font-myanmar", display: "swap", preload: false });
+
+// Азербайджанский (az, 18.12.2026): в Manrope нет `Ə ə` — тот же Inter (выше, с latin-ext), как в приложении.
 
 /** Шрифт письма языка поверх Manrope: класс next/font и имя CSS-переменной. Нет в таблице — только Manrope. */
 const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>> = {
@@ -77,6 +79,7 @@ const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>
   km: { className: notoKhmer.variable, cssVar: "--font-khmer" },
   ky: { className: inter.variable, cssVar: "--font-inter" },
   my: { className: notoMyanmar.variable, cssVar: "--font-myanmar" },
+  az: { className: inter.variable, cssVar: "--font-inter" },
 };
 
 export const dynamicParams = false;

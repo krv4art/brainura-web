@@ -1801,7 +1801,41 @@ const KY: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY };
+const AZ: Support = {
+  meta: { title: "Dəstək", description: "Brainura dəstəyi: e-poçt yazın və ya cavabı suallarda tapın. Abunəni ləğv etmək, alışları bərpa etmək, pulun qaytarılması və məlumatların silinməsi." },
+  h1: { before: "Kömək etməyə ", accent: "hazırıq" },
+  lead: "Cavabların çoxu aşağıdadır. Öz sualınızın cavabını tapmasanız, bizə e-poçt yazın: bir iş günü ərzində cavab veririk.",
+  email: { title: "E-poçt ilə dəstək", body: "İstənilən vaxt aşağıdakı ünvana yazın: hər məktubu oxuyuruq." },
+  faqTitle: "Tez-tez verilən suallar",
+  items: [
+    {
+      q: "Abunəni necə ləğv edim?",
+      a: "Abunə App Store (iOS) və Google Play (Android) vasitəsilə idarə olunur. iPhone-da: Ayarlar → adınız → Abunələr → Brainura → Abunəni ləğv et. Android-də: Google Play → profil ikonu → Ödənişlər və abunələr → Abunələr → Brainura → Abunəni ləğv et. Premium ödənilmiş dövrün sonuna qədər aktiv qalır.",
+    },
+    {
+      q: "Premium üçün ödəmişəm, amma tətbiqdə işləmir.",
+      a: `Brainura tətbiqində Premium ekranını açın və «Alışları bərpa et» düyməsinə toxunun. Kömək etməsə, tətbiqi tam bağlayıb yenidən açın. Yenə alınmır? ${SUPPORT_EMAIL} ünvanına yazın və alış qəbzini əlavə edin: 24 saat ərzində həll edəcəyik.`,
+    },
+    {
+      q: "İrəliləyişi iPhone və Android arasında köçürmək olar?",
+      a: "Hələlik yox. Brainura tətbiqində hesab olmadığı üçün irəliləyiş yarandığı cihazda qalır. Abunə Apple və ya Google vasitəsilə alınır, ona görə də bir platformada alınan abunə avtomatik olaraq digərinə keçmir.",
+    },
+    {
+      q: "Tətbiqi silsəm, məlumatlarım nə olacaq?",
+      a: `Tətbiqi silməklə cihazda saxlanılan hər şey silinir. Tətbiqi silmədən irəliləyişi sıfırlamaq üçün Ayarlar → «Təhlükəli zona» → «İnkişafı sıfırla» bölməsini açın. Serverimizlə sinxronlaşdırılmış məlumatları da silmək üçün ${SUPPORT_EMAIL} ünvanına «Data Deletion Request» mövzusu ilə yazın: 30 gün ərzində siləcəyik. Brainura tətbiqində hesab olmadığı üçün tətbiqdəki ləqəbinizi (əgər qoymusunuzsa) göstərin: bu, məlumatlarınızı tapmağa kömək edəcək.`,
+    },
+    {
+      q: "Pulumu necə geri qaytara bilərəm?",
+      a: "Abunə pulunun qaytarılması ilə birbaşa Apple və Google məşğul olur: reportaproblem.apple.com (iOS) və ya play.google.com/store/account (Android). Adətən istifadə olunmamış ödəniş dövrlərini qaytarırlar. App Store və ya Google Play vasitəsilə edilən alışları özümüz qaytara bilmirik.",
+    },
+    {
+      q: "Brainura yaşlılar üçün və ya demensiya zamanı uyğundurmu?",
+      a: "Brainura məşq və əyləncə tətbiqidir, tibbi vasitə deyil. Koqnitiv pozuntuları aşkar etmək, müalicə etmək və ya sağaltmaq üçün nəzərdə tutulmayıb. Yaddaşınız və ya düşüncəniz sizi narahat edirsə, həkiminizlə məsləhətləşin.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

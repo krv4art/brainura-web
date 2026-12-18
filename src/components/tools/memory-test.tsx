@@ -2010,7 +2010,44 @@ const KY: Strings = {
     `Ар бир туура жооп ${m === "grid" ? "дагы бир уячаны" : "дагы бир санды"} кошот. Ар бир узундукка эки аракет берилет; катары менен эки катадан кийин тест бүтөт. Эң жакшы жыйынтык ушул түзмөктө сакталат.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY};
+const AZ: Strings = {
+  modes: { digits: "Rəqəmlər", backwards: "Tərsinə rəqəmlər", grid: "Xanalar ardıcıllığı" },
+  modeGroup: "Test rejimi",
+  best: "Rekord:",
+  length: "Uzunluq",
+  lastTry: " · son cəhd",
+  unit: (m, n) => `${n} ${m === "grid" ? "xana" : "rəqəm"}`,
+  unitWord: (m) => (m === "grid" ? "xana" : "rəqəm"),
+  cell: (n) => `Xana ${n}`,
+  typeInOrder: "Rəqəmləri eyni ardıcıllıqla yazın",
+  typeReverse: "Rəqəmləri tərs ardıcıllıqla yazın",
+  check: "Yoxla",
+  tapInOrder: (d, t) => `Xanalara eyni ardıcıllıqla toxunun (${d}/${t})`,
+  intro: {
+    grid: "Xanalar bir-bir yanır. Sonra onlara eyni ardıcıllıqla toxunun.",
+    backwards: "Rəqəmlər bir-bir görünür. Sonra onları tərsinə yazın: 4 7 1 göründüsə, 174.",
+    digits: "Rəqəmlər bir-bir görünür. Sonra onları eyni ardıcıllıqla yazın.",
+  },
+  start: "Başla",
+  correct: "Düzdür!",
+  notQuite: "Az qaldı",
+  next: (w) => `Növbəti: ${w}.`,
+  sequenceWas: "Ardıcıllıq belə idi:",
+  cellsOrder: " (xanalar soldan sağa, yuxarıdan aşağı nömrələnib)",
+  oneMore: (w) => `. Bu uzunluqda (${w}) daha bir cəhdiniz var.`,
+  cont: "Davam et",
+  yourSpan: "Yaddaş həcminiz",
+  tryAgain: "Yenidən cəhd et",
+  typical: {
+    digits: "Böyüklərin çoxu 6–8 rəqəmi düzgün ardıcıllıqla yadda saxlayır.",
+    backwards: "Tərsinə daha çətindir: böyüklərin çoxu 4–6 rəqəmə çatır.",
+    grid: "Belə ardıcıllıq tapşırıqlarında böyüklərin çoxu 5–7 xananı təkrarlayır.",
+  },
+  note: (m) =>
+    `Hər düzgün cavab bir ${m === "grid" ? "xana" : "rəqəm"} əlavə edir. Hər uzunluqda iki cəhdiniz var; ardıcıl iki səhvdən sonra test bitir. Ən yaxşı nəticəniz bu cihazda saxlanılır.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

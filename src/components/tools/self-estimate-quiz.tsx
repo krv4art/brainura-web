@@ -1875,7 +1875,42 @@ const KY: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY};
+const AZ: Strings = {
+  title: "Özünüz yoxlayın: əvvəlcə nəticənizi təxmin edin",
+  intro: "Məntiq və ümumi bilik üzrə on qısa sual. Başlamazdan əvvəl neçəsinə düzgün cavab verəcəyinizi təxmin edin. Sonda təxmininizlə nəticəniz arasındakı fərqi görəcəksiniz.",
+  start: "Başla",
+  estimateQ: "Sizcə, 10 sualdan neçəsinə düzgün cavab verəcəksiniz?",
+  estimateHint: "Bir rəqəm seçin. Səhv təxmin deyə bir şey yoxdur.",
+  progress: (i, n) => `Sual ${i} / ${n}`,
+  resultTitle: "Təxmininiz və nəticəniz",
+  guessed: "Təxmin",
+  scored: "Nəticə",
+  verdict: {
+    over: (d) => `Təxmininiz nəticənizdən ${d} cavab çox idi.`,
+    under: (d) => `Təxmininiz nəticənizdən ${d} cavab az idi.`,
+    close: "Təxmininiz nəticədən ən çoxu bir cavab fərqləndi. Bu, dəqiq özünüqiymətləndirmədir.",
+  },
+  why: "Bir test sizin haqqınızda az şey deyir: effekt çox insanın ortalamasını təsvir edir, on sual isə kobud ölçüdür. Faydalı olan — əminlik hissini nəticə ilə tutuşdurmaq vərdişidir.",
+  review: "Cavablar",
+  yourAnswer: "Sizin cavabınız",
+  correct: "düzgün",
+  again: "Yenidən cəhd et",
+  privacy: "Cavablarınız heç yerə göndərilmir və saxlanılmır.",
+  questions: [
+    { q: "Dəftər və qələm birlikdə 1 manat 10 qəpikdir. Dəftər qələmdən 1 manat bahadır. Qələm neçə qəpikdir?", options: ["10 qəpik", "5 qəpik", "1 qəpik", "15 qəpik"], answer: 1 },
+    { q: "5 printer 5 səhifəni 5 dəqiqəyə çap edir. 100 printer 100 səhifəni neçə dəqiqəyə çap edər?", options: ["100 dəqiqə", "20 dəqiqə", "5 dəqiqə", "1 dəqiqə"], answer: 2 },
+    { q: "Göldəki yosun hər gün iki dəfə artır. 48-ci gün bütün gölü örtür. Gölün yarısını neçənci gün örtmüşdü?", options: ["24-cü gün", "47-ci gün", "36-cı gün", "46-cı gün"], answer: 1 },
+    { q: "Günəşə ən yaxın planet hansıdır?", options: ["Venera", "Mars", "Merkuri", "Yer"], answer: 2 },
+    { q: "«Bütün qızılgüllər çiçəkdir. Bəzi çiçəklər tez solur. Deməli, bəzi qızılgüllər tez solur.» Bu nəticə müqəddimələrdən çıxırmı?", options: ["Bəli, mütləq doğrudur", "Xeyr, çıxmır", "Yalnız yayda", "Bəli, qızılgül çoxdursa"], answer: 1 },
+    { q: "Sırada hansı ədəd gəlir: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Aynurun anasının dörd uşağı var: Bahar, Yay və Payız. Dördüncünün adı nədir?", options: ["Qış", "Aynur", "Fəsil", "Bilinmir"], answer: 1 },
+    { q: "Saat 3:15-dir. Saat və dəqiqə əqrəbləri arasındakı bucaq neçə dərəcədir?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Düzgün sikkə ardıcıl beş dəfə yazı üzü ilə düşüb. Növbəti atışda yazı düşmə ehtimalı nədir?", options: ["50%-dən az", "Düz 50%", "50%-dən çox", "Təxminən 3%"], answer: 1 },
+    { q: "İşıq ili nəyin vahididir?", options: ["zaman", "məsafə", "sürət", "parlaqlıq"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

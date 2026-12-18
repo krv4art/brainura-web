@@ -6404,7 +6404,130 @@ const MY: Landing = {
   catalog: { title: "စစ်ဆေးမှုများ၊ ဂိမ်းများနှင့် ဆောင်းပါးများ", lead: "" },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY };
+// Azərbaycanca (18.12.2026). Skrinşotlar hələlik ingiliscə — `az-AZ` dəsti Play-dən PC-də çəkiləcək (STATUS_az.md).
+const AZ: Landing = {
+  meta: {
+    title: "Brainura — gündə 5 dəqiqə beyin məşqi",
+    description:
+      "Gündə beş dəqiqə beyin məşqi: yaddaş, diqqət, düşüncə sürəti və məntiq üçün 27 qısa məntiq oyunu. 41 dil, gündəlik plan, seriyalar, reklamsız.",
+  },
+  badge: "27 məntiq oyunu · Reklamsız",
+  h1: { before: "Beyninizi gündə ", nowrap: "5 dəqiqə", accent: " məşq etdirin", after: "." },
+  lead:
+    "Brainura yaddaşı, diqqəti, sürəti və məntiqi inkişaf etdirən qısa məntiq oyunları toplusudur. Tək oynayın və ya dostlarınızı yarışa çağırın, gündəlik plana əməl edin və seriyanızın necə böyüdüyünü izləyin. Reklamsız.",
+  stores: {
+    playTop: "İndi",
+    playName: "Google Play-də",
+    appleTop: "Yükləyin",
+    appleName: "App Store-dan",
+    chromeTop: "Chrome-a əlavə edin",
+    chromeName: "Chrome genişlənməsi",
+    note: "Quraşdırma pulsuzdur · 13 oyun pulsuzdur və pulsuz qalacaq",
+  },
+  areas: ["Yaddaş", "Diqqət", "Düşüncə sürəti", "Məntiq", "Emosional intellekt"],
+  screenshots: {
+    title: "Necə görünür",
+    lead: "Android tətbiqinə bir nəzər: gündəlik məşq, Arena, oyunlar kataloqu və mükafatlar.",
+    shots: [
+      { src: "/screenshots/en/1_hero.jpg", caption: "Gündəlik beş dəqiqəlik məşqiniz" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "27 oyun — hər bacarıq üçün" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "Dostlarla canlı duellər" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "XP qazanın və nailiyyətləri açın" },
+    ],
+  },
+  features: {
+    title: "Tətbiqdə",
+    accent: "nə var",
+    lead:
+      "Koqnitiv psixologiyanın klassik tapşırıqlarına əsaslanan qısa oyunlar, inkişaf etdirdikləri bacarığa görə qruplaşdırılıb: yaddaş, diqqət, düşüncə sürəti, məntiq və emosional intellekt.",
+    items: [
+      {
+        icon: "brain",
+        title: "27 məntiq oyunu",
+        body:
+          "Stroop testi, Şulte cədvəli, Yaddaş matrisi, sudoku, anaqramlar, «Emosiyanı tap» və daha çoxu. Hər oyun yaddaşı, diqqəti, sürəti, məntiqi və ya emosional intellekti məşq etdirir. 13 oyun pulsuzdur və pulsuz qalacaq, qalanları Premium tarifinə daxildir.",
+      },
+      {
+        icon: "timer",
+        title: "Beş dəqiqəlik gündəlik plan",
+        body: "Qısa məşğələlər, hər gün üçün plan və seçdiyiniz vaxtda xatırlatmalar. Axşamınızı qurban vermədən seriya qurun.",
+      },
+      {
+        icon: "users",
+        title: "Dostlarla duellər",
+        body:
+          "Arenanın «Günün sınağı»nda hamı eyni tapşırığı həll edir; canlı dueldə isə birbaşa dostlarınıza qarşı oynayırsınız. Android-də mövcuddur.",
+      },
+      {
+        icon: "target",
+        title: "Sizə uyğunlaşan çətinlik",
+        body:
+          "Oyunların çoxunda 80-ə qədər səviyyə var. Alınanda səviyyə qalxır, alınmayanda enir: darıxmayacaq qədər çətin, amma çıxılmaz deyil.",
+      },
+      {
+        icon: "trophy",
+        title: "Seriyalar, XP və nailiyyətlər",
+        body: "100-dən çox nailiyyət, gündəlik seriyalar və təcrübə xalları müntəzəmliyinizi görünən edir.",
+      },
+      {
+        icon: "shield",
+        title: "Reklamsız, 41 dil",
+        body:
+          "Oyunların arasında reklam yoxdur. Tətbiq ingilis və ispan dillərindən fin, hind və tay dillərinə qədər 41 dildə, o cümlədən Azərbaycan dilində mövcuddur.",
+      },
+    ],
+  },
+  faq: {
+    title: "Tez-tez verilən suallar",
+    lead: "Qısa cavablar. Nəsə çatışmırsa, {support} baxın.",
+    supportLink: "dəstək səhifəsinə",
+    items: [
+      {
+        q: "Nə qədər vaxt aparır?",
+        a: "Bir məşğələ təxminən beş dəqiqə çəkir: istənilən oyunu seçin və ya gündəlik plana əməl edin. Həvəsiniz olsa, daha çox oynayın.",
+      },
+      {
+        q: "Bu, həqiqətən elmə əsaslanır?",
+        a: "Oyunlar koqnitiv psixologiyanın klassik tapşırıqlarına əsaslanır: Stroop testi, Şulte cədvəli, reaksiya vaxtı və işçi yaddaş üzrə məşqlər. Brainura məşq və əyləncə tətbiqidir, tibbi vasitə deyil; heç bir xəstəliyi aşkar etdiyini, müalicə etdiyini və ya qarşısını aldığını iddia etmirik.",
+      },
+      {
+        q: "Tətbiq neçəyədir?",
+        a: "Quraşdırma pulsuzdur. 13 oyun pulsuzdur və pulsuz qalacaq. Qalanları Premium tarifinə daxildir — Android-də aylıq və ya illik abunə. Qiymətlər ölkədən asılıdır və mağazada göstərilir (məsələn, ABŞ-da ayda 5,99 dollar və ya ildə 21,99 dollar). iPhone tətbiqi hələlik pulsuzdur.",
+      },
+      {
+        q: "Hesab lazımdır?",
+        a: "Xeyr. Qeydiyyat yoxdur: tətbiqi açın və başlayın. Oyunların çoxu internetsiz işləyir; Arena və bir neçə başqa funksiya üçün internet lazımdır.",
+      },
+      {
+        q: "İrəliləyiş iPhone və Android arasında sinxronlaşır?",
+        a: "Hələlik yox. Brainura tətbiqində hesab olmadığı üçün irəliləyiş yarandığı cihazda qalır. Abunə Apple və ya Google vasitəsilə alınır, ona görə də bir platformada alınan abunə avtomatik olaraq digərinə keçmir.",
+      },
+      {
+        q: "Tətbiq kimin üçündür?",
+        a: "Qısa gündəlik beyin məşqi axtaran hər kəs üçün. Çətinlik asandan çox çətinə qədərdir: yeni başlayanlar da, tapmaca həvəskarları da öz səviyyəsini tapacaq.",
+      },
+      {
+        q: "Chrome genişlənməsi nədir?",
+        a: "İş zamanı beyin üçün qısa fasilə verən 6 oyunlu pulsuz genişlənmə. Onu yuxarıdakı düymə ilə Chrome Veb Mağazasından quraşdıra bilərsiniz.",
+      },
+    ],
+  },
+  cta: {
+    title: "İlk beş dəqiqəlik məşğələnizə elə bu gün başlayın",
+    body: "Quraşdırma pulsuzdur. 13 oyun pulsuzdur və pulsuz qalacaq.",
+    play: "İndi Google Play-də",
+    apple: "App Store-dan yükləyin",
+    chrome: "Chrome genişlənməsini əlavə edin",
+    help: "Kömək lazımdır? {link}.",
+    helpLink: "Bizə yazın",
+  },
+  catalog: {
+    title: "Testlər, oyunlar və məqalələr",
+    lead: "Beyin məşqini elə brauzerdə sınayın və necə işlədiyini görün.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

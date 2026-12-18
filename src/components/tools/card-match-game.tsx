@@ -936,7 +936,24 @@ const KY: Strings = {
   challenge: "Мындан жакшы жасай аласызбы?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY};
+const AZ: Strings = {
+  size: "Kartlar:",
+  pairs: (n) => `${n} cüt`,
+  moves: (n) => `${n} gediş`,
+  found: (d, t) => `Cütlər: ${d}/${t}`,
+  best: "Rekord:",
+  start: "Başla",
+  result: (m, s) => `${m} gediş · ${s} san — yenidən cəhd edin`,
+  hint: "Hər dəfə iki kartı çevirin. Eyni şəkillər açıq qalır, qalanları yenidən bağlanır. Hər şəklin harada olduğunu yadda saxlayın və lövhəni mümkün qədər az gedişlə təmizləyin.",
+  card: "Kart",
+  sec: "san",
+  name: "Cütünü tap",
+  stat: (m, s) => `${m} gediş · ${s} san`,
+  share: (m, s) => `«Cütünü tap»: bütün cütləri ${m} gedişdə və ${s} saniyədə tapdım 🧠 Sən daha yaxşısını bacararsan?`,
+  challenge: "Daha yaxşısını bacararsan?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
