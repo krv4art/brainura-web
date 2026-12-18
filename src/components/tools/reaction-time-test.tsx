@@ -845,7 +845,22 @@ const UZ: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ};
+const KK: Strings = {
+  idle: ["Реакция уақыты тесті", "Бастау үшін осы жерді басыңыз (немесе бос орын пернесін). Жасыл түсті күтіңіз де, мүмкіндігінше тез басыңыз."],
+  wait: "Жасыл түсті күтіңіз…",
+  go: "БАСЫҢЫЗ!",
+  early: ["Тым ерте!", "Алаң жасыл болмай тұрып бастыңыз. Раундты қайталау үшін басыңыз."],
+  shown: (a, t) => `${t} әрекеттің ${a}-сі. Жалғастыру үшін басыңыз.`,
+  doneTitle: (avg) => `Орташа ${avg} мс`,
+  doneSub: "Жаңа әрекет үшін басыңыз.",
+  bestAvg: "Ең жақсы орташа нәтижеңіз:",
+  fastest: "Ең жылдамы:",
+  slowest: "ең баяуы:",
+  deviceNote: "Құрылғыңыз өз кідірісін қосады. Сондықтан уақытыңызды басқалардың нәтижесімен емес, сол бір құрылғыдағы өз нәтижеңізбен салыстырыңыз.",
+  ms: "мс",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK};
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

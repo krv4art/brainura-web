@@ -1477,7 +1477,33 @@ const UZ: Strings = {
   note: "Shu varaqda internetsiz ham ishlaydi, ro‘yxatdan o‘tish shart emas. Sozlamalar va bugungi hisob faqat brauzeringizda qoladi.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ};
+const KK: Strings = {
+  phase: { focus: "Шоғырлану", short: "Қысқа үзіліс", long: "Ұзақ үзіліс" },
+  tab: { focus: "Жұмыс", short: "Үзіліс", long: "Ұзақ үзіліс" },
+  start: "Бастау",
+  pause: "Кідірту",
+  resume: "Жалғастыру",
+  reset: "Қалпына келтіру",
+  skip: "Өткізіп жіберу",
+  settings: "Баптаулар",
+  done: "Дайын",
+  focusMin: "Жұмыс, минут",
+  shortMin: "Қысқа үзіліс, минут",
+  longMin: "Ұзақ үзіліс, минут",
+  longEvery: "Ұзақ үзіліс мынадан кейін",
+  sound: "Соңында дыбыс",
+  restore: "25 / 5 / 15 мәніне қайтару",
+  today: (n) => `Бүгін ${n} помодоро`,
+  cycle: (i, n) => `${n} помодороның ${i}-сі`,
+  ended: {
+    focus: "Помодоро аяқталды. Демалатын уақыт.",
+    short: "Үзіліс бітті. Келесі помодороны бастаймыз ба?",
+    long: "Ұзақ үзіліс бітті. Жаңа топтаманы қалаған кезде бастаңыз.",
+  },
+  note: "Осы бетте интернетсіз де, тіркелусіз де жұмыс істейді. Баптаулар мен бүгінгі санауыш тек браузеріңізде сақталады.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

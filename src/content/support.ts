@@ -1905,7 +1905,41 @@ const UZ: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ };
+const KK: Support = {
+  meta: { title: "Көмек", description: "Brainura көмегі: бізге хат жазыңыз немесе жиі сұрақтарды қараңыз. Жазылымнан бас тарту, сатып алуды қалпына келтіру, ақшаны қайтару, деректерді жою." },
+  h1: { before: "Сізге қуана ", accent: "көмектесеміз" },
+  lead: "Жауаптардың көбі төменде. Өз сұрағыңыздың жауабын таппасаңыз, бізге электрондық пошта арқылы жазыңыз: бір жұмыс күні ішінде жауап береміз.",
+  email: { title: "Электрондық пошта арқылы көмек", body: "Төмендегі мекенжайға кез келген уақытта жазыңыз: әр хатты оқимыз." },
+  faqTitle: "Жиі қойылатын сұрақтар",
+  items: [
+    {
+      q: "Жазылымнан қалай бас тартамын?",
+      a: "Жазылым App Store (iOS) және Google Play (Android) арқылы басқарылады. iPhone-да: Параметрлер → атыңыз → Жазылымдар → Brainura → Жазылымнан бас тарту. Android-та: Google Play → профиль белгішесі → Төлемдер және жазылымдар → Жазылымдар → Brainura → Жазылымнан бас тарту. Premium төленген кезеңнің соңына дейін жұмыс істей береді.",
+    },
+    {
+      q: "Premium төленді, бірақ қосымшада жұмыс істемейді.",
+      a: `Brainura-да Premium экранын ашып, «Сатып алуларды қалпына келтіру» батырмасын басыңыз. Көмектеспесе, қосымшаны толық жауып, қайта ашыңыз. Бәрібір болмаса, ${SUPPORT_EMAIL} мекенжайына жазып, сатып алу туралы растауды тіркеңіз: 24 сағат ішінде шешеміз.`,
+    },
+    {
+      q: "Прогресті iPhone мен Android арасында көшіруге бола ма?",
+      a: "Әзірге жоқ. Brainura-да аккаунт жоқ, сондықтан прогресс ол жиналған құрылғыда қалады. Жазылым Apple немесе Google арқылы сатып алынады, сондықтан бір платформадағы сатып алу екіншісіне өздігінен ауыспайды.",
+    },
+    {
+      q: "Қосымшаны жойсам, деректерім не болады?",
+      a: `Қосымшаны жойғанда құрылғыда сақталғанның бәрі жойылады. Қосымшаны жоймай прогресті өшіргіңіз келсе, Параметрлер → «Қауіпті аймақ» → «Прогресті тазалау» бөлімін ашыңыз. Біздің серверге синхрондалған деректерді де жойғыңыз келсе, ${SUPPORT_EMAIL} мекенжайына «Data Deletion Request» тақырыбымен жазыңыз: 30 күн ішінде жоямыз. Brainura-да аккаунт жоқ болғандықтан, қосымшадағы лақап атыңыз болса, соны көрсетіңіз: деректеріңізді солай табамыз.`,
+    },
+    {
+      q: "Ақшамды қалай қайтарамын?",
+      a: "Жазылым үшін ақшаны қайтаруды Apple мен Google өздері шешеді: reportaproblem.apple.com (iOS) немесе play.google.com/store/account (Android). Әдетте пайдаланылмаған төлем кезеңдерін қайтарады. App Store немесе Google Play арқылы жасалған сатып алуларды өзіміз қайтара алмаймыз.",
+    },
+    {
+      q: "Brainura егде адамдарға немесе деменция кезінде жарай ма?",
+      a: "Brainura — жаттығу мен көңіл көтеруге арналған қосымша, медициналық құрал емес. Ол когнитивтік бұзылыстарды анықтауға, емдеуге немесе жазуға арналмаған. Есте сақтауыңыз немесе ойлауыңыз алаңдатса, өз дәрігеріңізге қаралыңыз.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

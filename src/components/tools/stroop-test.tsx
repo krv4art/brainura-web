@@ -1352,7 +1352,30 @@ const UZ: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ};
+const KK: Strings = {
+  colors: {
+    red: { label: "Қызыл", hotkey: "1" },
+    green: { label: "Жасыл", hotkey: "2" },
+    blue: { label: "Көк", hotkey: "3" },
+    yellow: { label: "Сары", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Экранда түрлі түсті сиямен түс атауы шығады. ",
+    "Сияның түсін",
+    ` басыңыз, сөзді емес. ${n} сөз, мүмкіндігінше жылдам әрі дәл. Пернетақта: ${keys}.`,
+  ],
+  start: "Струп тестін бастау",
+  effect: "Сіздің Струп эффектіңіз",
+  matching: "Сәйкес",
+  mismatched: "Сәйкес емес",
+  accuracy: "Дәлдік",
+  again: "Қайтадан",
+  explain: "Струп эффектісі сөз бен сия түсі сәйкес келмегенде қаншалықты баяу жауап беретініңізді көрсетеді. Тек дұрыс жауаптар саналады.",
+  smallest: "Осы уақытқа дейінгі ең кіші эффектіңіз:",
+  ms: "мс",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

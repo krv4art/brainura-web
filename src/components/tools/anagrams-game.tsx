@@ -380,7 +380,16 @@ const WORDS_UZ = [
   "mantiq", "tezlik", "sayohat", "kapalak", "bulbul", "laylak", "tarvuz", "zargar", "dehqon", "surnay",
   "navruz", "mehmon", "xazina", "kompas", "rassom", "boylik", "iqtidor", "mahorat", "saodat", "tabassum",
 ];
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE, fa: WORDS_EN, ur: WORDS_EN, hi: WORDS_EN, mr: WORDS_EN, ne: WORDS_EN, bn: WORDS_EN, ta: WORDS_EN, te: WORDS_EN, gu: WORDS_EN, kn: WORDS_EN, ml: WORDS_EN, th: WORDS_EN, ko: WORDS_EN, pa: WORDS_EN, km: WORDS_EN, ky: WORDS_KY, my: WORDS_EN, az: WORDS_AZ, be: WORDS_BE , uz: WORDS_UZ};
+// Қазақша (18.12.2026): қосымшадағы банктен 60 сөз (easy + medium + hard), жұп-анаграммасы бар сөздерсіз (мысалы, «алма»/«амал»).
+const WORDS_KK = [
+  "бала", "дала", "қала", "айна", "қоян", "бұлт", "әнші", "ойын", "өлең", "есік",
+  "кесе", "өзен", "кітап", "қалам", "сурет", "орман", "теңіз", "аспан", "түлкі", "сағат",
+  "мектеп", "дәптер", "жаңбыр", "тышқан", "терезе", "наурыз", "жұлдыз", "достық", "қуаныш", "отбасы",
+  "көктем", "жазушы", "құрмет", "саяхат", "арыстан", "домбыра", "табиғат", "мұғалім", "дәрігер", "шаңырақ",
+  "қарлығаш", "еркіндік", "дастархан", "қызғалдақ", "теміржол", "денсаулық", "кітапхана", "аурухана", "математика", "еңбекқор",
+  "мүмкіндік", "тәжірибе", "жетістік", "ғарышкер", "байланыс", "күнбағыс", "зертхана", "балабақша", "теледидар", "жерұйық",
+];
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE, fa: WORDS_EN, ur: WORDS_EN, hi: WORDS_EN, mr: WORDS_EN, ne: WORDS_EN, bn: WORDS_EN, ta: WORDS_EN, te: WORDS_EN, gu: WORDS_EN, kn: WORDS_EN, ml: WORDS_EN, th: WORDS_EN, ko: WORDS_EN, pa: WORDS_EN, km: WORDS_EN, ky: WORDS_KY, my: WORDS_EN, az: WORDS_AZ, be: WORDS_BE , uz: WORDS_UZ, kk: WORDS_KK};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -855,7 +864,19 @@ const UZ: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE, fa: EN, ur: EN, hi: EN, mr: EN, ne: EN, bn: EN, ta: EN, te: EN, gu: EN, kn: EN, ml: EN, th: EN, ko: EN, pa: EN, km: EN, ky: KY, my: EN, az: AZ, be: BE , uz: UZ};
+const KK: Strings = {
+  words: (n) => `${n} сөз`,
+  best: "Рекорд:",
+  start: "Бастау · 60 с",
+  result: (n) => `60 секундта ${n} сөз — қайтадан`,
+  skip: "Өткізу",
+  clear: "Тазалау",
+  answerWas: (w) => `Сөз мынау еді: «${w}»`,
+  hint: "60 секунд ішінде араласқан әріптерден мүмкіндігінше көп сөз құраңыз. Әріптерді ретімен басыңыз немесе сөзді жазыңыз. Таба алмасаңыз, өткізіп жіберіңіз: уақыт жүріп жатыр, бір сөзге тоқтап қалмаңыз.",
+  sec: "с",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE, fa: EN, ur: EN, hi: EN, mr: EN, ne: EN, bn: EN, ta: EN, te: EN, gu: EN, kn: EN, ml: EN, th: EN, ko: EN, pa: EN, km: EN, ky: KY, my: EN, az: AZ, be: BE , uz: UZ, kk: KK};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

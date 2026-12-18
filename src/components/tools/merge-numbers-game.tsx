@@ -749,7 +749,19 @@ const UZ: Strings = {
   board: "Sonlar maydoni. Plitkalarni strelka tugmalari bilan siljiting.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ};
+const KK: Strings = {
+  score: "Ұпай",
+  best: "Рекорд",
+  start: "Бастау",
+  newGame: "Жаңа ойын",
+  over: (s) => `Жүріс қалмады · ${s} ұпай — қайтадан`,
+  won: "2048 жиналды!",
+  keepGoing: "Ойынды жалғастыру",
+  hint: "Көрсеткі пернелермен немесе саусақпен сырғытып барлық тақташаны бірден жылжытасыз. Бірдей сандары бар екі тақташа біреуге бірігеді. Бірнеше жүріс алға ойлаңыз: ең үлкен тақташаны бұрышта ұстап, соған қарай жинаңыз.",
+  board: "Сандар алаңы. Тақташаларды көрсеткі пернелермен жылжытыңыз.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

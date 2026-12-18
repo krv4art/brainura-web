@@ -2123,7 +2123,44 @@ const UZ: Strings = {
     `Har bir to‘g‘ri javob yana bitta ${m === "grid" ? "katak" : "raqam"} qo‘shadi. Har bir uzunlikda ikki urinish bor; ketma-ket ikki xatodan keyin test tugaydi. Eng yaxshi natijangiz shu qurilmada saqlanadi.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ};
+const KK: Strings = {
+  modes: { digits: "Сандар", backwards: "Сандар кері ретпен", grid: "Ұяшықтар реті" },
+  modeGroup: "Тест түрі",
+  best: "Рекорд:",
+  length: "Ұзындық",
+  lastTry: " · соңғы әрекет",
+  unit: (m, n) => `${n} ${m === "grid" ? "ұяшық" : "сан"}`,
+  unitWord: (m) => (m === "grid" ? "ұяшық" : "сан"),
+  cell: (n) => `${n}-ұяшық`,
+  typeInOrder: "Сандарды сол ретпен енгізіңіз",
+  typeReverse: "Сандарды кері ретпен енгізіңіз",
+  check: "Тексеру",
+  tapInOrder: (d, t) => `Ұяшықтарды сол ретпен басыңыз (${d}/${t})`,
+  intro: {
+    grid: "Ұяшықтар бірінен соң бірі жанады. Содан кейін оларды сол ретпен басыңыз.",
+    backwards: "Сандар бірінен соң бірі шығады. Содан кейін оларды кері ретпен енгізіңіз: 4 7 1 болса — 174.",
+    digits: "Сандар бірінен соң бірі шығады. Содан кейін оларды сол ретпен енгізіңіз.",
+  },
+  start: "Бастау",
+  correct: "Дұрыс!",
+  notQuite: "Сәл қате",
+  next: (w) => `Келесі: ${w}.`,
+  sequenceWas: "Тізбек мынадай еді",
+  cellsOrder: " (ұяшықтар солдан оңға, жоғарыдан төменге қарай нөмірленген)",
+  oneMore: (w) => `. Ұзындығы ${w} болатын тағы бір әрекет бар.`,
+  cont: "Жалғастыру",
+  yourSpan: "Есте сақтау көлеміңіз",
+  tryAgain: "Қайтадан",
+  typical: {
+    digits: "Ересектердің көбі дұрыс ретпен 6–8 санды есте сақтайды.",
+    backwards: "Кері ретпен қиынырақ: ересектердің көбі 4–6 санды қайталай алады.",
+    grid: "Мұндай рет тапсырмаларында ересектердің көбі 5–7 ұяшықты қайталайды.",
+  },
+  note: (m) =>
+    `Әр дұрыс жауап тағы ${m === "grid" ? "бір ұяшық" : "бір сан"} қосады. Әр ұзындыққа екі әрекет беріледі; қатарынан екі қатеден кейін тест аяқталады. Ең жақсы нәтиже осы құрылғыда сақталады.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];
