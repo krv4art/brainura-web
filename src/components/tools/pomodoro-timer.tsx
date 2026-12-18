@@ -1451,7 +1451,33 @@ const BE: Strings = {
   },
   note: "Працуе ў гэтай укладцы без рэгістрацыі. Налады і лічыльнік за дзень захоўваюцца толькі ў тваім браўзеры.",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE };
+const UZ: Strings = {
+  phase: { focus: "Diqqat", short: "Qisqa tanaffus", long: "Uzun tanaffus" },
+  tab: { focus: "Ish", short: "Tanaffus", long: "Uzun tanaffus" },
+  start: "Boshlash",
+  pause: "Pauza",
+  resume: "Davom etish",
+  reset: "Qayta boshlash",
+  skip: "O‘tkazish",
+  settings: "Sozlamalar",
+  done: "Tayyor",
+  focusMin: "Ish, daqiqa",
+  shortMin: "Qisqa tanaffus, daqiqa",
+  longMin: "Uzun tanaffus, daqiqa",
+  longEvery: "Uzun tanaffus, shuncha pomodorodan keyin",
+  sound: "Tugaganda ovoz",
+  restore: "25 / 5 / 15 ga qaytarish",
+  today: (n) => `Bugun: ${n} pomodoro`,
+  cycle: (i, n) => `Pomodoro ${i}/${n}`,
+  ended: {
+    focus: "Pomodoro tugadi. Tanaffus vaqti.",
+    short: "Tanaffus tugadi. Keyingi pomodoroni boshlaymizmi?",
+    long: "Uzun tanaffus tugadi. Xohlagan paytingizda yangi turkumni boshlang.",
+  },
+  note: "Shu varaqda internetsiz ham ishlaydi, ro‘yxatdan o‘tish shart emas. Sozlamalar va bugungi hisob faqat brauzeringizda qoladi.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

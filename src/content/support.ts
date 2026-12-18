@@ -1870,7 +1870,42 @@ const BE: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE };
+// O‘zbekcha (uz.brainura.app), 18.12.2026. Ilovadagi tugma va sozlama nomlari uz/*.json bilan bir xil.
+const UZ: Support = {
+  meta: { title: "Yordam", description: "Brainura yordami: bizga e-mail yozing yoki ko‘p beriladigan savollarni ko‘ring. Obunani bekor qilish, xaridlarni tiklash va ma’lumotlarni o‘chirish." },
+  h1: { before: "Sizga ", accent: "yordam beramiz" },
+  lead: "Ko‘p javoblar quyida. O‘zingiznikini topmasangiz, bizga e-mail yozing: bir ish kuni ichida javob beramiz.",
+  email: { title: "E-mail orqali yordam", body: "Istalgan vaqtda quyidagi manzilga yozing: har bir xatni o‘qiymiz." },
+  faqTitle: "Ko‘p beriladigan savollar",
+  items: [
+    {
+      q: "Obunani qanday bekor qilaman?",
+      a: "Obunalar App Store (iOS) va Google Play (Android) orqali boshqariladi. iPhone: Sozlamalar → ismingiz → Obunalar → Brainura → Obunani bekor qilish. Android: Google Play → profil belgisi → To‘lovlar va obunalar → Obunalar → Brainura → Obunani bekor qilish. Premium to‘langan davr oxirigacha ishlayveradi.",
+    },
+    {
+      q: "Premium uchun to‘ladim, lekin ilovada ishlamayapti.",
+      a: `Brainura ilovasida Premium ekranini oching va «Xaridlarni tiklash» tugmasini bosing. Yordam bermasa, ilovani butunlay yopib, qayta oching. Baribir ishlamasa, ${SUPPORT_EMAIL} manziliga yozing va xarid kvitansiyasini ilova qiling: 24 soat ichida hal qilamiz.`,
+    },
+    {
+      q: "Natijalarni iPhone va Android o‘rtasida ko‘chirsa bo‘ladimi?",
+      a: "Hozircha yo‘q. Brainura ilovasida hisoblar yo‘q, shuning uchun natijalar ular to‘plangan qurilmada qoladi. Obuna Apple yoki Google orqali sotib olinadi, shu sababli bir platformadagi xarid boshqasiga avtomatik o‘tmaydi.",
+    },
+    {
+      q: "Ilovani o‘chirsam, ma’lumotlarim nima bo‘ladi?",
+      a: `Ilovani o‘chirsangiz, qurilmada saqlangan hamma narsa ham o‘chadi. Natijalarni o‘chirib, ilovani qoldirmoqchi bo‘lsangiz, Sozlamalar → «Xavfli hudud» → «Natijalarni tozalash» bo‘limini oching. Serverimizga sinxronlangan ma’lumotlarni ham o‘chirmoqchi bo‘lsangiz, ${SUPPORT_EMAIL} manziliga «Data Deletion Request» mavzusi bilan yozing: ularni 30 kun ichida o‘chiramiz. Brainura ilovasida hisoblar yo‘qligi uchun ilovadagi taxallusingizni (bo‘lsa) ko‘rsating — shunda ma’lumotlaringizni topa olamiz.`,
+    },
+    {
+      q: "Pulni qanday qaytarib olsam bo‘ladi?",
+      a: "Obuna uchun pulni qaytarish haqida Apple va Google o‘zlari qaror qiladi: reportaproblem.apple.com (iOS) yoki play.google.com/store/account (Android). Odatda foydalanilmagan to‘lov davri qaytariladi. Biz App Store yoki Google Play orqali qilingan xaridlar uchun pulni qaytara olmaymiz.",
+    },
+    {
+      q: "Brainura keksalar yoki demensiyasi bor odamlar uchun mos keladimi?",
+      a: "Brainura — mashq va ko‘ngilochar ilova, tibbiy vosita emas. U kognitiv buzilishlarni aniqlash, davolash yoki tuzatish uchun emas. Xotirangiz yoki fikrlashingiz sizni xavotirga solsa, shifokor bilan gaplashing.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

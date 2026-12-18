@@ -3597,6 +3597,72 @@ const BE: Ui = {
   },
 };
 
+// O‘zbekcha (uz.brainura.app), 18.12.2026. Lotin yozuvi; o‘/g‘ — U+2018, tutuq belgisi — U+2019 (ilovadagidek).
+// Murojaat — «siz»; lotin brendga qo‘shimcha qo‘shilmaydi (Google Play do‘konida, Brainura ilovasida).
+const UZ: Ui = {
+  nav: { home: "Bosh sahifa", features: "Imkoniyatlar", games: "O‘yinlar", tests: "Testlar", learn: "Maqolalar", support: "Yordam", download: "Yuklab olish", menu: "Menyu" },
+  footer: {
+    brainGames: "Mantiqiy o‘yinlar",
+    brainTests: "Aqliy testlar",
+    learn: "Maqolalar",
+    privacy: "Maxfiylik siyosati",
+    terms: "Foydalanish shartlari",
+    support: "Yordam",
+    rights: "Barcha huquqlar himoyalangan.",
+  },
+  faq: "Ko‘p beriladigan savollar",
+  sources: "Manbalar",
+  tryNext: "Buni ham sinab ko‘ring",
+  store: { play: "Google Play do‘konidan yuklab oling", appStore: "App Store do‘konidan yuklab oling", chrome: "Chrome brauzeriga qo‘shish", note: "Bepul · reklamasiz · hisobsiz" },
+  article: {
+    team: "Brainura jamoasi",
+    minRead: (n) => `${n} daqiqada o‘qiladi`,
+    toc: "Maqolada",
+    takeaways: "Qisqacha",
+    updated: "Yangilangan",
+  },
+  blocks: { callout: { tip: "Maslahat", note: "Bilib qo‘ying", warning: "Diqqat" }, myth: "Afsona", fact: "Tadqiqotlar nima deydi" },
+  hub: {
+    homeTitle: "Mantiqiy o‘yinlar va aqliy testlar",
+    homeLead: "Bepul onlayn testlar, aql uchun qisqa o‘yinlar va xotira, diqqat hamda o‘qish haqida tushunarli maqolalar.",
+    testsTitle: "Bepul onlayn aqliy testlar",
+    testsLead: "Kognitiv psixologiyaning klassik vazifalariga asoslangan qisqa testlar: xotira, reaksiya tezligi, Stroop testi va Shulte jadvali. Ro‘yxatdan o‘tmasdan.",
+    gamesTitle: "Kattalar uchun mantiqiy va xotira o‘yinlari",
+    gamesLead: "Brainura ilovasida xotira, diqqat, tezlik va mantiq uchun har kungi qisqa o‘yinlar. Ba’zilarini shu yerning o‘zida, qoidalari bilan o‘ynash mumkin.",
+    learnTitle: "Maqolalar",
+    learnLead: "Xotira, diqqat va o‘qish haqida tushunarli maqolalar, har bir da’vo tadqiqot bilan: tez o‘qish, ishchi xotira, Danning — Kryuger effekti va boshqalar.",
+    takeTest: "Testdan o‘tish",
+    read: "O‘qish",
+    about: "Batafsil",
+  },
+  game: {
+    free: "Ilovada bepul",
+    premium: "Premium o‘yin",
+    howToPlay: (n) => `${n}: qanday o‘ynaladi`,
+    playIn: (n) => `${n} — Brainura ilovasida o‘ynang`,
+    playInBody: "Darajasi sizga moslashadigan 27 ta qisqa o‘yindan biri. Kuniga besh daqiqa, reklamasiz va hisobsiz.",
+    playHere: (n) => `${n}: shu yerning o‘zida onlayn o‘ynang`,
+  },
+  skills: { Memory: "Xotira", Attention: "Diqqat", Speed: "Tezlik", Logic: "Mantiq", Language: "Til", Emotions: "Hissiyotlar" },
+  download: {
+    title: "Miyangiz uchun kuniga besh daqiqa",
+    body: "Brainura — xotira, diqqat, tezlik va mantiq uchun 27 ta qisqa o‘yin. Reklamasiz va baland va’dalarsiz.",
+  },
+  promo: {
+    title: "Ilovada aql uchun yana ko‘p o‘yinlar",
+    body: "Brainura ilovasida xotira, diqqat, tezlik va mantiq uchun 27 ta qisqa o‘yin, kunlik reja va sizga moslashadigan darajalar bor. 13 ta o‘yin bepul.",
+  },
+  notFound: { title: "Sahifa topilmadi", body: "Bu sahifa mavjud emas yoki boshqa joyga ko‘chirilgan.", home: "Bosh sahifaga qaytish" },
+  consent: {
+    text: "Qaysi sahifalar foydali ekanini bilish uchun Google Analytics cookie fayllaridan foydalanamiz. Ularni reklama uchun ishlatmaymiz.",
+    accept: "Qabul qilish",
+    decline: "Rad etish",
+    more: "Maxfiylik siyosati",
+    settings: "Cookie sozlamalari",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -3648,5 +3714,6 @@ export const UI: Record<Locale, Ui> = {
   my: MY,
   az: AZ,
   be: BE,
+  uz: UZ,
   qa: EN,
 };

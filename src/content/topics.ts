@@ -2117,6 +2117,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Beyin məşqləri kömək edirmi? Beynimizin cəmi 10%-ni işlədirik, öyrənmə üslubları var? Məşhur fikirlərin qarşısında faktlar.",
     },
   },
+  uz: {
+    // 18.12.2026: bo‘limlar maqolalarning asosiy kalit so‘zlari bo‘yicha (ishchi xotira, Danning — Kryuger effekti, pomodoro texnikasi, tez o‘qish).
+    memory: {
+      slug: "xotira",
+      name: "Xotira",
+      h1: "Xotira: qanday ishlaydi va undan qanday yaxshiroq foydalanish mumkin",
+      title: "Xotira: u qanday ishlashi haqida maqolalar",
+      description: "Ishchi xotira, qisqa va uzoq muddatli xotira, unutish va eslab qolish usullari — tushunarli tilda, har bir da’vo tadqiqot bilan.",
+    },
+    attention: {
+      slug: "diqqat",
+      name: "Diqqat va jamlanish",
+      h1: "Diqqat va jamlanish: haqiqatan nima yordam beradi",
+      title: "Diqqat va jamlanish: maqolalar",
+      description: "Diqqat qanday ishlaydi, nega bir vaqtda ko‘p ish qilish vaqtni o‘g‘irlaydi va jamlanishning qaysi usullari asosli. Pomodorodan diqqat testlarigacha.",
+    },
+    thinking: {
+      slug: "qanday-fikrlaymiz",
+      name: "Qanday fikrlaymiz",
+      h1: "Qanday fikrlaymiz: kognitiv xatolar, yorliqlar va sezgi",
+      title: "Qanday fikrlaymiz: kognitiv xatolar",
+      description: "Kognitiv xatolar, fikrlashdagi qisqa yo‘llar va sezgi: psixologiya ular haqida nima biladi, uyda sinab ko‘rsa bo‘ladigan kichik tajribalar bilan.",
+    },
+    reading: {
+      slug: "oqish",
+      name: "O‘qish va o‘rganish",
+      h1: "O‘qish va o‘rganish: tezlik, tushunish, xotira",
+      title: "O‘qish, tushunish va o‘rganish",
+      description: "Tez o‘qish ishlaydimi, ko‘z satr bo‘ylab qanday harakatlanadi va qanday qilib yaxshiroq o‘rganish mumkin — tadqiqotlarga tayangan holda.",
+    },
+    myths: {
+      slug: "miya-haqidagi-afsonalar",
+      name: "Miya haqidagi afsonalar",
+      h1: "Miya haqidagi afsonalar: tadqiqotlar nima deydi",
+      title: "Miya haqidagi afsonalar va faktlar",
+      description: "Miya mashqlari foyda beradimi, miyaning atigi 10 foizini ishlatamizmi, o‘rganish uslublari bormi? Mashhur qarashlar va ma’lumotlar.",
+    },
+  },
 };
 
 /** Раздел каждой статьи по ключу (`key` = английский слаг). */

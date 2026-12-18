@@ -1329,7 +1329,30 @@ const BE: Strings = {
   smallest: "Твой найменшы эфект дагэтуль:",
   ms: "мс",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE };
+const UZ: Strings = {
+  colors: {
+    red: { label: "Qizil", hotkey: "q" },
+    green: { label: "Yashil", hotkey: "y" },
+    blue: { label: "Ko‘k", hotkey: "k" },
+    yellow: { label: "Sariq", hotkey: "s" },
+  },
+  intro: (n, keys) => [
+    "Rang nomi rangli siyohda yozilgan. So‘zni emas, ",
+    "siyoh rangini",
+    ` bosing. ${n} ta so‘z, imkon qadar tez va aniq. Klaviatura: ${keys}.`,
+  ],
+  start: "Stroop testini boshlash",
+  effect: "Sizning Stroop effektingiz",
+  matching: "Mos",
+  mismatched: "Mos emas",
+  accuracy: "Aniqlik",
+  again: "Yana urinish",
+  explain: "Stroop effekti — so‘z va siyoh rangi bir-biriga zid bo‘lganda qanchalik sekinroq javob berishingiz. Faqat to‘g‘ri javoblar hisobga olinadi.",
+  smallest: "Hozirgacha eng kichik effektingiz:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ};
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

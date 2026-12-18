@@ -6650,7 +6650,131 @@ const BE: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE };
+// O‘zbekcha (uz.brainura.app), 18.12.2026: lending — mahsulot tavsifi, SEO-sahifa emas. Skrinshotlar hozircha inglizcha
+// (Play’dagi o‘zbekcha to‘plam repoda yo‘q — STATUS_uz.md). Murojaat «siz»; lotin brendga qo‘shimcha qo‘shilmaydi.
+const UZ: Landing = {
+  meta: {
+    title: "Brainura — kuniga 5 daqiqalik aqliy mashq",
+    description:
+      "Miyangizni kuniga besh daqiqa mashq qildiring: xotira, diqqat, fikrlash tezligi va mantiq uchun 27 ta qisqa o‘yin. 41 til, kunlik reja, ketma-ket kunlar, reklamasiz.",
+  },
+  badge: "Aql uchun 27 ta o‘yin · Reklamasiz",
+  h1: { before: "Miyangizni ", nowrap: "kuniga 5 daqiqa", accent: " mashq qildiring", after: "." },
+  lead:
+    "Brainura — xotira, diqqat, tezlik va mantiqni mashq qildiradigan qisqa o‘yinlar to‘plami. Yolg‘iz o‘ynang yoki do‘stlaringizni bellashuvga chaqiring, kunlik rejaga amal qiling va ketma-ket kunlaringiz qanday o‘sayotganini kuzating. Reklamasiz.",
+  stores: {
+    playTop: "Yuklab oling",
+    playName: "Google Play",
+    appleTop: "Yuklab oling",
+    appleName: "App Store",
+    chromeTop: "Chrome brauzeriga qo‘shing",
+    chromeName: "Chrome kengaytmasi",
+    note: "O‘rnatish bepul · 13 ta o‘yin doim bepul",
+  },
+  areas: ["Xotira", "Diqqat", "Fikrlash tezligi", "Mantiq", "Emotsional intellekt"],
+  screenshots: {
+    title: "Qanday ko‘rinadi",
+    lead: "Android ilovasiga bir nazar: kunlik mashg‘ulot, Arena, o‘yinlar katalogi va mukofotlar.",
+    shots: [
+      { src: "/screenshots/en/1_hero.jpg", caption: "Kunlik besh daqiqalik mashg‘ulotingiz" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "27 ta o‘yin — har bir ko‘nikma uchun" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "Do‘stlar bilan jonli bellashuvlar" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "XP to‘plang, yutuqlarni oching" },
+    ],
+  },
+  features: {
+    title: "Ilovada",
+    accent: "nimalar bor",
+    lead:
+      "Kognitiv psixologiyaning klassik vazifalariga asoslangan qisqa o‘yinlar, qaysi ko‘nikmani mashq qildirishiga qarab guruhlangan: xotira, diqqat, fikrlash tezligi, mantiq va emotsional intellekt.",
+    items: [
+      {
+        icon: "brain",
+        title: "Aql uchun 27 ta o‘yin",
+        body:
+          "Strup testi, Shulte jadvali, Aql matritsasi, sudoku, anagrammalar, Hissiyotni top va yana ko‘plari. Har bir o‘yin xotira, diqqat, tezlik, mantiq yoki emotsional intellektni mashq qildiradi. 13 ta o‘yin doim bepul, qolganlari Premium tarifida.",
+      },
+      {
+        icon: "timer",
+        title: "Besh daqiqalik kunlik reja",
+        body: "Qisqa mashg‘ulotlar, har kun uchun reja va siz tanlagan vaqtda eslatma. Ketma-ket kunlarni kechqurungi vaqtingizni qurbon qilmasdan uzaytiring.",
+      },
+      {
+        icon: "users",
+        title: "Do‘stlar bilan bellashuvlar",
+        body:
+          "Arenaning kunlik sinovida hamma bitta vazifani yechadi, jonli bellashuvlarda esa to‘g‘ridan-to‘g‘ri do‘stingizga qarshi o‘ynaysiz. Android qurilmalarida mavjud.",
+      },
+      {
+        icon: "target",
+        title: "Moslashadigan qiyinlik",
+        body:
+          "Ko‘pchilik o‘yinlarda 80 tagacha daraja bor. Yaxshi o‘ynasangiz daraja ko‘tariladi, qiynalsangiz pasayadi: zeriktirmaydigan darajada qiyin va boshi berk ko‘chasiz.",
+      },
+      {
+        icon: "trophy",
+        title: "Ketma-ket kunlar, XP va yutuqlar",
+        body: "100 dan ortiq yutuq, kunlik ketma-ketlik va tajriba ochkolari muntazamligingizni ko‘rinadigan qiladi.",
+      },
+      {
+        icon: "shield",
+        title: "Reklamasiz, 41 til",
+        body:
+          "O‘yinlar orasida reklama yo‘q. Ilova 41 tilda, jumladan o‘zbek tilida ishlaydi — ingliz va rus tillaridan tortib fin, hind va tay tillarigacha.",
+      },
+    ],
+  },
+  faq: {
+    title: "Ko‘p beriladigan savollar",
+    lead: "Qisqa javoblar. Kerakli javob topilmasa — {support}.",
+    supportLink: "yordam sahifasiga o‘ting",
+    items: [
+      {
+        q: "Qancha vaqt kerak?",
+        a: "Bitta mashg‘ulot taxminan besh daqiqa davom etadi: istalgan o‘yinni tanlang yoki kunlik rejaga amal qiling. Ko‘proq xohlasangiz, o‘ynashda davom eting.",
+      },
+      {
+        q: "Bu haqiqatan ilmga asoslanganmi?",
+        a: "O‘yinlar kognitiv psixologiyaning klassik vazifalariga asoslangan: Strup testi, Shulte jadvali, reaksiya tezligi va ishchi xotira mashqlari. Brainura — mashq va ko‘ngilochar ilova, tibbiy vosita emas. Biz u biror kasallikni aniqlaydi, davolaydi yoki undan himoya qiladi demaymiz.",
+      },
+      {
+        q: "Ilova qancha turadi?",
+        a: "O‘rnatish bepul. 13 ta o‘yin doim bepul. Qolganlari Premium tarifida — Android qurilmalarida oylik yoki yillik obuna sifatida sotib olinadi. Narx mamlakatga bog‘liq va do‘konda ko‘rsatiladi (masalan, AQShda oyiga 5,99 dollar yoki yiliga 21,99 dollar). iPhone ilovasi hozircha bepul.",
+      },
+      {
+        q: "Hisob ochish kerakmi?",
+        a: "Yo‘q. Ro‘yxatdan o‘tish yo‘q: ilovani oching va boshlang. Ko‘pchilik o‘yinlar internetsiz ishlaydi; Arena va ba’zi boshqa imkoniyatlar uchun internet kerak.",
+      },
+      {
+        q: "iPhone va Android o‘rtasida natijalar sinxronlanadimi?",
+        a: "Hozircha yo‘q. Brainura ilovasida hisoblar yo‘q, shuning uchun natijalar ular to‘plangan qurilmada qoladi. Obuna Apple yoki Google orqali sotib olinadi, shu sababli bir platformadagi xarid boshqasiga avtomatik o‘tmaydi.",
+      },
+      {
+        q: "Ilova kimlar uchun?",
+        a: "Kunlik qisqa aqliy mashg‘ulot izlayotgan har bir kishi uchun. Qiyinlik osondan juda qiyingacha: yangi boshlovchi ham, boshqotirma ishqibozi ham o‘z darajasini topadi.",
+      },
+      {
+        q: "Chrome kengaytmasi nima?",
+        a: "Ish kuni o‘rtasida qisqa aqliy tanaffus uchun 6 ta o‘yinli bepul kengaytma. Uni yuqoridagi tugma orqali Chrome Web Store do‘konidan o‘rnating.",
+      },
+    ],
+  },
+  cta: {
+    title: "Birinchi besh daqiqalik mashg‘ulotingizni bugun boshlang",
+    body: "O‘rnatish bepul. 13 ta o‘yin doim bepul.",
+    play: "Google Play do‘konidan yuklab oling",
+    apple: "App Store do‘konidan yuklab oling",
+    chrome: "Chrome kengaytmasini qo‘shing",
+    help: "Yordam kerakmi? {link}.",
+    helpLink: "Bizga yozing",
+  },
+  catalog: {
+    title: "Testlar, o‘yinlar va maqolalar",
+    lead: "Aqliy mashg‘ulotni to‘g‘ridan-to‘g‘ri brauzerda sinab ko‘ring va qanday ishlashini ko‘ring.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

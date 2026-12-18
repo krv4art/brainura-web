@@ -2086,7 +2086,44 @@ const BE: Strings = {
   note: (m) =>
     `Кожны правільны адказ дадае ${m === "grid" ? "яшчэ адну клетку" : "яшчэ адну лічбу"}. На кожнай даўжыні дзве спробы: тэст заканчваецца пасля дзвюх памылак запар. Рэкорд захоўваецца на тваёй прыладзе.`,
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE };
+const UZ: Strings = {
+  modes: { digits: "Raqamlar", backwards: "Teskari raqamlar", grid: "Kataklar ketma-ketligi" },
+  modeGroup: "Test turi",
+  best: "Rekord:",
+  length: "Uzunlik",
+  lastTry: " · oxirgi urinish",
+  unit: (m, n) => `${n} ta ${m === "grid" ? "katak" : "raqam"}`,
+  unitWord: (m) => (m === "grid" ? "katak" : "raqam"),
+  cell: (n) => `Katak ${n}`,
+  typeInOrder: "Raqamlarni xuddi shu tartibda yozing",
+  typeReverse: "Raqamlarni teskari tartibda yozing",
+  check: "Tekshirish",
+  tapInOrder: (d, t) => `Kataklarni xuddi shu tartibda bosing (${d}/${t})`,
+  intro: {
+    grid: "Kataklar birin-ketin yonadi. Keyin ularni xuddi shu tartibda bosing.",
+    backwards: "Raqamlar birin-ketin chiqadi. Keyin ularni teskari tartibda yozing: 4 7 1 bo‘lsa, 174.",
+    digits: "Raqamlar birin-ketin chiqadi. Keyin ularni xuddi shu tartibda yozing.",
+  },
+  start: "Boshlash",
+  correct: "To‘g‘ri!",
+  notQuite: "Sal qoldi",
+  next: (w) => `Keyingisi: ${w}.`,
+  sequenceWas: "Ketma-ketlik:",
+  cellsOrder: " (kataklar chapdan o‘ngga, yuqoridan pastga raqamlangan)",
+  oneMore: (w) => `. ${w} bilan yana bitta urinish bor.`,
+  cont: "Davom etish",
+  yourSpan: "Xotira hajmingiz",
+  tryAgain: "Yana urinish",
+  typical: {
+    digits: "Ko‘pchilik kattalar 6–8 ta raqamni to‘g‘ri tartibda eslab qoladi.",
+    backwards: "Teskari tartib qiyinroq: ko‘pchilik kattalar 4–6 ta raqamgacha boradi.",
+    grid: "Bunday ketma-ketlik vazifalarida ko‘pchilik kattalar 5–7 ta katakni takrorlaydi.",
+  },
+  note: (m) =>
+    `Har bir to‘g‘ri javob yana bitta ${m === "grid" ? "katak" : "raqam"} qo‘shadi. Har bir uzunlikda ikki urinish bor; ketma-ket ikki xatodan keyin test tugaydi. Eng yaxshi natijangiz shu qurilmada saqlanadi.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

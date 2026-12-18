@@ -370,7 +370,17 @@ const WORDS_BE = [
   "свабода", "павага", "прырода", "дарога", "возера", "кветка", "птушка", "сталіца", "пагода", "вясёлка",
   "талерка", "валасы", "алавік", "агарод", "бяроза", "музыка", "навука", "чалавек", "сшытак", "яблыня",
 ];
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE, fa: WORDS_EN, ur: WORDS_EN, hi: WORDS_EN, mr: WORDS_EN, ne: WORDS_EN, bn: WORDS_EN, ta: WORDS_EN, te: WORDS_EN, gu: WORDS_EN, kn: WORDS_EN, ml: WORDS_EN, th: WORDS_EN, ko: WORDS_EN, pa: WORDS_EN, km: WORDS_EN, ky: WORDS_KY, my: WORDS_EN, az: WORDS_AZ, be: WORDS_BE };
+// O‘zbekcha (18.12.2026): ilova bankidan (`anagram_words_service.dart`), o‘/g‘ va sh/ch/ng diagraflarisiz —
+// plitkada bular ikki belgi bo‘lib qoladi. Ikkinchi anagrammasi bor so‘zlar (anor/nora) olinmagan.
+const WORDS_UZ = [
+  "kitob", "qalam", "daryo", "osmon", "bahor", "gilos", "olma", "uzum", "sabzi", "bola",
+  "dala", "bozor", "fikr", "dunyo", "hayot", "baxt", "sevgi", "terak", "arava", "bulut",
+  "tulki", "quyon", "buqa", "ilon", "baliq", "devor", "kalit", "havo", "olov", "meva",
+  "maktab", "yulduz", "tuproq", "bayram", "daraxt", "musiqa", "maqsad", "hikoya", "xotira", "diqqat",
+  "mantiq", "tezlik", "sayohat", "kapalak", "bulbul", "laylak", "tarvuz", "zargar", "dehqon", "surnay",
+  "navruz", "mehmon", "xazina", "kompas", "rassom", "boylik", "iqtidor", "mahorat", "saodat", "tabassum",
+];
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE, fa: WORDS_EN, ur: WORDS_EN, hi: WORDS_EN, mr: WORDS_EN, ne: WORDS_EN, bn: WORDS_EN, ta: WORDS_EN, te: WORDS_EN, gu: WORDS_EN, kn: WORDS_EN, ml: WORDS_EN, th: WORDS_EN, ko: WORDS_EN, pa: WORDS_EN, km: WORDS_EN, ky: WORDS_KY, my: WORDS_EN, az: WORDS_AZ, be: WORDS_BE , uz: WORDS_UZ};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -833,7 +843,19 @@ const BE: Strings = {
   hint: "Складзі з перамяшаных літар як мага больш слоў за 60 секунд. Націскай літары па чарзе або проста набяры слова на клавіятуры. Не атрымліваецца — прапусці: час ідзе, і на адно слова лепш не марнаваць яго зашмат.",
   sec: "с",
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE, fa: EN, ur: EN, hi: EN, mr: EN, ne: EN, bn: EN, ta: EN, te: EN, gu: EN, kn: EN, ml: EN, th: EN, ko: EN, pa: EN, km: EN, ky: KY, my: EN, az: AZ, be: BE };
+const UZ: Strings = {
+  words: (n) => `${n} ta so‘z`,
+  best: "Rekord:",
+  start: "Boshlash · 60 s",
+  result: (n) => `60 soniyada ${n} ta so‘z – yana urinib ko‘ring`,
+  skip: "O‘tkazish",
+  clear: "O‘chirish",
+  answerWas: (w) => `So‘z «${w}» edi`,
+  hint: "60 soniya ichida aralash harflardan iloji boricha ko‘p so‘z tuzing. Harflarni tartib bilan bosing yoki so‘zni klaviaturada yozing. Qiynalsangiz, o‘tkazib yuboring: vaqt to‘xtamaydi, bitta so‘zga osilib qolmang.",
+  sec: "s",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE, fa: EN, ur: EN, hi: EN, mr: EN, ne: EN, bn: EN, ta: EN, te: EN, gu: EN, kn: EN, ml: EN, th: EN, ko: EN, pa: EN, km: EN, ky: KY, my: EN, az: AZ, be: BE , uz: UZ};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

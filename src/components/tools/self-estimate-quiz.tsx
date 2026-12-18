@@ -1944,7 +1944,42 @@ const BE: Strings = {
     { q: "Светлавы год — гэта адзінка…", options: ["часу", "адлегласці", "хуткасці", "яркасці"], answer: 1 },
   ],
 };
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE };
+const UZ: Strings = {
+  title: "O‘zingizni sinang: avval natijangizni taxmin qiling",
+  intro: "Mantiq va umumiy bilimga oid o‘nta qisqa savol. Boshlashdan oldin nechtasiga to‘g‘ri javob berishingizni taxmin qiling. Oxirida taxmin bilan natija orasidagi farqni ko‘rasiz.",
+  start: "Boshlash",
+  estimateQ: "10 ta savoldan nechtasiga to‘g‘ri javob beraman deb o‘ylaysiz?",
+  estimateHint: "Sonni tanlang. Noto‘g‘ri taxmin degan narsa yo‘q.",
+  progress: (i, n) => `Savol ${i}/${n}`,
+  resultTitle: "Taxminingiz va natijangiz",
+  guessed: "Taxmin",
+  scored: "Natija",
+  verdict: {
+    over: (d) => `Taxmin natijadan ${d} ta javobga yuqori bo‘ldi.`,
+    under: (d) => `Taxmin natijadan ${d} ta javobga past bo‘ldi.`,
+    close: "Taxmin natijadan ko‘pi bilan bitta javobga farq qildi. Bu — o‘zini aniq baholash.",
+  },
+  why: "Bitta test siz haqingizda kam narsa aytadi: effekt katta guruhlarning o‘rtacha ko‘rsatkichini tasvirlaydi, o‘nta savol esa taxminiy o‘lchov. Foydali odat — ishonch hissini natija bilan solishtirib turish.",
+  review: "Javoblar",
+  yourAnswer: "Sizning javobingiz",
+  correct: "to‘g‘ri",
+  again: "Yana urinish",
+  privacy: "Javoblaringiz hech qayerga yuborilmaydi va saqlanmaydi.",
+  questions: [
+    { q: "Daftar va qalam birgalikda 1 100 so‘m turadi. Daftar qalamdan 1 000 so‘m qimmat. Qalam necha so‘m?", options: ["100 so‘m", "50 so‘m", "1 000 so‘m", "150 so‘m"], answer: 1 },
+    { q: "5 ta printer 5 varaqni 5 daqiqada chop etadi. 100 ta printer 100 varaqni necha daqiqada chop etadi?", options: ["100 daqiqa", "20 daqiqa", "5 daqiqa", "1 daqiqa"], answer: 2 },
+    { q: "Ko‘ldagi suvo‘tlar har kuni ikki baravar ko‘payadi. 48-kuni ular butun ko‘lni qoplaydi. Ko‘lning yarmini qaysi kuni qoplagan edi?", options: ["24-kuni", "47-kuni", "36-kuni", "46-kuni"], answer: 1 },
+    { q: "Quyoshga eng yaqin sayyora qaysi?", options: ["Venera", "Mars", "Merkuriy", "Yer"], answer: 2 },
+    { q: "«Barcha atirgullar — gul. Ba’zi gullar tez so‘liydi. Demak, ba’zi atirgullar tez so‘liydi.» Bu xulosa asoslardan kelib chiqadimi?", options: ["Ha, albatta", "Yo‘q, kelib chiqmaydi", "Faqat yozda", "Ha, atirgul ko‘p bo‘lsa"], answer: 1 },
+    { q: "Keyingi son qaysi: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Malikaning onasining to‘rtta farzandi bor: Bahor, Yoz va Kuz. To‘rtinchisining ismi nima?", options: ["Qish", "Malika", "Fasl", "Bilib bo‘lmaydi"], answer: 1 },
+    { q: "Soat 3:15 ni ko‘rsatyapti. Soat va minut millari orasidagi burchak necha gradus?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Odil tanga ketma-ket besh marta «gerb» tushdi. Keyingi tashlashda yana «gerb» tushish ehtimoli qancha?", options: ["50% dan kam", "Roppa-rosa 50%", "50% dan ko‘p", "Taxminan 3%"], answer: 1 },
+    { q: "Yorug‘lik yili nimaning o‘lchov birligi?", options: ["vaqt", "masofa", "tezlik", "yorqinlik"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ};
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 
