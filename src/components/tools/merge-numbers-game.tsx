@@ -773,7 +773,33 @@ const KK: Strings = {
   board: "Сандар алаңы. Тақташаларды көрсеткі пернелермен жылжытыңыз.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+// 繁體中文（zh.brainura.app，2026-12-17）
+const ZH: Strings = {
+  score: "分數",
+  best: "最佳",
+  start: "開始",
+  newGame: "新遊戲",
+  over: (s) => `無路可走了 · ${s} 分，再玩一次`,
+  won: "你合成了 2048！",
+  keepGoing: "繼續玩",
+  hint: "用方向鍵或滑動螢幕，讓所有方塊往同一個方向移動。兩個相同數字的方塊相撞會合併成一個。多想幾步：把最大的方塊放在角落，往那裡堆。",
+  board: "數字棋盤。用方向鍵移動方塊。",
+};
+
+// 简体中文（zhs.brainura.app，2026-12-17）
+const ZHS: Strings = {
+  score: "分数",
+  best: "最佳",
+  start: "开始",
+  newGame: "新游戏",
+  over: (s) => `无路可走了 · ${s} 分，再玩一次`,
+  won: "你合成了 2048！",
+  keepGoing: "继续玩",
+  hint: "用方向键或滑动屏幕，让所有方块往同一个方向移动。两个相同数字的方块相撞会合并成一个。多想几步：把最大的方块放在角落，往那里堆。",
+  board: "数字棋盘。用方向键移动方块。",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS };
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

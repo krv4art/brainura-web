@@ -1398,7 +1398,47 @@ const KK: Strings = {
   ms: "мс",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+// 繁體中文（zh.brainura.app，2026-12-17）：紅／綠／藍／黃，按鍵 1–4
+const ZH: Strings = {
+  colors: {
+    red: { label: "紅", hotkey: "1" },
+    green: { label: "綠", hotkey: "2" },
+    blue: { label: "藍", hotkey: "3" },
+    yellow: { label: "黃", hotkey: "4" },
+  },
+  intro: (n, keys) => ["顏色字會用不同顏色的墨水顯示。請點選", "墨水的顏色", `，不是字的意思。共 ${n} 個字，越快越準越好。鍵盤：${keys}。`],
+  start: "開始史楚普測驗",
+  effect: "你的史楚普效應",
+  matching: "一致",
+  mismatched: "不一致",
+  accuracy: "正確率",
+  again: "再試一次",
+  explain: "史楚普效應是字和墨水顏色不一致時，你的反應慢了多少。只計算答對的題目。",
+  smallest: "你目前最小的效應：",
+  ms: "毫秒",
+};
+
+// 简体中文（zhs.brainura.app，2026-12-17）：红／绿／蓝／黄，按键 1–4
+const ZHS: Strings = {
+  colors: {
+    red: { label: "红", hotkey: "1" },
+    green: { label: "绿", hotkey: "2" },
+    blue: { label: "蓝", hotkey: "3" },
+    yellow: { label: "黄", hotkey: "4" },
+  },
+  intro: (n, keys) => ["颜色字会用不同颜色的墨水显示。请点击", "墨水的颜色", `，而不是字的意思。共 ${n} 个字，越快越准越好。键盘：${keys}。`],
+  start: "开始斯特鲁普测试",
+  effect: "你的斯特鲁普效应",
+  matching: "一致",
+  mismatched: "不一致",
+  accuracy: "正确率",
+  again: "再试一次",
+  explain: "斯特鲁普效应是字和墨水颜色不一致时，你的反应慢了多少。只计算答对的题目。",
+  smallest: "你目前最小的效应：",
+  ms: "毫秒",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS };
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

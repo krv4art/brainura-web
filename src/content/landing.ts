@@ -7019,7 +7019,106 @@ const KK: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG };
+// 繁體中文（2026-12-17）：App 有 27 款中的 22 款（CJK 限制），11 款免費。中文已在 App 中啟用。
+// Скриншоты пока английские: китайских снимков в public/screenshots нет (capture_web.py --lang zh).
+const ZH: Landing = {
+  meta: { title: "Brainura – 每天 5 分鐘大腦訓練", description: "每天五分鐘訓練大腦：22 款訓練記憶力、專注力、反應速度與邏輯的簡短益智遊戲。每日計畫、連續紀錄、支援繁體中文，無廣告。" },
+  badge: "22 款益智遊戲 · 無廣告",
+  h1: { before: "每天", nowrap: "5 分鐘", accent: "，鍛鍊大腦", after: "" },
+  lead: "Brainura 是一系列訓練記憶力、專注力、速度與邏輯的簡短益智遊戲。可以自己玩，也可以挑戰朋友；跟著每日計畫，看著連續紀錄一天天變長。沒有廣告。",
+  stores: { playTop: "立即前往", playName: "Google Play", appleTop: "下載自", appleName: "App Store", chromeTop: "加到 Chrome", chromeName: "Chrome 擴充功能", note: "免費安裝 · 11 款遊戲永久免費" },
+  areas: ["記憶力", "專注力", "處理速度", "邏輯", "情緒智商"],
+  screenshots: {
+    title: "實際畫面",
+    lead: "Android App 內部：每日訓練、競技場、遊戲列表與獎勵。",
+    shots: [
+      { src: "/screenshots/en/1_hero.jpg", caption: "每天 5 分鐘的訓練" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "每種能力都有對應遊戲" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "和朋友即時對戰" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "累積 XP、解鎖成就" },
+    ],
+  },
+  features: {
+    title: "裡面有",
+    accent: "什麼",
+    lead: "以認知心理學經典作業為基礎的簡短遊戲，依訓練的能力分類：記憶力、專注力、處理速度、邏輯與情緒智商。",
+    items: [
+      { icon: "brain", title: "22 款益智遊戲", body: "史楚普測驗、舒爾特方格、記憶矩陣、數獨、詞語分組、同理心等等。每款遊戲訓練記憶力、專注力、速度、邏輯或情緒智商。11 款永久免費，其餘為 Premium。" },
+      { icon: "timer", title: "每日計畫，五分鐘", body: "短時間練習、每日課表，以及由你決定的提醒。不必犧牲整個晚上，也能累積連續紀錄。" },
+      { icon: "users", title: "和朋友對戰", body: "競技場的每日挑戰讓大家解同一個盤面，即時對戰則能和朋友一對一比拚。適用於 Android。" },
+      { icon: "target", title: "隨你調整的難度", body: "多數遊戲最多 80 關。玩得好就升級，卡住就降低：難到有趣，但不會變成一堵牆。" },
+      { icon: "trophy", title: "連續紀錄、XP 與成就", body: "超過 100 個成就、每日連續紀錄和 XP，讓你的持之以恆看得見。" },
+      { icon: "shield", title: "無廣告，41 種語言", body: "遊戲之間沒有廣告。App 支援繁體中文等 41 種語言，從英文、西班牙文到芬蘭文、印地文和泰文。" },
+    ],
+  },
+  faq: {
+    title: "你可能想問",
+    lead: "簡短回答。還有不清楚的地方，可以到{support}看更多。",
+    supportLink: "說明頁面",
+    items: [
+      { q: "要花多少時間？", a: "一次大約五分鐘：隨意選一款遊戲，或跟著每日計畫。想多玩隨時都可以。" },
+      { q: "真的有科學根據嗎？", a: "遊戲以認知心理學的經典作業為基礎：史楚普測驗、舒爾特方格、反應時間與工作記憶練習。Brainura 是訓練與娛樂用的 App，不是醫療器材，我們不宣稱它能診斷、治療或預防任何疾病。" },
+      { q: "要多少錢？", a: "免費安裝，11 款遊戲永久免費。其餘遊戲屬於 Premium 訂閱。Android 有月訂閱和年訂閱，價格依國家而不同，以商店顯示為準（例如美國為每月 US$5.99 或每年 US$21.99）。iPhone App 目前免費。" },
+      { q: "需要帳號嗎？", a: "不需要。不用註冊，打開 App 就能玩。多數遊戲可以離線玩；競技場和部分功能需要網路連線。" },
+      { q: "iPhone 和 Android 之間會同步進度嗎？", a: "目前還不會。Brainura 沒有帳號，進度留在你玩的那台裝置上。訂閱是透過 Apple 或 Google 購買，所以在一個平台的購買不會自動轉到另一個平台。" },
+      { q: "適合誰？", a: "任何想每天花幾分鐘動動腦的人。難度從簡單到非常難，新手和解謎高手都找得到適合的關卡。" },
+      { q: "Chrome 擴充功能是什麼？", a: "一個免費的擴充功能，有 6 款遊戲，讓你在工作空檔讓大腦休息一下。點上方按鈕從 Chrome 線上應用程式商店安裝。" },
+    ],
+  },
+  cta: { title: "今天就開始你的第一個 5 分鐘", body: "免費安裝。11 款遊戲永久免費。", play: "立即前往 Google Play", apple: "從 App Store 下載", chrome: "加入 Chrome 擴充功能", help: "需要協助嗎？{link}。", helpLink: "聯絡客服" },
+  catalog: { title: "測驗、遊戲與文章", lead: "直接在瀏覽器裡試試大腦訓練，看看是什麼感覺。" },
+};
+
+// 简体中文（2026-12-17）：App 有 27 款中的 22 款（CJK 限制），11 款免费。简体中文已在 App 中启用。
+const ZHS: Landing = {
+  meta: { title: "Brainura – 每天 5 分钟大脑训练", description: "每天五分钟训练大脑：22 款训练记忆力、专注力、反应速度和逻辑的简短益智游戏。每日计划、连续打卡、支持简体中文，无广告。" },
+  badge: "22 款益智游戏 · 无广告",
+  h1: { before: "每天", nowrap: "5 分钟", accent: "，锻炼大脑", after: "" },
+  lead: "Brainura 是一组训练记忆力、专注力、速度和逻辑的简短益智游戏。可以自己玩，也可以挑战朋友；跟着每日计划走，看着连续打卡天数一天天增加。没有广告。",
+  stores: { playTop: "下载应用，请到", playName: "Google Play", appleTop: "下载于", appleName: "App Store", chromeTop: "添加至 Chrome", chromeName: "Chrome 扩展程序", note: "免费安装 · 11 款游戏永久免费" },
+  areas: ["记忆力", "专注力", "处理速度", "逻辑", "情商"],
+  screenshots: {
+    title: "实际界面",
+    lead: "Android App 内部：每日训练、竞技场、游戏列表和奖励。",
+    shots: [
+      { src: "/screenshots/en/1_hero.jpg", caption: "每天 5 分钟的训练" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "每种能力都有对应游戏" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "和朋友实时对战" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "积累 XP、解锁成就" },
+    ],
+  },
+  features: {
+    title: "里面有",
+    accent: "什么",
+    lead: "基于认知心理学经典任务的简短游戏，按训练的能力分类：记忆力、专注力、处理速度、逻辑和情商。",
+    items: [
+      { icon: "brain", title: "22 款益智游戏", body: "斯特鲁普测试、舒尔特方格、记忆矩阵、数独、词语分组、同理心等等。每款游戏训练记忆力、专注力、速度、逻辑或情商。11 款永久免费，其余为 Premium。" },
+      { icon: "timer", title: "每日计划，五分钟", body: "短时练习、每日课表，以及由你决定的提醒。不用搭上整个晚上，也能坚持连续打卡。" },
+      { icon: "users", title: "和朋友对战", body: "竞技场的每日挑战让大家解同一个盘面，实时对战则可以和朋友一对一比拼。适用于 Android。" },
+      { icon: "target", title: "随你调整的难度", body: "大多数游戏最多 80 关。玩得好就升级，卡住了就降低：难到有趣，但不会变成一堵墙。" },
+      { icon: "trophy", title: "连续打卡、XP 和成就", body: "100 多个成就、每日连续打卡和 XP，让你的坚持看得见。" },
+      { icon: "shield", title: "无广告，41 种语言", body: "游戏之间没有广告。App 支持简体中文等 41 种语言，从英语、西班牙语到芬兰语、印地语和泰语。" },
+    ],
+  },
+  faq: {
+    title: "你可能想问",
+    lead: "简短回答。还有不清楚的地方，可以到{support}看更多。",
+    supportLink: "帮助页面",
+    items: [
+      { q: "要花多少时间？", a: "一次大约五分钟：随便选一款游戏，或者跟着每日计划。想多玩随时都可以。" },
+      { q: "真的有科学依据吗？", a: "游戏基于认知心理学的经典任务：斯特鲁普测试、舒尔特方格、反应时间和工作记忆练习。Brainura 是训练和娱乐用的 App，不是医疗器械，我们不声称它能诊断、治疗或预防任何疾病。" },
+      { q: "要多少钱？", a: "免费安装，11 款游戏永久免费。其余游戏属于 Premium 订阅。Android 有月度和年度订阅，价格因国家而异，以应用商店显示为准（例如美国为每月 5.99 美元或每年 21.99 美元）。iPhone App 目前免费。" },
+      { q: "需要账号吗？", a: "不需要。无需注册，打开 App 就能玩。大多数游戏可以离线玩；竞技场和部分功能需要联网。" },
+      { q: "iPhone 和 Android 之间会同步进度吗？", a: "目前还不会。Brainura 没有账号，进度保存在你玩的那台设备上。订阅通过 Apple 或 Google 购买，所以在一个平台上的购买不会自动转到另一个平台。" },
+      { q: "适合谁？", a: "任何想每天花几分钟动动脑的人。难度从简单到非常难，新手和解谜高手都能找到合适的关卡。" },
+      { q: "Chrome 扩展程序是什么？", a: "一个免费扩展程序，有 6 款游戏，让你在工作间隙让大脑歇一歇。点上方按钮从 Chrome 应用商店安装。" },
+    ],
+  },
+  cta: { title: "今天就开始你的第一个 5 分钟", body: "免费安装。11 款游戏永久免费。", play: "在 Google Play 下载", apple: "在 App Store 下载", chrome: "添加 Chrome 扩展程序", help: "需要帮助？{link}。", helpLink: "联系客服" },
+  catalog: { title: "测试、游戏和文章", lead: "直接在浏览器里试试大脑训练，看看是什么感觉。" },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

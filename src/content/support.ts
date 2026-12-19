@@ -1973,7 +1973,39 @@ const KK: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG };
+const ZH: Support = {
+  meta: { title: "說明", description: "Brainura 客服：寄電子郵件給我們，或查看常見問題。取消訂閱、恢復購買、跨裝置進度、資料刪除與退款，都在這裡。" },
+  h1: { before: "我們隨時", accent: "為你服務" },
+  lead: "大部分答案都在下方。找不到需要的資訊，就寄信給我們：一個工作天內回覆。",
+  email: { title: "電子郵件客服", body: "隨時寫信到下方地址，每封信我們都會親自閱讀。" },
+  faqTitle: "常見問題",
+  items: [
+    { q: "怎麼取消訂閱？", a: "訂閱由 App Store（iOS）和 Google Play（Android）管理。iPhone：設定 → 你的名字 → 訂閱項目 → Brainura → 取消訂閱。Android：Google Play → 個人資料相片 → 付款和訂閱 → 訂閱 → Brainura → 取消訂閱。目前的計費週期結束前，你仍可使用 Premium。" },
+    { q: "買了 Premium，但 App 裡沒有生效。", a: `在 Brainura App 打開 Premium 畫面，點「恢復購買」。如果沒用，請完全關閉 App 再重新開啟。仍然不行的話，請附上購買收據寄到 ${SUPPORT_EMAIL}，我們會在 24 小時內處理。` },
+    { q: "可以在 iPhone 和 Android 之間轉移進度嗎？", a: "目前不行。Brainura 沒有帳號，進度留在你玩的那台裝置上。訂閱透過 Apple 或 Google 購買，所以在一個平台的購買不會自動轉到另一個平台。" },
+    { q: "刪除 App 後，我的資料會怎樣？", a: `刪除 App 會清除裝置上儲存的所有內容。如果想保留 App、只清除進度：設定 →「危險區」→「重設此裝置上的進度」。如果也要刪除同步到我們伺服器的資料，請以「Data Deletion Request」為主旨寄信到 ${SUPPORT_EMAIL}，我們會在 30 天內刪除。Brainura 沒有帳號，所以如果你在 App 裡設了暱稱，請一併寫上，方便我們找到你的資料。` },
+    { q: "怎麼申請退款？", a: "訂閱退款由 Apple 和 Google 直接處理：reportaproblem.apple.com（iOS）或 play.google.com/store/account（Android）。未使用的期間通常可以退款。App Store 和 Google Play 的購買，我們無法直接退款。" },
+    { q: "Brainura 適合長輩或失智症患者嗎？", a: "Brainura 是訓練與娛樂用的 App，不是醫療器材，並非設計用來診斷或治療任何認知問題。如果擔心記憶力或思考能力出現變化，請諮詢醫師。" },
+  ],
+};
+
+const ZHS: Support = {
+  meta: { title: "帮助", description: "Brainura 客服：给我们发邮件，或查看常见问题。取消订阅、恢复购买、跨设备进度、数据删除和退款，都在这里。" },
+  h1: { before: "我们随时", accent: "为你服务" },
+  lead: "大部分答案都在下面。找不到需要的信息，就给我们发邮件：一个工作日内回复。",
+  email: { title: "邮件客服", body: "随时发邮件到下面的地址，每封邮件我们都会亲自阅读。" },
+  faqTitle: "常见问题",
+  items: [
+    { q: "怎么取消订阅？", a: "订阅由 App Store（iOS）和 Google Play（Android）管理。iPhone：设置 → 你的名字 → 订阅 → Brainura → 取消订阅。Android：Google Play → 个人资料照片 → 付款和订阅 → 订阅 → Brainura → 取消订阅。当前计费周期结束前，你仍可使用 Premium。" },
+    { q: "买了 Premium，但 App 里没有生效。", a: `在 Brainura App 打开 Premium 页面，点“恢复购买”。如果没用，请彻底关闭 App 再重新打开。还是不行的话，请附上购买凭证发到 ${SUPPORT_EMAIL}，我们会在 24 小时内处理。` },
+    { q: "可以在 iPhone 和 Android 之间转移进度吗？", a: "目前不行。Brainura 没有账号，进度保存在你玩的那台设备上。订阅通过 Apple 或 Google 购买，所以在一个平台上的购买不会自动转到另一个平台。" },
+    { q: "删除 App 后，我的数据会怎样？", a: `删除 App 会清除设备上保存的所有内容。如果想保留 App、只清除进度：设置 →“危险区域”→“重置此设备上的进度”。如果也要删除同步到我们服务器的数据，请以“Data Deletion Request”为主题发邮件到 ${SUPPORT_EMAIL}，我们会在 30 天内删除。Brainura 没有账号，如果你在 App 里设置了昵称，请一并写上，方便我们找到你的数据。` },
+    { q: "怎么申请退款？", a: "订阅退款由 Apple 和 Google 直接处理：reportaproblem.apple.com（iOS）或 play.google.com/store/account（Android）。未使用的期间通常可以退款。App Store 和 Google Play 的购买，我们无法直接退款。" },
+    { q: "Brainura 适合老年人或认知障碍患者吗？", a: "Brainura 是训练和娱乐用的 App，不是医疗器械，并非用来诊断或治疗任何认知问题。如果担心记忆力或思维能力出现变化，请咨询医生。" },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

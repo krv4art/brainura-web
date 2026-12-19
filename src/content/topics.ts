@@ -2231,6 +2231,22 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Miya mashqlari foyda beradimi, miyaning atigi 10 foizini ishlatamizmi, o‘rganish uslublari bormi? Mashhur qarashlar va ma’lumotlar.",
     },
   },
+  zh: {
+    // 2026-12-17：依分類文章的關鍵字（記憶力、專注力、速讀）
+    memory: { slug: "jiyili", name: "記憶力", h1: "記憶力：如何運作，又該怎麼善用", title: "記憶力如何運作：文章", description: "工作記憶、短期與長期記憶、遺忘和記憶技巧，用淺白的方式說明，每個說法都附上研究根據，還有可以自己做的測驗。" },
+    attention: { slug: "zhuanzhuli", name: "專注力", h1: "專注力：真正有幫助的是什麼", title: "如何提升專注力：文章", description: "注意力如何運作、一心多用為什麼浪費時間，以及哪些專注技巧有研究支持。從番茄鐘到線上測驗，一次看懂。" },
+    thinking: { slug: "siwei", name: "我們如何思考", h1: "我們如何思考：偏誤、捷思與直覺", title: "我們如何思考：認知偏誤", description: "認知偏誤、思考捷徑與直覺：心理學對我們思考方式的了解，以及可以在家自己動手做的小實驗和小測驗。" },
+    reading: { slug: "yuedu", name: "閱讀與學習", h1: "閱讀與學習：速度、理解與記憶", title: "閱讀、理解與學習", description: "速讀真的有用嗎？眼睛如何沿著一行字移動？我們讀得有多快？以閱讀研究為基礎，用淺白的方式說明。" },
+    myths: { slug: "danao-misi", name: "大腦迷思", h1: "大腦迷思：研究怎麼說", title: "大腦迷思與事實", description: "大腦訓練有效嗎？我們真的只用了大腦的 10% 嗎？學習風格真的存在嗎？把常見說法一一和研究資料對照。" },
+  },
+  zhs: {
+    // 2026-12-17：依分类文章的关键词（记忆力、专注力、速读）
+    memory: { slug: "jiyili", name: "记忆力", h1: "记忆力：如何运作，又该怎么用好", title: "记忆力如何运作：文章", description: "工作记忆、短时与长时记忆、遗忘和记忆技巧，用通俗的方式讲清楚，每个说法都附有研究依据，还有可以自己做的测试。" },
+    attention: { slug: "zhuanzhuli", name: "专注力", h1: "专注力：真正有用的是什么", title: "如何提高专注力：文章", description: "注意力如何运作、一心多用为什么浪费时间，以及哪些专注技巧有研究支持。从番茄钟到在线测试，一次讲明白。" },
+    thinking: { slug: "siwei", name: "我们如何思考", h1: "我们如何思考：偏差、启发式与直觉", title: "我们如何思考：认知偏差", description: "认知偏差、思维捷径与直觉：心理学对我们思考方式的了解，以及可以在家自己动手做的小实验和小测验。" },
+    reading: { slug: "yuedu", name: "阅读与学习", h1: "阅读与学习：速度、理解与记忆", title: "阅读、理解与学习", description: "速读真的有用吗？眼睛如何沿着一行字移动？我们读得有多快？以阅读研究为基础，用通俗的方式讲清楚。" },
+    myths: { slug: "danao-wuqu", name: "大脑误区", h1: "大脑误区：研究怎么说", title: "大脑误区与事实", description: "大脑训练有用吗？我们真的只用了大脑的 10% 吗？学习风格真的存在吗？把常见说法逐一和研究数据对照。" },
+  },
 };
 
 /** Раздел каждой статьи по ключу (`key` = английский слаг). */

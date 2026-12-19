@@ -1529,7 +1529,61 @@ const KK: Strings = {
   note: "Осы бетте интернетсіз де, тіркелусіз де жұмыс істейді. Баптаулар мен бүгінгі санауыш тек браузеріңізде сақталады.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+// 繁體中文（zh.brainura.app，2026-12-17）：「番茄鐘」（KP 臺灣 9 900）
+const ZH: Strings = {
+  phase: { focus: "專注", short: "短休息", long: "長休息" },
+  tab: { focus: "專注", short: "休息", long: "長休息" },
+  start: "開始",
+  pause: "暫停",
+  resume: "繼續",
+  reset: "重設",
+  skip: "略過",
+  settings: "設定",
+  done: "完成",
+  focusMin: "專注（分鐘）",
+  shortMin: "短休息（分鐘）",
+  longMin: "長休息（分鐘）",
+  longEvery: "幾個番茄後長休息",
+  sound: "結束時提示音",
+  restore: "恢復 25 / 5 / 15",
+  today: (n) => `今天 ${n} 個番茄`,
+  cycle: (i, n) => `第 ${i} 個番茄，共 ${n} 個`,
+  ended: {
+    focus: "一個番茄完成！該休息了。",
+    short: "休息結束。準備好下一個番茄了嗎？",
+    long: "長休息結束。準備好就開始新的一輪。",
+  },
+  note: "在這個分頁離線也能用，免註冊。設定和今天的紀錄只存在你的瀏覽器裡。",
+};
+
+// 简体中文（zhs.brainura.app，2026-12-17）：「番茄钟」
+const ZHS: Strings = {
+  phase: { focus: "专注", short: "短休息", long: "长休息" },
+  tab: { focus: "专注", short: "休息", long: "长休息" },
+  start: "开始",
+  pause: "暂停",
+  resume: "继续",
+  reset: "重置",
+  skip: "跳过",
+  settings: "设置",
+  done: "完成",
+  focusMin: "专注（分钟）",
+  shortMin: "短休息（分钟）",
+  longMin: "长休息（分钟）",
+  longEvery: "几个番茄后长休息",
+  sound: "结束时提示音",
+  restore: "恢复 25 / 5 / 15",
+  today: (n) => `今天 ${n} 个番茄`,
+  cycle: (i, n) => `第 ${i} 个番茄，共 ${n} 个`,
+  ended: {
+    focus: "一个番茄完成！该休息了。",
+    short: "休息结束。准备好下一个番茄了吗？",
+    long: "长休息结束。准备好就开始新的一轮。",
+  },
+  note: "在这个标签页离线也能用，无需注册。设置和今天的记录只保存在你的浏览器里。",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS };
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

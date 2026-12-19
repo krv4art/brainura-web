@@ -2049,7 +2049,79 @@ const KK: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+// 繁體中文（zh.brainura.app，2026-12-17）：價格用新臺幣，名字用中文
+const ZH: Strings = {
+  title: "自己試試看：先猜你的分數",
+  intro: "十題邏輯和常識的小題目。開始前，先預測你會答對幾題。最後你會看到預測和實際分數的差距。",
+  start: "開始",
+  estimateQ: "10 題中，你覺得自己會答對幾題？",
+  estimateHint: "選一個數字，沒有猜錯這回事。",
+  progress: (i, n) => `第 ${i} 題，共 ${n} 題`,
+  resultTitle: "你的預測與實際分數",
+  guessed: "你猜",
+  scored: "你答對",
+  verdict: {
+    over: (d) => `你高估了自己 ${d} 題。`,
+    under: (d) => `你低估了自己 ${d} 題。`,
+    close: "你的預測和實際分數相差不到一題，自我評估相當準。",
+  },
+  why: "一次小測驗說明不了太多：這個效應描述的是很多人的平均，十題的量測誤差也很大。有用的是養成習慣：把「有把握」的感覺拿去和結果對照。",
+  review: "解答",
+  yourAnswer: "你的答案",
+  correct: "正確答案",
+  again: "再做一次",
+  privacy: "你的答案不會被傳送或儲存。",
+  questions: [
+    { q: "筆記本加一支筆共 110 元，筆記本比筆貴 100 元。筆多少錢？", options: ["10 元", "5 元", "1 元", "15 元"], answer: 1 },
+    { q: "5 台印表機 5 分鐘印 5 頁。100 台印表機印 100 頁要幾分鐘？", options: ["100 分鐘", "20 分鐘", "5 分鐘", "1 分鐘"], answer: 2 },
+    { q: "池塘裡的藻類每天面積加倍，第 48 天蓋滿整個池塘。哪一天蓋住一半？", options: ["第 24 天", "第 47 天", "第 36 天", "第 46 天"], answer: 1 },
+    { q: "離太陽最近的行星是哪一顆？", options: ["金星", "火星", "水星", "地球"], answer: 2 },
+    { q: "「所有玫瑰都是花。有些花很快就會凋謝。所以有些玫瑰很快就會凋謝。」這個結論成立嗎？", options: ["成立，一定為真", "不成立，推不出來", "只有夏天成立", "玫瑰很多時成立"], answer: 1 },
+    { q: "下一個數字是什麼：2、6、12、20、30、…？", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "小美的媽媽有四個孩子：春天、夏天、秋天。第四個孩子叫什麼？", options: ["冬天", "小美", "季節", "無法得知"], answer: 1 },
+    { q: "時鐘顯示 3:15，時針和分針的夾角是幾度？", options: ["0°", "7.5°", "15°", "30°"], answer: 1 },
+    { q: "一枚公正的硬幣連續擲出五次正面，下一次擲出正面的機率是？", options: ["低於 50%", "剛好 50%", "高於 50%", "約 3%"], answer: 1 },
+    { q: "光年是什麼的單位？", options: ["時間", "距離", "速度", "亮度"], answer: 1 },
+  ],
+};
+
+// 简体中文（zhs.brainura.app，2026-12-17）：价格用元，名字用中文
+const ZHS: Strings = {
+  title: "自己试试：先猜你的分数",
+  intro: "十道逻辑和常识小题。开始前，先预测你会答对几道。最后你会看到预测和实际分数的差距。",
+  start: "开始",
+  estimateQ: "10 道题中，你觉得自己能答对几道？",
+  estimateHint: "选一个数字，没有猜错这一说。",
+  progress: (i, n) => `第 ${i} 题，共 ${n} 题`,
+  resultTitle: "你的预测与实际分数",
+  guessed: "你猜",
+  scored: "你答对",
+  verdict: {
+    over: (d) => `你高估了自己 ${d} 道题。`,
+    under: (d) => `你低估了自己 ${d} 道题。`,
+    close: "你的预测和实际分数相差不到一道题，自我评估相当准。",
+  },
+  why: "一次小测验说明不了太多：这个效应描述的是很多人的平均水平，十道题的测量误差也很大。有用的是养成习惯：把“有把握”的感觉拿去和结果对照。",
+  review: "答案",
+  yourAnswer: "你的答案",
+  correct: "正确答案",
+  again: "再做一次",
+  privacy: "你的答案不会被发送或保存。",
+  questions: [
+    { q: "笔记本加一支笔共 11 元，笔记本比笔贵 10 元。笔多少钱？", options: ["1 元", "5 角", "1 角", "1.5 元"], answer: 1 },
+    { q: "5 台打印机 5 分钟打印 5 页。100 台打印机打印 100 页要几分钟？", options: ["100 分钟", "20 分钟", "5 分钟", "1 分钟"], answer: 2 },
+    { q: "池塘里的藻类每天面积翻倍，第 48 天盖满整个池塘。哪一天盖住一半？", options: ["第 24 天", "第 47 天", "第 36 天", "第 46 天"], answer: 1 },
+    { q: "离太阳最近的行星是哪一颗？", options: ["金星", "火星", "水星", "地球"], answer: 2 },
+    { q: "“所有玫瑰都是花。有些花很快就会凋谢。所以有些玫瑰很快就会凋谢。”这个结论成立吗？", options: ["成立，一定为真", "不成立，推不出来", "只有夏天成立", "玫瑰多时成立"], answer: 1 },
+    { q: "下一个数字是什么：2、6、12、20、30、…？", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "小明的妈妈有四个孩子：春天、夏天、秋天。第四个孩子叫什么？", options: ["冬天", "小明", "季节", "无法得知"], answer: 1 },
+    { q: "时钟显示 3:15，时针和分针的夹角是多少度？", options: ["0°", "7.5°", "15°", "30°"], answer: 1 },
+    { q: "一枚均匀的硬币连续五次正面朝上，下一次正面朝上的概率是？", options: ["低于 50%", "正好 50%", "高于 50%", "约 3%"], answer: 1 },
+    { q: "光年是什么的单位？", options: ["时间", "距离", "速度", "亮度"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS };
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

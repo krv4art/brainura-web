@@ -411,12 +411,17 @@ export function countWords(sections: BlockSection[]): number {
   // Кхмерский (km, 17.12.2026) пишется без пробелов между словами: «слово» по пробелам — целая фраза, и время чтения
   // выходило в разы меньше. Кхмерский отрезок считаем по знакам: в среднем ~6 кодовых точек на слово.
   const KHMER = /[\u1780-\u17FF\u19E0-\u19FF]/g;
+  // Иероглифы и кана (zh, zhs, ja; 19.12.2026) — тоже без пробелов: абзац выходил одним «словом», и у статей стояло
+  // «1 分鐘». Считаем знаки, прикидкой: один знак ≈ 0,9 «слова» (≈ 260 знаков в минуту при 238 словах).
+  const CJK = /[\u3040-\u30FF\u3400-\u9FFF\uF900-\uFAFF]/g;
   return texts
     .join(" ")
     .split(/\s+/)
     .filter(Boolean)
     .reduce((n, w) => {
       const km = w.match(KHMER)?.length ?? 0;
-      return n + (km ? Math.max(1, Math.round(km / 6)) : 1);
+      if (km) return n + Math.max(1, Math.round(km / 6));
+      const cjk = w.match(CJK)?.length ?? 0;
+      return n + (cjk ? Math.max(1, Math.round(cjk * 0.9)) : 1);
     }, 0);
 }

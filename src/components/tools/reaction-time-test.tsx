@@ -875,7 +875,39 @@ const KK: Strings = {
   ms: "мс",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+// 繁體中文（zh.brainura.app，2026-12-17）：「反應速度測試」（KP 臺灣 4 400）
+const ZH: Strings = {
+  idle: ["反應速度測試", "點擊或輕觸這裡（或按空白鍵）開始。等變成綠色，再以最快速度點擊。"],
+  wait: "等待綠色…",
+  go: "點！",
+  early: ["太快了！", "還沒變綠你就點了。點擊重玩這一回合。"],
+  shown: (a, t) => `第 ${a} 次，共 ${t} 次。點擊繼續。`,
+  doneTitle: (avg) => `平均 ${avg} 毫秒`,
+  doneSub: "點擊再試一次。",
+  bestAvg: "你的最佳平均：",
+  fastest: "最快：",
+  slowest: "最慢：",
+  deviceNote: "每台裝置都有自己的延遲，所以請在同一台裝置上和自己的成績比，而不是和別人比。",
+  ms: "毫秒",
+};
+
+// 简体中文（zhs.brainura.app，2026-12-17）：「反应速度测试」
+const ZHS: Strings = {
+  idle: ["反应速度测试", "点击或轻触这里（或按空格键）开始。等变成绿色，再以最快速度点击。"],
+  wait: "等待绿色…",
+  go: "点！",
+  early: ["太快了！", "还没变绿你就点了。点击重玩这一轮。"],
+  shown: (a, t) => `第 ${a} 次，共 ${t} 次。点击继续。`,
+  doneTitle: (avg) => `平均 ${avg} 毫秒`,
+  doneSub: "点击再试一次。",
+  bestAvg: "你的最佳平均：",
+  fastest: "最快：",
+  slowest: "最慢：",
+  deviceNote: "每台设备都有自己的延迟，所以请在同一台设备上和自己的成绩比，而不是和别人比。",
+  ms: "毫秒",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS };
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

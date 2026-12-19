@@ -2197,7 +2197,81 @@ const KK: Strings = {
     `Әр дұрыс жауап тағы ${m === "grid" ? "бір ұяшық" : "бір сан"} қосады. Әр ұзындыққа екі әрекет беріледі; қатарынан екі қатеден кейін тест аяқталады. Ең жақсы нәтиже осы құрылғыда сақталады.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+// 繁體中文（zh.brainura.app，2026-12-17）：「記憶力測驗」
+const ZH: Strings = {
+  modes: { digits: "數字", backwards: "數字倒背", grid: "方格順序" },
+  modeGroup: "測驗模式",
+  best: "最佳：",
+  length: "長度",
+  lastTry: " · 最後機會",
+  unit: (m, n) => `${n} ${m === "grid" ? "格" : "位數"}`,
+  unitWord: (m) => (m === "grid" ? "格" : "位數"),
+  cell: (n) => `第 ${n} 格`,
+  typeInOrder: "依序輸入數字",
+  typeReverse: "倒著輸入數字",
+  check: "確認",
+  tapInOrder: (d, t) => `依相同順序點方格（${d}/${t}）`,
+  intro: {
+    grid: "方格會一個接一個亮起，然後依相同順序點選。",
+    backwards: "數字會一個一個出現，然後倒著輸入：4 7 1 就輸入 174。",
+    digits: "數字會一個一個出現，然後依相同順序輸入。",
+  },
+  start: "開始",
+  correct: "答對了！",
+  notQuite: "差一點",
+  next: (w) => `下一題：${w}。`,
+  sequenceWas: "正確順序是",
+  cellsOrder: "（方格由左到右、由上到下計數）",
+  oneMore: (w) => `。${w}還有一次機會。`,
+  cont: "繼續",
+  yourSpan: "你的記憶廣度",
+  tryAgain: "再試一次",
+  typical: {
+    digits: "多數成人能依序記住約 6 到 8 位數字。",
+    backwards: "倒背比較難：多數成人約能倒背 4 到 6 位數字。",
+    grid: "在這類順序測驗中，多數成人約能記住 5 到 7 格。",
+  },
+  note: (m) => `每答對一次就多一${m === "grid" ? "格" : "位數字"}。每個長度有兩次機會，連續錯兩次測驗就結束。最佳紀錄會存在這台裝置上。`,
+};
+
+// 简体中文（zhs.brainura.app，2026-12-17）：「记忆力测试」
+const ZHS: Strings = {
+  modes: { digits: "数字", backwards: "数字倒背", grid: "方格顺序" },
+  modeGroup: "测试模式",
+  best: "最佳：",
+  length: "长度",
+  lastTry: " · 最后机会",
+  unit: (m, n) => `${n} ${m === "grid" ? "格" : "位"}`,
+  unitWord: (m) => (m === "grid" ? "格" : "位"),
+  cell: (n) => `第 ${n} 格`,
+  typeInOrder: "按顺序输入数字",
+  typeReverse: "倒着输入数字",
+  check: "确认",
+  tapInOrder: (d, t) => `按相同顺序点方格（${d}/${t}）`,
+  intro: {
+    grid: "方格会一个接一个亮起，然后按相同顺序点击。",
+    backwards: "数字会一个一个出现，然后倒着输入：4 7 1 就输入 174。",
+    digits: "数字会一个一个出现，然后按相同顺序输入。",
+  },
+  start: "开始",
+  correct: "答对了！",
+  notQuite: "差一点",
+  next: (w) => `下一题：${w}。`,
+  sequenceWas: "正确顺序是",
+  cellsOrder: "（方格从左到右、从上到下计数）",
+  oneMore: (w) => `。${w}还有一次机会。`,
+  cont: "继续",
+  yourSpan: "你的记忆广度",
+  tryAgain: "再试一次",
+  typical: {
+    digits: "大多数成年人能按顺序记住约 6 到 8 位数字。",
+    backwards: "倒背更难：大多数成年人能倒背约 4 到 6 位数字。",
+    grid: "在这类顺序测试中，大多数成年人能记住约 5 到 7 格。",
+  },
+  note: (m) => `每答对一次就多一${m === "grid" ? "格" : "位数字"}。每个长度有两次机会，连续错两次测试就结束。最佳记录保存在这台设备上。`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

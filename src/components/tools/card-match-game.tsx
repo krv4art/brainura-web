@@ -1020,7 +1020,43 @@ const KK: Strings = {
   challenge: "Бұдан жақсы жасай аласыз ба?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+// 繁體中文（zh.brainura.app，2026-12-17）：遊戲名同 App「翻牌配對」，臺灣用語
+const ZH: Strings = {
+  size: "卡片：",
+  pairs: (n) => `${n} 對`,
+  moves: (n) => `${n} 步`,
+  found: (d, t) => `已配對 ${d}/${t}`,
+  best: "最佳：",
+  start: "開始",
+  result: (m, s) => `${m} 步 · ${s} 秒，再玩一次`,
+  hint: "每次翻開兩張牌。圖案相同就會保持翻開，不同就會蓋回去。記住每張圖在哪裡，用最少的步數找出所有配對。",
+  card: "卡片",
+  sec: "秒",
+  name: "翻牌配對",
+  stat: (m, s) => `${m} 步 · ${s} 秒`,
+  share: (m, s) => `翻牌配對：${m} 步、${s} 秒找到所有配對 🧠 你能贏我嗎？`,
+  challenge: "你能贏我嗎？",
+};
+
+// 简体中文（zhs.brainura.app，2026-12-17）：游戏名同 App「翻牌配对」，大陆用语
+const ZHS: Strings = {
+  size: "卡片：",
+  pairs: (n) => `${n} 对`,
+  moves: (n) => `${n} 步`,
+  found: (d, t) => `已配对 ${d}/${t}`,
+  best: "最佳：",
+  start: "开始",
+  result: (m, s) => `${m} 步 · ${s} 秒，再玩一次`,
+  hint: "每次翻开两张牌。图案相同就保持翻开，不同就会盖回去。记住每张图的位置，用最少的步数找出所有配对。",
+  card: "卡片",
+  sec: "秒",
+  name: "翻牌配对",
+  stat: (m, s) => `${m} 步 · ${s} 秒`,
+  share: (m, s) => `翻牌配对：${m} 步、${s} 秒找到所有配对 🧠 你能赢我吗？`,
+  challenge: "你能赢我吗？",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS };
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

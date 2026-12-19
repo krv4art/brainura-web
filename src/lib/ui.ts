@@ -3792,6 +3792,84 @@ const UZ: Ui = {
   },
 };
 
+// 繁體中文（zh.brainura.app，2026-12-17）。同 App：臺灣用語，「你」，全形標點，引號「」。
+// App 中有 22 款遊戲（CJK 限制：字母重組、打亂文字、閱讀類遊戲隱藏），11 款免費。
+const ZH: Ui = {
+  nav: { home: "首頁", features: "功能", games: "遊戲", tests: "測驗", learn: "文章", support: "說明", download: "下載", menu: "選單" },
+  footer: { brainGames: "益智遊戲", brainTests: "腦力測驗", learn: "文章", privacy: "隱私權政策", terms: "服務條款", support: "說明", rights: "版權所有。" },
+  faq: "常見問題",
+  sources: "參考資料",
+  tryNext: "接著試試",
+  store: { play: "立即前往 Google Play", appStore: "從 App Store 下載", chrome: "加到 Chrome", note: "免費安裝 · 無廣告 · 免帳號" },
+  article: { team: "Brainura 團隊", minRead: (n) => `閱讀時間 ${n} 分鐘`, toc: "本文內容", takeaways: "重點摘要", updated: "更新" },
+  blocks: { callout: { tip: "小提醒", note: "值得知道", warning: "注意" }, myth: "迷思", fact: "研究怎麼說" },
+  hub: {
+    homeTitle: "益智遊戲與腦力測驗",
+    homeLead: "免費線上測驗、簡短的益智遊戲，以及關於記憶力、專注力和閱讀的淺白文章。",
+    testsTitle: "免費線上腦力測驗",
+    testsLead: "以認知心理學經典作業為基礎的簡短測驗：記憶力測驗、反應速度測試、史楚普測驗、舒爾特方格。免帳號，最佳成績存在這台裝置上。",
+    gamesTitle: "成人益智遊戲",
+    gamesLead: "Brainura App 裡每天玩幾分鐘的記憶力、專注力、速度與邏輯遊戲。有些附上玩法，在這裡就能免費線上玩。",
+    learnTitle: "文章",
+    learnLead: "關於記憶力、專注力與閱讀的淺白文章，每個說法都有研究根據：速讀、工作記憶、達克效應、番茄鐘工作法。",
+    takeTest: "開始測驗",
+    read: "閱讀",
+    about: "了解更多",
+  },
+  game: {
+    free: "App 內免費",
+    premium: "Premium 遊戲",
+    howToPlay: (n) => `${n}怎麼玩`,
+    playIn: (n) => `在 Brainura 玩${n}`,
+    playInBody: "22 款簡短益智遊戲之一，關卡會隨你的程度調整。每天五分鐘，無廣告、免帳號。",
+    playHere: (n) => `${n}：在這裡線上玩`,
+  },
+  skills: { Memory: "記憶力", Attention: "專注力", Speed: "速度", Logic: "邏輯", Language: "語言", Emotions: "情緒" },
+  download: { title: "每天五分鐘益智遊戲", body: "Brainura 有 22 款訓練記憶力、專注力、速度與邏輯的簡短遊戲，不誇大效果，也沒有廣告。" },
+  promo: { title: "App 裡還有更多益智遊戲", body: "Brainura 有 22 款訓練記憶力、專注力、速度與邏輯的簡短遊戲，搭配每日計畫和隨你調整的關卡。11 款免費。" },
+  notFound: { title: "找不到這個頁面", body: "這個頁面不存在或已經移動。", home: "回到首頁" },
+  consent: { text: "我們使用 Google Analytics Cookie 了解哪些頁面有用，不會用於廣告。", accept: "接受", decline: "拒絕", more: "隱私權政策", settings: "Cookie 設定", privacyHref: "https://brainura.app/privacy" },
+};
+
+// 简体中文（zhs.brainura.app，2026-12-17）。同 App：大陆用语，「你」，全角标点，引号“”。
+// App 中有 22 款游戏（CJK 限制），11 款免费。
+const ZHS: Ui = {
+  nav: { home: "首页", features: "功能", games: "游戏", tests: "测试", learn: "文章", support: "帮助", download: "下载", menu: "菜单" },
+  footer: { brainGames: "益智游戏", brainTests: "脑力测试", learn: "文章", privacy: "隐私政策", terms: "服务条款", support: "帮助", rights: "版权所有。" },
+  faq: "常见问题",
+  sources: "参考资料",
+  tryNext: "接着试试",
+  store: { play: "在 Google Play 下载", appStore: "在 App Store 下载", chrome: "添加至 Chrome", note: "免费安装 · 无广告 · 无需账号" },
+  article: { team: "Brainura 团队", minRead: (n) => `阅读时间 ${n} 分钟`, toc: "本文内容", takeaways: "要点速览", updated: "更新" },
+  blocks: { callout: { tip: "小贴士", note: "值得了解", warning: "注意" }, myth: "误区", fact: "研究怎么说" },
+  hub: {
+    homeTitle: "益智游戏与脑力测试",
+    homeLead: "免费在线测试、简短的益智游戏，以及关于记忆力、专注力和阅读的通俗文章。",
+    testsTitle: "免费在线脑力测试",
+    testsLead: "基于认知心理学经典任务的简短测试：记忆力测试、反应速度测试、斯特鲁普测试、舒尔特方格。无需账号，最佳成绩保存在这台设备上。",
+    gamesTitle: "成人益智游戏",
+    gamesLead: "Brainura App 里每天玩几分钟的记忆力、专注力、速度和逻辑游戏。部分游戏附有玩法，在这里就能免费在线玩。",
+    learnTitle: "文章",
+    learnLead: "关于记忆力、专注力和阅读的通俗文章，每个说法都有研究依据：速读、工作记忆、达克效应、番茄工作法。",
+    takeTest: "开始测试",
+    read: "阅读",
+    about: "了解更多",
+  },
+  game: {
+    free: "App 内免费",
+    premium: "Premium 游戏",
+    howToPlay: (n) => `${n}怎么玩`,
+    playIn: (n) => `在 Brainura 玩${n}`,
+    playInBody: "22 款简短益智游戏之一，关卡会根据你的水平调整。每天五分钟，无广告、无需账号。",
+    playHere: (n) => `${n}：在这里在线玩`,
+  },
+  skills: { Memory: "记忆力", Attention: "专注力", Speed: "速度", Logic: "逻辑", Language: "语言", Emotions: "情绪" },
+  download: { title: "每天五分钟益智游戏", body: "Brainura 有 22 款训练记忆力、专注力、速度和逻辑的简短游戏，不夸大效果，也没有广告。" },
+  promo: { title: "App 里还有更多益智游戏", body: "Brainura 有 22 款训练记忆力、专注力、速度和逻辑的简短游戏，配有每日计划和随你调整的关卡。11 款免费。" },
+  notFound: { title: "找不到这个页面", body: "这个页面不存在或已经移动。", home: "返回首页" },
+  consent: { text: "我们使用 Google Analytics Cookie 了解哪些页面有用，不会用于广告。", accept: "接受", decline: "拒绝", more: "隐私政策", settings: "Cookie 设置", privacyHref: "https://brainura.app/privacy" },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -3846,5 +3924,7 @@ export const UI: Record<Locale, Ui> = {
   az: AZ,
   be: BE,
   uz: UZ,
+  zh: ZH,
+  zhs: ZHS,
   qa: EN,
 };
