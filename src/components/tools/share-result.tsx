@@ -645,7 +645,40 @@ const KK: Strings = {
   copied: "Көшірілді!",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+const HY: Strings = {
+  done: "Պատրաստ է։",
+  record: "Նոր անձնական ռեկորդ։ 🏆",
+  nudge: "Ունե՞ք ծանոթ, որը կարող է ավելի լավ անել։ Կանչեք նրան մրցման։",
+  cta: "Կանչել մրցման",
+  again: "Փորձել նորից",
+  via: "Ուղարկեք մարտահրավերը՝",
+  copy: "Պատճենել",
+  copied: "Պատճենված է։",
+};
+
+const KA: Strings = {
+  done: "მზადაა!",
+  record: "ახალი პირადი რეკორდი! 🏆",
+  nudge: "იცნობთ ვინმეს, ვინც ამას უკეთ გააკეთებს? გამოიწვიეთ.",
+  cta: "გამოწვევა",
+  again: "თავიდან ცდა",
+  via: "გაგზავნეთ გამოწვევა:",
+  copy: "კოპირება",
+  copied: "დაკოპირდა!",
+};
+
+const SW: Strings = {
+  done: "Tayari!",
+  record: "Rekodi mpya binafsi! 🏆",
+  nudge: "Unamjua mtu anayeweza kufanya vizuri zaidi? Mpe changamoto.",
+  cta: "Toa changamoto",
+  again: "Jaribu tena",
+  via: "Tuma changamoto kupitia:",
+  copy: "Nakili",
+  copied: "Imenakiliwa!",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, hy: HY, ka: KA, sw: SW};
 
 export interface ShareResultProps {
   lang: Locale;

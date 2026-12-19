@@ -773,7 +773,43 @@ const KK: Strings = {
   board: "Сандар алаңы. Тақташаларды көрсеткі пернелермен жылжытыңыз.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+const HY: Strings = {
+  score: "Միավորներ",
+  best: "Ռեկորդ",
+  start: "Սկսել",
+  newGame: "Նոր խաղ",
+  over: (s) => `Քայլեր չմնացին · ${s} միավոր. փորձեք նորից`,
+  won: "2048-ը ստացվեց։",
+  keepGoing: "Շարունակել",
+  hint: "Սլաքներով կամ մատը սահեցնելով միասին շարժեք բոլոր սալիկները։ Նույն թվով երկու սալիկը միանում և դառնում է մեկ սալիկ։ Մտածեք մի քանի քայլ առաջ. ամենամեծ սալիկը պահեք մեկ անկյունում և մեծացրեք այն այնտեղ։",
+  board: "Թվերի տախտակ։ Սալիկները շարժեք սլաքներով։",
+};
+
+const KA: Strings = {
+  score: "ქულა",
+  best: "რეკორდი",
+  start: "დაწყება",
+  newGame: "ახალი თამაში",
+  over: (s) => `სვლები აღარ დარჩა · ${s} ქულა — სცადეთ თავიდან`,
+  won: "2048 გამოვიდა!",
+  keepGoing: "გაგრძელება",
+  hint: "ისრებით ან თითის გასრიალებით ყველა ფილა ერთად გადააადგილეთ. ერთი და იმავე რიცხვის ორი ფილა ერთდება და ერთ ფილად იქცევა. იფიქრეთ რამდენიმე სვლით წინ: ყველაზე დიდი ფილა ერთ კუთხეში შეინახეთ და იქ გაზარდეთ.",
+  board: "რიცხვების დაფა. ფილები ისრებით გადააადგილეთ.",
+};
+
+const SW: Strings = {
+  score: "Alama",
+  best: "Rekodi",
+  start: "Anza",
+  newGame: "Mchezo mpya",
+  over: (s) => `Hakuna hatua zaidi · alama ${s} — jaribu tena`,
+  won: "Umepata 2048!",
+  keepGoing: "Endelea",
+  hint: "Sogeza vigae vyote kwa pamoja kwa vitufe vya mishale au kwa kutelezesha kidole. Vigae viwili vyenye namba moja vinaungana na kuwa kigae kimoja. Fikiri hatua kadhaa mbele: weka kigae kikubwa zaidi kwenye kona moja na ukikuze pale.",
+  board: "Ubao wa namba. Sogeza vigae kwa vitufe vya mishale.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, hy: HY, ka: KA, sw: SW};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

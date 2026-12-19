@@ -1973,7 +1973,110 @@ const KK: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG };
+const HY: Support = {
+  meta: { title: "Աջակցություն", description: "Brainura-ի աջակցություն. գրեք էլ. փոստով կամ գտեք պատասխանը հարցերում։ Բաժանորդագրության չեղարկում, գնումների վերականգնում, գումարի վերադարձ և տվյալների ջնջում։" },
+  h1: { before: "Պատրաստ ենք ", accent: "օգնել" },
+  lead: "Պատասխանների մեծ մասը ներքևում է։ Եթե ձեր հարցի պատասխանը չգտնեք, գրեք մեզ էլ. փոստով. պատասխանում ենք մեկ աշխատանքային օրվա ընթացքում։",
+  email: { title: "Աջակցություն էլ. փոստով", body: "Գրեք ցանկացած ժամի ստորև նշված հասցեով. կարդում ենք յուրաքանչյուր նամակ։" },
+  faqTitle: "Հաճախ տրվող հարցեր",
+  items: [
+    {
+      q: "Ինչպե՞ս չեղարկել բաժանորդագրությունը",
+      a: "Բաժանորդագրությունը կառավարվում է App Store-ի (iOS) և Google Play-ի (Android) միջոցով։ iPhone-ում՝ Կարգավորումներ → ձեր անունը → Բաժանորդագրություններ → Brainura → Չեղարկել բաժանորդագրությունը։ Android-ում՝ Google Play → պրոֆիլի պատկերակ → Վճարումներ և բաժանորդագրություններ → Բաժանորդագրություններ → Brainura → Չեղարկել։ Premium-ը ակտիվ է մնում մինչև վճարված ժամանակաշրջանի ավարտը։",
+    },
+    {
+      q: "Վճարել եմ Premium-ի համար, բայց հավելվածում չի աշխատում",
+      a: `Բացեք Brainura հավելվածի Premium էկրանը և հպեք «Վերականգնել գնումները»։ Եթե չօգնի, ամբողջությամբ փակեք հավելվածը և նորից բացեք։ Դեռ չի՞ ստացվում։ Գրեք ${SUPPORT_EMAIL} հասցեով և կցեք գնման անդորրագիրը. կլուծենք 24 ժամվա ընթացքում։`,
+    },
+    {
+      q: "Կարելի՞ է առաջընթացը փոխանցել iPhone-ի և Android-ի միջև",
+      a: "Առայժմ ոչ։ Brainura հավելվածում հաշիվ չկա, ուստի առաջընթացը մնում է այն սարքում, որտեղ ստեղծվել է։ Բաժանորդագրությունը գնվում է Apple-ի կամ Google-ի միջոցով, ուստի մի հարթակում գնվածն ինքնաբերաբար չի անցնում մյուսին։",
+    },
+    {
+      q: "Ի՞նչ կլինի իմ տվյալների հետ, եթե ջնջեմ հավելվածը",
+      a: `Հավելվածը ջնջելով՝ ջնջվում է այն ամենը, ինչ պահված է սարքում։ Առանց ջնջելու առաջընթացը զրոյացնելու համար բացեք Կարգավորումներ → «Վտանգավոր գոտի» → «Զրոյացնել առաջընթացը»։ Եթե ուզում եք ջնջել նաև մեր սերվերի հետ համաժամեցված տվյալները, գրեք ${SUPPORT_EMAIL} հասցեով «Data Deletion Request» թեմայով. կջնջենք 30 օրվա ընթացքում։ Brainura հավելվածում հաշիվ չկա, ուստի նշեք ձեր մականունը հավելվածում (եթե սահմանել եք). դա կօգնի գտնել ձեր տվյալները։`,
+    },
+    {
+      q: "Ինչպե՞ս վերադարձնել գումարը",
+      a: "Բաժանորդագրության գումարի վերադարձով զբաղվում են անմիջապես Apple-ը և Google-ը՝ reportaproblem.apple.com (iOS) կամ play.google.com/store/account (Android)։ Սովորաբար վերադարձնում են չօգտագործված վճարային ժամանակաշրջանները։ App Store-ի կամ Google Play-ի միջոցով կատարված գնումները մենք ինքներս չենք կարող վերադարձնել։",
+    },
+    {
+      q: "Brainura-ն հարմա՞ր է տարեցների համար կամ դեմենցիայի դեպքում",
+      a: "Brainura-ն մարզման և զվարճանքի հավելված է, ոչ թե բժշկական միջոց։ Այն նախատեսված չէ կոգնիտիվ խանգարումներ հայտնաբերելու, բուժելու կամ կանխելու համար։ Եթե ձեր հիշողությունը կամ մտածողությունը ձեզ անհանգստացնում են, խորհրդակցեք ձեր բժշկի հետ։",
+    },
+  ],
+};
+
+const KA: Support = {
+  meta: { title: "მხარდაჭერა", description: "Brainura-ს მხარდაჭერა: მოგვწერეთ ელფოსტით ან იპოვეთ პასუხი კითხვებში. გამოწერის გაუქმება, შენაძენების აღდგენა, თანხის დაბრუნება და მონაცემების წაშლა." },
+  h1: { before: "მზად ვართ ", accent: "დაგეხმაროთ" },
+  lead: "პასუხების უმეტესობა ქვემოთაა. თუ თქვენს კითხვაზე პასუხს ვერ იპოვით, მოგვწერეთ ელფოსტით: ერთი სამუშაო დღის განმავლობაში გპასუხობთ.",
+  email: { title: "მხარდაჭერა ელფოსტით", body: "მოგვწერეთ ნებისმიერ დროს ქვემოთ მითითებულ მისამართზე: ყოველ წერილს ვკითხულობთ." },
+  faqTitle: "ხშირად დასმული კითხვები",
+  items: [
+    {
+      q: "როგორ გავაუქმო გამოწერა?",
+      a: "გამოწერა App Store-ით (iOS) და Google Play-ით (Android) იმართება. iPhone-ზე: პარამეტრები → თქვენი სახელი → გამოწერები → Brainura → გამოწერის გაუქმება. Android-ზე: Google Play → პროფილის ხატულა → გადახდები და გამოწერები → გამოწერები → Brainura → გაუქმება. Premium აქტიური რჩება გადახდილი პერიოდის ბოლომდე.",
+    },
+    {
+      q: "Premium-ში გადავიხადე, მაგრამ აპში არ მუშაობს.",
+      a: `გახსენით Brainura-ს აპის Premium ეკრანი და შეეხეთ „შენაძენების აღდგენას“. თუ არ დაგეხმარათ, აპი მთლიანად დახურეთ და ხელახლა გახსენით. მაინც არ გამოდის? მოგვწერეთ ${SUPPORT_EMAIL}-ზე და მიამაგრეთ შენაძენის ქვითარი: 24 საათში მოვაგვარებთ.`,
+    },
+    {
+      q: "შეიძლება პროგრესის გადატანა iPhone-სა და Android-ს შორის?",
+      a: "ჯერჯერობით არა. Brainura-ს აპში ანგარიში არ არის, ამიტომ პროგრესი იმ მოწყობილობაზე რჩება, სადაც შეიქმნა. გამოწერა Apple-ით ან Google-ით იყიდება, ამიტომ ერთ პლატფორმაზე ნაყიდი ავტომატურად მეორეზე არ გადადის.",
+    },
+    {
+      q: "რა მოუვა ჩემს მონაცემებს, თუ აპს წავშლი?",
+      a: `აპის წაშლით იშლება ყველაფერი, რაც მოწყობილობაზეა შენახული. წაშლის გარეშე პროგრესის განულებისთვის გახსენით პარამეტრები → „საშიში ზონა“ → „პროგრესის განულება“. თუ ჩვენს სერვერთან სინქრონიზებული მონაცემების წაშლაც გინდათ, მოგვწერეთ ${SUPPORT_EMAIL}-ზე თემით „Data Deletion Request“: 30 დღეში წავშლით. Brainura-ს აპში ანგარიში არ არის, ამიტომ მიუთითეთ თქვენი მეტსახელი აპში (თუ დააყენეთ): ეს თქვენი მონაცემების პოვნაში დაგვეხმარება.`,
+    },
+    {
+      q: "როგორ დავიბრუნო თანხა?",
+      a: "გამოწერის თანხის დაბრუნებას უშუალოდ Apple და Google აგვარებენ: reportaproblem.apple.com (iOS) ან play.google.com/store/account (Android). ჩვეულებრივ აბრუნებენ გამოუყენებელ საგადახდო პერიოდებს. App Store-ით ან Google Play-ით გაკეთებულ შენაძენებს თავად ვერ დავაბრუნებთ.",
+    },
+    {
+      q: "გამოდგება თუ არა Brainura ხანდაზმულებისთვის ან დემენციის დროს?",
+      a: "Brainura ვარჯიშისა და გართობის აპია და არა სამედიცინო საშუალება. ის არ არის განკუთვნილი კოგნიტური დარღვევების აღმოსაჩენად, სამკურნალოდ ან თავიდან ასაცილებლად. თუ თქვენი მეხსიერება ან აზროვნება გაწუხებთ, ექიმს გაესაუბრეთ.",
+    },
+  ],
+};
+
+// Kiswahili: programu bado haiko kwa Kiswahili — majina ya menyu yanatajwa kama yanavyoonekana kwenye programu (Kiingereza).
+const SW: Support = {
+  meta: { title: "Msaada", description: "Msaada wa Brainura: tuandikie barua pepe au upate jibu kwenye maswali. Kusitisha usajili, kurejesha ununuzi, kurudishiwa pesa na kufuta data." },
+  h1: { before: "Tuko tayari ", accent: "kukusaidia" },
+  lead: "Majibu mengi yako hapa chini. Usipopata jibu la swali lako, tuandikie barua pepe: tunajibu ndani ya siku moja ya kazi.",
+  email: { title: "Msaada kwa barua pepe", body: "Tuandikie wakati wowote kwenye anwani iliyo hapa chini: tunasoma kila ujumbe." },
+  faqTitle: "Maswali yanayoulizwa mara kwa mara",
+  items: [
+    {
+      q: "Ninasitishaje usajili wangu?",
+      a: "Usajili unasimamiwa kupitia App Store (iOS) na Google Play (Android). Kwenye iPhone: Mipangilio → jina lako → Usajili → Brainura → Sitisha usajili. Kwenye Android: Google Play → ikoni ya wasifu → Malipo na usajili → Usajili → Brainura → Sitisha. Premium inaendelea kufanya kazi hadi mwisho wa kipindi ulicholipia.",
+    },
+    {
+      q: "Nimelipia Premium, lakini haifanyi kazi kwenye programu.",
+      a: `Fungua skrini ya Premium kwenye programu ya Brainura na ugusa «Restore Purchases» (Rejesha ununuzi). Isiposaidia, funga programu kabisa kisha uifungue tena. Bado haifanyi kazi? Tuandikie kwenye ${SUPPORT_EMAIL} na uambatishe risiti ya ununuzi: tutalitatua ndani ya saa 24.`,
+    },
+    {
+      q: "Ninaweza kuhamisha maendeleo kati ya iPhone na Android?",
+      a: "Bado hapana. Programu ya Brainura haina akaunti, kwa hiyo maendeleo yanabaki kwenye kifaa yalipoundwa. Usajili unanunuliwa kupitia Apple au Google, kwa hiyo usajili ulionunuliwa kwenye jukwaa moja hauhamii jingine wenyewe.",
+    },
+    {
+      q: "Data yangu itakuwaje nikifuta programu?",
+      a: `Kufuta programu kunafuta kila kitu kilichohifadhiwa kwenye kifaa. Ili kufuta maendeleo bila kuondoa programu, fungua Settings → «Danger Zone» → «Reset All Data». Ukitaka pia data iliyosawazishwa na seva yetu ifutwe, tuandikie kwenye ${SUPPORT_EMAIL} ukiweka kichwa «Data Deletion Request»: tutaifuta ndani ya siku 30. Programu ya Brainura haina akaunti, kwa hiyo taja jina lako la utani kwenye programu (kama uliliweka): hilo litatusaidia kupata data yako.`,
+    },
+    {
+      q: "Ninarudishiwaje pesa?",
+      a: "Kurudishiwa pesa za usajili kunashughulikiwa moja kwa moja na Apple na Google: reportaproblem.apple.com (iOS) au play.google.com/store/account (Android). Kwa kawaida wanarudisha vipindi vya malipo ambavyo havijatumika. Hatuwezi sisi wenyewe kurudisha ununuzi uliofanywa kupitia App Store au Google Play.",
+    },
+    {
+      q: "Je, Brainura inafaa kwa wazee au kwa watu wenye shida ya akili (dementia)?",
+      a: "Brainura ni programu ya mazoezi na burudani, si kifaa cha kitabibu. Haikukusudiwa kugundua, kutibu wala kuzuia matatizo ya utambuzi. Kama kumbukumbu au fikra zako zinakutia wasiwasi, zungumza na daktari wako.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, hy: HY, ka: KA, sw: SW };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

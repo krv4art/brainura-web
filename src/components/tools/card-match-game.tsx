@@ -1020,7 +1020,58 @@ const KK: Strings = {
   challenge: "Бұдан жақсы жасай аласыз ба?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+const HY: Strings = {
+  size: "Քարտեր՝",
+  pairs: (n) => `${n} զույգ`,
+  moves: (n) => `${n} քայլ`,
+  found: (d, t) => `Զույգեր՝ ${d}/${t}`,
+  best: "Ռեկորդ՝",
+  start: "Սկսել",
+  result: (m, s) => `${m} քայլ · ${s} վ. փորձեք նորից`,
+  hint: "Ամեն անգամ շրջեք երկու քարտ։ Նույն պատկերները բաց են մնում, մնացածը նորից փակվում են։ Հիշեք, թե որտեղ է յուրաքանչյուր պատկերը, և մաքրեք տախտակը հնարավորինս քիչ քայլերով։",
+  card: "Քարտ",
+  sec: "վ",
+  name: "Գտիր զույգը",
+  stat: (m, s) => `${m} քայլ · ${s} վ`,
+  share: (m, s) => `«Գտիր զույգը»՝ բոլոր զույգերը գտա ${m} քայլում և ${s} վայրկյանում 🧠 Կարո՞ղ ես ավելի լավ։`,
+  challenge: "Կարո՞ղ ես ավելի լավ",
+};
+
+const KA: Strings = {
+  size: "ბარათები:",
+  pairs: (n) => `${n} წყვილი`,
+  moves: (n) => `${n} სვლა`,
+  found: (d, t) => `წყვილები: ${d}/${t}`,
+  best: "რეკორდი:",
+  start: "დაწყება",
+  result: (m, s) => `${m} სვლა · ${s} წმ — სცადეთ თავიდან`,
+  hint: "ყოველ ჯერზე ორი ბარათი გადაატრიალეთ. ერთნაირი სურათები ღია რჩება, დანარჩენი ისევ იხურება. დაიმახსოვრეთ, სად არის თითოეული სურათი, და გაასუფთავეთ დაფა რაც შეიძლება ნაკლები სვლით.",
+  card: "ბარათი",
+  sec: "წმ",
+  name: "იპოვე წყვილი",
+  stat: (m, s) => `${m} სვლა · ${s} წმ`,
+  share: (m, s) => `„იპოვე წყვილი“: ყველა წყვილი ${m} სვლაში და ${s} წამში ვიპოვე 🧠 შენ უკეთ შეძლებ?`,
+  challenge: "შენ უკეთ შეძლებ?",
+};
+
+const SW: Strings = {
+  size: "Kadi:",
+  pairs: (n) => `jozi ${n}`,
+  moves: (n) => `hatua ${n}`,
+  found: (d, t) => `Jozi: ${d}/${t}`,
+  best: "Rekodi:",
+  start: "Anza",
+  result: (m, s) => `Hatua ${m} · sek ${s} — jaribu tena`,
+  hint: "Kila mara geuza kadi mbili. Picha zinazofanana zinabaki wazi, nyingine zinafunikwa tena. Kumbuka kila picha ilipo na usafishe ubao kwa hatua chache iwezekanavyo.",
+  card: "Kadi",
+  sec: "sek",
+  name: "Linganisha Kadi",
+  stat: (m, s) => `Hatua ${m} · sek ${s}`,
+  share: (m, s) => `«Linganisha Kadi»: nimepata jozi zote kwa hatua ${m} na sekunde ${s} 🧠 Unaweza kunishinda?`,
+  challenge: "Unaweza kunishinda?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, hy: HY, ka: KA, sw: SW};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

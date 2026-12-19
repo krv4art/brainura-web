@@ -398,7 +398,34 @@ const WORDS_KK = [
   "қарлығаш", "еркіндік", "дастархан", "қызғалдақ", "теміржол", "денсаулық", "кітапхана", "аурухана", "математика", "еңбекқор",
   "мүмкіндік", "тәжірибе", "жетістік", "ғарышкер", "байланыс", "күнбағыс", "зертхана", "балабақша", "теледидар", "жерұйық",
 ];
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE, fa: WORDS_EN, ur: WORDS_EN, hi: WORDS_EN, mr: WORDS_EN, ne: WORDS_EN, bn: WORDS_EN, ta: WORDS_EN, te: WORDS_EN, gu: WORDS_EN, kn: WORDS_EN, ml: WORDS_EN, th: WORDS_EN, ko: WORDS_EN, pa: WORDS_EN, km: WORDS_EN, ky: WORDS_KY, my: WORDS_EN, az: WORDS_AZ, be: WORDS_BE , uz: WORDS_UZ, kk: WORDS_KK, tg: WORDS_TG};
+// Հայերեն (19.12.2026). հավելվածի բանկից (`anagram_words_service.dart`, easy + medium), առանց «ու»-ի և «և»-ի, երկրորդ անագրամներն այնտեղ հեռացված են։
+const WORDS_HY = [
+  "գիրք", "գրիչ", "տանիք", "աստղ", "սեղան", "աթոռ", "դպրոց", "ծաղիկ", "խնձոր", "տանձ",
+  "նավակ", "ձմեռ", "ամառ", "գարին", "ամիս", "տերեվ", "սիրտ", "խաղող", "պանիր", "մեղր",
+  "աղվես", "գայլ", "երկիր", "քաղաք", "երեկո", "մատիտ", "արեվ", "լիմոն", "շաքար", "մայր",
+  "դասարան", "առավոտ", "օրագիր", "ժամանակ", "սենյակ", "անձրեվ", "եղբայր", "ծիածան", "ձիավոր", "քամանի",
+  "մեքենա", "երաժիշտ", "նկարիչ", "հեծանիվ", "նարինջ", "բանջար", "գոգնոց", "շալվար", "գլխարկ", "ձեռնոց",
+  "աշակերտ", "մարզիկ", "օդանավ", "հարեվան", "ջրաղաց", "ճաշարան", "հանգիստ", "խաղալիք", "համերգ", "տիեզերք",
+];
+// ქართული (19.12.2026): აპის ბანკიდან (`anagram_words_service.dart`, easy + medium); რეგისტრი არ არის — CSS-ის капс выключен в globals.css.
+const WORDS_KA = [
+  "ბაღი", "წყალი", "პური", "ხიდი", "სახლი", "წიგნი", "ვაშლი", "ზღვა", "თოვლი", "ქარი",
+  "წვიმა", "გული", "თვალი", "ხელი", "ფეხი", "კატა", "ძაღლი", "ცხენი", "თევზი", "ჩიტი",
+  "ღვინო", "ყველი", "ველი", "კლდე", "სკამი", "ჭიქა", "ბურთი", "ფული", "ხილი", "ლამპა",
+  "სიმღერა", "ქალაქი", "კალამი", "ფანჯარა", "მთვარე", "ცეცხლი", "ყვავილი", "ღრუბელი", "მდინარე", "სინათლე",
+  "ბავშვი", "ზაფხული", "ზამთარი", "კომპასი", "ისტორია", "მუსიკა", "ღიმილი", "მარილი", "ბოსტანი", "კუნძული",
+  "მოედანი", "კარავი", "ტყემალი", "ხინკალი", "მაგიდა", "კედელი", "ბალიში", "სახელი", "ვენახი", "ლოგიკა",
+];
+// Kiswahili (19.12.2026): kutoka benki ya programu (`anagram_words_service.dart`, easy + medium); maneno yenye anagramu ya pili yameondolewa huko.
+const WORDS_SW = [
+  "simba", "maji", "moto", "chai", "safi", "mtoto", "ndege", "ndizi", "wimbo", "mlima",
+  "mvua", "upepo", "meza", "kiti", "simu", "barua", "nuru", "amani", "moyo", "njia",
+  "mbwa", "paka", "tembo", "shule", "kamba", "dawa", "mbuzi", "kuku", "ngoma", "tunda",
+  "nyumba", "kitabu", "samaki", "kalamu", "rafiki", "sukari", "furaha", "hekima", "ubongo", "mchezo",
+  "maziwa", "chumvi", "sahani", "kikombe", "bustani", "bahari", "mwalimu", "safari", "upendo", "ukweli",
+  "hesabu", "kipaji", "darasa", "maarifa", "juhudi", "makini", "kisiwa", "kiboko", "shamba", "kinanda",
+];
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE, fa: WORDS_EN, ur: WORDS_EN, hi: WORDS_EN, mr: WORDS_EN, ne: WORDS_EN, bn: WORDS_EN, ta: WORDS_EN, te: WORDS_EN, gu: WORDS_EN, kn: WORDS_EN, ml: WORDS_EN, th: WORDS_EN, ko: WORDS_EN, pa: WORDS_EN, km: WORDS_EN, ky: WORDS_KY, my: WORDS_EN, az: WORDS_AZ, be: WORDS_BE , uz: WORDS_UZ, kk: WORDS_KK, tg: WORDS_TG, hy: WORDS_HY, ka: WORDS_KA, sw: WORDS_SW};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -897,7 +924,43 @@ const KK: Strings = {
   sec: "с",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE, fa: EN, ur: EN, hi: EN, mr: EN, ne: EN, bn: EN, ta: EN, te: EN, gu: EN, kn: EN, ml: EN, th: EN, ko: EN, pa: EN, km: EN, ky: KY, my: EN, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+const HY: Strings = {
+  words: (n) => `${n} բառ`,
+  best: "Ռեկորդ՝",
+  start: "Սկսել · 60 վ",
+  result: (n) => `${n} բառ 60 վայրկյանում. փորձեք նորից`,
+  skip: "Բաց թողնել",
+  clear: "Մաքրել",
+  answerWas: (w) => `Բառն էր՝ «${w}»`,
+  hint: "60 վայրկյանում խառնված տառերից կազմեք հնարավորինս շատ բառ։ Հպեք տառերին հերթականությամբ կամ մուտքագրեք բառը։ Չե՞ք գտնում՝ բաց թողեք. ժամանակը չի կանգնում, մի բառի վրա երկար մի մնացեք։",
+  sec: "վ",
+};
+
+const KA: Strings = {
+  words: (n) => `${n} სიტყვა`,
+  best: "რეკორდი:",
+  start: "დაწყება · 60 წმ",
+  result: (n) => `${n} სიტყვა 60 წამში — სცადეთ თავიდან`,
+  skip: "გამოტოვება",
+  clear: "გასუფთავება",
+  answerWas: (w) => `სიტყვა იყო „${w}“`,
+  hint: "60 წამში არეული ასოებიდან შეადგინეთ რაც შეიძლება მეტი სიტყვა. შეეხეთ ასოებს რიგრიგობით ან აკრიფეთ სიტყვა. ვერ პოულობთ? გამოტოვეთ: დრო არ ჩერდება, ერთ სიტყვაზე დიდხანს ნუ შეყოვნდებით.",
+  sec: "წმ",
+};
+
+const SW: Strings = {
+  words: (n) => `maneno ${n}`,
+  best: "Rekodi:",
+  start: "Anza · sek 60",
+  result: (n) => `Maneno ${n} ndani ya sekunde 60 — jaribu tena`,
+  skip: "Ruka",
+  clear: "Futa",
+  answerWas: (w) => `Neno lilikuwa «${w}»`,
+  hint: "Ndani ya sekunde 60 unda maneno mengi iwezekanavyo kutoka herufi zilizochanganywa. Gusa herufi kwa mpangilio au andika neno. Hupati? Ruka: muda hausimami, usikawie kwenye neno moja.",
+  sec: "sek",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE, fa: EN, ur: EN, hi: EN, mr: EN, ne: EN, bn: EN, ta: EN, te: EN, gu: EN, kn: EN, ml: EN, th: EN, ko: EN, pa: EN, km: EN, ky: KY, my: EN, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, hy: HY, ka: KA, sw: SW};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

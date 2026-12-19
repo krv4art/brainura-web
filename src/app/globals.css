@@ -124,3 +124,7 @@ body {
 
 /* RTL (ar, дальше fa/ur): разрядка ломает соединение арабских букв — у связного письма её не бывает. */
 html[dir="rtl"] [class*="tracking-"] { letter-spacing: normal; }
+
+/* Грузинский (ka, 19.12.2026): у мхедрули нет регистра. Браузер на `text-transform: uppercase` поднимает его в мтаврули
+   (U+1C90…) — в интерфейсе так не пишут, и в приложении капс выключен тем же правилом (`localeUpper`). */
+html[lang="ka"] .uppercase { text-transform: none; }

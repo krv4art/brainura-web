@@ -2197,7 +2197,118 @@ const KK: Strings = {
     `Әр дұрыс жауап тағы ${m === "grid" ? "бір ұяшық" : "бір сан"} қосады. Әр ұзындыққа екі әрекет беріледі; қатарынан екі қатеден кейін тест аяқталады. Ең жақсы нәтиже осы құрылғыда сақталады.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+const HY: Strings = {
+  modes: { digits: "Թվեր", backwards: "Թվեր հակառակ", grid: "Վանդակների հաջորդականություն" },
+  modeGroup: "Թեստի ռեժիմ",
+  best: "Ռեկորդ՝",
+  length: "Երկարություն",
+  lastTry: " · վերջին փորձ",
+  unit: (m, n) => `${n} ${m === "grid" ? "վանդակ" : "թիվ"}`,
+  unitWord: (m) => (m === "grid" ? "վանդակ" : "թիվ"),
+  cell: (n) => `Վանդակ ${n}`,
+  typeInOrder: "Մուտքագրեք թվերը նույն հերթականությամբ",
+  typeReverse: "Մուտքագրեք թվերը հակառակ հերթականությամբ",
+  check: "Ստուգել",
+  tapInOrder: (d, t) => `Հպեք վանդակներին նույն հերթականությամբ (${d}/${t})`,
+  intro: {
+    grid: "Վանդակները վառվում են մեկ առ մեկ։ Ապա հպեք դրանց նույն հերթականությամբ։",
+    backwards: "Թվերը հայտնվում են մեկ առ մեկ։ Ապա մուտքագրեք դրանք հակառակ հերթականությամբ. եթե տեսաք 4 7 1, գրեք 174։",
+    digits: "Թվերը հայտնվում են մեկ առ մեկ։ Ապա մուտքագրեք դրանք նույն հերթականությամբ։",
+  },
+  start: "Սկսել",
+  correct: "Ճիշտ է։",
+  notQuite: "Քիչ մնաց",
+  next: (w) => `Հաջորդը՝ ${w}։`,
+  sequenceWas: "Հաջորդականությունն էր՝",
+  cellsOrder: " (վանդակները համարակալված են ձախից աջ, վերևից ներքև)",
+  oneMore: (w) => `։ Այս երկարությամբ (${w}) ունեք ևս մեկ փորձ։`,
+  cont: "Շարունակել",
+  yourSpan: "Ձեր հիշողության ծավալը",
+  tryAgain: "Փորձել նորից",
+  typical: {
+    digits: "Մեծահասակների մեծ մասը հիշում է 6–8 թիվ ճիշտ հերթականությամբ։",
+    backwards: "Հակառակն ավելի դժվար է. մեծահասակների մեծ մասը հասնում է 4–6 թվի։",
+    grid: "Նման հաջորդականության առաջադրանքներում մեծահասակների մեծ մասը կրկնում է 5–7 վանդակ։",
+  },
+  note: (m) =>
+    `Յուրաքանչյուր ճիշտ պատասխան ավելացնում է ևս մեկ ${m === "grid" ? "վանդակ" : "թիվ"}։ Յուրաքանչյուր երկարությամբ ունեք երկու փորձ. երկու անընդմեջ սխալից հետո թեստն ավարտվում է։ Լավագույն արդյունքը պահվում է այս սարքում։`,
+};
+
+const KA: Strings = {
+  modes: { digits: "ციფრები", backwards: "ციფრები უკუღმა", grid: "უჯრების თანმიმდევრობა" },
+  modeGroup: "ტესტის რეჟიმი",
+  best: "რეკორდი:",
+  length: "სიგრძე",
+  lastTry: " · ბოლო ცდა",
+  unit: (m, n) => `${n} ${m === "grid" ? "უჯრა" : "ციფრი"}`,
+  unitWord: (m) => (m === "grid" ? "უჯრა" : "ციფრი"),
+  cell: (n) => `უჯრა ${n}`,
+  typeInOrder: "აკრიფეთ ციფრები იმავე რიგით",
+  typeReverse: "აკრიფეთ ციფრები შებრუნებული რიგით",
+  check: "შემოწმება",
+  tapInOrder: (d, t) => `შეეხეთ უჯრებს იმავე რიგით (${d}/${t})`,
+  intro: {
+    grid: "უჯრები სათითაოდ ანთდება. შემდეგ შეეხეთ მათ იმავე რიგით.",
+    backwards: "ციფრები სათითაოდ ჩნდება. შემდეგ აკრიფეთ ისინი უკუღმა: თუ დაინახეთ 4 7 1, დაწერეთ 174.",
+    digits: "ციფრები სათითაოდ ჩნდება. შემდეგ აკრიფეთ ისინი იმავე რიგით.",
+  },
+  start: "დაწყება",
+  correct: "სწორია!",
+  notQuite: "ცოტაც და",
+  next: (w) => `შემდეგი: ${w}.`,
+  sequenceWas: "თანმიმდევრობა იყო:",
+  cellsOrder: " (უჯრები დანომრილია მარცხნიდან მარჯვნივ, ზემოდან ქვემოთ)",
+  oneMore: (w) => `. ამ სიგრძეზე (${w}) კიდევ ერთი ცდა გაქვთ.`,
+  cont: "გაგრძელება",
+  yourSpan: "თქვენი მეხსიერების მოცულობა",
+  tryAgain: "თავიდან ცდა",
+  typical: {
+    digits: "ზრდასრულთა უმრავლესობა 6–8 ციფრს იმახსოვრებს სწორი რიგით.",
+    backwards: "უკუღმა უფრო რთულია: ზრდასრულთა უმრავლესობა 4–6 ციფრს აღწევს.",
+    grid: "ასეთ თანმიმდევრობის დავალებებში ზრდასრულთა უმრავლესობა 5–7 უჯრას იმეორებს.",
+  },
+  note: (m) =>
+    `ყოველი სწორი პასუხი კიდევ ერთ ${m === "grid" ? "უჯრას" : "ციფრს"} ამატებს. ყოველ სიგრძეზე ორი ცდა გაქვთ; ზედიზედ ორი შეცდომის შემდეგ ტესტი მთავრდება. საუკეთესო შედეგი ამ მოწყობილობაზე ინახება.`,
+};
+
+const SW: Strings = {
+  modes: { digits: "Tarakimu", backwards: "Tarakimu kinyume", grid: "Mfuatano wa visanduku" },
+  modeGroup: "Hali ya jaribio",
+  best: "Rekodi:",
+  length: "Urefu",
+  lastTry: " · jaribio la mwisho",
+  unit: (m, n) => (m === "grid" ? `visanduku ${n}` : `tarakimu ${n}`),
+  unitWord: (m) => (m === "grid" ? "visanduku" : "tarakimu"),
+  cell: (n) => `Kisanduku ${n}`,
+  typeInOrder: "Andika tarakimu kwa mpangilio uleule",
+  typeReverse: "Andika tarakimu kwa mpangilio wa kinyume",
+  check: "Kagua",
+  tapInOrder: (d, t) => `Gusa visanduku kwa mpangilio uleule (${d}/${t})`,
+  intro: {
+    grid: "Visanduku vinawaka kimoja kimoja. Kisha vigusa kwa mpangilio uleule.",
+    backwards: "Tarakimu zinaonekana moja moja. Kisha ziandike kinyume: ukiona 4 7 1, andika 174.",
+    digits: "Tarakimu zinaonekana moja moja. Kisha ziandike kwa mpangilio uleule.",
+  },
+  start: "Anza",
+  correct: "Sahihi!",
+  notQuite: "Karibu",
+  next: (w) => `Inayofuata: ${w}.`,
+  sequenceWas: "Mfuatano ulikuwa:",
+  cellsOrder: " (visanduku vimehesabiwa kutoka kushoto kwenda kulia, juu kwenda chini)",
+  oneMore: (w) => `. Una jaribio moja zaidi kwa urefu huu (${w}).`,
+  cont: "Endelea",
+  yourSpan: "Uwezo wa kumbukumbu yako",
+  tryAgain: "Jaribu tena",
+  typical: {
+    digits: "Watu wazima wengi hukumbuka tarakimu 6–8 kwa mpangilio sahihi.",
+    backwards: "Kinyume ni kigumu zaidi: watu wazima wengi hufika tarakimu 4–6.",
+    grid: "Katika kazi za mfuatano kama hizi, watu wazima wengi hurudia visanduku 5–7.",
+  },
+  note: (m) =>
+    `Kila jibu sahihi linaongeza ${m === "grid" ? "kisanduku" : "tarakimu"} moja. Una majaribio mawili kwa kila urefu; baada ya makosa mawili mfululizo jaribio linaisha. Matokeo yako bora yanahifadhiwa kwenye kifaa hiki.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, hy: HY, ka: KA, sw: SW};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

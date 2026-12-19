@@ -1529,7 +1529,85 @@ const KK: Strings = {
   note: "Осы бетте интернетсіз де, тіркелусіз де жұмыс істейді. Баптаулар мен бүгінгі санауыш тек браузеріңізде сақталады.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+const HY: Strings = {
+  phase: { focus: "Կենտրոնացում", short: "Կարճ դադար", long: "Երկար դադար" },
+  tab: { focus: "Աշխատանք", short: "Դադար", long: "Երկար դադար" },
+  start: "Սկսել",
+  pause: "Դադար",
+  resume: "Շարունակել",
+  reset: "Զրոյացնել",
+  skip: "Բաց թողնել",
+  settings: "Կարգավորումներ",
+  done: "Պատրաստ է",
+  focusMin: "Աշխատանք, րոպե",
+  shortMin: "Կարճ դադար, րոպե",
+  longMin: "Երկար դադար, րոպե",
+  longEvery: "Երկար դադար՝ քանի պոմոդորոյից հետո",
+  sound: "Ձայնային ազդանշան վերջում",
+  restore: "Վերականգնել 25 / 5 / 15",
+  today: (n) => `Այսօր՝ ${n} պոմոդորո`,
+  cycle: (i, n) => `Պոմոդորո ${i} / ${n}`,
+  ended: {
+    focus: "Պոմոդորոն ավարտվեց։ Դադարի ժամանակն է։",
+    short: "Դադարն ավարտվեց։ Անցնե՞նք հաջորդ պոմոդորոյին։",
+    long: "Երկար դադարն ավարտվեց։ Նոր ցիկլը սկսեք ցանկացած պահի։",
+  },
+  note: "Աշխատում է այս ներդիրում նաև առանց ինտերնետի, գրանցում պետք չէ։ Կարգավորումները և այսօրվա հաշվիչը մնում են միայն ձեր դիտարկիչում։",
+};
+
+const KA: Strings = {
+  phase: { focus: "კონცენტრაცია", short: "მოკლე შესვენება", long: "გრძელი შესვენება" },
+  tab: { focus: "მუშაობა", short: "შესვენება", long: "გრძელი შესვენება" },
+  start: "დაწყება",
+  pause: "პაუზა",
+  resume: "გაგრძელება",
+  reset: "განულება",
+  skip: "გამოტოვება",
+  settings: "პარამეტრები",
+  done: "მზადაა",
+  focusMin: "მუშაობა, წუთი",
+  shortMin: "მოკლე შესვენება, წუთი",
+  longMin: "გრძელი შესვენება, წუთი",
+  longEvery: "გრძელი შესვენება — რამდენი პომოდოროს შემდეგ",
+  sound: "ხმოვანი სიგნალი ბოლოს",
+  restore: "25 / 5 / 15-ის აღდგენა",
+  today: (n) => `დღეს: ${n} პომოდორო`,
+  cycle: (i, n) => `პომოდორო ${i} / ${n}`,
+  ended: {
+    focus: "პომოდორო დასრულდა. შესვენების დროა.",
+    short: "შესვენება დასრულდა. გადავიდეთ შემდეგ პომოდოროზე?",
+    long: "გრძელი შესვენება დასრულდა. ახალი ციკლი ნებისმიერ დროს დაიწყეთ.",
+  },
+  note: "ამ ჩანართში ინტერნეტის გარეშეც მუშაობს, რეგისტრაცია არ არის საჭირო. პარამეტრები და დღევანდელი მრიცხველი მხოლოდ თქვენს ბრაუზერში რჩება.",
+};
+
+const SW: Strings = {
+  phase: { focus: "Umakini", short: "Mapumziko mafupi", long: "Mapumziko marefu" },
+  tab: { focus: "Kazi", short: "Mapumziko", long: "Mapumziko marefu" },
+  start: "Anza",
+  pause: "Simamisha",
+  resume: "Endelea",
+  reset: "Weka upya",
+  skip: "Ruka",
+  settings: "Mipangilio",
+  done: "Tayari",
+  focusMin: "Kazi, dakika",
+  shortMin: "Mapumziko mafupi, dakika",
+  longMin: "Mapumziko marefu, dakika",
+  longEvery: "Mapumziko marefu — baada ya pomodoro ngapi",
+  sound: "Sauti ya kengele mwishoni",
+  restore: "Rejesha 25 / 5 / 15",
+  today: (n) => `Leo: pomodoro ${n}`,
+  cycle: (i, n) => `Pomodoro ${i} / ${n}`,
+  ended: {
+    focus: "Pomodoro imeisha. Ni wakati wa mapumziko.",
+    short: "Mapumziko yameisha. Tuendelee na pomodoro inayofuata?",
+    long: "Mapumziko marefu yameisha. Anza mzunguko mpya wakati wowote.",
+  },
+  note: "Inafanya kazi kwenye kichupo hiki hata bila intaneti, hakuna kujisajili. Mipangilio na kihesabu cha leo vinabaki kwenye kivinjari chako tu.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, hy: HY, ka: KA, sw: SW};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

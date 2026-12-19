@@ -2231,6 +2231,120 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Miya mashqlari foyda beradimi, miyaning atigi 10 foizini ishlatamizmi, o‘rganish uslublari bormi? Mashhur qarashlar va ma’lumotlar.",
     },
   },
+  hy: {
+    // 19.12.2026: ռուբրիկաներ ըստ հոդվածների հիմնական բանալիների (հիշողության զարգացում, արագ ընթերցանություն, Պոմոդորո)։
+    memory: {
+      slug: "hishoghutyun",
+      name: "Հիշողություն",
+      h1: "Հիշողություն. ինչպես է աշխատում և ինչպես ավելի լավ օգտվել դրանից",
+      title: "Ինչպես է աշխատում հիշողությունը. հոդվածներ",
+      description: "Աշխատանքային, կարճաժամկետ և երկարաժամկետ հիշողություն, մոռացում և հիշելու ձևեր՝ պարզ բառերով, ամեն պնդման հետևում՝ հետազոտություն։",
+    },
+    attention: {
+      slug: "ushadrutyun",
+      name: "Ուշադրություն և կենտրոնացում",
+      h1: "Ուշադրություն և կենտրոնացում. ինչն է իրականում օգնում",
+      title: "Ուշադրություն և կենտրոնացում. հոդվածներ",
+      description: "Ինչպես է աշխատում ուշադրությունը, ինչու է միաժամանակ մի քանի գործ անելը ժամանակ խլում և որ մեթոդներն են արդարացել հետազոտություններում՝ Պոմոդորոյից մինչև ուշադրության թեստեր։",
+    },
+    thinking: {
+      slug: "inchpes-enq-mtatsum",
+      name: "Ինչպես ենք մտածում",
+      h1: "Ինչպես ենք մտածում. աղավաղումներ, մտքի կարճ ճանապարհներ և ինտուիցիա",
+      title: "Ինչպես ենք մտածում. կոգնիտիվ աղավաղումներ",
+      description: "Կոգնիտիվ աղավաղումներ, մտածողության կարճ ճանապարհներ և ինտուիցիա. ինչ գիտի հոգեբանությունը դրանց մասին՝ փոքր փորձերով, որ կարող եք անել տանը։",
+    },
+    reading: {
+      slug: "yntertsanutyun",
+      name: "Ընթերցանություն և ուսում",
+      h1: "Ընթերցանություն և ուսում. արագություն, ըմբռնում, հիշում",
+      title: "Ընթերցանություն, ըմբռնում և ուսում. հոդվածներ",
+      description: "Աշխատո՞ւմ են արագ ընթերցանության տեխնիկաները, ինչպես է աչքը շարժվում տողի երկայնքով և որքան արագ ենք կարդում՝ ըստ հետազոտությունների։",
+    },
+    myths: {
+      slug: "ugheghi-masin-araspelner",
+      name: "Առասպելներ ուղեղի մասին",
+      h1: "Առասպելներ ուղեղի մասին. ինչ են ասում հետազոտությունները",
+      title: "Առասպելներ և փաստեր ուղեղի մասին",
+      description: "Օգնո՞ւմ են ուղեղի մարզումները, օգտագործո՞ւմ ենք ուղեղի ընդամենը 10%-ը, կա՞ն ուսման ոճեր։ Տարածված կարծիքներ՝ փաստերի դիմաց։",
+    },
+  },
+  ka: {
+    // 19.12.2026: რუბრიკები სტატიების მთავარი საკვანძო სიტყვებით (მეხსიერების გაუმჯობესება, სწრაფი კითხვა, პომოდორო).
+    memory: {
+      slug: "mekhsiereba",
+      name: "მეხსიერება",
+      h1: "მეხსიერება: როგორ მუშაობს და როგორ გამოვიყენოთ უკეთ",
+      title: "როგორ მუშაობს მეხსიერება: სტატიები",
+      description: "სამუშაო, მოკლევადიანი და გრძელვადიანი მეხსიერება, დავიწყება და დამახსოვრების ხერხები — მარტივად, ყოველი მტკიცების უკან კვლევით.",
+    },
+    attention: {
+      slug: "yuradgheba",
+      name: "ყურადღება და კონცენტრაცია",
+      h1: "ყურადღება და კონცენტრაცია: რა გეხმარებათ სინამდვილეში",
+      title: "ყურადღება და კონცენტრაცია: სტატიები",
+      description: "როგორ მუშაობს ყურადღება, რატომ წაგართმევთ დროს რამდენიმე საქმის ერთდროულად კეთება და რომელი მეთოდები გამართლდა კვლევებში — პომოდოროდან ყურადღების ტესტებამდე.",
+    },
+    thinking: {
+      slug: "rogor-vazrovnebt",
+      name: "როგორ ვაზროვნებთ",
+      h1: "როგორ ვაზროვნებთ: დამახინჯებები, აზრის მოკლე გზები და ინტუიცია",
+      title: "როგორ ვაზროვნებთ: კოგნიტური დამახინჯებები",
+      description: "კოგნიტური დამახინჯებები, აზროვნების მოკლე გზები და ინტუიცია: რა იცის მათზე ფსიქოლოგიამ — პატარა ექსპერიმენტებით, რომლებსაც სახლში გააკეთებთ.",
+    },
+    reading: {
+      slug: "kitkhva",
+      name: "კითხვა და სწავლა",
+      h1: "კითხვა და სწავლა: სიჩქარე, გაგება, დამახსოვრება",
+      title: "კითხვა, გაგება და სწავლა: სტატიები",
+      description: "მუშაობს თუ არა სწრაფი კითხვის ტექნიკები, როგორ მოძრაობს თვალი სტრიქონზე და რამდენად სწრაფად ვკითხულობთ — კვლევების მიხედვით.",
+    },
+    myths: {
+      slug: "mitebi-tvinze",
+      name: "მითები ტვინზე",
+      h1: "მითები ტვინზე: რას ამბობს კვლევა",
+      title: "მითები და ფაქტები ტვინზე",
+      description: "ეხმარება თუ არა ტვინის ვარჯიშები? მართლა ვიყენებთ ტვინის მხოლოდ 10%-ს, არსებობს სწავლის სტილები? პოპულარული აზრები ფაქტების წინაშე.",
+    },
+  },
+  sw: {
+    // 19.12.2026: makundi kwa maneno makuu ya makala (jinsi ya kuongeza kumbukumbu, kusoma kwa haraka, Pomodoro).
+    memory: {
+      slug: "kumbukumbu",
+      name: "Kumbukumbu",
+      h1: "Kumbukumbu: inavyofanya kazi na jinsi ya kuitumia vizuri zaidi",
+      title: "Kumbukumbu inavyofanya kazi: makala",
+      description: "Kumbukumbu ya kufanyia kazi, ya muda mfupi na ya muda mrefu, kusahau na njia za kukumbuka — kwa lugha rahisi, kila dai likiwa na utafiti.",
+    },
+    attention: {
+      slug: "umakini",
+      name: "Umakini na kulenga akili",
+      h1: "Umakini na kulenga akili: kinachosaidia kweli",
+      title: "Umakini na kulenga akili: makala",
+      description: "Umakini unavyofanya kazi, kwa nini kufanya mambo mengi kwa wakati mmoja kunakula muda na mbinu zipi zimethibitishwa na tafiti — kutoka Pomodoro hadi majaribio ya umakini.",
+    },
+    thinking: {
+      slug: "tunavyofikiri",
+      name: "Tunavyofikiri",
+      h1: "Tunavyofikiri: upotoshaji, njia za mkato za akili na hisia za ndani",
+      title: "Tunavyofikiri: upotoshaji wa utambuzi",
+      description: "Upotoshaji wa utambuzi, njia za mkato za kufikiri na hisia za ndani: saikolojia inajua nini kuhusu hayo — na majaribio madogo unayoweza kufanya nyumbani.",
+    },
+    reading: {
+      slug: "kusoma",
+      name: "Kusoma na kujifunza",
+      h1: "Kusoma na kujifunza: kasi, uelewa na kukumbuka",
+      title: "Kusoma, kuelewa na kujifunza: makala",
+      description: "Je, mbinu za kusoma kwa haraka zinafanya kazi, jicho linavyotembea kwenye mstari na tunasoma kwa kasi gani — kwa mujibu wa tafiti.",
+    },
+    myths: {
+      slug: "dhana-potofu-kuhusu-ubongo",
+      name: "Dhana potofu kuhusu ubongo",
+      h1: "Dhana potofu kuhusu ubongo: tafiti zinasema nini",
+      title: "Dhana potofu na ukweli kuhusu ubongo",
+      description: "Je, mazoezi ya ubongo yanasaidia? Tunatumia 10% tu ya ubongo? Kuna mitindo ya kujifunza? Imani maarufu zikilinganishwa na ukweli.",
+    },
+  },
 };
 
 /** Раздел каждой статьи по ключу (`key` = английский слаг). */

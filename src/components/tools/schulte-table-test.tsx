@@ -716,7 +716,43 @@ const KK: Strings = {
   sec: "с",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+const HY: Strings = {
+  grid: "Ցանց՝",
+  find: "Գտեք",
+  errors: (n) => `Սխալներ՝ ${n}`,
+  best: (n) => `Ռեկորդ ${n}×${n}՝`,
+  result: (secs, e) => `${secs} վ · ${e} սխալ. փորձեք նորից`,
+  start: (n) => `Սկսել ${n}×${n}`,
+  hint: (total) =>
+    `Հպեք թվերին հերթականությամբ՝ 1, 2, 3 … ${total}։ Հայացքը հնարավորինս պահեք աղյուսակի կենտրոնում և հաջորդ թիվը որոնեք ծայրամասային տեսողությամբ։`,
+  sec: "վ",
+};
+
+const KA: Strings = {
+  grid: "ბადე:",
+  find: "იპოვეთ",
+  errors: (n) => `შეცდომები: ${n}`,
+  best: (n) => `რეკორდი ${n}×${n}:`,
+  result: (secs, e) => `${secs} წმ · ${e} შეცდომა — სცადეთ თავიდან`,
+  start: (n) => `დაწყება ${n}×${n}`,
+  hint: (total) =>
+    `შეეხეთ რიცხვებს რიგრიგობით: 1, 2, 3 … ${total}. მზერა რაც შეიძლება ცხრილის ცენტრში გააჩერეთ და შემდეგი რიცხვი პერიფერიული მხედველობით ეძებეთ.`,
+  sec: "წმ",
+};
+
+const SW: Strings = {
+  grid: "Gridi:",
+  find: "Tafuta",
+  errors: (n) => `Makosa: ${n}`,
+  best: (n) => `Rekodi ${n}×${n}:`,
+  result: (secs, e) => `Sek ${secs} · makosa ${e} — jaribu tena`,
+  start: (n) => `Anza ${n}×${n}`,
+  hint: (total) =>
+    `Gusa namba kwa mpangilio: 1, 2, 3 … ${total}. Weka macho katikati ya jedwali kadiri uwezavyo na utafute namba inayofuata kwa kuona kwa pembeni.`,
+  sec: "sek",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, hy: HY, ka: KA, sw: SW};
 
 export function SchulteTableTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
