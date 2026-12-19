@@ -3870,6 +3870,70 @@ const ZHS: Ui = {
   consent: { text: "我们使用 Google Analytics Cookie 了解哪些页面有用，不会用于广告。", accept: "接受", decline: "拒绝", more: "隐私政策", settings: "Cookie 设置", privacyHref: "https://brainura.app/privacy" },
 };
 
+const IS: Ui = {
+  nav: { home: "Forsíða", features: "Eiginleikar", games: "Leikir", tests: "Próf", learn: "Greinar", support: "Hjálp", download: "Sækja", menu: "Valmynd" },
+  footer: {
+    brainGames: "Heilaleikir",
+    brainTests: "Hugræn próf",
+    learn: "Greinar",
+    privacy: "Persónuverndarstefna",
+    terms: "Notkunarskilmálar",
+    support: "Hjálp",
+    rights: "Allur réttur áskilinn.",
+  },
+  faq: "Algengar spurningar",
+  sources: "Heimildir",
+  tryNext: "Prófaðu líka",
+  store: { play: "Fáðu það á Google Play", appStore: "Sækja í App Store", chrome: "Bæta við Chrome", note: "Ókeypis · engar auglýsingar · enginn aðgangur" },
+  article: {
+    team: "Brainura-teymið",
+    minRead: (n) => `${n} mín. lestur`,
+    toc: "Í þessari grein",
+    takeaways: "Í stuttu máli",
+    updated: "Uppfært",
+  },
+  blocks: { callout: { tip: "Ráð", note: "Gott að vita", warning: "Athugið" }, myth: "Mýta", fact: "Hvað rannsóknir segja" },
+  hub: {
+    homeTitle: "Heilaleikir og hugræn próf",
+    homeLead: "Ókeypis próf á netinu, stuttir heilaleikir og aðgengilegar greinar um minni, einbeitingu og lestur.",
+    testsTitle: "Ókeypis hugræn próf á netinu",
+    testsLead: "Stutt próf byggð á klassískum verkefnum úr hugrænni sálfræði: minnispróf, viðbragðspróf, Stroop-próf og Schulte-tafla. Engin skráning.",
+    gamesTitle: "Heilaleikir fyrir fullorðna",
+    gamesLead: "Stuttir daglegir heilaleikir fyrir minni, einbeitingu, hraða og rökhugsun í appinu Brainura. Suma geturðu spilað beint hér, með reglum og ráðum.",
+    learnTitle: "Greinar",
+    learnLead: "Aðgengilegar greinar um minni, einbeitingu og lestur, með rannsóknunum á bak við hverja fullyrðingu: hraðlestur, vinnsluminni, Dunning-Kruger og fleira.",
+    takeTest: "Taka prófið",
+    read: "Lesa",
+    about: "Nánar",
+  },
+  game: {
+    free: "Ókeypis í appinu",
+    premium: "Premium-leikur",
+    howToPlay: (n) => `Svona spilarðu ${n}`,
+    playIn: (n) => `Spilaðu ${n} í Brainura`,
+    playInBody: "Einn af 23 stuttum heilaleikjum, með borðum sem laga sig að þér. Fimm mínútur á dag, engar auglýsingar og enginn aðgangur.",
+    playHere: (n) => `Spilaðu ${n} hér á netinu`,
+  },
+  skills: { Memory: "Minni", Attention: "Einbeiting", Speed: "Hraði", Logic: "Rökhugsun", Language: "Tungumál", Emotions: "Tilfinningar" },
+  download: {
+    title: "Fimm mínútur á dag fyrir heilann",
+    body: "Í Brainura eru 23 stuttir leikir fyrir minni, einbeitingu, hraða og rökhugsun, án auglýsinga og án stórra loforða.",
+  },
+  promo: {
+    title: "Meiri heilaþjálfun í appinu",
+    body: "Í Brainura eru 23 stuttir leikir fyrir minni, einbeitingu, hraða og rökhugsun, dagleg áætlun og borð sem laga sig að þér. 12 leikir eru ókeypis.",
+  },
+  notFound: { title: "Síðan fannst ekki", body: "Síðan er ekki til eða hefur verið færð.", home: "Á forsíðu" },
+  consent: {
+    text: "Við notum vafrakökur frá Google Analytics til að sjá hvaða síður koma að gagni. Við notum þær ekki í auglýsingar.",
+    accept: "Samþykkja",
+    decline: "Hafna",
+    more: "Persónuverndarstefna",
+    settings: "Stillingar vafrakaka",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -3926,5 +3990,6 @@ export const UI: Record<Locale, Ui> = {
   uz: UZ,
   zh: ZH,
   zhs: ZHS,
+  is: IS,
   qa: EN,
 };

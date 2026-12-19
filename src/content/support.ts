@@ -2005,7 +2005,41 @@ const ZHS: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS };
+const IS: Support = {
+  meta: { title: "Hjálp", description: "Hjálp við Brainura: skrifaðu okkur eða finndu svarið í algengum spurningum. Uppsögn áskriftar, endurheimt kaupa, endurgreiðsla og eyðing gagna." },
+  h1: { before: "Við hjálpum ", accent: "gjarnan" },
+  lead: "Flest svör finnurðu hér fyrir neðan. Ef þitt er ekki þar, skrifaðu okkur: við svörum innan eins virks dags.",
+  email: { title: "Hjálp í tölvupósti", body: "Skrifaðu á netfangið hér fyrir neðan þegar þér hentar: við lesum hvert einasta skeyti." },
+  faqTitle: "Algengar spurningar",
+  items: [
+    {
+      q: "Hvernig segi ég upp áskriftinni?",
+      a: "Áskriftum er stjórnað í App Store (iOS) og Google Play (Android). Á iPhone: Stillingar → nafnið þitt → Áskriftir → Brainura → Hætta við áskrift. Á Android: Google Play → prófíltáknið → Greiðslur og áskriftir → Áskriftir → Brainura → Segja upp áskrift. Premium virkar til loka greidda tímabilsins.",
+    },
+    {
+      q: "Ég keypti Premium en það virkar ekki í appinu.",
+      a: `Opnaðu Premium-skjáinn í Brainura og pikkaðu á „Endurheimta kaup“. Ef það dugar ekki skaltu loka appinu alveg og opna það aftur. Enn ekkert? Skrifaðu á ${SUPPORT_EMAIL} og láttu kvittunina fylgja: við leysum málið innan sólarhrings.`,
+    },
+    {
+      q: "Get ég flutt framvinduna mína milli iPhone og Android?",
+      a: "Ekki enn. Brainura er ekki með notendaaðganga, svo framvindan helst á tækinu þar sem þú spilaðir. Áskriftir eru keyptar í gegnum Apple eða Google, svo kaup á öðrum vettvanginum flytjast ekki sjálfkrafa yfir á hinn.",
+    },
+    {
+      q: "Hvað verður um gögnin mín ef ég eyði appinu?",
+      a: `Ef þú eyðir appinu hverfur allt sem er vistað á tækinu. Ef þú vilt endurstilla framvinduna án þess að eyða appinu skaltu opna Stillingar → „Hættusvæði“ → „Endurstilla framvindu“. Ef þú vilt líka láta eyða gögnum sem eru samstillt við netþjóninn okkar skaltu skrifa á ${SUPPORT_EMAIL} með efnislínunni „Data Deletion Request“: við eyðum þeim innan 30 daga. Þar sem Brainura er ekki með notendaaðganga er gott að nefna gælunafnið þitt í appinu, ef þú valdir það: þá getum við fundið gögnin þín.`,
+    },
+    {
+      q: "Hvernig fæ ég endurgreitt?",
+      a: "Apple og Google sjá um endurgreiðslur áskrifta: reportaproblem.apple.com (iOS) eða play.google.com/store/account (Android). Yfirleitt eru ónotuð greiðslutímabil endurgreidd. Kaup í App Store eða Google Play getum við ekki endurgreitt sjálf.",
+    },
+    {
+      q: "Hentar Brainura eldra fólki eða við heilabilun?",
+      a: "Brainura er app til þjálfunar og slökunar, ekki lækningatæki. Það er ekki ætlað til að greina, meðhöndla eða lækna hugræna sjúkdóma. Ef þú hefur áhyggjur af minni þínu eða hugsun skaltu ræða við lækninn þinn.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

@@ -7118,7 +7118,131 @@ const ZHS: Landing = {
   catalog: { title: "测试、游戏和文章", lead: "直接在浏览器里试试大脑训练，看看是什么感觉。" },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS };
+// is: 17.12.2026 — 23 leikir (lestrarleikirnir faldir eins og í appinu), 12 ókeypis til frambúðar. Skjámyndirnar enn
+// á ensku: íslenskt sett verslunarinnar er ekki komið (STATUS_is.md).
+const IS: Landing = {
+  meta: {
+    title: "Brainura – Þjálfaðu heilann 5 mínútur á dag",
+    description:
+      "Þjálfaðu heilann fimm mínútur á dag: 23 stuttir heilaleikir fyrir minni, einbeitingu, hugsanahraða og rökhugsun. 41 tungumál, dagleg áætlun, dagar í röð, engar auglýsingar.",
+  },
+  badge: "23 heilaleikir · Engar auglýsingar",
+  h1: { before: "Þjálfaðu heilann ", nowrap: "5 mínútur", accent: " á dag", after: "." },
+  lead:
+    "Brainura er safn stuttra heilaleikja sem þjálfa minni, einbeitingu, hraða og rökhugsun. Spilaðu á eigin spýtur eða skoraðu á vini, fylgdu daglegri áætlun og horfðu á dagana í röð safnast upp. Engar auglýsingar.",
+  stores: {
+    playTop: "Fáðu það á",
+    playName: "Google Play",
+    appleTop: "Sækja í",
+    appleName: "App Store",
+    chromeTop: "Bæta við Chrome",
+    chromeName: "Chrome-viðbót",
+    note: "Ókeypis að setja upp · 12 leikir eru ókeypis og verða það áfram",
+  },
+  areas: ["Minni", "Einbeiting", "Hugsanahraði", "Rökhugsun", "Tilfinningagreind"],
+  screenshots: {
+    title: "Svona lítur það út",
+    lead: "Innsýn í Android-appið: dagleg þjálfun, Leikvangurinn, leikjasafnið og verðlaun.",
+    shots: [
+      { src: "/screenshots/en/1_hero.jpg", caption: "Dagleg þjálfun á 5 mínútum" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "23 leikir, einn fyrir hverja færni" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "Einvígi í rauntíma við vini" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "Safnaðu XP og opnaðu afrek" },
+    ],
+  },
+  features: {
+    title: "Þetta",
+    accent: "finnurðu í appinu",
+    lead:
+      "Stuttir leikir byggðir á klassískum verkefnum úr hugrænni sálfræði, flokkaðir eftir færninni sem þeir þjálfa: minni, einbeitingu, hugsanahraða, rökhugsun og tilfinningagreind.",
+    items: [
+      {
+        icon: "brain",
+        title: "23 heilaleikir",
+        body:
+          "Stroop-próf, Schulte-töflur, Minnisgrind, sudoku, Stafarugl, Giskaðu á tilfinninguna og margir fleiri. Hver leikur þjálfar minni, einbeitingu, hraða, rökhugsun eða tilfinningagreind. 12 leikir eru ókeypis og verða það áfram; hinir fylgja Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Dagleg áætlun á fimm mínútum",
+        body: "Stuttar lotur, áætlun fyrir hvern dag og áminningar þegar þú vilt. Safnaðu dögum í röð án þess að fórna kvöldinu.",
+      },
+      {
+        icon: "users",
+        title: "Einvígi við vini",
+        body:
+          "Í áskorun dagsins á Leikvanginum leysa allir sama verkefnið; í einvígi í rauntíma spilarðu beint á móti vinum þínum. Í boði á Android.",
+      },
+      {
+        icon: "target",
+        title: "Erfiðleikastig sem lagar sig að þér",
+        body:
+          "Flestir leikirnir eru með allt að 80 borð. Þegar vel gengur hækkar borðið, þegar illa gengur lækkar það: nógu krefjandi til að verða ekki leiðinlegt, en engar blindgötur.",
+      },
+      {
+        icon: "trophy",
+        title: "Dagar í röð, XP og afrek",
+        body: "Yfir 100 afrek, dagar í röð og reynslustig gera reglusemina sýnilega.",
+      },
+      {
+        icon: "shield",
+        title: "Engar auglýsingar, 41 tungumál",
+        body:
+          "Engar auglýsingar á milli leikja. Appið er til á 41 tungumáli, frá ensku og spænsku til finnsku, hindí og taílensku.",
+      },
+    ],
+  },
+  faq: {
+    title: "Algengar spurningar",
+    lead: "Stutt svör. Ef þitt er ekki hér, skoðaðu {support}.",
+    supportLink: "hjálparsíðuna",
+    items: [
+      {
+        q: "Hve langan tíma tekur þetta?",
+        a: "Ein lota tekur um fimm mínútur: veldu leikinn sem þig langar í eða fylgdu daglegu áætluninni. Ef þú hefur meiri tíma geturðu spilað lengur.",
+      },
+      {
+        q: "Er þetta í alvöru vísindalegt?",
+        a: "Leikirnir byggja á klassískum verkefnum úr hugrænni sálfræði: Stroop-prófinu, Schulte-töflum, æfingum fyrir viðbragðstíma og vinnsluminni. Brainura er app til þjálfunar og slökunar, ekki lækningatæki, og við höldum því ekki fram að það greini, meðhöndli eða komi í veg fyrir neinn sjúkdóm.",
+      },
+      {
+        q: "Hvað kostar appið?",
+        a: "Það er ókeypis að setja það upp. 12 leikir eru ókeypis og verða það áfram. Hinir fylgja Premium, áskrift sem hægt er að taka mánaðarlega eða árlega. Verðið er mismunandi eftir löndum og birtist í versluninni (í Bandaríkjunum til dæmis 5,99 USD á mánuði eða 21,99 USD á ári).",
+      },
+      {
+        q: "Þarf ég aðgang?",
+        a: "Nei. Engin skráning: opnaðu appið og byrjaðu. Flestir leikirnir virka án nettengingar; Leikvangurinn og nokkrir aðrir eiginleikar þurfa internet.",
+      },
+      {
+        q: "Samstillist framvindan milli iPhone og Android?",
+        a: "Ekki enn. Brainura er ekki með notendaaðganga, svo framvindan helst á tækinu þar sem þú spilaðir. Áskriftir eru keyptar í gegnum Apple eða Google, svo kaup á öðrum vettvanginum flytjast ekki sjálfkrafa yfir á hinn.",
+      },
+      {
+        q: "Fyrir hverja er appið?",
+        a: "Alla sem vilja stutta daglega heilaþjálfun. Erfiðleikastigið nær frá léttu upp í mjög erfitt: bæði byrjendur og reyndir þrautaunnendur finna sitt borð.",
+      },
+      {
+        q: "Hvað er Chrome-viðbótin?",
+        a: "Ókeypis viðbót með 6 leikjum fyrir stutt heilahlé í vinnunni. Þú setur hana upp úr Chrome Web Store með hnappinum hér fyrir ofan.",
+      },
+    ],
+  },
+  cta: {
+    title: "Taktu fyrstu fimm mínútna lotuna í dag",
+    body: "Ókeypis að setja upp. 12 leikir eru ókeypis og verða það áfram.",
+    play: "Fáðu það á Google Play",
+    apple: "Sækja í App Store",
+    chrome: "Bæta Chrome-viðbótinni við",
+    help: "Þarftu hjálp? {link}.",
+    helpLink: "Hafðu samband",
+  },
+  catalog: {
+    title: "Próf, leikir og greinar",
+    lead: "Prófaðu heilaþjálfun beint í vafranum og sjáðu hvernig hún virkar.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

@@ -799,7 +799,19 @@ const ZHS: Strings = {
   board: "数字棋盘。用方向键移动方块。",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS };
+const IS: Strings = {
+  score: "Stig",
+  best: "Met",
+  start: "Byrja",
+  newGame: "Nýr leikur",
+  over: (s) => `Engir leikir eftir · ${s} stig – aftur`,
+  won: "Þú náðir 2048!",
+  keepGoing: "Halda áfram",
+  hint: "Ýttu öllum kubbunum með örvatökkunum eða með því að strjúka. Tveir kubbar með sömu tölu renna saman í einn. Hugsaðu nokkra leiki fram í tímann: haltu stærsta kubbnum í einu horni og byggðu upp að honum.",
+  board: "Leikborð með tölum. Ýttu kubbunum með örvatökkunum.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS };
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

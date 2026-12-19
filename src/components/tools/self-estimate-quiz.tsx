@@ -2121,7 +2121,43 @@ const ZHS: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS };
+const IS_ONE = (n: number) => n % 10 === 1 && n % 100 !== 11;
+const IS: Strings = {
+  title: "Sjálfsmat: giskaðu fyrst á niðurstöðuna",
+  intro: "Tíu stuttar spurningar um rökhugsun og almenna þekkingu. Áður en þú byrjar skaltu giska á hversu mörgum þú svarar rétt. Í lokin sérðu muninn á giskinu og niðurstöðunni.",
+  start: "Byrja",
+  estimateQ: "Hversu mörgum af 10 spurningum heldurðu að þú svarir rétt?",
+  estimateHint: "Veldu tölu. Ekkert gisk er rangt.",
+  progress: (i, n) => `Spurning ${i} af ${n}`,
+  resultTitle: "Giskið þitt og niðurstaðan",
+  guessed: "Gisk",
+  scored: "Niðurstaða",
+  verdict: {
+    over: (d) => `Giskið þitt var ${d} ${IS_ONE(d) ? "svari" : "svörum"} hærra en niðurstaðan.`,
+    under: (d) => `Giskið þitt var ${d} ${IS_ONE(d) ? "svari" : "svörum"} lægra en niðurstaðan.`,
+    close: "Giskið var í mesta lagi einu svari frá niðurstöðunni. Það er nákvæmt sjálfsmat.",
+  },
+  why: "Ein spurningakeppni segir lítið um þig: áhrifin lýsa meðaltali margra og tíu spurningar eru gróf mæling. Það sem gagnast er vaninn að bera tilfinninguna um öryggi saman við niðurstöðu.",
+  review: "Svör",
+  yourAnswer: "Svarið þitt",
+  correct: "rétt",
+  again: "Reyna aftur",
+  privacy: "Svörin þín eru hvorki send neitt né vistuð.",
+  questions: [
+    { q: "Stílabók og penni kosta samtals 110 krónur. Stílabókin kostar 100 krónum meira en penninn. Hvað kostar penninn?", options: ["10 krónur", "5 krónur", "1 krónu", "15 krónur"], answer: 1 },
+    { q: "5 prentarar prenta 5 síður á 5 mínútum. Hve langan tíma tekur það 100 prentara að prenta 100 síður?", options: ["100 mínútur", "20 mínútur", "5 mínútur", "1 mínútu"], answer: 2 },
+    { q: "Þörungar í tjörn tvöfaldast á hverjum degi. Á degi 48 þekja þeir alla tjörnina. Á hvaða degi þöktu þeir helminginn?", options: ["Degi 24", "Degi 47", "Degi 36", "Degi 46"], answer: 1 },
+    { q: "Hvaða reikistjarna er næst sólinni?", options: ["Venus", "Mars", "Merkúríus", "Jörðin"], answer: 2 },
+    { q: "„Allar rósir eru blóm. Sum blóm visna fljótt. Þess vegna visna sumar rósir fljótt.“ Leiðir niðurstaðan af forsendunum?", options: ["Já, hún hlýtur að vera sönn", "Nei, hún leiðir ekki af þeim", "Bara á sumrin", "Já, ef rósirnar eru margar"], answer: 1 },
+    { q: "Hvaða tala kemur næst: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Móðir Önnu á fjögur börn: Vor, Sumar og Haust. Hvað heitir fjórða barnið?", options: ["Vetur", "Anna", "Árstíð", "Það er ekki hægt að vita"], answer: 1 },
+    { q: "Klukkan er 3:15. Hve stórt er hornið milli klukkustundavísisins og mínútuvísisins?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Óhlutdrægur peningur hefur lent fimm sinnum í röð á sömu hlið. Hverjar eru líkurnar á að hann lendi aftur á henni næst?", options: ["Undir 50%", "Nákvæmlega 50%", "Yfir 50%", "Um 3%"], answer: 1 },
+    { q: "Ljósár er eining fyrir…", options: ["tíma", "fjarlægð", "hraða", "birtustig"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS };
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 
