@@ -73,6 +73,9 @@ import { TG } from "./tg";
 import { ZH } from "./zh";
 import { ZHS } from "./zhs";
 import { IS } from "./is";
+import { HY } from "./hy";
+import { KA } from "./ka";
+import { SW } from "./sw";
 
 /** Инструменты в браузере — у каждого свой словарь строк по языкам. */
 export type ToolKey = "memory-test" | "reading-speed-test" | "reaction-time-test" | "schulte-table" | "stroop-test";
@@ -169,5 +172,8 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   zh: ZH,
   zhs: ZHS,
   is: IS,
+  hy: HY,
+  ka: KA,
+  sw: SW,
   qa: QA,
 };

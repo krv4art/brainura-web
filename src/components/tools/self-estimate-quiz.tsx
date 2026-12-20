@@ -2157,7 +2157,112 @@ const IS: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS };
+const HY: Strings = {
+  title: "Ստուգեք ինքներդ ձեզ. նախ գնահատեք ձեր արդյունքը",
+  intro: "Տրամաբանության և ընդհանուր գիտելիքների տասը կարճ հարց։ Սկսելուց առաջ գնահատեք, թե քանիսին կպատասխանեք ճիշտ։ Վերջում կտեսնեք ձեր գնահատման և արդյունքի տարբերությունը։",
+  start: "Սկսել",
+  estimateQ: "Ձեր կարծիքով՝ 10 հարցից քանիսին կպատասխանեք ճիշտ",
+  estimateHint: "Ընտրեք թիվ։ Սխալ գնահատում չկա։",
+  progress: (i, n) => `Հարց ${i} / ${n}`,
+  resultTitle: "Ձեր գնահատումը և արդյունքը",
+  guessed: "Գնահատում",
+  scored: "Արդյունք",
+  verdict: {
+    over: (d) => `Ձեր գնահատումը արդյունքից ${d} պատասխանով ավել էր։`,
+    under: (d) => `Ձեր գնահատումը արդյունքից ${d} պատասխանով պակաս էր։`,
+    close: "Ձեր գնահատումը արդյունքից տարբերվեց առավելագույնը մեկ պատասխանով։ Սա ճշգրիտ ինքնագնահատում է։",
+  },
+  why: "Մեկ թեստը ձեր մասին քիչ բան է ասում. էֆեկտը նկարագրում է շատ մարդկանց միջինը, իսկ տասը հարցը կոպիտ չափում է։ Օգտակարը վստահության զգացումն արդյունքի հետ համեմատելու սովորությունն է։",
+  review: "Պատասխաններ",
+  yourAnswer: "Ձեր պատասխանը",
+  correct: "ճիշտ",
+  again: "Փորձել նորից",
+  privacy: "Ձեր պատասխանները ոչ մի տեղ չեն ուղարկվում և չեն պահվում։",
+  questions: [
+    { q: "Տետրն ու գրիչը միասին արժեն 1100 դրամ։ Տետրը գրիչից 1000 դրամով թանկ է։ Որքա՞ն արժե գրիչը", options: ["100 դրամ", "50 դրամ", "10 դրամ", "150 դրամ"], answer: 1 },
+    { q: "5 տպիչը 5 էջ տպում է 5 րոպեում։ Քանի՞ րոպեում 100 տպիչը կտպի 100 էջ", options: ["100 րոպե", "20 րոպե", "5 րոպե", "1 րոպե"], answer: 2 },
+    { q: "Լճի ջրիմուռներն ամեն օր կրկնապատկվում են։ 48-րդ օրը ծածկում են ամբողջ լիճը։ Ո՞ր օրն էին ծածկել լճի կեսը", options: ["24-րդ օրը", "47-րդ օրը", "36-րդ օրը", "46-րդ օրը"], answer: 1 },
+    { q: "Ո՞ր մոլորակն է ամենամոտ Արեգակին", options: ["Վեներա", "Մարս", "Մերկուրի", "Երկիր"], answer: 2 },
+    { q: "«Բոլոր վարդերը ծաղիկներ են։ Որոշ ծաղիկներ արագ են թառամում։ Ուրեմն որոշ վարդեր արագ են թառամում»։ Բխո՞ւմ է արդյոք այս եզրակացությունը նախադրյալներից", options: ["Այո, անպայման ճիշտ է", "Ոչ, չի բխում", "Միայն ամռանը", "Այո, եթե վարդերը շատ են"], answer: 1 },
+    { q: "Ո՞ր թիվն է հաջորդը շարքում՝ 2, 6, 12, 20, 30, …", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Անիի մայրը չորս երեխա ունի՝ Գարուն, Ամառ և Աշուն։ Ինչպե՞ս է չորրորդի անունը", options: ["Ձմեռ", "Անի", "Եղանակ", "Հայտնի չէ"], answer: 1 },
+    { q: "Ժամը 3:15 է։ Քանի՞ աստիճան է ժամացույցի ժամի և րոպեի սլաքների միջև", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Ճիշտ մետաղադրամը հինգ անգամ անընդմեջ ընկել է գիր կողմով։ Ո՞րն է հաջորդ նետման ժամանակ գիր ընկնելու հավանականությունը", options: ["50%-ից պակաս", "Ճիշտ 50%", "50%-ից ավելի", "Մոտ 3%"], answer: 1 },
+    { q: "Լուսատարին ինչի՞ միավոր է", options: ["ժամանակի", "հեռավորության", "արագության", "պայծառության"], answer: 1 },
+  ],
+};
+
+const KA: Strings = {
+  title: "შეამოწმეთ თავი: ჯერ შეაფასეთ თქვენი შედეგი",
+  intro: "ათი მოკლე კითხვა ლოგიკასა და ზოგად ცოდნაზე. დაწყებამდე შეაფასეთ, რამდენს უპასუხებთ სწორად. ბოლოს დაინახავთ სხვაობას თქვენს შეფასებასა და შედეგს შორის.",
+  start: "დაწყება",
+  estimateQ: "როგორ ფიქრობთ, 10 კითხვიდან რამდენს უპასუხებთ სწორად?",
+  estimateHint: "აირჩიეთ რიცხვი. არასწორი შეფასება არ არსებობს.",
+  progress: (i, n) => `კითხვა ${i} / ${n}`,
+  resultTitle: "თქვენი შეფასება და შედეგი",
+  guessed: "შეფასება",
+  scored: "შედეგი",
+  verdict: {
+    over: (d) => `თქვენი შეფასება შედეგზე ${d} პასუხით მეტი იყო.`,
+    under: (d) => `თქვენი შეფასება შედეგზე ${d} პასუხით ნაკლები იყო.`,
+    close: "თქვენი შეფასება შედეგს მაქსიმუმ ერთი პასუხით გასცდა. ეს ზუსტი თვითშეფასებაა.",
+  },
+  why: "ერთი ტესტი თქვენზე ცოტას ამბობს: ეფექტი ბევრი ადამიანის საშუალოს აღწერს, ათი კითხვა კი უხეში საზომია. სასარგებლოა ჩვევა — თავდაჯერების შეგრძნება შედეგს შეადაროთ.",
+  review: "პასუხები",
+  yourAnswer: "თქვენი პასუხი",
+  correct: "სწორი",
+  again: "თავიდან ცდა",
+  privacy: "თქვენი პასუხები არსად იგზავნება და არ ინახება.",
+  questions: [
+    { q: "რვეული და კალამი ერთად 1 ლარი და 10 თეთრი ღირს. რვეული კალამზე 1 ლარით ძვირია. რა ღირს კალამი?", options: ["10 თეთრი", "5 თეთრი", "1 თეთრი", "15 თეთრი"], answer: 1 },
+    { q: "5 პრინტერი 5 გვერდს 5 წუთში ბეჭდავს. რამდენ წუთში დაბეჭდავს 100 პრინტერი 100 გვერდს?", options: ["100 წუთში", "20 წუთში", "5 წუთში", "1 წუთში"], answer: 2 },
+    { q: "ტბაში წყალმცენარეები ყოველდღე ორმაგდება. 48-ე დღეს მთელ ტბას ფარავს. რომელ დღეს ფარავდა ტბის ნახევარს?", options: ["24-ე დღეს", "47-ე დღეს", "36-ე დღეს", "46-ე დღეს"], answer: 1 },
+    { q: "რომელი პლანეტაა მზესთან ყველაზე ახლოს?", options: ["ვენერა", "მარსი", "მერკური", "დედამიწა"], answer: 2 },
+    { q: "„ყველა ვარდი ყვავილია. ზოგი ყვავილი სწრაფად ჭკნება. მაშასადამე, ზოგი ვარდი სწრაფად ჭკნება“. გამომდინარეობს თუ არა ეს დასკვნა წანამძღვრებიდან?", options: ["დიახ, აუცილებლად მართალია", "არა, არ გამომდინარეობს", "მხოლოდ ზაფხულში", "დიახ, თუ ბევრი ვარდია"], answer: 1 },
+    { q: "რომელი რიცხვია შემდეგი მწკრივში: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "ნინოს დედას ოთხი შვილი ჰყავს: გაზაფხული, ზაფხული და შემოდგომა. რა ჰქვია მეოთხეს?", options: ["ზამთარი", "ნინო", "სეზონი", "უცნობია"], answer: 1 },
+    { q: "საათი 3:15-ს აჩვენებს. რამდენი გრადუსია საათისა და წუთის ისრებს შორის?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "სამართლიანი მონეტა ზედიზედ ხუთჯერ საფასურით დაეცა. რა არის ალბათობა, რომ შემდეგ აგდებაზე ისევ საფასური მოვა?", options: ["50%-ზე ნაკლები", "ზუსტად 50%", "50%-ზე მეტი", "დაახლოებით 3%"], answer: 1 },
+    { q: "სინათლის წელიწადი რისი ერთეულია?", options: ["დროის", "მანძილის", "სიჩქარის", "სიკაშკაშის"], answer: 1 },
+  ],
+};
+
+const SW: Strings = {
+  title: "Jipime: kwanza kadiria matokeo yako",
+  intro: "Maswali kumi mafupi ya mantiki na maarifa ya jumla. Kabla ya kuanza, kadiria utajibu mangapi kwa usahihi. Mwishoni utaona tofauti kati ya makadirio yako na matokeo.",
+  start: "Anza",
+  estimateQ: "Unadhani utajibu maswali mangapi kati ya 10 kwa usahihi?",
+  estimateHint: "Chagua namba. Hakuna makadirio yasiyo sahihi.",
+  progress: (i, n) => `Swali ${i} / ${n}`,
+  resultTitle: "Makadirio yako na matokeo",
+  guessed: "Makadirio",
+  scored: "Matokeo",
+  verdict: {
+    over: (d) => `Makadirio yako yalizidi matokeo kwa majibu ${d}.`,
+    under: (d) => `Makadirio yako yalikuwa chini ya matokeo kwa majibu ${d}.`,
+    close: "Makadirio yako yalitofautiana na matokeo kwa jibu moja tu zaidi. Huo ni ujitathmini sahihi.",
+  },
+  why: "Jaribio moja linasema kidogo kukuhusu: athari hii inaeleza wastani wa watu wengi, na maswali kumi ni kipimo cha jumla tu. Kinachofaa ni tabia ya kulinganisha hisia ya kujiamini na matokeo.",
+  review: "Majibu",
+  yourAnswer: "Jibu lako",
+  correct: "sahihi",
+  again: "Jaribu tena",
+  privacy: "Majibu yako hayatumwi popote na hayahifadhiwi.",
+  questions: [
+    { q: "Daftari na kalamu kwa pamoja ni shilingi 1,100. Daftari ni ghali kuliko kalamu kwa shilingi 1,000. Kalamu ni shilingi ngapi?", options: ["Shilingi 100", "Shilingi 50", "Shilingi 10", "Shilingi 150"], answer: 1 },
+    { q: "Printa 5 zinachapisha kurasa 5 kwa dakika 5. Printa 100 zitachapisha kurasa 100 kwa dakika ngapi?", options: ["Dakika 100", "Dakika 20", "Dakika 5", "Dakika 1"], answer: 2 },
+    { q: "Mwani ziwani unaongezeka mara mbili kila siku. Siku ya 48 unafunika ziwa lote. Ulifunika nusu ya ziwa siku ya ngapi?", options: ["Siku ya 24", "Siku ya 47", "Siku ya 36", "Siku ya 46"], answer: 1 },
+    { q: "Sayari ipi iko karibu zaidi na Jua?", options: ["Zuhura", "Mirihi", "Utaridi", "Dunia"], answer: 2 },
+    { q: "«Waridi wote ni maua. Baadhi ya maua hunyauka haraka. Kwa hiyo baadhi ya waridi hunyauka haraka.» Je, hitimisho hili linatokana na dhana zilizotolewa?", options: ["Ndiyo, ni kweli lazima", "Hapana, halitokani nazo", "Wakati wa kiangazi tu", "Ndiyo, kama kuna waridi wengi"], answer: 1 },
+    { q: "Namba ipi inafuata kwenye mfuatano: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Mama yake Amina ana watoto wanne: Masika, Kiangazi na Vuli. Wa nne anaitwa nani?", options: ["Kipupwe", "Amina", "Msimu", "Haijulikani"], answer: 1 },
+    { q: "Saa inaonyesha 3:15. Pembe kati ya mshale wa saa na wa dakika ni nyuzi ngapi?", options: ["0°", "7.5°", "15°", "30°"], answer: 1 },
+    { q: "Sarafu ya haki imeanguka upande wa maandishi mara tano mfululizo. Uwezekano wa kuanguka upande wa maandishi tena kwenye mrusho unaofuata ni upi?", options: ["Chini ya 50%", "50% kamili", "Zaidi ya 50%", "Takriban 3%"], answer: 1 },
+    { q: "Mwaka wa nuru ni kipimo cha nini?", options: ["muda", "umbali", "kasi", "mwangaza"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW };
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

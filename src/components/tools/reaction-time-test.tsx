@@ -922,7 +922,52 @@ const IS: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS };
+const HY: Strings = {
+  idle: ["Ռեակցիայի թեստ", "Սկսելու համար սեղմեք կամ հպեք այստեղ (կամ սեղմեք բացատը)։ Սպասեք կանաչին, ապա սեղմեք հնարավորինս արագ։"],
+  wait: "Սպասեք կանաչին…",
+  go: "ՍԵՂՄԵՔ։",
+  early: ["Շատ շուտ է։", "Սեղմեցիք մինչև կանաչը։ Սեղմեք՝ այս փորձը կրկնելու համար։"],
+  shown: (a, t) => `Փորձ ${a} / ${t}։ Սեղմեք՝ շարունակելու համար։`,
+  doneTitle: (avg) => `Միջինը՝ ${avg} մվ`,
+  doneSub: "Սեղմեք՝ նորից փորձելու համար։",
+  bestAvg: "Ձեր լավագույն միջինը՝",
+  fastest: "Ամենաարագ՝",
+  slowest: "ամենադանդաղ՝",
+  deviceNote: "Սարքն ինքը նույնպես ուշացում է ավելացնում։ Ձեր արդյունքները համեմատեք նույն սարքի վրա ձեր սեփականների, ոչ թե ուրիշների հետ։",
+  ms: "մվ",
+};
+
+const KA: Strings = {
+  idle: ["რეაქციის ტესტი", "დასაწყებად დააჭირეთ ან შეეხეთ აქ (ან დააჭირეთ ჰარს). დაელოდეთ მწვანეს, შემდეგ დააჭირეთ რაც შეიძლება სწრაფად."],
+  wait: "დაელოდეთ მწვანეს…",
+  go: "დააჭირეთ!",
+  early: ["ზედმეტად ადრე!", "მწვანემდე დააჭირეთ. დააჭირეთ, რომ ეს ცდა გაიმეოროთ."],
+  shown: (a, t) => `ცდა ${a} / ${t}. დააჭირეთ გასაგრძელებლად.`,
+  doneTitle: (avg) => `საშუალოდ ${avg} მწმ`,
+  doneSub: "დააჭირეთ თავიდან საცდელად.",
+  bestAvg: "თქვენი საუკეთესო საშუალო:",
+  fastest: "ყველაზე სწრაფი:",
+  slowest: "ყველაზე ნელი:",
+  deviceNote: "მოწყობილობაც თავისას ამატებს დაყოვნებას. შედეგები შეადარეთ იმავე მოწყობილობაზე საკუთარ შედეგებს და არა სხვებისას.",
+  ms: "მწმ",
+};
+
+const SW: Strings = {
+  idle: ["Jaribio la mwitikio", "Bofya au gusa hapa ili kuanza (au bonyeza kitufe cha nafasi). Subiri kijani, kisha bofya haraka iwezekanavyo."],
+  wait: "Subiri kijani…",
+  go: "BOFYA!",
+  early: ["Mapema mno!", "Umebofya kabla ya kijani. Bofya ili kurudia jaribio hili."],
+  shown: (a, t) => `Jaribio ${a} / ${t}. Bofya ili kuendelea.`,
+  doneTitle: (avg) => `Wastani ${avg} ms`,
+  doneSub: "Bofya ili kujaribu tena.",
+  bestAvg: "Wastani wako bora:",
+  fastest: "Haraka zaidi:",
+  slowest: "polepole zaidi:",
+  deviceNote: "Kifaa chenyewe pia kinaongeza ucheleweshaji. Linganisha matokeo yako na yako mwenyewe kwenye kifaa kilekile, si na ya watu wengine.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW };
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

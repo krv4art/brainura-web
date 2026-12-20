@@ -1461,7 +1461,79 @@ const IS: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS };
+// Հայերեն. ստեղները՝ 1–4 (հայերեն ստեղնաշարի դասավորությունները տարբեր են)։
+const HY: Strings = {
+  colors: {
+    red: { label: "Կարմիր", hotkey: "1" },
+    green: { label: "Կանաչ", hotkey: "2" },
+    blue: { label: "Կապույտ", hotkey: "3" },
+    yellow: { label: "Դեղին", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Էկրանին հայտնվում է գույնի անուն՝ գրված գունավոր թանաքով։ Սեղմեք ոչ թե բառին, այլ ",
+    "թանաքի գույնին",
+    `։ ${n} բառ՝ հնարավորինս արագ և ճիշտ։ Ստեղնաշար՝ ${keys}։`,
+  ],
+  start: "Սկսել Ստրուպի թեստը",
+  effect: "Ձեր Ստրուպի էֆեկտը",
+  matching: "Համընկնող",
+  mismatched: "Չհամընկնող",
+  accuracy: "Ճշգրտություն",
+  again: "Փորձել նորից",
+  explain: "Ստրուպի էֆեկտն այն է, թե որքան եք դանդաղում, երբ բառն ու թանաքի գույնը չեն համընկնում։ Հաշվվում են միայն ճիշտ պատասխանները։",
+  smallest: "Ձեր ամենափոքր էֆեկտը մինչ այժմ՝",
+  ms: "մվ",
+};
+
+// ქართული: ღილაკები 1–4 (ქართული კლავიატურის განლაგებები განსხვავდება).
+const KA: Strings = {
+  colors: {
+    red: { label: "წითელი", hotkey: "1" },
+    green: { label: "მწვანე", hotkey: "2" },
+    blue: { label: "ლურჯი", hotkey: "3" },
+    yellow: { label: "ყვითელი", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "ეკრანზე ჩნდება ფერის სახელი, დაწერილი ფერადი მელნით. დააჭირეთ არა სიტყვას, არამედ ",
+    "მელნის ფერს",
+    `. ${n} სიტყვა — რაც შეიძლება სწრაფად და სწორად. კლავიატურა: ${keys}.`,
+  ],
+  start: "სტრუპის ტესტის დაწყება",
+  effect: "თქვენი სტრუპის ეფექტი",
+  matching: "შესაბამისი",
+  mismatched: "შეუსაბამო",
+  accuracy: "სიზუსტე",
+  again: "თავიდან ცდა",
+  explain: "სტრუპის ეფექტი ისაა, რამდენად ნელდებით, როცა სიტყვა და მელნის ფერი არ ემთხვევა. ითვლება მხოლოდ სწორი პასუხები.",
+  smallest: "თქვენი ყველაზე მცირე ეფექტი აქამდე:",
+  ms: "მწმ",
+};
+
+// Kiswahili: herufi za kwanza zinatofautiana — N K B J.
+const SW: Strings = {
+  colors: {
+    red: { label: "Nyekundu", hotkey: "n" },
+    green: { label: "Kijani", hotkey: "k" },
+    blue: { label: "Bluu", hotkey: "b" },
+    yellow: { label: "Njano", hotkey: "j" },
+  },
+  intro: (n, keys) => [
+    "Jina la rangi linaonekana kwenye skrini, limeandikwa kwa wino wa rangi. Bofya si neno, bali ",
+    "rangi ya wino",
+    `. Maneno ${n} — haraka na kwa usahihi iwezekanavyo. Kibodi: ${keys}.`,
+  ],
+  start: "Anza jaribio la Stroop",
+  effect: "Athari yako ya Stroop",
+  matching: "Yanayolingana",
+  mismatched: "Yasiyolingana",
+  accuracy: "Usahihi",
+  again: "Jaribu tena",
+  explain: "Athari ya Stroop ni jinsi unavyochelewa neno na rangi ya wino visipolingana. Majibu sahihi tu ndiyo yanahesabiwa.",
+  smallest: "Athari yako ndogo zaidi hadi sasa:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW };
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

@@ -7242,7 +7242,379 @@ const IS: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS };
+// Հայերեն (hy.brainura.app), 19.12.2026. Հավելվածում հայերենով 23 խաղ (ընթերցանության խաղերը թաքցված են), 12-ը՝ անվճար։
+// Էկրանի նկարները դեռ անգլերեն են. հայերեն ստորի հավաքածու ռեպոզիտորիայում չկա։
+const HY: Landing = {
+  meta: {
+    title: "Brainura — ուղեղի մարզում օրական 5 րոպե",
+    description:
+      "Ուղեղի մարզում օրական հինգ րոպե. 23 կարճ տրամաբանական խաղ հիշողության, ուշադրության, մտածողության արագության և տրամաբանության համար։ 41 լեզու, ամենօրյա պլան, առանց գովազդի։",
+  },
+  badge: "23 տրամաբանական խաղ · Առանց գովազդի",
+  h1: { before: "Մարզեք ուղեղը ", nowrap: "5 րոպե", accent: " օրական", after: "։" },
+  lead:
+    "Brainura-ն կարճ տրամաբանական խաղերի հավաքածու է, որոնք զարգացնում են հիշողությունը, ուշադրությունը, արագությունը և տրամաբանությունը։ Խաղացեք մենակ կամ մրցման կանչեք ընկերներին, հետևեք ամենօրյա պլանին և տեսեք, թե ինչպես է աճում ձեր անընդմեջ օրերի շարքը։ Առանց գովազդի։",
+  stores: {
+    playTop: "Ստացեք",
+    playName: "Google Play-ում",
+    appleTop: "Ներբեռնեք",
+    appleName: "App Store-ից",
+    chromeTop: "Ավելացրեք Chrome-ին",
+    chromeName: "Chrome ընդլայնում",
+    note: "Տեղադրումն անվճար է · 12 խաղ անվճար է և կմնա անվճար",
+  },
+  areas: ["Հիշողություն", "Ուշադրություն", "Մտածողության արագություն", "Տրամաբանություն", "Հուզական ինտելեկտ"],
+  screenshots: {
+    title: "Ինչպես է այն երևում",
+    lead: "Մի հայացք Android հավելվածին. ամենօրյա մարզում, Արենա, խաղերի կատալոգ և պարգևներ։",
+    shots: [
+      { src: "/screenshots/en/1_hero.jpg", caption: "Ձեր ամենօրյա հինգ րոպեանոց մարզումը" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "23 խաղ՝ յուրաքանչյուր հմտության համար" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "Կենդանի մենամարտեր ընկերների հետ" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "Վաստակեք XP և բացեք նվաճումներ" },
+    ],
+  },
+  features: {
+    title: "Ի՞նչ կա",
+    accent: "հավելվածում",
+    lead:
+      "Կոգնիտիվ հոգեբանության դասական առաջադրանքների վրա հիմնված կարճ խաղեր՝ խմբավորված ըստ այն հմտության, որ զարգացնում են. հիշողություն, ուշադրություն, մտածողության արագություն, տրամաբանություն և հուզական ինտելեկտ։",
+    items: [
+      {
+        icon: "brain",
+        title: "23 տրամաբանական խաղ",
+        body:
+          "Ստրուպի թեստ, Շուլտեի աղյուսակ, Հիշողության մատրից, սուդոկու, անագրամներ, «Ճանաչիր հույզը» և ավելին։ Յուրաքանչյուր խաղ մարզում է հիշողությունը, ուշադրությունը, արագությունը, տրամաբանությունը կամ հուզական ինտելեկտը։ 12 խաղ անվճար է և կմնա անվճար, մնացածը ներառված են Premium-ում։",
+      },
+      {
+        icon: "timer",
+        title: "Հինգ րոպեանոց ամենօրյա պլան",
+        body: "Կարճ պարապմունքներ, պլան ամեն օրվա համար և հիշեցումներ ձեր ընտրած ժամին։ Կառուցեք անընդմեջ օրերի շարք՝ առանց երեկոն զոհաբերելու։",
+      },
+      {
+        icon: "users",
+        title: "Մենամարտեր ընկերների հետ",
+        body:
+          "Արենայի «Օրվա մարտահրավերում» բոլորը լուծում են նույն առաջադրանքը, իսկ կենդանի մենամարտում խաղում եք անմիջապես ընկերների դեմ։ Հասանելի է Android-ում։",
+      },
+      {
+        icon: "target",
+        title: "Ձեզ հարմարվող բարդություն",
+        body:
+          "Խաղերի մեծ մասն ունի մինչև 80 մակարդակ։ Երբ ստացվում է, մակարդակը բարձրանում է, երբ ոչ՝ իջնում. բավական դժվար, որ չձանձրանաք, բայց ոչ անհույս։",
+      },
+      {
+        icon: "trophy",
+        title: "Շարքեր, XP և նվաճումներ",
+        body: "100-ից ավելի նվաճում, ամենօրյա շարքեր և փորձի միավորներ՝ ձեր կանոնավորությունը տեսանելի դարձնելու համար։",
+      },
+      {
+        icon: "shield",
+        title: "Առանց գովազդի, 41 լեզու",
+        body:
+          "Խաղերի միջև գովազդ չկա։ Հավելվածը հասանելի է 41 լեզվով՝ անգլերենից և իսպաներենից մինչև ֆիններեն, հինդի և թայերեն, այդ թվում՝ հայերեն։",
+      },
+    ],
+  },
+  faq: {
+    title: "Հաճախ տրվող հարցեր",
+    lead: "Կարճ պատասխաններ։ Եթե ինչ-որ բան պակասում է, նայեք {support}։",
+    supportLink: "աջակցության էջը",
+    items: [
+      {
+        q: "Որքա՞ն ժամանակ է խլում",
+        a: "Մեկ պարապմունքը տևում է մոտ հինգ րոպե. ընտրեք ցանկացած խաղ կամ հետևեք ամենօրյա պլանին։ Եթե ցանկություն ունեք, խաղացեք ավելի շատ։",
+      },
+      {
+        q: "Սա իսկապե՞ս հիմնված է գիտության վրա",
+        a: "Խաղերը հիմնված են կոգնիտիվ հոգեբանության դասական առաջադրանքների վրա. Ստրուպի թեստ, Շուլտեի աղյուսակ, ռեակցիայի ժամանակ և աշխատանքային հիշողության վարժություններ։ Brainura-ն մարզման և զվարճանքի հավելված է, ոչ թե բժշկական միջոց. չենք պնդում, որ այն հայտնաբերում, բուժում կամ կանխում է որևէ հիվանդություն։",
+      },
+      {
+        q: "Որքա՞ն արժե հավելվածը",
+        a: "Տեղադրումն անվճար է։ 12 խաղ անվճար է և կմնա անվճար։ Մնացածը ներառված են Premium-ում՝ Android-ում ամսական կամ տարեկան բաժանորդագրություն։ Գները կախված են երկրից և ցուցադրվում են խանութում (օրինակ՝ ԱՄՆ-ում ամսական 5,99 դոլար կամ տարեկան 21,99 դոլար)։ iPhone-ի հավելվածը առայժմ անվճար է։",
+      },
+      {
+        q: "Հաշիվ պե՞տք է",
+        a: "Ոչ։ Գրանցում չկա. բացեք հավելվածը և սկսեք։ Խաղերի մեծ մասն աշխատում է առանց ինտերնետի. Արենայի և մի քանի այլ գործառույթի համար ինտերնետ է պետք։",
+      },
+      {
+        q: "Առաջընթացը համաժամեցվո՞ւմ է iPhone-ի և Android-ի միջև",
+        a: "Առայժմ ոչ։ Brainura հավելվածում հաշիվ չկա, ուստի առաջընթացը մնում է այն սարքում, որտեղ ստեղծվել է։ Բաժանորդագրությունը գնվում է Apple-ի կամ Google-ի միջոցով, ուստի մի հարթակում գնվածն ինքնաբերաբար չի անցնում մյուսին։",
+      },
+      {
+        q: "Ու՞մ համար է հավելվածը",
+        a: "Յուրաքանչյուրի, ով փնտրում է ուղեղի կարճ ամենօրյա մարզում։ Բարդությունը տատանվում է հեշտից մինչև շատ դժվար. իրենց մակարդակը կգտնեն և՛ սկսնակները, և՛ գլուխկոտրուկների սիրահարները։",
+      },
+      {
+        q: "Ի՞նչ է Chrome ընդլայնումը",
+        a: "Անվճար ընդլայնում 6 խաղով, որը աշխատանքի ընթացքում ուղեղին կարճ դադար է տալիս։ Այն կարող եք տեղադրել Chrome Web Store-ից՝ վերևի կոճակով։",
+      },
+    ],
+  },
+  cta: {
+    title: "Սկսեք ձեր առաջին հինգ րոպեանոց պարապմունքը հենց այսօր",
+    body: "Տեղադրումն անվճար է։ 12 խաղ անվճար է և կմնա անվճար։",
+    play: "Ստացեք Google Play-ում",
+    apple: "Ներբեռնեք App Store-ից",
+    chrome: "Ավելացրեք Chrome ընդլայնումը",
+    help: "Օգնությո՞ւն է պետք։ {link}։",
+    helpLink: "Գրեք մեզ",
+  },
+  catalog: {
+    title: "Թեստեր, խաղեր և հոդվածներ",
+    lead: "Փորձեք ուղեղի մարզումը հենց դիտարկիչում և տեսեք, թե ինչպես է այն աշխատում։",
+  },
+};
+
+// ქართული (ka.brainura.app), 19.12.2026. აპში ქართულად 23 თამაშია (კითხვის თამაშები დამალულია), 12 — უფასო.
+// ეკრანის სურათები ჯერ ინგლისურია: ქართული სტორის ნაკრები რეპოზიტორიაში არ არის.
+const KA: Landing = {
+  meta: {
+    title: "Brainura — ტვინის ვარჯიში დღეში 5 წუთი",
+    description:
+      "ტვინის ვარჯიში დღეში ხუთი წუთი: 23 მოკლე ლოგიკური თამაში მეხსიერების, ყურადღების, აზროვნების სისწრაფისა და ლოგიკისთვის. 41 ენა, ყოველდღიური გეგმა, რეკლამის გარეშე.",
+  },
+  badge: "23 ლოგიკური თამაში · რეკლამის გარეშე",
+  h1: { before: "ავარჯიშეთ ტვინი ", nowrap: "5 წუთი", accent: " დღეში", after: "." },
+  lead:
+    "Brainura მოკლე ლოგიკური თამაშების კრებულია, რომლებიც მეხსიერებას, ყურადღებას, სისწრაფესა და ლოგიკას ავითარებს. ითამაშეთ მარტო ან გამოიწვიეთ მეგობრები, მიჰყევით ყოველდღიურ გეგმას და უყურეთ, როგორ იზრდება თქვენი ზედიზედ დღეების სერია. რეკლამის გარეშე.",
+  stores: {
+    playTop: "მიიღეთ",
+    playName: "Google Play-ში",
+    appleTop: "ჩამოტვირთეთ",
+    appleName: "App Store-დან",
+    chromeTop: "დაამატეთ Chrome-ში",
+    chromeName: "Chrome-ის გაფართოება",
+    note: "ინსტალაცია უფასოა · 12 თამაში უფასოა და უფასოდ დარჩება",
+  },
+  areas: ["მეხსიერება", "ყურადღება", "აზროვნების სისწრაფე", "ლოგიკა", "ემოციური ინტელექტი"],
+  screenshots: {
+    title: "როგორ გამოიყურება",
+    lead: "ერთი შეხედვა Android-ის აპზე: ყოველდღიური ვარჯიში, არენა, თამაშების კატალოგი და ჯილდოები.",
+    shots: [
+      { src: "/screenshots/en/1_hero.jpg", caption: "თქვენი ყოველდღიური ხუთწუთიანი ვარჯიში" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "23 თამაში — ყოველი უნარისთვის" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "ცოცხალი დუელები მეგობრებთან" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "დააგროვეთ XP და გახსენით მიღწევები" },
+    ],
+  },
+  features: {
+    title: "რა არის",
+    accent: "აპში",
+    lead:
+      "მოკლე თამაშები კოგნიტური ფსიქოლოგიის კლასიკური დავალებების საფუძველზე, დაჯგუფებული იმ უნარის მიხედვით, რომელსაც ავითარებს: მეხსიერება, ყურადღება, აზროვნების სისწრაფე, ლოგიკა და ემოციური ინტელექტი.",
+    items: [
+      {
+        icon: "brain",
+        title: "23 ლოგიკური თამაში",
+        body:
+          "სტრუპის ტესტი, შულტეს ცხრილები, გონების მატრიცა, სუდოკუ, ანაგრამები, „გამოიცანი ემოცია“ და სხვა. ყოველი თამაში ავარჯიშებს მეხსიერებას, ყურადღებას, სისწრაფეს, ლოგიკას ან ემოციურ ინტელექტს. 12 თამაში უფასოა და უფასოდ დარჩება, დანარჩენი Premium-ში შედის.",
+      },
+      {
+        icon: "timer",
+        title: "ხუთწუთიანი ყოველდღიური გეგმა",
+        body: "მოკლე მეცადინეობები, გეგმა ყოველი დღისთვის და შეხსენებები თქვენ მიერ არჩეულ დროს. ააშენეთ ზედიზედ დღეების სერია საღამოს გაწირვის გარეშე.",
+      },
+      {
+        icon: "users",
+        title: "დუელები მეგობრებთან",
+        body:
+          "არენის „დღის გამოწვევაში“ ყველა ერთსა და იმავე დავალებას ხსნის, ცოცხალ დუელში კი პირდაპირ მეგობრების წინააღმდეგ თამაშობთ. ხელმისაწვდომია Android-ზე.",
+      },
+      {
+        icon: "target",
+        title: "თქვენზე მორგებული სირთულე",
+        body:
+          "თამაშების უმეტესობას 80-მდე დონე აქვს. როცა გამოგდით, დონე იზრდება, როცა არა — იკლებს: საკმარისად რთული, რომ არ მოიწყინოთ, მაგრამ არა უიმედო.",
+      },
+      {
+        icon: "trophy",
+        title: "სერიები, XP და მიღწევები",
+        body: "100-ზე მეტი მიღწევა, ყოველდღიური სერიები და გამოცდილების ქულები თქვენს რეგულარულობას ხილულს ხდის.",
+      },
+      {
+        icon: "shield",
+        title: "რეკლამის გარეშე, 41 ენა",
+        body:
+          "თამაშებს შორის რეკლამა არ არის. აპი ხელმისაწვდომია 41 ენაზე, ინგლისურიდან და ესპანურიდან ფინურამდე, ჰინდამდე და ტაილანდურამდე, მათ შორის ქართულად.",
+      },
+    ],
+  },
+  faq: {
+    title: "ხშირად დასმული კითხვები",
+    lead: "მოკლე პასუხები. თუ რამე აკლია, ნახეთ {support}.",
+    supportLink: "მხარდაჭერის გვერდი",
+    items: [
+      {
+        q: "რამდენ დროს მოითხოვს?",
+        a: "ერთი მეცადინეობა დაახლოებით ხუთ წუთს გრძელდება: აირჩიეთ ნებისმიერი თამაში ან მიჰყევით ყოველდღიურ გეგმას. თუ მოგინდებათ, მეტი ითამაშეთ.",
+      },
+      {
+        q: "ეს მართლა მეცნიერებას ეფუძნება?",
+        a: "თამაშები კოგნიტური ფსიქოლოგიის კლასიკურ დავალებებს ეფუძნება: სტრუპის ტესტი, შულტეს ცხრილი, რეაქციის დრო და სამუშაო მეხსიერების ვარჯიშები. Brainura ვარჯიშისა და გართობის აპია და არა სამედიცინო საშუალება; არ ვამტკიცებთ, რომ რაიმე დაავადებას აღმოაჩენს, მკურნალობს ან თავიდან აგაცილებთ.",
+      },
+      {
+        q: "რა ღირს აპი?",
+        a: "ინსტალაცია უფასოა. 12 თამაში უფასოა და უფასოდ დარჩება. დანარჩენი Premium-ში შედის — Android-ზე თვიური ან წლიური გამოწერა. ფასები ქვეყანაზეა დამოკიდებული და მაღაზიაში ჩანს (მაგალითად, აშშ-ში თვეში 5,99 დოლარი ან წელიწადში 21,99 დოლარი). iPhone-ის აპი ჯერჯერობით უფასოა.",
+      },
+      {
+        q: "ანგარიში საჭიროა?",
+        a: "არა. რეგისტრაცია არ არის: გახსენით აპი და დაიწყეთ. თამაშების უმეტესობა ინტერნეტის გარეშე მუშაობს; არენისა და რამდენიმე სხვა ფუნქციისთვის ინტერნეტია საჭირო.",
+      },
+      {
+        q: "სინქრონიზდება პროგრესი iPhone-სა და Android-ს შორის?",
+        a: "ჯერჯერობით არა. Brainura-ს აპში ანგარიში არ არის, ამიტომ პროგრესი იმ მოწყობილობაზე რჩება, სადაც შეიქმნა. გამოწერა Apple-ით ან Google-ით იყიდება, ამიტომ ერთ პლატფორმაზე ნაყიდი ავტომატურად მეორეზე არ გადადის.",
+      },
+      {
+        q: "ვისთვისაა აპი?",
+        a: "ყველასთვის, ვინც ტვინის მოკლე ყოველდღიურ ვარჯიშს ეძებს. სირთულე მარტივიდან ძალიან რთულამდეა: თავის დონეს იპოვიან როგორც დამწყებები, ისე თავსატეხების მოყვარულები.",
+      },
+      {
+        q: "რა არის Chrome-ის გაფართოება?",
+        a: "უფასო გაფართოება 6 თამაშით, რომელიც მუშაობისას ტვინს მოკლე შესვენებას აძლევს. მისი დაყენება Chrome Web Store-დან ზემოთ მოცემული ღილაკით შეგიძლიათ.",
+      },
+    ],
+  },
+  cta: {
+    title: "დაიწყეთ თქვენი პირველი ხუთწუთიანი მეცადინეობა დღესვე",
+    body: "ინსტალაცია უფასოა. 12 თამაში უფასოა და უფასოდ დარჩება.",
+    play: "მიიღეთ Google Play-ში",
+    apple: "ჩამოტვირთეთ App Store-დან",
+    chrome: "დაამატეთ Chrome-ის გაფართოება",
+    help: "დახმარება გჭირდებათ? {link}.",
+    helpLink: "მოგვწერეთ",
+  },
+  catalog: {
+    title: "ტესტები, თამაშები და სტატიები",
+    lead: "სცადეთ ტვინის ვარჯიში პირდაპირ ბრაუზერში და ნახეთ, როგორ მუშაობს.",
+  },
+};
+
+// Kiswahili (sw.brainura.app), 19.12.2026. Flag `swahiliLocale` OFF: hatuandiki kwamba programu iko kwa Kiswahili —
+// «lugha 41» bila orodha yenye Kiswahili. Michezo 27, 13 bure. Picha za skrini za Kiingereza.
+const SW: Landing = {
+  meta: {
+    title: "Brainura — mazoezi ya ubongo dakika 5 kwa siku",
+    description:
+      "Mazoezi ya ubongo dakika tano kwa siku: michezo mifupi 27 ya akili kwa kumbukumbu, umakini, kasi ya kufikiri na mantiki. Lugha 41, mpango wa kila siku, bila matangazo.",
+  },
+  badge: "Michezo 27 ya akili · Bila matangazo",
+  h1: { before: "Fanyisha ubongo wako mazoezi ", nowrap: "dakika 5", accent: " kwa siku", after: "." },
+  lead:
+    "Brainura ni mkusanyiko wa michezo mifupi ya akili inayokuza kumbukumbu, umakini, kasi na mantiki. Cheza peke yako au wape changamoto marafiki zako, fuata mpango wa kila siku na uone mfululizo wako wa siku ukikua. Bila matangazo.",
+  stores: {
+    playTop: "Ipate kwenye",
+    playName: "Google Play",
+    appleTop: "Pakua kwenye",
+    appleName: "App Store",
+    chromeTop: "Ongeza kwenye Chrome",
+    chromeName: "Kiendelezi cha Chrome",
+    note: "Kusakinisha ni bure · michezo 13 ni bure na itabaki bure",
+  },
+  areas: ["Kumbukumbu", "Umakini", "Kasi ya kufikiri", "Mantiki", "Akili ya kihisia"],
+  screenshots: {
+    title: "Inavyoonekana",
+    lead: "Mtazamo wa programu ya Android: mazoezi ya kila siku, Uwanja, katalogi ya michezo na zawadi.",
+    shots: [
+      { src: "/screenshots/en/1_hero.jpg", caption: "Mazoezi yako ya kila siku ya dakika tano" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "Michezo 27 — kwa kila ujuzi" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "Mapambano ya moja kwa moja na marafiki" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "Pata XP na ufungue mafanikio" },
+    ],
+  },
+  features: {
+    title: "Kilichomo",
+    accent: "kwenye programu",
+    lead:
+      "Michezo mifupi inayotokana na kazi za zamani za saikolojia ya utambuzi, iliyopangwa kulingana na ujuzi inaoukuza: kumbukumbu, umakini, kasi ya kufikiri, mantiki na akili ya kihisia.",
+    items: [
+      {
+        icon: "brain",
+        title: "Michezo 27 ya akili",
+        body:
+          "Jaribio la Stroop, jedwali la Schulte, Matriki ya Akili, sudoku, Panga Herufi, «Tambua Hisia» na mengine. Kila mchezo unafanyisha mazoezi kumbukumbu, umakini, kasi, mantiki au akili ya kihisia. Michezo 13 ni bure na itabaki bure, mingine iko kwenye Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Mpango wa kila siku wa dakika tano",
+        body: "Vipindi vifupi, mpango wa kila siku na vikumbusho wakati unaouchagua. Jenga mfululizo wa siku bila kutoa jioni yako.",
+      },
+      {
+        icon: "users",
+        title: "Mapambano na marafiki",
+        body:
+          "Kwenye «Changamoto ya siku» ya Uwanja kila mtu anatatua kazi ileile, na katika pambano la moja kwa moja unacheza dhidi ya marafiki zako. Inapatikana kwenye Android.",
+      },
+      {
+        icon: "target",
+        title: "Ugumu unaokufuata",
+        body:
+          "Michezo mingi ina hadi viwango 80. Ukifanikiwa, kiwango kinapanda; usipofanikiwa, kinashuka: kigumu vya kutosha usichoke, lakini si cha kukatisha tamaa.",
+      },
+      {
+        icon: "trophy",
+        title: "Mfululizo, XP na mafanikio",
+        body: "Mafanikio zaidi ya 100, mfululizo wa kila siku na alama za uzoefu vinaonyesha jinsi unavyojituma mara kwa mara.",
+      },
+      {
+        icon: "shield",
+        title: "Bila matangazo, lugha 41",
+        body:
+          "Hakuna matangazo kati ya michezo. Programu inapatikana kwa lugha 41, kutoka Kiingereza na Kihispania hadi Kifini, Kihindi na Kithai.",
+      },
+    ],
+  },
+  faq: {
+    title: "Maswali yanayoulizwa mara kwa mara",
+    lead: "Majibu mafupi. Kama kuna kinachokosekana, tazama {support}.",
+    supportLink: "ukurasa wa msaada",
+    items: [
+      {
+        q: "Inachukua muda gani?",
+        a: "Kipindi kimoja kinachukua takriban dakika tano: chagua mchezo wowote au fuata mpango wa kila siku. Ukipenda, cheza zaidi.",
+      },
+      {
+        q: "Je, kweli inategemea sayansi?",
+        a: "Michezo inatokana na kazi za zamani za saikolojia ya utambuzi: jaribio la Stroop, jedwali la Schulte, muda wa mwitikio na mazoezi ya kumbukumbu ya kufanyia kazi. Brainura ni programu ya mazoezi na burudani, si kifaa cha kitabibu; hatudai kwamba inagundua, inatibu au inazuia ugonjwa wowote.",
+      },
+      {
+        q: "Programu inagharimu kiasi gani?",
+        a: "Kusakinisha ni bure. Michezo 13 ni bure na itabaki bure. Mingine iko kwenye Premium — usajili wa mwezi au wa mwaka kwenye Android. Bei zinategemea nchi na zinaonyeshwa kwenye duka (kwa mfano, Marekani ni dola 5.99 kwa mwezi au dola 21.99 kwa mwaka). Programu ya iPhone kwa sasa ni bure.",
+      },
+      {
+        q: "Je, ninahitaji akaunti?",
+        a: "Hapana. Hakuna kujisajili: fungua programu na uanze. Michezo mingi inafanya kazi bila intaneti; Uwanja na vipengele vingine vichache vinahitaji intaneti.",
+      },
+      {
+        q: "Maendeleo yanasawazishwa kati ya iPhone na Android?",
+        a: "Bado hapana. Programu ya Brainura haina akaunti, kwa hiyo maendeleo yanabaki kwenye kifaa yalipoundwa. Usajili unanunuliwa kupitia Apple au Google, kwa hiyo usajili wa jukwaa moja hauhamii jingine wenyewe.",
+      },
+      {
+        q: "Programu ni ya nani?",
+        a: "Ya mtu yeyote anayetafuta mazoezi mafupi ya ubongo ya kila siku. Ugumu ni kuanzia rahisi hadi mgumu sana: wanaoanza na wapenzi wa mafumbo wote watapata kiwango chao.",
+      },
+      {
+        q: "Kiendelezi cha Chrome ni nini?",
+        a: "Ni kiendelezi cha bure chenye michezo 6 kinachoupa ubongo mapumziko mafupi wakati wa kazi. Unaweza kukisakinisha kutoka Chrome Web Store kwa kitufe kilicho juu.",
+      },
+    ],
+  },
+  cta: {
+    title: "Anza kipindi chako cha kwanza cha dakika tano leo",
+    body: "Kusakinisha ni bure. Michezo 13 ni bure na itabaki bure.",
+    play: "Ipate kwenye Google Play",
+    apple: "Pakua kwenye App Store",
+    chrome: "Ongeza kiendelezi cha Chrome",
+    help: "Unahitaji msaada? {link}.",
+    helpLink: "Tuandikie",
+  },
+  catalog: {
+    title: "Majaribio, michezo na makala",
+    lead: "Jaribu mazoezi ya ubongo moja kwa moja kwenye kivinjari na uone yanavyofanya kazi.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];
