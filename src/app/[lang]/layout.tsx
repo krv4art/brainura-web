@@ -68,6 +68,8 @@ const notoMyanmar = Noto_Sans_Myanmar({ subsets: ["myanmar", "latin"], variable:
 const notoArmenian = Noto_Sans_Armenian({ subsets: ["armenian", "latin"], variable: "--font-armenian", display: "swap", preload: false });
 const notoGeorgian = Noto_Sans_Georgian({ subsets: ["georgian", "latin"], variable: "--font-georgian", display: "swap", preload: false });
 
+// Монгольский (mn, 20.12.2026): Ө ө Ү ү в Manrope есть (fontTools по cyrillic-ext) — свой шрифт не нужен, как в приложении.
+
 /** Шрифт письма языка поверх Manrope: класс next/font и имя CSS-переменной. Нет в таблице — только Manrope. */
 const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>> = {
   ar: { className: cairo.variable, cssVar: "--font-cairo" },

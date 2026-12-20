@@ -912,6 +912,40 @@ const TG: Support = {
   ],
 };
 
+const MN: Support = {
+  meta: { title: "Тусламж", description: "Brainura-гийн тусламж: бидэнд и-мэйл бичих эсвэл түгээмэл асуултыг харна уу. Захиалга цуцлах, худалдан авалт сэргээх, мөнгө буцаах, өгөгдөл устгах." },
+  h1: { before: "Бид танд баяртайгаар ", accent: "туслана" },
+  lead: "Ихэнх хариулт доор байна. Хариултаа олохгүй бол и-мэйл бичнэ үү: нэг ажлын өдрийн дотор хариулна.",
+  email: { title: "И-мэйлээр тусламж", body: "Доорх хаяг руу хүссэн үедээ бичээрэй: бид захидал бүрийг уншдаг." },
+  faqTitle: "Түгээмэл асуултууд",
+  items: [
+    {
+      q: "Захиалгаа хэрхэн цуцлах вэ?",
+      a: "Захиалгыг App Store (iOS) болон Google Play (Android) удирддаг. iPhone дээр: Тохиргоо → таны нэр → Захиалгууд → Brainura → Захиалга цуцлах. Android дээр: Google Play → профайлын дүрс → Төлбөр ба захиалга → Захиалгууд → Brainura → Захиалга цуцлах. Premium төлсөн хугацааны эцэс хүртэл идэвхтэй хэвээр байна.",
+    },
+    {
+      q: "Premium-ийн төлбөр төлсөн ч апп дээр ажиллахгүй байна.",
+      a: `Brainura-д Premium дэлгэцийг нээгээд «Худалдан авалт сэргээх»-ийг дарна уу. Тус болохгүй бол аппыг бүрэн хаагаад дахин нээнэ үү. Одоо ч болохгүй байна уу? ${SUPPORT_EMAIL} хаяг руу худалдан авалтын баримтаа хавсаргаж бичээрэй: 24 цагийн дотор шийднэ.`,
+    },
+    {
+      q: "Явцаа iPhone болон Android хооронд шилжүүлж болох уу?",
+      a: "Одоогоор болохгүй. Brainura бүртгэлгүй тул явц хийгдсэн төхөөрөмж дээрээ үлддэг. Захиалгыг Apple эсвэл Google-ээр худалдаж авдаг тул нэг платформ дээрх худалдан авалт нөгөөд автоматаар шилжихгүй.",
+    },
+    {
+      q: "Аппыг устгавал миний өгөгдөл юу болох вэ?",
+      a: `Аппыг устгахад төхөөрөмж дээр хадгалагдсан бүх зүйл устна. Аппыг устгалгүйгээр явцаа арилгах бол Тохиргоо → «Аюултай бүс» → «Явцыг дахин тохируулах»-ыг нээнэ үү. Манай сервертэй синк хийгдсэн өгөгдлийг мөн устгуулах бол ${SUPPORT_EMAIL} хаяг руу «Data Deletion Request» гарчигтай бичээрэй: 30 хоногийн дотор устгана. Brainura бүртгэлгүй тул апп дахь хочоо, хэрэв байгаа бол, бичээрэй: ингэж таны өгөгдлийг олно.`,
+    },
+    {
+      q: "Мөнгөө хэрхэн буцаах вэ?",
+      a: "Захиалгын мөнгө буцаалтыг Apple болон Google шууд шийддэг: reportaproblem.apple.com (iOS) эсвэл play.google.com/store/account (Android). Ихэвчлэн ашиглаагүй төлбөрийн хугацааг буцаадаг. App Store эсвэл Google Play-ээр хийсэн худалдан авалтын мөнгийг бид өөрсдөө буцааж чадахгүй.",
+    },
+    {
+      q: "Brainura настай хүмүүст эсвэл сэтгэц хомсдолын үед тохирох уу?",
+      a: "Brainura бол дасгал, чөлөөт цагийн апп бөгөөд эмнэлгийн хэрэгсэл биш. Энэ нь танин мэдэхүйн эмгэгийг оношлох, эмчлэх, эдгээх зориулалтгүй. Санах ой эсвэл сэтгэлгээ тань санаа зовоож байвал эмчтэйгээ зөвлөлдөөрэй.",
+    },
+  ],
+};
+
 const SR: Support = {
   meta: { title: "Подршка", description: "Подршка Brainura: пишите нам мејлом или погледајте честа питања. Отказивање претплате, враћање куповина, повраћај новца и брисање података." },
   h1: { before: "Радо ћемо вам ", accent: "помоћи" },
@@ -2244,7 +2278,7 @@ const MK: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK };
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

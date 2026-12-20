@@ -2530,7 +2530,44 @@ const AF: Strings = {
     `Elke regte antwoord voeg ${m === "grid" ? "een blokkie" : "een syfer"} by. Jy kry twee pogings per lengte; twee foute na mekaar beëindig die toets. Jou beste span word net op hierdie toestel gestoor.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK };
+const MN: Strings = {
+  modes: { digits: "Тоо", backwards: "Тоо урвуугаар", grid: "Нүдний дараалал" },
+  modeGroup: "Тестийн төрөл",
+  best: "Дээд амжилт:",
+  length: "Урт",
+  lastTry: " · сүүлчийн оролдлого",
+  unit: (m, n) => `${n} ${m === "grid" ? "нүд" : "тоо"}`,
+  unitWord: (m) => (m === "grid" ? "нүд" : "тоо"),
+  cell: (n) => `Нүд ${n}`,
+  typeInOrder: "Тоонуудыг яг тэр дарааллаар бичнэ үү",
+  typeReverse: "Тоонуудыг урвуу дарааллаар бичнэ үү",
+  check: "Шалгах",
+  tapInOrder: (d, t) => `Нүднүүдийг яг тэр дарааллаар дарна уу (${d}/${t})`,
+  intro: {
+    grid: "Нүднүүд нэг нэгээр асна. Дараа нь тэдгээрийг яг тэр дарааллаар дарна уу.",
+    backwards: "Тоонууд нэг нэгээр гарна. Дараа нь тэдгээрийг урвуугаар бичнэ үү: 4 7 1 бол 174.",
+    digits: "Тоонууд нэг нэгээр гарна. Дараа нь тэдгээрийг яг тэр дарааллаар бичнэ үү.",
+  },
+  start: "Эхлэх",
+  correct: "Зөв!",
+  notQuite: "Бараг л болсон",
+  next: (w) => `Дараагийнх: ${w}.`,
+  sequenceWas: "Дараалал нь:",
+  cellsOrder: " (нүднүүд зүүнээс баруун, дээрээс доош дугаарлагдсан)",
+  oneMore: (w) => `. Мөн ийм урттай (${w}) дахин нэг оролдлого.`,
+  cont: "Үргэлжлүүлэх",
+  yourSpan: "Таны санах ойн багтаамж",
+  tryAgain: "Дахин",
+  typical: {
+    digits: "Ихэнх насанд хүрэгчид зөв дарааллаар 6–8 тоо санадаг.",
+    backwards: "Урвуугаар нь хэцүү: ихэнх насанд хүрэгчид 4–6 тоо хүртэл хүрдэг.",
+    grid: "Ийм дарааллын даалгаварт ихэнх насанд хүрэгчид 5–7 нүд давтдаг.",
+  },
+  note: (m) =>
+    `Зөв хариулт бүр ${m === "grid" ? "нэг нүд" : "нэг тоо"} нэмнэ. Урт бүрт хоёр оролдлого байна; дараалсан хоёр алдааны дараа тест дуусна. Хамгийн сайн үр дүн энэ төхөөрөмж дээр хадгалагдана.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

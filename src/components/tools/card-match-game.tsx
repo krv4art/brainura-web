@@ -1175,7 +1175,24 @@ const AF: Strings = {
   challenge: "Kan jy dit beter doen?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK };
+const MN: Strings = {
+  size: "Карт:",
+  pairs: (n) => `${n} хос`,
+  moves: (n) => `${n} нүүдэл`,
+  found: (d, t) => `Хос ${d}/${t}`,
+  best: "Дээд амжилт:",
+  start: "Эхлэх",
+  result: (m, s) => `${m} нүүдэл · ${s} сек — дахин`,
+  hint: "Хоёр карт ээлжлэн нээнэ үү. Ижил зурагтай хос нээлттэй үлдэж, бусад нь буцаж хаагдана. Зураг бүр хаана байгааг санаж, ширээг аль болох цөөн нүүдлээр цэвэрлээрэй.",
+  card: "Карт",
+  sec: "сек",
+  name: "Санах ойн тоглоом",
+  stat: (m, s) => `${m} нүүдэл · ${s} сек`,
+  share: (m, s) => `Санах ойн тоглоом: бүх хосыг ${m} нүүдэл, ${s} секундэд оллоо 🧠 Та үүнээс илүү хийж чадах уу?`,
+  challenge: "Та үүнээс илүү хийж чадах уу?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
