@@ -398,7 +398,16 @@ const WORDS_KK = [
   "қарлығаш", "еркіндік", "дастархан", "қызғалдақ", "теміржол", "денсаулық", "кітапхана", "аурухана", "математика", "еңбекқор",
   "мүмкіндік", "тәжірибе", "жетістік", "ғарышкер", "байланыс", "күнбағыс", "зертхана", "балабақша", "теледидар", "жерұйық",
 ];
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE, fa: WORDS_EN, ur: WORDS_EN, hi: WORDS_EN, mr: WORDS_EN, ne: WORDS_EN, bn: WORDS_EN, ta: WORDS_EN, te: WORDS_EN, gu: WORDS_EN, kn: WORDS_EN, ml: WORDS_EN, th: WORDS_EN, ko: WORDS_EN, pa: WORDS_EN, km: WORDS_EN, ky: WORDS_KY, my: WORDS_EN, az: WORDS_AZ, be: WORDS_BE , uz: WORDS_UZ, kk: WORDS_KK, tg: WORDS_TG};
+// Монгол: колдонмын сангаас 60 үг (anagram_words_service.dart, `_easyWordsMn` / `_mediumWordsMn` / `_hardWordsMn`), жижиг үсгээр.
+const WORDS_MN = [
+  "талх", "заан", "үнэг", "чоно", "тэмээ", "нохой", "цэцэг", "далай", "мөрөн", "тогоо",
+  "шувуу", "зураг", "гутал", "дээл", "чулуу", "гахай", "тахиа", "загас", "навч", "ширээ",
+  "цонх", "бөгж", "торго", "өглөө", "бороо", "салхи", "дэвтэр", "туулай", "хаалга", "дэнлүү",
+  "лууван", "тосгон", "эмнэлэг", "дэлгүүр", "захидал", "тэнгэр", "майхан", "тарвага", "бүргэд", "шонхор",
+  "дуучин", "жолооч", "хувцас", "малгай", "халбага", "толгой", "дэлхий", "наадам", "үйлдвэр", "цэцэрлэг",
+  "харандаа", "цахилгаан", "хөдөлгүүр", "сонирхол", "эрдэмтэн", "тамирчин", "уралдаан", "мэдээлэл", "жуулчлал", "мэргэжил",
+];
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE, fa: WORDS_EN, ur: WORDS_EN, hi: WORDS_EN, mr: WORDS_EN, ne: WORDS_EN, bn: WORDS_EN, ta: WORDS_EN, te: WORDS_EN, gu: WORDS_EN, kn: WORDS_EN, ml: WORDS_EN, th: WORDS_EN, ko: WORDS_EN, pa: WORDS_EN, km: WORDS_EN, ky: WORDS_KY, my: WORDS_EN, az: WORDS_AZ, be: WORDS_BE , uz: WORDS_UZ, kk: WORDS_KK, tg: WORDS_TG, mn: WORDS_MN};
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -897,7 +906,19 @@ const KK: Strings = {
   sec: "с",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE, fa: EN, ur: EN, hi: EN, mr: EN, ne: EN, bn: EN, ta: EN, te: EN, gu: EN, kn: EN, ml: EN, th: EN, ko: EN, pa: EN, km: EN, ky: KY, my: EN, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+// Монгол: тооны дараа нэр үг ганц тоонд (5 үг).
+const MN: Strings = {
+  words: (n) => `${n} үг`,
+  best: "Дээд амжилт:",
+  start: "Эхлэх · 60 сек",
+  result: (n) => `60 секундэд ${n} үг — дахин`,
+  skip: "Алгасах",
+  clear: "Арилгах",
+  answerWas: (w) => `Үг нь «${w}» байсан`,
+  hint: "Холимог үсгээс 60 секундэд аль болох олон үг зохионо уу. Үсгийг дарааллаар нь дарах эсвэл үгээ бичнэ үү. Олохгүй бол алгасаарай: цаг явж байгаа тул нэг үг дээр удаж болохгүй.",
+  sec: "сек",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE, fa: EN, ur: EN, hi: EN, mr: EN, ne: EN, bn: EN, ta: EN, te: EN, gu: EN, kn: EN, ml: EN, th: EN, ko: EN, pa: EN, km: EN, ky: KY, my: EN, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, mn: MN};
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

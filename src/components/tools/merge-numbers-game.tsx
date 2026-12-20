@@ -773,7 +773,18 @@ const KK: Strings = {
   board: "Сандар алаңы. Тақташаларды көрсеткі пернелермен жылжытыңыз.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+const MN: Strings = {
+  score: "Оноо",
+  best: "Дээд амжилт",
+  start: "Эхлэх",
+  newGame: "Шинэ тоглоом",
+  over: (s) => `Нүүдэл дууслаа · ${s} оноо — дахин`,
+  won: "2048 бүрдлээ!",
+  keepGoing: "Цааш тоглох",
+  hint: "Сум эсвэл шудрах хөдөлгөөнөөр бүх хавтанг нэгэн зэрэг хөдөлгөнө. Ижил тоотой хоёр хавтан нийлж нэг болно. Хэдэн нүүдэл урьдчилан бодоорой: хамгийн том хавтанг буланд байлгаж, тийш нь цуглуулаарай.",
+  board: "Тооны талбар. Хавтангуудыг сумаар хөдөлгөнө үү.",
+};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, mn: MN};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

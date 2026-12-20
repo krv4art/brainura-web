@@ -63,6 +63,8 @@ const notoMyanmar = Noto_Sans_Myanmar({ subsets: ["myanmar", "latin"], variable:
 
 // Таджикский (tg, 18.12.2026): в Manrope нет Ғ Ӣ Қ Ӯ Ҳ Ҷ — тот же Inter, как в приложении (`appFontFamilyFor`).
 
+// Монгольский (mn, 20.12.2026): Ө ө Ү ү в Manrope есть (fontTools по cyrillic-ext) — свой шрифт не нужен, как в приложении.
+
 /** Шрифт письма языка поверх Manrope: класс next/font и имя CSS-переменной. Нет в таблице — только Manrope. */
 const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>> = {
   ar: { className: cairo.variable, cssVar: "--font-cairo" },
