@@ -395,6 +395,17 @@ const BG: Strings = {
   hint: "Със стрелките или с плъзгане местите всички плочки наведнъж. Две плочки с едно и също число се сливат в една. Мислете няколко хода напред: дръжте най-голямата плочка в ъгъла и градете към нея.",
   board: "Поле с числа. Местете плочките със стрелките.",
 };
+const MK: Strings = {
+  score: "Поени",
+  best: "Рекорд",
+  start: "Почни",
+  newGame: "Нова игра",
+  over: (s) => `Нема повеќе потези · ${s} поени – повторно`,
+  won: "Стигнавте до 2048!",
+  keepGoing: "Играј понатаму",
+  hint: "Со стрелките или со повлекување ги поместувате сите плочки одеднаш. Две плочки со ист број се спојуваат во една. Размислувајте неколку потези однапред: држете ја најголемата плочка во аголот и градете кон неа.",
+  board: "Табла со броеви. Поместувајте ги плочките со стрелките.",
+};
 
 const TG: Strings = {
   score: "Хол",
@@ -773,7 +784,7 @@ const KK: Strings = {
   board: "Сандар алаңы. Тақташаларды көрсеткі пернелермен жылжытыңыз.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, mk: MK};
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

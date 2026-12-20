@@ -703,6 +703,31 @@ const BG: Strings = {
   },
   note: "Работи в този раздел и без интернет, без регистрация. Настройките и днешният брояч остават само във вашия браузър.",
 };
+const MK: Strings = {
+  phase: { focus: "Фокус", short: "Кратка пауза", long: "Долга пауза" },
+  tab: { focus: "Работа", short: "Пауза", long: "Долга пауза" },
+  start: "Почни",
+  pause: "Пауза",
+  resume: "Продолжи",
+  reset: "Ресетирај",
+  skip: "Прескокни",
+  settings: "Поставки",
+  done: "Готово",
+  focusMin: "Работа, минути",
+  shortMin: "Кратка пауза, минути",
+  longMin: "Долга пауза, минути",
+  longEvery: "Долга пауза по",
+  sound: "Звук на крајот",
+  restore: "Врати на 25 / 5 / 15",
+  today: (n) => `Помодоро денес: ${n}`,
+  cycle: (i, n) => `Помодоро ${i} од ${n}`,
+  ended: {
+    focus: "Помодорото заврши. Време е за пауза.",
+    short: "Паузата заврши. Да почнеме ли со следното помодоро?",
+    long: "Долгата пауза заврши. Нова серија почнете кога ќе посакате.",
+  },
+  note: "Работи во ова јазиче и без интернет, без регистрација. Поставките и денешниот бројач остануваат само во вашиот прелистувач.",
+};
 
 const TG: Strings = {
   phase: { focus: "Тамаркуз", short: "Танаффуси кӯтоҳ", long: "Танаффуси дароз" },
@@ -1529,7 +1554,7 @@ const KK: Strings = {
   note: "Осы бетте интернетсіз де, тіркелусіз де жұмыс істейді. Баптаулар мен бүгінгі санауыш тек браузеріңізде сақталады.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, mk: MK};
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));
