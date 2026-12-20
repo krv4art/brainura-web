@@ -22,7 +22,7 @@
 // `qa` — псевдо-язык для проверки механизма: собирается только при SITE_QA_LOCALE=1,
 // открывается на `qa.localhost:<порт>`; в проде его нет.
 
-export type Locale = "en" | "ru" | "uk" | "de" | "es" | "pt" | "it" | "fr" | "pl" | "nl" | "ja" | "tr" | "cs" | "sv" | "ro" | "hu" | "el" | "id" | "vi" | "da" | "nb" | "fi" | "sk" | "hr" | "bg" | "sr" | "sl" | "lt" | "lv" | "et" | "ms" | "ar" | "fil" | "ca" | "he" | "fa" | "ur" | "hi" | "mr" | "ne" | "bn" | "ta" | "te" | "gu" | "kn" | "ml" | "th" | "ko" | "pa" | "km" | "ky" | "my" | "az" | "be" | "uz" | "kk" | "tg" | "is" | "qa" | "zh" | "zhs" | "hy" | "ka" | "sw" | "sq" | "af";
+export type Locale = "en" | "ru" | "uk" | "de" | "es" | "pt" | "it" | "fr" | "pl" | "nl" | "ja" | "tr" | "cs" | "sv" | "ro" | "hu" | "el" | "id" | "vi" | "da" | "nb" | "fi" | "sk" | "hr" | "bg" | "sr" | "sl" | "lt" | "lv" | "et" | "ms" | "ar" | "fil" | "ca" | "he" | "fa" | "ur" | "hi" | "mr" | "ne" | "bn" | "ta" | "te" | "gu" | "kn" | "ml" | "th" | "ko" | "pa" | "km" | "ky" | "my" | "az" | "be" | "uz" | "kk" | "tg" | "is" | "qa" | "zh" | "zhs" | "hy" | "ka" | "sw" | "sq" | "af" | "mk";
 
 export interface LocaleInfo {
   /** BCP 47 для hreflang и <html lang>. */
@@ -188,6 +188,9 @@ export const LOCALES: Record<Locale, LocaleInfo> = {
   // af: 20.12.2026 — без теста чтения и статьи о средней скорости (нормы IReST для африкаанс нет) и без «зеркального
   // чтения» (игры чтения в приложении для af скрыты); семантика KP и выдача — позже с ПК, как у `is`. STATUS_af.md.
   af: { hreflang: "af", host: "af.brainura.app", nativeName: "Afrikaans", dateLocale: "af-ZA" },
+  // mk: 20.12.2026 — македонский (кириллица, Manrope покрывает Ѓ Ќ Ѕ Ј Љ Њ Џ). Набор как у is: без теста чтения и статьи
+  // о средней скорости (нормы IReST для македонского нет), без «Читања во огледало» (игры чтения в mk скрыты). STATUS_mk.md.
+  mk: { hreflang: "mk", host: "mk.brainura.app", nativeName: "Македонски", dateLocale: "mk-MK" },
   qa: { hreflang: "en-GB", host: "qa.brainura.app", nativeName: "QA", dateLocale: "en-GB", preview: true },
 };
 
@@ -334,6 +337,9 @@ export const SECTION_SLUGS: Record<Locale, Record<SectionName, string>> = {
   sw: { tests: "majaribio", games: "michezo-ya-akili", learn: "makala", compare: "ulinganisho" },
   // sq: 20.12.2026 — «teste», «lojëra logjike» (хаб игр), «artikuj», «krahasime».
   sq: { tests: "teste", games: "lojera-logjike", learn: "artikuj", compare: "krahasime" },
+  // mk: 20.12.2026 — без частот (семантика с ПК после текстов, как у is): «логички игри», «когнитивни тестови», «статии».
+  // Латиница — ASCII по официальной романизации (ч → ch, ш → sh, ж → zh, ќ → kj, ѓ → gj, ц → c, ј → j).
+  mk: { tests: "kognitivni-testovi", games: "logichki-igri", learn: "statii", compare: "sporeduvanja" },
   // qa: другие слаги, чтобы проверить, что нигде не осталось жёстких «/tests»
   // is: 17.12.2026 — «próf» (heilapróf, minnispróf), «heilaleikir», «greinar»; частот KP ещё нет.
   is: { tests: "prof", games: "heilaleikir", learn: "greinar", compare: "samanburdur" },
@@ -344,7 +350,7 @@ export const SECTION_SLUGS: Record<Locale, Record<SectionName, string>> = {
 
 // Адрес страницы поддержки на языке (13.11.2026). Снаружи — локализованный, внутри — `[lang]/support`
 // (прокси переписывает, `/support` на поддомене с другим адресом уводит 308 на него).
-export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", pt: "ajuda", qa: "support-qa", it: "assistenza", fr: "aide", pl: "pomoc", nl: "hulp", ja: "support", tr: "destek", cs: "podpora", sv: "hjalp", ro: "ajutor", hu: "segitseg", el: "voitheia", id: "bantuan", vi: "ho-tro", da: "hjaelp", nb: "hjelp", fi: "tuki", sk: "podpora", hr: "podrska", bg: "poddrazhka", sr: "podrska", sl: "podpora", lt: "pagalba", lv: "atbalsts", et: "tugi", ms: "sokongan", ar: "daam", fil: "tulong", ca: "ajuda", he: "tmicha", fa: "poshtibani", ur: "madad", hi: "sahayata", mr: "madat", ne: "sahayog", bn: "sohayota", ta: "udavi", te: "sahayam", gu: "madad", kn: "sahaya", ml: "sahayam", th: "chuai-luea", ko: "doummal", pa: "madad", km: "chomnuoy", ky: "jardam", my: "akuanyi", az: "destek", be: "dapamoga", uz: "yordam", kk: "komek", tg: "dastgiri", zh: "bangzhu", zhs: "bangzhu", is: "hjalp", hy: "ajaktsutyun", ka: "mkhardachera", sw: "msaada", sq: "ndihme", af: "hulp" };
+export const SUPPORT_SLUGS: Record<Locale, string> = { en: "support", ru: "podderzhka", uk: "pidtrymka", de: "hilfe", es: "ayuda", pt: "ajuda", qa: "support-qa", it: "assistenza", fr: "aide", pl: "pomoc", nl: "hulp", ja: "support", tr: "destek", cs: "podpora", sv: "hjalp", ro: "ajutor", hu: "segitseg", el: "voitheia", id: "bantuan", vi: "ho-tro", da: "hjaelp", nb: "hjelp", fi: "tuki", sk: "podpora", hr: "podrska", bg: "poddrazhka", sr: "podrska", sl: "podpora", lt: "pagalba", lv: "atbalsts", et: "tugi", ms: "sokongan", ar: "daam", fil: "tulong", ca: "ajuda", he: "tmicha", fa: "poshtibani", ur: "madad", hi: "sahayata", mr: "madat", ne: "sahayog", bn: "sohayota", ta: "udavi", te: "sahayam", gu: "madad", kn: "sahaya", ml: "sahayam", th: "chuai-luea", ko: "doummal", pa: "madad", km: "chomnuoy", ky: "jardam", my: "akuanyi", az: "destek", be: "dapamoga", uz: "yordam", kk: "komek", tg: "dastgiri", zh: "bangzhu", zhs: "bangzhu", is: "hjalp", hy: "ajaktsutyun", ka: "mkhardachera", sw: "msaada", sq: "ndihme", af: "hulp", mk: "poddrshka" };
 
 /** Путь поддержки на языке: supportPath("ru") → "/podderzhka". */
 export function supportPath(lang: Locale): string {

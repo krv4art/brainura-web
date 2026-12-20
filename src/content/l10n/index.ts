@@ -78,6 +78,7 @@ import { KA } from "./ka";
 import { SW } from "./sw";
 import { SQ } from "./sq";
 import { AF } from "./af";
+import { MK } from "./mk";
 
 /** Инструменты в браузере — у каждого свой словарь строк по языкам. */
 export type ToolKey = "memory-test" | "reading-speed-test" | "reaction-time-test" | "schulte-table" | "stroop-test";
@@ -179,5 +180,6 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   sw: SW,
   sq: SQ,
   af: AF,
+  mk: MK,
   qa: QA,
 };

@@ -2210,7 +2210,41 @@ const AF: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF };
+const MK: Support = {
+  meta: { title: "Поддршка", description: "Поддршка за Brainura: пишете ни по е-пошта или погледнете ги честите прашања. Откажување претплата, враќање купувања, враќање пари и бришење податоци." },
+  h1: { before: "Со задоволство ќе ви ", accent: "помогнеме" },
+  lead: "Повеќето одговори се подолу. Ако не го најдете својот, пишете ни по е-пошта: одговараме во рок од еден работен ден.",
+  email: { title: "Поддршка по е-пошта", body: "Пишете ни во секое време на адресата подолу: ја читаме секоја порака." },
+  faqTitle: "Најчесто поставувани прашања",
+  items: [
+    {
+      q: "Како да ја откажам претплатата?",
+      a: "Претплатата се управува во App Store (iOS) и во Google Play (Android). На iPhone: Поставки → вашето име → Претплати → Brainura → Откажи претплата. На Android: Google Play → иконата на профилот → Плаќања и претплати → Претплати → Brainura → Откажи претплата. Premium останува активен до крајот на платениот период.",
+    },
+    {
+      q: "Premium е платен, но во апликацијата не работи.",
+      a: `Во Brainura отворете го екранот Premium и допрете „Врати ги купувањата“. Ако тоа не помогне, целосно затворете ја апликацијата и отворете ја повторно. Пак ништо? Пишете на ${SUPPORT_EMAIL} и приложете ја потврдата за купувањето: ќе го решиме во рок од 24 часа.`,
+    },
+    {
+      q: "Може ли да го пренесам напредокот меѓу iPhone и Android?",
+      a: "Засега не. Brainura нема сметки, затоа напредокот останува на уредот на кој е постигнат. Претплатата се купува преку Apple или Google, па купување на едната платформа не се пренесува автоматски на другата.",
+    },
+    {
+      q: "Што се случува со моите податоци кога ќе ја избришам апликацијата?",
+      a: `Со бришењето на апликацијата се брише сè што е зачувано на уредот. Ако сакате да го избришете напредокот без да ја бришете апликацијата, отворете Поставки → „Опасна зона“ → „Ресетирај напредок“. Ако сакате да ги избришете и податоците синхронизирани со нашиот сервер, пишете на ${SUPPORT_EMAIL} со наслов „Data Deletion Request“: ќе ги избришеме во рок од 30 дена. Бидејќи Brainura нема сметки, наведете го вашиот прекар од апликацијата, ако имате: така ќе ги најдеме вашите податоци.`,
+    },
+    {
+      q: "Како да ги добијам парите назад?",
+      a: "За враќање пари за претплати одлучуваат директно Apple и Google: reportaproblem.apple.com (iOS) или play.google.com/store/account (Android). Обично ги враќаат неискористените периоди на наплата. Купувања преку App Store или Google Play не можеме самите да ги вратиме.",
+    },
+    {
+      q: "Дали Brainura е соодветна за постари луѓе или при деменција?",
+      a: "Brainura е апликација за вежбање и забава, а не медицинско помагало. Не е наменета за откривање, лекување или излекување когнитивни нарушувања. Ако ве загрижува меморијата или размислувањето, обратете се кај вашиот матичен лекар.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

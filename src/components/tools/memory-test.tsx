@@ -1009,6 +1009,42 @@ const BG: Strings = {
   note: (m) =>
     `Всеки верен отговор добавя ${m === "grid" ? "още едно поле" : "още една цифра"}. За всяка дължина имате два опита; след две грешки подред тестът приключва. Най-добрият резултат се пази на това устройство.`,
 };
+const MK: Strings = {
+  modes: { digits: "Цифри", backwards: "Цифри наназад", grid: "Редослед на полињата" },
+  modeGroup: "Вид тест",
+  best: "Рекорд:",
+  length: "Должина",
+  lastTry: " · последен обид",
+  unit: (m, n) => `${n} ${m === "grid" ? (n % 10 === 1 && n % 100 !== 11 ? "поле" : "полиња") : (n % 10 === 1 && n % 100 !== 11 ? "цифра" : "цифри")}`,
+  unitWord: (m) => (m === "grid" ? "полиња" : "цифри"),
+  cell: (n) => `Поле ${n}`,
+  typeInOrder: "Внесете ги цифрите по истиот редослед",
+  typeReverse: "Внесете ги цифрите по обратен редослед",
+  check: "Провери",
+  tapInOrder: (d, t) => `Допрете ги полињата по истиот редослед (${d}/${t})`,
+  intro: {
+    grid: "Полињата светнуваат едно по друго. Потоа допрете ги по истиот редослед.",
+    backwards: "Цифрите се појавуваат една по друга. Потоа внесете ги наназад: од 4 7 1 станува 174.",
+    digits: "Цифрите се појавуваат една по друга. Потоа внесете ги по истиот редослед.",
+  },
+  start: "Почни",
+  correct: "Точно!",
+  notQuite: "Речиси",
+  next: (w) => `Следно: ${w}.`,
+  sequenceWas: "Низата беше",
+  cellsOrder: " (полињата се нумерирани одлево надесно, одозгора надолу)",
+  oneMore: (w) => `. Уште еден обид со должина ${w}.`,
+  cont: "Продолжи",
+  yourSpan: "Вашиот обем на меморијата",
+  tryAgain: "Повторно",
+  typical: {
+    digits: "Повеќето возрасни паметат од 6 до 8 цифри по точен редослед.",
+    backwards: "Наназад е потешко: повеќето возрасни успеваат со 4 до 6 цифри.",
+    grid: "Во вакви задачи за редослед повеќето возрасни повторуваат од 5 до 7 полиња.",
+  },
+  note: (m) =>
+    `Секој точен одговор додава ${m === "grid" ? "уште едно поле" : "уште една цифра"}. За секоја должина имате два обида; по две грешки по ред тестот завршува. Најдобриот резултат се чува на овој уред.`,
+};
 
 const TG: Strings = {
   modes: { digits: "Рақамҳо", backwards: "Рақамҳо баръакс", grid: "Тартиби катакҳо" },
@@ -2494,7 +2530,7 @@ const AF: Strings = {
     `Elke regte antwoord voeg ${m === "grid" ? "een blokkie" : "een syfer"} by. Jy kry twee pogings per lengte; twee foute na mekaar beëindig die toets. Jou beste span word net op hierdie toestel gestoor.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF };
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];
