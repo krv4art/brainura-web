@@ -2197,7 +2197,44 @@ const KK: Strings = {
     `Әр дұрыс жауап тағы ${m === "grid" ? "бір ұяшық" : "бір сан"} қосады. Әр ұзындыққа екі әрекет беріледі; қатарынан екі қатеден кейін тест аяқталады. Ең жақсы нәтиже осы құрылғыда сақталады.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+const AF: Strings = {
+  modes: { digits: "Syfers", backwards: "Syfers agteruit", grid: "Blokkies in volgorde" },
+  modeGroup: "Soort toets",
+  best: "Rekord:",
+  length: "Lengte",
+  lastTry: " · laaste poging",
+  unit: (m, n) => `${n} ${m === "grid" ? (n === 1 ? "blokkie" : "blokkies") : (n === 1 ? "syfer" : "syfers")}`,
+  unitWord: (m) => (m === "grid" ? "blokkies" : "syfers"),
+  cell: (n) => `Blokkie ${n}`,
+  typeInOrder: "Tik die syfers in dieselfde volgorde",
+  typeReverse: "Tik die syfers in omgekeerde volgorde",
+  check: "Kontroleer",
+  tapInOrder: (d, t) => `Tik die blokkies in dieselfde volgorde (${d}/${t})`,
+  intro: {
+    grid: "Die blokkies lig een vir een op. Tik hulle daarna in dieselfde volgorde.",
+    backwards: "Die syfers verskyn een vir een. Tik hulle daarna agteruit: 4 7 1 word 174.",
+    digits: "Die syfers verskyn een vir een. Tik hulle daarna in dieselfde volgorde.",
+  },
+  start: "Begin",
+  correct: "Reg!",
+  notQuite: "Amper",
+  next: (w) => `Volgende: ${w}.`,
+  sequenceWas: "Die reeks was",
+  cellsOrder: " (blokkies van links na regs en van bo na onder getel)",
+  oneMore: (w) => `. Nog een poging: ${w}.`,
+  cont: "Gaan voort",
+  yourSpan: "Jou geheuespan",
+  tryAgain: "Probeer weer",
+  typical: {
+    digits: "Die meeste volwassenes onthou 6 tot 8 syfers in die regte volgorde.",
+    backwards: "Agteruit is moeiliker: die meeste volwassenes hanteer 4 tot 6 syfers.",
+    grid: "In sulke reekstake herhaal die meeste volwassenes 5 tot 7 blokkies.",
+  },
+  note: (m) =>
+    `Elke regte antwoord voeg ${m === "grid" ? "een blokkie" : "een syfer"} by. Jy kry twee pogings per lengte; twee foute na mekaar beëindig die toets. Jou beste span word net op hierdie toestel gestoor.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, af: AF};
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

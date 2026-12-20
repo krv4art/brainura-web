@@ -7019,7 +7019,131 @@ const KK: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG };
+// af: 20.12.2026 — 23 speletjies (die leesspeletjies is versteek, soos in die app), 12 bly altyd gratis. Skermskote nog
+// in Engels: daar is nog geen Afrikaanse winkelstel nie (STATUS_af.md).
+const AF: Landing = {
+  meta: {
+    title: "Brainura – Oefen jou brein 5 minute per dag",
+    description:
+      "Oefen jou brein vyf minute per dag: 23 kort breinspeletjies vir geheue, konsentrasie, denkspoed en logika. Meer as 40 tale, 'n daaglikse plan, reekse, geen advertensies.",
+  },
+  badge: "23 breinspeletjies · Geen advertensies",
+  h1: { before: "Oefen jou brein ", nowrap: "5 minute", accent: " per dag", after: "." },
+  lead:
+    "Brainura is 'n versameling kort breinspeletjies wat geheue, konsentrasie, spoed en logika oefen. Speel alleen of daag vriende uit, volg 'n daaglikse plan en kyk hoe jou reeks groei. Geen advertensies nie.",
+  stores: {
+    playTop: "Kry dit op",
+    playName: "Google Play",
+    appleTop: "Laai af in die",
+    appleName: "App Store",
+    chromeTop: "Voeg by Chrome",
+    chromeName: "Chrome-uitbreiding",
+    note: "Gratis om te installeer · 12 speletjies is gratis en bly gratis",
+  },
+  areas: ["Geheue", "Konsentrasie", "Denkspoed", "Logika", "Emosionele intelligensie"],
+  screenshots: {
+    title: "So lyk dit",
+    lead: "'n Blik op die Android-app: daaglikse oefening, die Arena, die speletjiesversameling en belonings.",
+    shots: [
+      { src: "/screenshots/en/1_hero.jpg", caption: "Daaglikse oefening in 5 minute" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "23 speletjies, een vir elke vaardigheid" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "Regstreekse tweestryde met vriende" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "Versamel XP en ontsluit prestasies" },
+    ],
+  },
+  features: {
+    title: "Dit",
+    accent: "kry jy in die app",
+    lead:
+      "Kort speletjies gebaseer op klassieke take uit die kognitiewe sielkunde, gegroepeer volgens die vaardigheid wat hulle oefen: geheue, konsentrasie, denkspoed, logika en emosionele intelligensie.",
+    items: [
+      {
+        icon: "brain",
+        title: "23 breinspeletjies",
+        body:
+          "Stroop-toets, Schulte-tabelle, Breinmatriks, sudoku, Anagramme, Raai die emosie en nog baie meer. Elke speletjie oefen geheue, konsentrasie, spoed, logika of emosionele intelligensie. 12 speletjies is gratis en bly gratis; die res is deel van Premium.",
+      },
+      {
+        icon: "timer",
+        title: "'n Daaglikse plan in vyf minute",
+        body: "Kort sessies, 'n plan vir elke dag en herinneringe wanneer jy dit wil hê. Bou 'n reeks dae op sonder om jou aand op te offer.",
+      },
+      {
+        icon: "users",
+        title: "Tweestryde met vriende",
+        body:
+          "In die Arena se uitdaging van die dag los almal dieselfde taak op; in 'n regstreekse tweestryd speel jy direk teen jou vriende. Beskikbaar op Android.",
+      },
+      {
+        icon: "target",
+        title: "Moeilikheid wat by jou aanpas",
+        body:
+          "Die meeste speletjies het tot 80 vlakke. As dit goed gaan, styg die vlak; as dit sleg gaan, daal dit: uitdagend genoeg om nie vervelig te word nie, maar sonder doodloopstrate.",
+      },
+      {
+        icon: "trophy",
+        title: "Reekse, XP en prestasies",
+        body: "Meer as 100 prestasies, reekse dae en ervaringspunte maak jou volharding sigbaar.",
+      },
+      {
+        icon: "shield",
+        title: "Geen advertensies, meer as 40 tale",
+        body:
+          "Geen advertensies tussen speletjies nie. Die app is in meer as 40 tale beskikbaar, van Engels en Spaans tot Fins, Hindi en Thai.",
+      },
+    ],
+  },
+  faq: {
+    title: "Algemene vrae",
+    lead: "Kort antwoorde. As joune nie hier is nie, kyk na {support}.",
+    supportLink: "die hulpbladsy",
+    items: [
+      {
+        q: "Hoe lank neem dit?",
+        a: "Een sessie neem omtrent vyf minute: kies die speletjie waarvoor jy lus is of volg die daaglikse plan. As jy meer tyd het, kan jy langer speel.",
+      },
+      {
+        q: "Is dit regtig wetenskaplik?",
+        a: "Die speletjies is gebaseer op klassieke take uit die kognitiewe sielkunde: die Stroop-toets, Schulte-tabelle, oefeninge vir reaksietyd en werkgeheue. Brainura is 'n app vir oefening en ontspanning, nie 'n mediese toestel nie, en ons beweer nie dat dit enige siekte diagnoseer, behandel of voorkom nie.",
+      },
+      {
+        q: "Hoeveel kos die app?",
+        a: "Dit is gratis om te installeer. 12 speletjies is gratis en bly gratis. Die res is deel van Premium, 'n intekening wat jy maandeliks of jaarliks kan neem. Die prys verskil van land tot land en word in die winkel gewys (in die VSA byvoorbeeld 5,99 USD per maand of 21,99 USD per jaar).",
+      },
+      {
+        q: "Het ek 'n rekening nodig?",
+        a: "Nee. Geen registrasie nie: maak die app oop en begin. Die meeste speletjies werk sonder internet; die Arena en 'n paar ander funksies het internet nodig.",
+      },
+      {
+        q: "Sinkroniseer my vordering tussen iPhone en Android?",
+        a: "Nog nie. Brainura het nie gebruikersrekeninge nie, dus bly jou vordering op die toestel waarop jy gespeel het. Intekenings word deur Apple of Google gekoop, so 'n aankoop op die een platform word nie outomaties na die ander oorgedra nie.",
+      },
+      {
+        q: "Vir wie is die app?",
+        a: "Vir enigiemand wat 'n kort daaglikse breinoefening wil hê. Die moeilikheid strek van maklik tot baie moeilik: beginners sowel as ervare raaiselliefhebbers vind hul vlak.",
+      },
+      {
+        q: "Wat is die Chrome-uitbreiding?",
+        a: "'n Gratis uitbreiding met 6 speletjies vir kort breinpouses by die werk. Jy installeer dit uit die Chrome Web Store met die knoppie hierbo.",
+      },
+    ],
+  },
+  cta: {
+    title: "Doen vandag jou eerste sessie van vyf minute",
+    body: "Gratis om te installeer. 12 speletjies is gratis en bly gratis.",
+    play: "Kry dit op Google Play",
+    apple: "Laai af in die App Store",
+    chrome: "Voeg die Chrome-uitbreiding by",
+    help: "Hulp nodig? {link}.",
+    helpLink: "Kontak ons",
+  },
+  catalog: {
+    title: "Toetse, speletjies en artikels",
+    lead: "Probeer breinoefening sommer in jou blaaier en kyk hoe dit werk.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, af: AF };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

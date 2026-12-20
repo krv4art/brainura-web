@@ -1020,7 +1020,24 @@ const KK: Strings = {
   challenge: "Бұдан жақсы жасай аласыз ба?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+const AF: Strings = {
+  size: "Kaarte:",
+  pairs: (n) => `${n} ${n === 1 ? "paar" : "pare"}`,
+  moves: (n) => `${n} ${n === 1 ? "beurt" : "beurte"}`,
+  found: (d, t) => `Pare ${d}/${t}`,
+  best: "Rekord:",
+  start: "Begin",
+  result: (m, s) => `${m} ${m === 1 ? "beurt" : "beurte"} · ${s} sek. – speel weer`,
+  hint: "Draai twee kaarte op 'n slag om. Dieselfde prente bly oop, die ander draai weer terug. Onthou waar elke prent was en maak die bord skoon in so min beurte as moontlik.",
+  card: "Kaart",
+  sec: "sek.",
+  name: "Kaartpare",
+  stat: (m, s) => `${m} ${m === 1 ? "beurt" : "beurte"} · ${s} sek.`,
+  share: (m, s) => `Kaartpare: al die pare in ${m} ${m === 1 ? "beurt" : "beurte"} en ${s} sek. 🧠 Kan jy dit beter doen?`,
+  challenge: "Kan jy dit beter doen?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, af: AF};
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
