@@ -2176,7 +2176,41 @@ const SQ: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ };
+const AF: Support = {
+  meta: { title: "Hulp", description: "Hulp met Brainura: skryf vir ons of kry die antwoord in die algemene vrae. Intekening kanselleer, aankope herstel, terugbetaling en data uitvee." },
+  h1: { before: "Ons help ", accent: "graag" },
+  lead: "Die meeste antwoorde kry jy hieronder. As joune nie daar is nie, skryf vir ons: ons antwoord binne een werksdag.",
+  email: { title: "Hulp per e-pos", body: "Skryf na die adres hieronder wanneer dit jou pas: ons lees elke boodskap." },
+  faqTitle: "Algemene vrae",
+  items: [
+    {
+      q: "Hoe kanselleer ek my intekening?",
+      a: "Intekenings word in die App Store (iOS) en Google Play (Android) bestuur. Op 'n iPhone: Instellings → jou naam → Intekeninge → Brainura → Kanselleer intekening. Op Android: Google Play → profielikoon → Betalings en intekeninge → Intekeninge → Brainura → Kanselleer intekening. Premium werk tot aan die einde van die betaalde tydperk.",
+    },
+    {
+      q: "Ek het Premium gekoop, maar dit werk nie in die app nie.",
+      a: `Maak die Premium-skerm in Brainura oop en tik op “Herstel aankope”. As dit nie help nie, maak die app heeltemal toe en maak dit weer oop. Steeds niks? Skryf na ${SUPPORT_EMAIL} en heg die kwitansie aan: ons los dit binne 24 uur op.`,
+    },
+    {
+      q: "Kan ek my vordering tussen iPhone en Android oordra?",
+      a: "Nog nie. Brainura het nie gebruikersrekeninge nie, dus bly jou vordering op die toestel waarop jy gespeel het. Intekenings word deur Apple of Google gekoop, so 'n aankoop op die een platform word nie outomaties na die ander oorgedra nie.",
+    },
+    {
+      q: "Wat gebeur met my data as ek die app uitvee?",
+      a: `As jy die app uitvee, verdwyn alles wat op die toestel gestoor is. As jy jou vordering wil terugstel sonder om die app uit te vee, maak Instellings → “Gevaarsone” → “Stel vordering terug” oop. As jy ook data wat met ons bediener gesinkroniseer is, wil laat uitvee, skryf na ${SUPPORT_EMAIL} met die onderwerp “Data Deletion Request”: ons vee dit binne 30 dae uit. Omdat Brainura nie gebruikersrekeninge het nie, help dit om jou skuilnaam in die app te noem as jy een gekies het: dan kan ons jou data vind.`,
+    },
+    {
+      q: "Hoe kry ek my geld terug?",
+      a: "Apple en Google hanteer terugbetalings vir intekenings: reportaproblem.apple.com (iOS) of play.google.com/store/account (Android). Gewoonlik word ongebruikte betaaltydperke terugbetaal. Aankope in die App Store of Google Play kan ons nie self terugbetaal nie.",
+    },
+    {
+      q: "Is Brainura geskik vir ouer mense of by demensie?",
+      a: "Brainura is 'n app vir oefening en ontspanning, nie 'n mediese toestel nie. Dit is nie bedoel om kognitiewe siektes te diagnoseer, te behandel of te genees nie. As jy bekommerd is oor jou geheue of denke, praat met jou dokter.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

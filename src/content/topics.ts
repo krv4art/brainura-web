@@ -1804,6 +1804,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Hjálpar heilaþjálfun, notum við bara 10% heilans, eru til námsstílar? Vinsælar fullyrðingar bornar saman við gögn.",
     },
   },
+  af: {
+    // 20.12.2026: rubrieke volgens die artikels se hoofsleutelwoorde (werkgeheue, Dunning-Kruger-effek, Pomodoro-tegniek, spoedlees). KP-frekwensies kom nog.
+    memory: {
+      slug: "geheue",
+      name: "Geheue",
+      h1: "Geheue: hoe dit werk en hoe jy dit beter gebruik",
+      title: "Geheue: artikels oor hoe die geheue werk",
+      description: "Werkgeheue, korttermyn- en langtermyngeheue, vergeet en geheuetegnieke, in gewone taal en met navorsing agter elke bewering.",
+    },
+    attention: {
+      slug: "konsentrasie",
+      name: "Aandag en konsentrasie",
+      h1: "Aandag en konsentrasie: wat regtig help",
+      title: "Aandag en konsentrasie: artikels",
+      description: "Hoe aandag werk, waarom multitaak tyd kos en watter konsentrasietegnieke deur navorsing gesteun word.",
+    },
+    thinking: {
+      slug: "hoe-ons-dink",
+      name: "Hoe ons dink",
+      h1: "Hoe ons dink: denkfoute, vuistreëls en intuïsie",
+      title: "Hoe ons dink: kognitiewe sydighede verduidelik",
+      description: "Denkfoute, kognitiewe kortpaaie en intuïsie: wat die sielkunde weet, met klein eksperimente wat jy tuis kan probeer.",
+    },
+    reading: {
+      slug: "lees",
+      name: "Lees en leer",
+      h1: "Lees en leer: spoed, begrip, geheue",
+      title: "Spoedlees, leesbegrip en leer",
+      description: "Werk spoedlees, hoe beweeg die oë langs die reël en hoe leer 'n mens beter, volgens leesnavorsing.",
+    },
+    myths: {
+      slug: "breinmites",
+      name: "Mites oor die brein",
+      h1: "Mites oor die brein: wat navorsing sê",
+      title: "Mites oor die brein teenoor die feite",
+      description: "Help breinoefeninge, gebruik ons net 10% van ons brein, bestaan leerstyle? Gewilde bewerings vergelyk met die data.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

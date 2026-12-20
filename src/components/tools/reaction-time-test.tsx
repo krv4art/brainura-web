@@ -982,7 +982,22 @@ const SQ: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ };
+const AF: Strings = {
+  idle: ["Reaksietyd-toets", "Klik of tik hier (of druk die spasiebalk) om te begin. Wag vir groen en klik dan so vinnig as wat jy kan."],
+  wait: "Wag vir groen…",
+  go: "KLIK!",
+  early: ["Te vroeg!", "Jy het geklik voordat die kleur groen geword het. Klik om die rondte oor te doen."],
+  shown: (a, t) => `Poging ${a} van ${t}. Klik om voort te gaan.`,
+  doneTitle: (avg) => `Gemiddeld ${avg} ms`,
+  doneSub: "Klik om weer te probeer.",
+  bestAvg: "Jou beste gemiddelde:",
+  fastest: "Vinnigste:",
+  slowest: "stadigste:",
+  deviceNote: "Jou toestel voeg sy eie vertraging by. Vergelyk jou tye dus op dieselfde toestel, nie met ander mense s'n nie.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF };
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

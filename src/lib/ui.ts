@@ -4195,6 +4195,70 @@ const SW: Ui = {
   },
 };
 
+const AF: Ui = {
+  nav: { home: "Tuis", features: "Kenmerke", games: "Speletjies", tests: "Toetse", learn: "Artikels", support: "Hulp", download: "Laai af", menu: "Kieslys" },
+  footer: {
+    brainGames: "Breinspeletjies",
+    brainTests: "Breintoetse",
+    learn: "Artikels",
+    privacy: "Privaatheidsbeleid",
+    terms: "Gebruiksvoorwaardes",
+    support: "Hulp",
+    rights: "Alle regte voorbehou.",
+  },
+  faq: "Algemene vrae",
+  sources: "Bronne",
+  tryNext: "Probeer ook",
+  store: { play: "Kry dit op Google Play", appStore: "Laai af in die App Store", chrome: "Voeg by Chrome", note: "Gratis · geen advertensies · geen rekening nodig nie" },
+  article: {
+    team: "Die Brainura-span",
+    minRead: (n) => `${n} min. leestyd`,
+    toc: "In hierdie artikel",
+    takeaways: "Kortliks",
+    updated: "Bygewerk",
+  },
+  blocks: { callout: { tip: "Wenk", note: "Goed om te weet", warning: "Let op" }, myth: "Mite", fact: "Wat navorsing sê" },
+  hub: {
+    homeTitle: "Breinspeletjies en breintoetse",
+    homeLead: "Gratis toetse aanlyn, kort breinspeletjies en toeganklike artikels oor geheue, konsentrasie en lees.",
+    testsTitle: "Gratis breintoetse aanlyn",
+    testsLead: "Kort toetse gebaseer op klassieke take uit die kognitiewe sielkunde: geheuetoets, reaksietyd-toets, Stroop-toets en Schulte-tabel. Sonder registrasie.",
+    gamesTitle: "Breinspeletjies vir volwassenes",
+    gamesLead: "Kort daaglikse breinspeletjies vir geheue, konsentrasie, spoed en logika in die Brainura-app. Party kan jy sommer hier speel, met reëls en wenke.",
+    learnTitle: "Artikels",
+    learnLead: "Toeganklike artikels oor geheue, konsentrasie en lees, met die navorsing agter elke bewering: spoedlees, werkgeheue, Dunning-Kruger en meer.",
+    takeTest: "Doen die toets",
+    read: "Lees",
+    about: "Meer inligting",
+  },
+  game: {
+    free: "Gratis in die app",
+    premium: "Premium-speletjie",
+    howToPlay: (n) => `Hoe om ${n} te speel`,
+    playIn: (n) => `Speel ${n} in Brainura`,
+    playInBody: "Een van 23 kort breinspeletjies, met vlakke wat by jou aanpas. Vyf minute per dag, geen advertensies en geen rekening nodig nie.",
+    playHere: (n) => `Speel ${n} hier aanlyn`,
+  },
+  skills: { Memory: "Geheue", Attention: "Konsentrasie", Speed: "Spoed", Logic: "Logika", Language: "Taal", Emotions: "Emosies" },
+  download: {
+    title: "Vyf minute per dag vir jou brein",
+    body: "Brainura het 23 kort speletjies vir geheue, konsentrasie, spoed en logika, sonder advertensies en sonder groot beloftes.",
+  },
+  promo: {
+    title: "Meer breinoefening in die app",
+    body: "Brainura het 23 kort speletjies vir geheue, konsentrasie, spoed en logika, 'n daaglikse plan en vlakke wat by jou aanpas. 12 speletjies is gratis.",
+  },
+  notFound: { title: "Bladsy nie gevind nie", body: "Die bladsy bestaan nie of is geskuif.", home: "Na die tuisblad" },
+  consent: {
+    text: "Ons gebruik koekies van Google Analytics om te sien watter bladsye nuttig is. Ons gebruik dit nie vir advertensies nie.",
+    accept: "Aanvaar",
+    decline: "Weier",
+    more: "Privaatheidsbeleid",
+    settings: "Koekie-instellings",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -4256,5 +4320,6 @@ export const UI: Record<Locale, Ui> = {
   zh: ZH,
   zhs: ZHS,
   is: IS,
+  af: AF,
   qa: EN,
 };

@@ -2297,7 +2297,42 @@ const SQ: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ };
+const AF: Strings = {
+  title: "Selfskatting: raai eers jou telling",
+  intro: "Tien kort vrae oor logika en algemene kennis. Voordat jy begin, raai hoeveel jy reg sal hê. Aan die einde sien jy die verskil tussen jou skatting en jou telling.",
+  start: "Begin",
+  estimateQ: "Hoeveel van die 10 vrae dink jy sal jy reg antwoord?",
+  estimateHint: "Kies 'n getal. Geen skatting is verkeerd nie.",
+  progress: (i, n) => `Vraag ${i} van ${n}`,
+  resultTitle: "Jou skatting en jou telling",
+  guessed: "Skatting",
+  scored: "Telling",
+  verdict: {
+    over: (d) => `Jou skatting was ${d} ${d === 1 ? "antwoord" : "antwoorde"} hoër as jou telling.`,
+    under: (d) => `Jou skatting was ${d} ${d === 1 ? "antwoord" : "antwoorde"} laer as jou telling.`,
+    close: "Jou skatting was hoogstens een antwoord van jou telling af. Dis 'n akkurate selfskatting.",
+  },
+  why: "Een vasvra sê min oor jou: die effek beskryf 'n gemiddelde van baie mense, en tien vrae is 'n growwe meting. Wat help, is die gewoonte om jou gevoel van sekerheid met 'n uitslag te vergelyk.",
+  review: "Antwoorde",
+  yourAnswer: "Jou antwoord",
+  correct: "reg",
+  again: "Probeer weer",
+  privacy: "Jou antwoorde word nêrens heen gestuur of gestoor nie.",
+  questions: [
+    { q: "'n Notaboek en 'n pen kos saam R110. Die notaboek kos R100 meer as die pen. Hoeveel kos die pen?", options: ["R10", "R5", "R1", "R15"], answer: 1 },
+    { q: "5 drukkers druk 5 bladsye in 5 minute. Hoe lank neem 100 drukkers om 100 bladsye te druk?", options: ["100 minute", "20 minute", "5 minute", "1 minuut"], answer: 2 },
+    { q: "Alge in 'n dam verdubbel elke dag. Op dag 48 bedek hulle die hele dam. Op watter dag het hulle die helfte bedek?", options: ["Dag 24", "Dag 47", "Dag 36", "Dag 46"], answer: 1 },
+    { q: "Watter planeet is die naaste aan die son?", options: ["Venus", "Mars", "Mercurius", "Die aarde"], answer: 2 },
+    { q: "“Alle rose is blomme. Sommige blomme verwelk vinnig. Dus verwelk sommige rose vinnig.” Volg die gevolgtrekking uit die stellings?", options: ["Ja, dit moet waar wees", "Nee, dit volg nie", "Net in die somer", "Ja, as daar baie rose is"], answer: 1 },
+    { q: "Watter getal kom volgende: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Anna se ma het vier kinders: Lente, Somer en Herfs. Wat is die vierde kind se naam?", options: ["Winter", "Anna", "Seisoen", "Dit kan 'n mens nie weet nie"], answer: 1 },
+    { q: "Dis 3:15. Hoe groot is die hoek tussen die uurwyser en die minuutwyser?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "'n Eerlike muntstuk het vyf keer na mekaar op dieselfde kant geval. Wat is die kans dat dit volgende keer weer op daardie kant val?", options: ["Minder as 50%", "Presies 50%", "Meer as 50%", "Omtrent 3%"], answer: 1 },
+    { q: "'n Ligjaar is 'n eenheid van…", options: ["tyd", "afstand", "spoed", "helderheid"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF };
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 
