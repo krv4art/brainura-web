@@ -968,6 +968,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Pomažu li logičke igre, koristimo li samo 10 % mozga, postoje li stilovi učenja? Popularne tvrdnje usporedno s podacima.",
     },
   },
+  sq: {
+    // 20.12.2026: rubrikat sipas fjalëve kryesore të artikujve (kujtesa e punës, efekti Dunning-Kruger, teknika Pomodoro, leximi i shpejtë).
+    memory: {
+      slug: "kujtesa",
+      name: "Kujtesa",
+      h1: "Kujtesa: si funksionon dhe si ta përdorim më mirë",
+      title: "Kujtesa: artikuj për mënyrën si funksionon",
+      description: "Kujtesa e punës, kujtesa afatshkurtër dhe afatgjatë, harresa dhe teknikat e memorizimit — qartë dhe me një studim pas çdo pohimi.",
+    },
+    attention: {
+      slug: "vemendja",
+      name: "Vëmendja dhe përqendrimi",
+      h1: "Vëmendja dhe përqendrimi: çfarë ndihmon vërtet",
+      title: "Vëmendja dhe përqendrimi: artikuj",
+      description: "Si funksionon vëmendja, pse të bësh disa punë njëherësh kushton kohë dhe cilat metoda përqendrimi i mbështesin studimet — nga Pomodoro te testet e vëmendjes.",
+    },
+    thinking: {
+      slug: "si-mendojme",
+      name: "Si mendojmë",
+      h1: "Si mendojmë: shtrembërime, shkurtore mendore dhe intuitë",
+      title: "Si mendojmë: shtrembërimet konjitive",
+      description: "Shtrembërimet konjitive, shkurtoret e të menduarit dhe intuita: çfarë di psikologjia për to, me eksperimente të vogla që mund t'i bëni vetë.",
+    },
+    reading: {
+      slug: "leximi",
+      name: "Leximi dhe të mësuarit",
+      h1: "Leximi dhe të mësuarit: shpejtësia, kuptimi dhe mbajtja mend",
+      title: "Leximi, kuptimi dhe të mësuarit: artikuj",
+      description: "A funksionon leximi i shpejtë, si lëvizin sytë përgjatë rreshtit dhe si të mësoni më me mend — sipas kërkimeve për leximin.",
+    },
+    myths: {
+      slug: "mite-per-trurin",
+      name: "Mite për trurin",
+      h1: "Mite për trurin: çfarë thonë studimet",
+      title: "Mite dhe fakte për trurin",
+      description: "A ndihmojnë lojërat logjike, a e përdorim vetëm 10% të trurit, a ekzistojnë stilet e të mësuarit? Pohimet e njohura përballë të dhënave.",
+    },
+  },
   tg: {
     // 18.12.2026: рубрики как у bg (хотираи корӣ, эффекти Даннинг–Крюгер, усули Помодоро, тезхонӣ).
     memory: {

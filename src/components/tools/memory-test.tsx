@@ -2197,8 +2197,44 @@ const KK: Strings = {
     `Әр дұрыс жауап тағы ${m === "grid" ? "бір ұяшық" : "бір сан"} қосады. Әр ұзындыққа екі әрекет беріледі; қатарынан екі қатеден кейін тест аяқталады. Ең жақсы нәтиже осы құрылғыда сақталады.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+const SQ: Strings = {
+  modes: { digits: "Shifra", backwards: "Shifra mbrapsht", grid: "Radhë katrorësh" },
+  modeGroup: "Mënyra e testit",
+  best: "Rekordi:",
+  length: "Gjatësia",
+  lastTry: " · prova e fundit",
+  unit: (m, n) => `${n} ${m === "grid" ? (n === 1 ? "katror" : "katrorë") : (n === 1 ? "shifër" : "shifra")}`,
+  unitWord: (m) => (m === "grid" ? "katror" : "shifër"),
+  cell: (n) => `Katrori ${n}`,
+  typeInOrder: "Shkruani shifrat në të njëjtën radhë",
+  typeReverse: "Shkruani shifrat në radhë të kundërt",
+  check: "Kontrollo",
+  tapInOrder: (d, t) => `Prekni katrorët në të njëjtën radhë (${d}/${t})`,
+  intro: {
+    grid: "Katrorët ndizen një nga një. Pastaj prekini në të njëjtën radhë.",
+    backwards: "Shifrat shfaqen një nga një. Pastaj shkruajini mbrapsht: nëse shfaqen 4 7 1, shkruani 174.",
+    digits: "Shifrat shfaqen një nga një. Pastaj shkruajini në të njëjtën radhë.",
+  },
+  start: "Fillo",
+  correct: "Saktë!",
+  notQuite: "Pothuajse",
+  next: (w) => `Tjetra: ${w}.`,
+  sequenceWas: "Radha ishte:",
+  cellsOrder: " (katrorët numërohen nga e majta në të djathtë, nga lart poshtë)",
+  oneMore: (w) => `. Keni edhe një provë me këtë gjatësi (${w}).`,
+  cont: "Vazhdo",
+  yourSpan: "Kapaciteti i kujtesës suaj",
+  tryAgain: "Provo përsëri",
+  typical: {
+    digits: "Shumica e të rriturve mbajnë mend 6–8 shifra në radhën e duhur.",
+    backwards: "Mbrapsht është më e vështirë: shumica e të rriturve arrijnë 4–6 shifra.",
+    grid: "Në detyra të tilla me radhë, shumica e të rriturve përsërisin 5–7 katrorë.",
+  },
+  note: (m) =>
+    `Çdo përgjigje e saktë shton ${m === "grid" ? "një katror" : "një shifër"}. Për çdo gjatësi keni dy prova; pas dy gabimeve radhazi testi mbaron. Rezultati më i mirë ruhet në këtë pajisje.`,
+};
 
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, sq: SQ};
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];
   const [mode, setMode] = useState<Mode>("digits");

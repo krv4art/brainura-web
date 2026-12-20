@@ -70,6 +70,7 @@ import { BE } from "./be";
 import { UZ } from "./uz";
 import { KK } from "./kk";
 import { TG } from "./tg";
+import { SQ } from "./sq";
 
 /** Инструменты в браузере — у каждого свой словарь строк по языкам. */
 export type ToolKey = "memory-test" | "reading-speed-test" | "reaction-time-test" | "schulte-table" | "stroop-test";
@@ -163,5 +164,6 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   uz: UZ,
   kk: KK,
   tg: TG,
+  sq: SQ,
   qa: QA,
 };

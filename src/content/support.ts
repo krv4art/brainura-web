@@ -1973,7 +1973,41 @@ const KK: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG };
+const SQ: Support = {
+  meta: { title: "Ndihmë", description: "Ndihma e Brainura: na shkruani me email ose gjeni përgjigjen te pyetjet. Anulimi i abonimit, rikthimi i blerjeve, rimbursimi dhe fshirja e të dhënave." },
+  h1: { before: "Jemi këtu ", accent: "për t'ju ndihmuar" },
+  lead: "Shumica e përgjigjeve janë më poshtë. Nëse nuk e gjeni përgjigjen e pyetjes suaj, na shkruani me email: përgjigjemi brenda një dite pune.",
+  email: { title: "Ndihmë me email", body: "Na shkruani në çdo kohë në adresën më poshtë: e lexojmë çdo mesazh." },
+  faqTitle: "Pyetje të shpeshta",
+  items: [
+    {
+      q: "Si ta anuloj abonimin?",
+      a: "Abonimi menaxhohet përmes App Store (iOS) dhe Google Play (Android). Në iPhone: Cilësimet → emri juaj → Abonimet → Brainura → Anulo abonimin. Në Android: Google Play → ikona e profilit → Pagesat dhe abonimet → Abonimet → Brainura → Anulo abonimin. Premium mbetet aktiv deri në fund të periudhës së paguar.",
+    },
+    {
+      q: "Pagova për Premium, por në aplikacion nuk funksionon.",
+      a: `Hapni ekranin Premium në aplikacionin Brainura dhe prekni «Rikthe blerjet». Nëse nuk ndihmon, mbylleni plotësisht aplikacionin dhe hapeni përsëri. Ende nuk funksionon? Shkruani në ${SUPPORT_EMAIL} dhe bashkëngjitni faturën e blerjes: do ta zgjidhim brenda 24 orësh.`,
+    },
+    {
+      q: "A mund ta kaloj përparimin mes iPhone dhe Android?",
+      a: "Ende jo. Meqë aplikacioni Brainura nuk ka llogari, përparimi mbetet në pajisjen ku u krijua. Abonimi blihet përmes Apple ose Google, prandaj një abonim i blerë në një platformë nuk kalon automatikisht në tjetrën.",
+    },
+    {
+      q: "Çfarë ndodh me të dhënat e mia nëse e fshij aplikacionin?",
+      a: `Fshirja e aplikacionit fshin gjithçka që ruhet në pajisje. Për ta rivendosur përparimin pa e fshirë aplikacionin, hapni Cilësimet → «Zona e rrezikut» → «Rivendos përparimin». Për të fshirë edhe të dhënat e sinkronizuara me serverin tonë, shkruani në ${SUPPORT_EMAIL} me subjektin «Data Deletion Request»: do t'i fshijmë brenda 30 ditëve. Meqë aplikacioni Brainura nuk ka llogari, shënoni pseudonimin tuaj në aplikacion (nëse keni vendosur një): na ndihmon t'i gjejmë të dhënat tuaja.`,
+    },
+    {
+      q: "Si t'i marr paratë mbrapsht?",
+      a: "Rimbursimin e abonimeve e trajtojnë drejtpërdrejt Apple dhe Google: reportaproblem.apple.com (iOS) ose play.google.com/store/account (Android). Zakonisht rimbursojnë periudhat e papërdorura të pagesës. Blerjet e bëra përmes App Store ose Google Play nuk mund t'i rimbursojmë vetë.",
+    },
+    {
+      q: "A është Brainura e përshtatshme për të moshuarit ose në rast demence?",
+      a: "Brainura është aplikacion stërvitjeje dhe argëtimi, jo mjet mjekësor. Nuk është menduar për të zbuluar, trajtuar ose kuruar çrregullime konjitive. Nëse kujtesa ose të menduarit ju shqetësojnë, konsultohuni me mjekun tuaj.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, sq: SQ };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

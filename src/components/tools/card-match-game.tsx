@@ -1020,8 +1020,24 @@ const KK: Strings = {
   challenge: "Бұдан жақсы жасай аласыз ба?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG};
+const SQ: Strings = {
+  size: "Karta:",
+  pairs: (n) => `${n} ${n === 1 ? "çift" : "çifte"}`,
+  moves: (n) => `${n} lëvizje`,
+  found: (d, t) => `Çifte: ${d}/${t}`,
+  best: "Rekordi:",
+  start: "Fillo",
+  result: (m, s) => `${m} lëvizje · ${s} sek. — provoni përsëri`,
+  hint: "Ktheni nga dy karta. Figurat e njëjta mbeten të hapura, të tjerat mbyllen përsëri. Mbani mend ku është secila figurë dhe pastroni tabelën me sa më pak lëvizje.",
+  card: "Karta",
+  sec: "sek.",
+  name: "Çiftet e kartave",
+  stat: (m, s) => `${m} lëvizje · ${s} sek.`,
+  share: (m, s) => `«Çiftet e kartave»: i gjeta të gjitha çiftet në ${m} lëvizje dhe ${s} sekonda 🧠 A mund ta bësh më mirë?`,
+  challenge: "A mund ta bësh më mirë?",
+};
 
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, sq: SQ};
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
   const [sizeKey, setSizeKey] = useState<SizeKey>("m");
