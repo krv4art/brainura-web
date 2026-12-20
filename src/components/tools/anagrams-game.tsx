@@ -434,7 +434,16 @@ const WORDS_SW = [
   "maziwa", "chumvi", "sahani", "kikombe", "bustani", "bahari", "mwalimu", "safari", "upendo", "ukweli",
   "hesabu", "kipaji", "darasa", "maarifa", "juhudi", "makini", "kisiwa", "kiboko", "shamba", "kinanda",
 ];
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE, fa: WORDS_EN, ur: WORDS_EN, hi: WORDS_EN, mr: WORDS_EN, ne: WORDS_EN, bn: WORDS_EN, ta: WORDS_EN, te: WORDS_EN, gu: WORDS_EN, kn: WORDS_EN, ml: WORDS_EN, th: WORDS_EN, ko: WORDS_EN, pa: WORDS_EN, km: WORDS_EN, ky: WORDS_KY, my: WORDS_EN, az: WORDS_AZ, be: WORDS_BE , uz: WORDS_UZ, kk: WORDS_KK, tg: WORDS_TG, zh: WORDS_EN, zhs: WORDS_EN, is: WORDS_IS, hy: WORDS_HY, ka: WORDS_KA, sw: WORDS_SW };
+// Shqip (20.12.2026): nga banka e aplikacionit (`anagram_words_service.dart`, easy + medium); fjalët me anagram të dytë janë hequr atje.
+const WORDS_SQ = [
+  "zemër", "truri", "ëndër", "bukë", "guri", "ujëra", "toka", "dritë", "zëri", "këngë",
+  "valle", "gojë", "paqe", "lule", "darkë", "libri", "mollë", "deti", "mali", "qiell",
+  "ylli", "hëna", "diell", "pyll", "lumë", "vend", "derë", "rrugë", "lojë", "fjalë",
+  "shpresë", "besimi", "respekt", "nderimi", "harmoni", "balancë", "guximi", "pasion", "qëllim", "urtësi",
+  "kuzhinë", "shkencë", "histori", "kulturë", "shoqëri", "modeli", "detyra", "cilësi", "udhëtim", "mësuesi",
+  "fitore", "kërkim", "mirësi", "këndim", "shpirti", "qyteti", "matjet", "analizë", "lidhje", "kujtesë",
+];
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE, fa: WORDS_EN, ur: WORDS_EN, hi: WORDS_EN, mr: WORDS_EN, ne: WORDS_EN, bn: WORDS_EN, ta: WORDS_EN, te: WORDS_EN, gu: WORDS_EN, kn: WORDS_EN, ml: WORDS_EN, th: WORDS_EN, ko: WORDS_EN, pa: WORDS_EN, km: WORDS_EN, ky: WORDS_KY, my: WORDS_EN, az: WORDS_AZ, be: WORDS_BE , uz: WORDS_UZ, kk: WORDS_KK, tg: WORDS_TG, zh: WORDS_EN, zhs: WORDS_EN, is: WORDS_IS, hy: WORDS_HY, ka: WORDS_KA, sw: WORDS_SW, sq: WORDS_SQ };
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -980,7 +989,19 @@ const SW: Strings = {
   sec: "sek",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE, fa: EN, ur: EN, hi: EN, mr: EN, ne: EN, bn: EN, ta: EN, te: EN, gu: EN, kn: EN, ml: EN, th: EN, ko: EN, pa: EN, km: EN, ky: KY, my: EN, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, zh: EN, zhs: EN, is: IS, hy: HY, ka: KA, sw: SW };
+const SQ: Strings = {
+  words: (n) => `${n} fjalë`,
+  best: "Rekordi:",
+  start: "Fillo · 60 sek.",
+  result: (n) => `${n} fjalë në 60 sekonda — provoni përsëri`,
+  skip: "Kapërce",
+  clear: "Fshi",
+  answerWas: (w) => `Fjala ishte: «${w}»`,
+  hint: "Në 60 sekonda formoni sa më shumë fjalë nga shkronjat e përziera. Prekni shkronjat me radhë ose shkruajeni fjalën. Nuk e gjeni? Kapërceni: koha nuk ndalet, mos qëndroni gjatë te një fjalë.",
+  sec: "sek.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE, fa: EN, ur: EN, hi: EN, mr: EN, ne: EN, bn: EN, ta: EN, te: EN, gu: EN, kn: EN, ml: EN, th: EN, ko: EN, pa: EN, km: EN, ky: KY, my: EN, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, zh: EN, zhs: EN, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ };
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

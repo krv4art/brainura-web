@@ -1822,6 +1822,72 @@ const TG: Ui = {
   },
 };
 
+// sq: 20.12.2026 — shqip, «ju». 23 lojëra (lojërat e leximit janë të fshehura në aplikacion: tekstet në shqip nuk janë shkruar), 12 falas.
+const SQ: Ui = {
+  nav: { home: "Kryefaqja", features: "Mundësitë", games: "Lojëra", tests: "Teste", learn: "Artikuj", support: "Ndihmë", download: "Shkarko", menu: "Menyja" },
+  footer: {
+    brainGames: "Lojëra logjike",
+    brainTests: "Teste për trurin",
+    learn: "Artikuj",
+    privacy: "Politika e privatësisë",
+    terms: "Kushtet e përdorimit",
+    support: "Ndihmë",
+    rights: "Të gjitha të drejtat të rezervuara.",
+  },
+  faq: "Pyetje të shpeshta",
+  sources: "Burimet",
+  tryNext: "Provoni edhe këto",
+  store: { play: "Merre në Google Play", appStore: "Shkarko në App Store", chrome: "Shto në Chrome", note: "Falas · pa reklama · pa llogari" },
+  article: {
+    team: "Ekipi i Brainura",
+    minRead: (n) => `${n} min lexim`,
+    toc: "Në këtë artikull",
+    takeaways: "Shkurtimisht",
+    updated: "Përditësuar",
+  },
+  blocks: { callout: { tip: "Këshillë", note: "Mirë ta dini", warning: "Kujdes" }, myth: "Besim i përhapur", fact: "Çfarë thonë studimet" },
+  hub: {
+    homeTitle: "Lojëra logjike dhe teste për trurin",
+    homeLead: "Teste falas online, lojëra të shkurtra logjike dhe artikuj të qartë për kujtesën, vëmendjen dhe leximin.",
+    testsTitle: "Teste falas online për trurin",
+    testsLead: "Teste të shkurtra mbi detyrat klasike të psikologjisë konjitive: reagimi, kujtesa, Stroop dhe tabela Schulte. Pa regjistrim, rekordi mbetet në pajisje.",
+    gamesTitle: "Lojëra logjike për të rritur",
+    gamesLead: "Lojëra të shkurtra ditore për kujtesën, vëmendjen, shpejtësinë dhe logjikën në aplikacionin Brainura. Disa luhen edhe këtu, bashkë me rregullat dhe këshillat.",
+    learnTitle: "Artikuj",
+    learnLead: "Artikuj të qartë për kujtesën, vëmendjen dhe leximin, me një studim pas çdo pohimi: leximi i shpejtë, kujtesa e punës, efekti Dunning-Kruger.",
+    takeTest: "Bëj testin",
+    read: "Lexo",
+    about: "Më shumë",
+  },
+  game: {
+    free: "Falas në aplikacion",
+    premium: "Lojë Premium",
+    howToPlay: (n) => `Si luhet: ${n}`,
+    playIn: (n) => `Luajeni në aplikacionin Brainura: ${n}`,
+    playInBody: "Një nga 23 lojërat e shkurtra, me nivele që përshtaten me ju. Pesë minuta në ditë, pa reklama dhe pa llogari.",
+    playHere: (n) => `${n}: luajeni online këtu`,
+  },
+  skills: { Memory: "Kujtesa", Attention: "Vëmendja", Speed: "Shpejtësia", Logic: "Logjika", Language: "Gjuha", Emotions: "Emocionet" },
+  download: {
+    title: "Pesë minuta në ditë për trurin tuaj",
+    body: "Aplikacioni Brainura ka 23 lojëra të shkurtra për kujtesën, vëmendjen, shpejtësinë dhe logjikën — pa reklama dhe pa premtime të mëdha.",
+  },
+  promo: {
+    title: "Më shumë lojëra logjike në aplikacion",
+    body: "Aplikacioni Brainura ka 23 lojëra të shkurtra për kujtesën, vëmendjen, shpejtësinë dhe logjikën, një plan ditor dhe nivele që përshtaten me ju. 12 lojëra janë falas.",
+  },
+  notFound: { title: "Faqja nuk u gjet", body: "Kjo faqe nuk ekziston ose është zhvendosur.", home: "Kthehu në kryefaqe" },
+  consent: {
+    text: "Përdorim cookies të Google Analytics për të parë cilat faqe janë të dobishme. Nuk i përdorim për reklama.",
+    accept: "Prano",
+    decline: "Refuzo",
+    more: "Politika e privatësisë",
+    settings: "Cilësimet e cookies",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
+
 const SR: Ui = {
   nav: { home: "Почетна", features: "Могућности", games: "Игре", tests: "Тестови", learn: "Чланци", support: "Подршка", download: "Преузми", menu: "Мени" },
   footer: {
@@ -4160,6 +4226,7 @@ export const UI: Record<Locale, Ui> = {
   hy: HY,
   ka: KA,
   sw: SW,
+  sq: SQ,
   sr: SR,
   sl: SL,
   lt: LT,

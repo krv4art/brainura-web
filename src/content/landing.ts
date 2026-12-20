@@ -7614,7 +7614,130 @@ const SW: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW };
+const SQ: Landing = {
+  // 20.12.2026: në shqip aplikacioni ka 23 lojëra (lojërat e leximit janë të fshehura), 12 prej tyre falas.
+  meta: {
+    title: "Brainura — stërvitje e trurit 5 minuta në ditë",
+    description:
+      "Stërvitje e trurit pesë minuta në ditë: 23 lojëra të shkurtra logjike për kujtesën, vëmendjen, shpejtësinë e të menduarit dhe logjikën. Mbi 40 gjuhë, plan ditor, seri, pa reklama.",
+  },
+  badge: "23 lojëra logjike · Pa reklama",
+  h1: { before: "Stërvitni trurin ", nowrap: "5 minuta", accent: " në ditë", after: "." },
+  lead:
+    "Brainura është një koleksion lojërash të shkurtra logjike që zhvillojnë kujtesën, vëmendjen, shpejtësinë dhe logjikën. Luani vetëm ose sfidoni miqtë, ndiqni planin ditor dhe shihni si rritet seria juaj. Pa reklama.",
+  stores: {
+    playTop: "Merre në",
+    playName: "Google Play",
+    appleTop: "Shkarko në",
+    appleName: "App Store",
+    chromeTop: "Shto në Chrome",
+    chromeName: "Shtesa për Chrome",
+    note: "Instalimi është falas · 12 lojëra janë falas dhe do të mbeten falas",
+  },
+  areas: ["Kujtesa", "Vëmendja", "Shpejtësia e të menduarit", "Logjika", "Inteligjenca emocionale"],
+  screenshots: {
+    title: "Si duket",
+    lead: "Një vështrim te aplikacioni për Android: stërvitja e ditës, Arena, katalogu i lojërave dhe shpërblimet.",
+    shots: [
+      { src: "/screenshots/en/1_hero.jpg", caption: "Stërvitja juaj ditore pesë minutëshe" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "Lojëra për çdo aftësi" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "Duele live me miqtë" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "Fitoni XP dhe hapni arritje" },
+    ],
+  },
+  features: {
+    title: "Çfarë ka",
+    accent: "në aplikacion",
+    lead:
+      "Lojëra të shkurtra mbi detyrat klasike të psikologjisë konjitive, të grupuara sipas aftësisë që stërvitin: kujtesa, vëmendja, shpejtësia e të menduarit, logjika dhe inteligjenca emocionale.",
+    items: [
+      {
+        icon: "brain",
+        title: "23 lojëra logjike",
+        body:
+          "Testi Stroop, Tabelat Schulte, Matrica e mendjes, sudoku, anagrame, «Gjej emocionin» dhe shumë të tjera. Çdo lojë stërvit kujtesën, vëmendjen, shpejtësinë, logjikën ose inteligjencën emocionale. 12 lojëra janë falas dhe do të mbeten falas, të tjerat janë pjesë e Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Plan ditor pesë minutësh",
+        body: "Seanca të shkurtra, një plan për çdo ditë dhe rikujtues në orën që zgjidhni. Ndërtoni një seri pa sakrifikuar mbrëmjen.",
+      },
+      {
+        icon: "users",
+        title: "Duele me miqtë",
+        body:
+          "Në «Sfidën e ditës» të Arenës të gjithë zgjidhin të njëjtën detyrë; në duelin live luani drejtpërdrejt kundër miqve. E disponueshme në Android.",
+      },
+      {
+        icon: "target",
+        title: "Vështirësi që përshtatet me ju",
+        body:
+          "Shumica e lojërave kanë deri në 80 nivele. Kur ia dilni, niveli ngjitet; kur jo, zbret: aq e vështirë sa të mos mërziteni, por jo e pamundur.",
+      },
+      {
+        icon: "trophy",
+        title: "Seri, XP dhe arritje",
+        body: "Mbi 100 arritje, seri ditore dhe pikë përvoje e bëjnë të dukshme rregullsinë tuaj.",
+      },
+      {
+        icon: "shield",
+        title: "Pa reklama, mbi 40 gjuhë",
+        body:
+          "Mes lojërave nuk ka reklama. Aplikacioni është në mbi 40 gjuhë, nga anglishtja dhe spanjishtja te finlandishtja, hindishtja dhe tajlandishtja — përfshirë shqipen.",
+      },
+    ],
+  },
+  faq: {
+    title: "Pyetje të shpeshta",
+    lead: "Përgjigje të shkurtra. Nëse diçka mungon, shikoni {support}.",
+    supportLink: "faqen e ndihmës",
+    items: [
+      {
+        q: "Sa kohë merr?",
+        a: "Një seancë zgjat rreth pesë minuta: zgjidhni çdo lojë ose ndiqni planin ditor. Nëse keni dëshirë, luani më shumë.",
+      },
+      {
+        q: "A bazohet vërtet në shkencë?",
+        a: "Lojërat bazohen në detyrat klasike të psikologjisë konjitive: testi Stroop, tabela Schulte, koha e reagimit dhe ushtrimet e kujtesës së punës. Brainura është aplikacion stërvitjeje dhe argëtimi, jo mjet mjekësor; nuk pretendojmë se zbulon, kuron ose parandalon ndonjë sëmundje.",
+      },
+      {
+        q: "Sa kushton aplikacioni?",
+        a: "Instalimi është falas. 12 lojëra janë falas dhe do të mbeten falas. Të tjerat janë pjesë e Premium — abonim mujor ose vjetor në Android. Çmimet varen nga vendi dhe tregohen në dyqan (për shembull, në SHBA 5,99 dollarë në muaj ose 21,99 dollarë në vit). Aplikacioni për iPhone tani për tani është falas.",
+      },
+      {
+        q: "A duhet llogari?",
+        a: "Jo. Nuk ka regjistrim: hapni aplikacionin dhe filloni. Shumica e lojërave punojnë pa internet; Arena dhe disa funksione të tjera kanë nevojë për internet.",
+      },
+      {
+        q: "A sinkronizohet përparimi mes iPhone dhe Android?",
+        a: "Ende jo. Meqë aplikacioni Brainura nuk ka llogari, përparimi mbetet në pajisjen ku u krijua. Abonimi blihet përmes Apple ose Google, prandaj një abonim i blerë në një platformë nuk kalon automatikisht në tjetrën.",
+      },
+      {
+        q: "Për kë është aplikacioni?",
+        a: "Për këdo që kërkon një stërvitje të shkurtër ditore të trurit. Vështirësia shkon nga e lehtë te shumë e vështirë: si fillestarët, ashtu edhe adhuruesit e enigmave do të gjejnë nivelin e tyre.",
+      },
+      {
+        q: "Çfarë është shtesa për Chrome?",
+        a: "Një shtesë falas me 6 lojëra që i jep trurit një pushim të shkurtër gjatë punës. E instaloni nga Chrome Web Store me butonin më lart.",
+      },
+    ],
+  },
+  cta: {
+    title: "Filloni sot seancën tuaj të parë pesë minutëshe",
+    body: "Instalimi është falas. 12 lojëra janë falas dhe do të mbeten falas.",
+    play: "Merre në Google Play",
+    apple: "Shkarko në App Store",
+    chrome: "Shto shtesën për Chrome",
+    help: "Ju duhet ndihmë? {link}.",
+    helpLink: "Na shkruani",
+  },
+  catalog: {
+    title: "Teste, lojëra dhe artikuj",
+    lead: "Provoni stërvitjen e trurit drejt në shfletues dhe shihni si funksionon.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

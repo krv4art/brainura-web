@@ -2262,7 +2262,42 @@ const SW: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW };
+const SQ: Strings = {
+  title: "Provoni veten: fillimisht parashikoni rezultatin",
+  intro: "Dhjetë pyetje të shkurtra logjike dhe kulture të përgjithshme. Para se të filloni, vlerësoni sa prej tyre do t'i përgjigjeni saktë. Në fund do të shihni sa larg ishte vlerësimi nga rezultati.",
+  start: "Fillo",
+  estimateQ: "Sipas jush, sa nga 10 pyetjet do t'i përgjigjeni saktë?",
+  estimateHint: "Zgjidhni një numër. Nuk ka vlerësim të gabuar.",
+  progress: (i, n) => `Pyetja ${i} / ${n}`,
+  resultTitle: "Vlerësimi dhe rezultati juaj",
+  guessed: "Vlerësimi",
+  scored: "Rezultati",
+  verdict: {
+    over: (d) => `Vlerësimi ishte ${d} përgjigje mbi rezultatin.`,
+    under: (d) => `Vlerësimi ishte ${d} përgjigje nën rezultatin.`,
+    close: "Vlerësimi ndryshoi nga rezultati me jo më shumë se një përgjigje. Ky është vetëvlerësim i saktë.",
+  },
+  why: "Një test i vetëm thotë pak për ju: efekti përshkruan mesataren e shumë njerëzve, ndërsa dhjetë pyetje janë një matje e përafërt. E dobishme është zakoni për ta krahasuar ndjesinë e sigurisë me rezultatin.",
+  review: "Përgjigjet",
+  yourAnswer: "Përgjigja juaj",
+  correct: "saktë",
+  again: "Provo përsëri",
+  privacy: "Përgjigjet tuaja nuk dërgohen dhe nuk ruhen askund.",
+  questions: [
+    { q: "Një fletore dhe një laps kushtojnë bashkë 110 lekë. Fletorja kushton 100 lekë më shumë se lapsi. Sa kushton lapsi?", options: ["10 lekë", "5 lekë", "1 lek", "15 lekë"], answer: 1 },
+    { q: "5 printera shtypin 5 faqe në 5 minuta. Për sa minuta do të shtypin 100 printera 100 faqe?", options: ["100 minuta", "20 minuta", "5 minuta", "1 minutë"], answer: 2 },
+    { q: "Algat në një liqen dyfishohen çdo ditë. Ditën e 48-të mbulojnë gjithë liqenin. Cilën ditë mbulonin gjysmën e liqenit?", options: ["Ditën e 24-t", "Ditën e 47-t", "Ditën e 36-t", "Ditën e 46-t"], answer: 1 },
+    { q: "Cili planet është më afër Diellit?", options: ["Venusi", "Marsi", "Merkuri", "Toka"], answer: 2 },
+    { q: "«Të gjitha trëndafilat janë lule. Disa lule vyshken shpejt. Pra, disa trëndafila vyshken shpejt.» A rrjedh ky përfundim nga premisat?", options: ["Po, patjetër", "Jo, nuk rrjedh", "Vetëm në verë", "Po, nëse ka shumë trëndafila"], answer: 1 },
+    { q: "Cili numër vjen në varg: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Nëna e Arbës ka katër fëmijë: Pranverën, Verën dhe Vjeshtën. Si quhet i katërti?", options: ["Dimri", "Arba", "Stina", "Nuk dihet"], answer: 1 },
+    { q: "Ora është 3:15. Sa gradë është këndi midis akrepit të orës dhe atij të minutave?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Një monedhë e drejtë ra pesë herë radhazi «stemë». Sa është gjasa që në hedhjen tjetër të bjerë «stemë»?", options: ["Më pak se 50%", "Saktësisht 50%", "Më shumë se 50%", "Rreth 3%"], answer: 1 },
+    { q: "Viti i dritës është njësi e çfarë?", options: ["kohës", "distancës", "shpejtësisë", "ndriçimit"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ };
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

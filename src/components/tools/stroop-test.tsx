@@ -1533,7 +1533,30 @@ const SW: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW };
+const SQ: Strings = {
+  colors: {
+    red: { label: "E kuqe", hotkey: "k" },
+    green: { label: "Jeshile", hotkey: "j" },
+    blue: { label: "Blu", hotkey: "b" },
+    yellow: { label: "E verdhë", hotkey: "v" },
+  },
+  intro: (n, keys) => [
+    "Në ekran shfaqet emri i një ngjyre, i shkruar me bojë me ngjyrë. Klikoni ",
+    "ngjyrën e bojës",
+    `, jo fjalën. ${n} fjalë — sa më shpejt dhe saktë. Tastiera: ${keys}.`,
+  ],
+  start: "Fillo testin Stroop",
+  effect: "Efekti Stroop juaj",
+  matching: "Përputhen",
+  mismatched: "Nuk përputhen",
+  accuracy: "Saktësia",
+  again: "Provo përsëri",
+  explain: "Efekti Stroop është sa më ngadalë përgjigjeni kur fjala dhe ngjyra e bojës nuk përputhen. Numërohen vetëm përgjigjet e sakta.",
+  smallest: "Efekti juaj më i vogël deri tani:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ };
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
