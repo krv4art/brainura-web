@@ -23,6 +23,7 @@ import urllib.request
 HOST = "brainura.app"
 KEY = "c92dfb39eceb764753a5f8bb42f3ce4a"
 I18N = pathlib.Path(__file__).resolve().parents[1] / "src/lib/i18n.ts"
+UA = "brainura-indexnow/1.0 (+https://brainura.app)"
 
 
 def hosts() -> list[str]:
@@ -36,8 +37,11 @@ def hosts() -> list[str]:
 
 
 def submit(host: str, days: int, all_: bool) -> int:
+    # Свой User-Agent: языки через Worker идут через прокси Cloudflare, а его проверка браузера отдаёт
+    # стандартному «Python-urllib» 403 (error 1010) — 21.12.2026 так упали все 22 таких поддомена.
+    sm = urllib.request.Request(f"https://{host}/sitemap.xml", headers={"User-Agent": UA})
     try:
-        with urllib.request.urlopen(f"https://{host}/sitemap.xml", timeout=30) as f:
+        with urllib.request.urlopen(sm, timeout=30) as f:
             xml = f.read().decode()
     except Exception as e:  # поддомен ещё не поднят — не валим остальные
         print(f"{host}: sitemap недоступен ({e})")
@@ -55,7 +59,7 @@ def submit(host: str, days: int, all_: bool) -> int:
     body = json.dumps({"host": host, "key": KEY,
                        "keyLocation": f"https://{host}/{KEY}.txt", "urlList": urls}).encode()
     req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, method="POST",
-                                 headers={"Content-Type": "application/json; charset=utf-8"})
+                                 headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": UA})
     try:
         with urllib.request.urlopen(req, timeout=30) as f:
             print(f"{host}: IndexNow {f.status}")
