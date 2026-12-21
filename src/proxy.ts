@@ -43,6 +43,13 @@ export function proxy(req: NextRequest) {
     return NextResponse.rewrite(url);
   }
 
+  // Wildcard *.brainura.app (21.12.2026): поддомен без языка сайта (опечатка, старый, ещё не включённый) —
+  // 308 на основной домен, чтобы не отдавать копию английского сайта под чужим хостом.
+  const bareHost = (req.headers.get("host") ?? "").toLowerCase().split(":")[0];
+  if (bareHost.endsWith(".brainura.app") && bareHost !== "www.brainura.app") {
+    return NextResponse.redirect(`https://brainura.app${pathname}${search}`, 308);
+  }
+
   // Основной домен: внутренний путь языка снаружи не отдаём — уводим на поддомен.
   const first = pathname.split("/")[1] ?? "";
   if (first && first !== "en" && isLocale(first) && subdomainLocales().includes(first)) {
