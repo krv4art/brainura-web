@@ -13,9 +13,26 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { absoluteUrl, isLocale, localeFromHost, sectionFromSegment, SECTION_SLUGS, SUPPORT_SLUGS, subdomainLocales, type SectionName } from "@/lib/i18n";
 
+// Языки сверх лимита Vercel (50 доменов на проект, 21.12.2026) приходят через Cloudflare Worker
+// `brainura-lang-edge`: он ходит в Vercel на brainura.app (сертификат есть только там), а исходный хост
+// кладёт в `x-brainura-host`. Берём его, только если это поддомен brainura.app.
+function forwardedHost(req: NextRequest): string | null {
+  const h = (req.headers.get("x-brainura-host") ?? "").toLowerCase().split(":")[0];
+  return /^[a-z0-9-]+\.brainura\.app$/.test(h) ? h : null;
+}
+
 export function proxy(req: NextRequest) {
   const { pathname, search } = req.nextUrl;
-  const lang = localeFromHost(req.headers.get("host"));
+  const fwd = forwardedHost(req);
+  const lang = localeFromHost(fwd ?? req.headers.get("host"));
+  // Переадресация внутри поддомена: при заходе через Worker — на исходный хост, а не на brainura.app.
+  const sameHost = (to: URL) => {
+    if (fwd) {
+      to.protocol = "https:";
+      to.host = fwd;
+    }
+    return to;
+  };
 
   if (lang) {
     const url = req.nextUrl.clone();
@@ -30,14 +47,14 @@ export function proxy(req: NextRequest) {
     } else if (seg === "support" && SUPPORT_SLUGS[lang] !== "support") {
       const to = req.nextUrl.clone();
       to.pathname = "/" + [SUPPORT_SLUGS[lang], ...rest].join("/");
-      return NextResponse.redirect(to, 308);
+      return NextResponse.redirect(sameHost(to), 308);
     } else if (section) {
       inner = "/" + [section, ...rest].join("/");
     } else if ((["tests", "games", "learn", "compare"] as SectionName[]).includes(seg as SectionName) && SECTION_SLUGS[lang][seg as SectionName] !== seg) {
       // Внутреннее имя раздела на языке с другим адресом — на красивый (без дублей страниц).
       const to = req.nextUrl.clone();
       to.pathname = "/" + [SECTION_SLUGS[lang][seg as SectionName], ...rest].join("/");
-      return NextResponse.redirect(to, 308);
+      return NextResponse.redirect(sameHost(to), 308);
     }
     url.pathname = `/${lang}${inner === "/" ? "" : inner}`;
     return NextResponse.rewrite(url);
@@ -45,7 +62,7 @@ export function proxy(req: NextRequest) {
 
   // Wildcard *.brainura.app (21.12.2026): поддомен без языка сайта (опечатка, старый, ещё не включённый) —
   // 308 на основной домен, чтобы не отдавать копию английского сайта под чужим хостом.
-  const bareHost = (req.headers.get("host") ?? "").toLowerCase().split(":")[0];
+  const bareHost = fwd ?? (req.headers.get("host") ?? "").toLowerCase().split(":")[0];
   if (bareHost.endsWith(".brainura.app") && bareHost !== "www.brainura.app") {
     return NextResponse.redirect(`https://brainura.app${pathname}${search}`, 308);
   }
