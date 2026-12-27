@@ -2567,7 +2567,44 @@ const MN: Strings = {
     `Зөв хариулт бүр ${m === "grid" ? "нэг нүд" : "нэг тоо"} нэмнэ. Урт бүрт хоёр оролдлого байна; дараалсан хоёр алдааны дараа тест дуусна. Хамгийн сайн үр дүн энэ төхөөрөмж дээр хадгалагдана.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+const AM: Strings = {
+  modes: { digits: "አሃዞች", backwards: "አሃዞች ወደ ኋላ", grid: "ሳጥኖች በቅደም ተከተል" },
+  modeGroup: "የፈተናው ዓይነት",
+  best: "ክብረ ወሰን፦",
+  length: "ርዝመት",
+  lastTry: " · የመጨረሻ ሙከራ",
+  unit: (m, n) => `${n} ${m === "grid" ? (n === 1 ? "ሳጥን" : "ሳጥኖች") : (n === 1 ? "አሃዝ" : "አሃዞች")}`,
+  unitWord: (m) => (m === "grid" ? "ሳጥኖች" : "አሃዞች"),
+  cell: (n) => `ሳጥን ${n}`,
+  typeInOrder: "አሃዞቹን በዚያው ቅደም ተከተል ያስገቡ",
+  typeReverse: "አሃዞቹን ከመጨረሻው ወደ መጀመሪያው ያስገቡ",
+  check: "ያረጋግጡ",
+  tapInOrder: (d, t) => `ሳጥኖቹን በዚያው ቅደም ተከተል ይንኩ (${d}/${t})`,
+  intro: {
+    grid: "ሳጥኖቹ አንድ በአንድ ይበራሉ። ከዚያ በዚያው ቅደም ተከተል ይንኳቸው።",
+    backwards: "አሃዞቹ አንድ በአንድ ይታያሉ። ከዚያ ወደ ኋላ ያስገቧቸው፦ 4 7 1 ከሆነ 174።",
+    digits: "አሃዞቹ አንድ በአንድ ይታያሉ። ከዚያ በዚያው ቅደም ተከተል ያስገቧቸው።",
+  },
+  start: "ይጀምሩ",
+  correct: "ትክክል!",
+  notQuite: "ለጥቂት ተሳስቷል",
+  next: (w) => `ቀጣዩ፦ ${w}።`,
+  sequenceWas: "ቅደም ተከተሉ ይህ ነበር፦",
+  cellsOrder: " (ሳጥኖቹ ከግራ ወደ ቀኝ እና ከላይ ወደ ታች ይቆጠራሉ)",
+  oneMore: (w) => `። አንድ ተጨማሪ ሙከራ፦ ${w}።`,
+  cont: "ይቀጥሉ",
+  yourSpan: "የማስታወስ አቅምዎ",
+  tryAgain: "እንደገና ይሞክሩ",
+  typical: {
+    digits: "አብዛኞቹ አዋቂዎች ከ6 እስከ 8 አሃዞችን በትክክለኛው ቅደም ተከተል ያስታውሳሉ።",
+    backwards: "ወደ ኋላ መድገም ይከብዳል፦ አብዛኞቹ አዋቂዎች ከ4 እስከ 6 አሃዞችን ይደግማሉ።",
+    grid: "እንዲህ ባለው ፈተና አብዛኞቹ አዋቂዎች ከ5 እስከ 7 ሳጥኖችን ይደግማሉ።",
+  },
+  note: (m) =>
+    `እያንዳንዱ ትክክለኛ መልስ አንድ ${m === "grid" ? "ሳጥን" : "አሃዝ"} ይጨምራል። ለእያንዳንዱ ርዝመት ሁለት ሙከራ አለዎት፤ በተከታታይ ሁለት ጊዜ ከተሳሳቱ ፈተናው ያበቃል። ከፍተኛ ውጤትዎ በዚህ መሣሪያ ላይ ብቻ ይቀመጣል።`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

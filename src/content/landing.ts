@@ -8108,7 +8108,137 @@ const MN: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+// am: 27.12.2026 — амхарский. Лендинг — описание продукта, не SEO-страница. Обращение «እርስዎ», кавычки «…».
+// ⚠️ В приложении амхарского ещё нет: «25 ጨዋታዎች» — нижняя граница (сейчас человек получит английский интерфейс и 28 игр,
+// после локализации — не меньше 25), в FAQ прямо сказано про английский интерфейс. При выходе `am` в приложении — убрать этот
+// вопрос и `store.note` в ui.ts (STATUS_am.md). Скриншоты английские: набора `am` нет.
+const AM: Landing = {
+  meta: {
+    title: "Brainura – በቀን 5 ደቂቃ አእምሮዎን ያሠልጥኑ",
+    description:
+      "በቀን አምስት ደቂቃ አእምሮዎን ያሠልጥኑ፦ ለማስታወስ፣ ለትኩረት፣ ለአስተሳሰብ ፍጥነት እና ለአመክንዮ 25 አጫጭር የአእምሮ ጨዋታዎች። ዕለታዊ ዕቅድ፣ ተከታታይ ቀናት፣ ያለ ማስታወቂያ።",
+  },
+  badge: "25 የአእምሮ ጨዋታዎች · ያለ ማስታወቂያ",
+  h1: { before: "አእምሮዎን በቀን ", nowrap: "5 ደቂቃ", accent: " ያሠልጥኑ", after: "።" },
+  lead:
+    "Brainura ማስታወስን፣ ትኩረትን፣ ፍጥነትን እና አመክንዮን የሚያለማምዱ አጫጭር የአእምሮ ጨዋታዎች ስብስብ ነው። ብቻዎን ይጫወቱ ወይም ጓደኞችዎን ይፈትኑ፣ ዕለታዊ ዕቅዱን ይከተሉ እና ተከታታይ ቀናትዎ ሲያድጉ ይመልከቱ። ማስታወቂያ የለም።",
+  stores: {
+    playTop: "መተግበሪያውን ያግኙ",
+    playName: "Google Play",
+    appleTop: "መተግበሪያውን ያውርዱ",
+    appleName: "App Store",
+    chromeTop: "ወደ Chrome ያክሉ",
+    chromeName: "የChrome ቅጥያ",
+    note: "በነፃ ይጫናል · 12 ጨዋታዎች ሁልጊዜ ነፃ ናቸው",
+  },
+  areas: ["ማስታወስ", "ትኩረት", "የአስተሳሰብ ፍጥነት", "አመክንዮ", "ስሜታዊ ብልህነት"],
+  screenshots: {
+    title: "ይህን ይመስላል",
+    lead: "ከAndroid መተግበሪያው የተወሰዱ ምስሎች፦ ዕለታዊ ልምምድ፣ Arena፣ የጨዋታዎች ስብስብ እና ሽልማቶች።",
+    shots: [
+      { src: "/screenshots/en/1_hero.jpg", caption: "የ5 ደቂቃ ዕለታዊ ልምምድ" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "ለእያንዳንዱ ችሎታ የሚሆን ጨዋታ" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "ከጓደኞች ጋር ቀጥታ ውድድር" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "XP ይሰብስቡ፣ ስኬቶችን ይክፈቱ" },
+    ],
+  },
+  features: {
+    title: "በመተግበሪያው ውስጥ",
+    accent: "የሚያገኙት",
+    lead:
+      "በታወቁ የሥነ ልቦና ሙከራዎች ላይ የተመሠረቱ አጫጭር ጨዋታዎች፣ በሚያለማምዱት ችሎታ ተከፋፍለው፦ ማስታወስ፣ ትኩረት፣ የአስተሳሰብ ፍጥነት፣ አመክንዮ እና ስሜታዊ ብልህነት።",
+    items: [
+      {
+        icon: "brain",
+        title: "25 የአእምሮ ጨዋታዎች",
+        body:
+          "የStroop ፈተና፣ የSchulte ሰንጠረዥ፣ የአእምሮ ማትሪክስ፣ ሱዶኩ፣ ስሜቱን ይገምቱ እና ሌሎች ብዙ። እያንዳንዱ ጨዋታ ማስታወስን፣ ትኩረትን፣ ፍጥነትን፣ አመክንዮን ወይም ስሜታዊ ብልህነትን ያለማምዳል። 12 ጨዋታዎች ሁልጊዜ ነፃ ናቸው፤ ሌሎቹ የPremium አካል ናቸው።",
+      },
+      {
+        icon: "timer",
+        title: "የአምስት ደቂቃ ዕለታዊ ዕቅድ",
+        body: "አጫጭር ልምምዶች፣ ለእያንዳንዱ ቀን ዕቅድ እና በመረጡት ሰዓት ማስታወሻ። ምሽትዎን ሳይሠዉ ተከታታይ ቀናትን ይገንቡ።",
+      },
+      {
+        icon: "users",
+        title: "ከጓደኞች ጋር ውድድር",
+        body:
+          "በArena የዕለቱ ፈተና ሁሉም ሰው አንድ ዓይነት ሥራ ይፈታል፤ በቀጥታ ውድድር ደግሞ ከጓደኛዎ ጋር ፊት ለፊት ይጫወታሉ። በAndroid ላይ ይገኛል።",
+      },
+      {
+        icon: "target",
+        title: "ከእርስዎ ጋር የሚስተካከል ክብደት",
+        body:
+          "አብዛኞቹ ጨዋታዎች እስከ 80 ደረጃዎች አሏቸው። ሲሳካልዎት ደረጃው ይጨምራል፣ ሲከብድዎት ይቀንሳል፤ እንዳይሰለች በቂ ፈታኝ፣ ግን መውጫ የሌለው አይደለም።",
+      },
+      {
+        icon: "trophy",
+        title: "ተከታታይ ቀናት፣ XP እና ስኬቶች",
+        body: "ከ100 በላይ ስኬቶች፣ ተከታታይ ቀናት እና የልምድ ነጥቦች ጽናትዎን በግልጽ ያሳያሉ።",
+      },
+      {
+        icon: "shield",
+        title: "ያለ ማስታወቂያ፣ ያለ ምዝገባ",
+        body:
+          "በጨዋታዎች መካከል ማስታወቂያ የለም፣ መለያ መክፈትም አያስፈልግም። መተግበሪያው ከ40 በላይ በሆኑ ቋንቋዎች ይገኛል፤ አማርኛ ገና አልተካተተም፣ ስለዚህ ለጊዜው በእንግሊዝኛ ይከፈታል።",
+      },
+    ],
+  },
+  faq: {
+    title: "ተደጋግመው የሚጠየቁ ጥያቄዎች",
+    lead: "አጫጭር መልሶች። የእርስዎ ጥያቄ እዚህ ከሌለ {support} ይመልከቱ።",
+    supportLink: "የእርዳታ ገጹን",
+    items: [
+      {
+        q: "ምን ያህል ጊዜ ይወስዳል?",
+        a: "አንድ ልምምድ አምስት ደቂቃ ገደማ ይወስዳል፦ የወደዱትን ጨዋታ ይምረጡ ወይም ዕለታዊ ዕቅዱን ይከተሉ። ተጨማሪ ጊዜ ካለዎት ረዘም ላለ ጊዜ መጫወት ይችላሉ።",
+      },
+      {
+        q: "መተግበሪያው በአማርኛ ነው?",
+        a: "ገና አይደለም። ይህ ድረ ገጽ እና እዚህ ያሉት ፈተናዎች እና ጨዋታዎች በአማርኛ ናቸው፤ መተግበሪያው ግን ለጊዜው በእንግሊዝኛ ይከፈታል። አብዛኞቹ ጨዋታዎች በቁጥሮች፣ በሥዕሎች እና በቅርጾች ስለሚሠሩ ብዙ እንግሊዝኛ አይጠይቁም።",
+      },
+      {
+        q: "በእርግጥ በሳይንስ ላይ የተመሠረተ ነው?",
+        a: "ጨዋታዎቹ በታወቁ የሥነ ልቦና ሙከራዎች ላይ የተመሠረቱ ናቸው፦ የStroop ፈተና፣ የSchulte ሰንጠረዥ፣ የምላሽ ፍጥነት እና የሥራ ትውስታ ልምምዶች። Brainura የልምምድ እና የመዝናኛ መተግበሪያ እንጂ የሕክምና መሣሪያ አይደለም፤ ማንኛውንም ሕመም ይመረምራል፣ ያክማል ወይም ይከላከላል አንልም።",
+      },
+      {
+        q: "ዋጋው ስንት ነው?",
+        a: "መተግበሪያውን መጫን ነፃ ነው። 12 ጨዋታዎች ሁልጊዜ ነፃ ናቸው። ሌሎቹ በወር ወይም በዓመት የሚከፈል የPremium ምዝገባ አካል ናቸው። ዋጋው ከአገር አገር ይለያያል፣ በመደብሩ ውስጥም ይታያል (ለምሳሌ በአሜሪካ በወር 5.99 ዶላር ወይም በዓመት 21.99 ዶላር)።",
+      },
+      {
+        q: "መለያ መክፈት ያስፈልገኛል?",
+        a: "አያስፈልግም። ምዝገባ የለም፦ መተግበሪያውን ይክፈቱ እና ይጀምሩ። አብዛኞቹ ጨዋታዎች ያለ ኢንተርኔት ይሠራሉ፤ Arena እና ጥቂት ሌሎች ክፍሎች ኢንተርኔት ይፈልጋሉ።",
+      },
+      {
+        q: "ውጤቴ በiPhone እና በAndroid መካከል ይመሳሰላል?",
+        a: "ለጊዜው አይመሳሰልም። Brainura የተጠቃሚ መለያ ስለሌለው ውጤትዎ በተጫወቱበት መሣሪያ ላይ ይቀመጣል። የደንበኝነት ምዝገባዎች የሚገዙት በApple ወይም በGoogle በኩል ስለሆነ በአንዱ የተገዛው በራሱ ወደ ሌላው አይተላለፍም።",
+      },
+      {
+        q: "መተግበሪያው ለማን ነው?",
+        a: "በቀን አጭር የአእምሮ ልምምድ ማድረግ ለሚፈልግ ሁሉ። ክብደቱ ከቀላል እስከ በጣም ከባድ ይደርሳል፤ ጀማሪዎችም ሆኑ እንቆቅልሽ ወዳዶች የሚመጥናቸውን ደረጃ ያገኛሉ።",
+      },
+      {
+        q: "የChrome ቅጥያው ምንድን ነው?",
+        a: "በሥራ መካከል ለአጭር የአእምሮ ዕረፍት የሚሆኑ 6 ጨዋታዎች ያሉት ነፃ ቅጥያ ነው። ከላይ ባለው ቁልፍ ከChrome Web Store ይጫኑት።",
+      },
+    ],
+  },
+  cta: {
+    title: "የመጀመሪያውን የአምስት ደቂቃ ልምምድ ዛሬ ይጀምሩ",
+    body: "በነፃ ይጫናል። 12 ጨዋታዎች ሁልጊዜ ነፃ ናቸው።",
+    play: "ከGoogle Play ያግኙ",
+    apple: "ከApp Store ያውርዱ",
+    chrome: "የChrome ቅጥያውን ያክሉ",
+    help: "እርዳታ ይፈልጋሉ? {link}።",
+    helpLink: "ያግኙን",
+  },
+  catalog: {
+    title: "ፈተናዎች፣ ጨዋታዎች እና ጽሑፎች",
+    lead: "የአእምሮ ልምምድን በቀጥታ በአሳሽዎ ይሞክሩ።",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

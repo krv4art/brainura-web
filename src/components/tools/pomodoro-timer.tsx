@@ -1790,7 +1790,33 @@ const MN: Strings = {
   note: "Энэ таб интернэтгүй, бүртгэлгүй ажиллана. Тохиргоо болон өнөөдрийн тоолуур зөвхөн таны хөтөч дээр хадгалагдана.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+const AM: Strings = {
+  phase: { focus: "ትኩረት", short: "አጭር ዕረፍት", long: "ረጅም ዕረፍት" },
+  tab: { focus: "ሥራ", short: "ዕረፍት", long: "ረጅም ዕረፍት" },
+  start: "ይጀምሩ",
+  pause: "ያቁሙ",
+  resume: "ይቀጥሉ",
+  reset: "ዳግም ያስጀምሩ",
+  skip: "ይዝለሉ",
+  settings: "ቅንብሮች",
+  done: "ተጠናቋል",
+  focusMin: "ሥራ፣ ደቂቃ",
+  shortMin: "አጭር ዕረፍት፣ ደቂቃ",
+  longMin: "ረጅም ዕረፍት፣ ደቂቃ",
+  longEvery: "ረጅም ዕረፍት ከስንት ዙር በኋላ",
+  sound: "ሲያበቃ ድምፅ ያሰማ",
+  restore: "ወደ 25 / 5 / 15 ይመልሱ",
+  today: (n) => `የዛሬ ፖሞዶሮዎች፦ ${n}`,
+  cycle: (i, n) => `ፖሞዶሮ ${i} ከ${n}`,
+  ended: {
+    focus: "ፖሞዶሮው አብቅቷል። የዕረፍት ጊዜ ነው።",
+    short: "ዕረፍቱ አብቅቷል። ቀጣዩን ፖሞዶሮ እንጀምር?",
+    long: "ረጅሙ ዕረፍት አብቅቷል። ሲመችዎ አዲስ ዙር ይጀምሩ።",
+  },
+  note: "በዚህ ትር ውስጥ ያለ ኢንተርኔት እና ያለ ምዝገባ ይሠራል። ቅንብሮቹ እና የዛሬው ቆጠራ በአሳሽዎ ውስጥ ብቻ ይቀመጣሉ።",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Cairo, Inter, Manrope, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Hebrew, Noto_Sans_Tamil, Noto_Sans_Telugu, Noto_Sans_Gujarati, Noto_Sans_Kannada, Noto_Sans_Malayalam, Noto_Sans_Thai, Noto_Sans_Gurmukhi, Noto_Sans_Khmer, Noto_Sans_Myanmar, Noto_Sans_Armenian, Noto_Sans_Georgian } from "next/font/google";
+import { Cairo, Inter, Manrope, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Hebrew, Noto_Sans_Tamil, Noto_Sans_Telugu, Noto_Sans_Gujarati, Noto_Sans_Kannada, Noto_Sans_Malayalam, Noto_Sans_Thai, Noto_Sans_Gurmukhi, Noto_Sans_Khmer, Noto_Sans_Myanmar, Noto_Sans_Armenian, Noto_Sans_Georgian, Noto_Sans_Ethiopic } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SiteAnalytics } from "@/components/site-analytics";
 import { SiteHeader } from "@/components/site-header";
@@ -68,6 +68,9 @@ const notoMyanmar = Noto_Sans_Myanmar({ subsets: ["myanmar", "latin"], variable:
 const notoArmenian = Noto_Sans_Armenian({ subsets: ["armenian", "latin"], variable: "--font-armenian", display: "swap", preload: false });
 const notoGeorgian = Noto_Sans_Georgian({ subsets: ["georgian", "latin"], variable: "--font-georgian", display: "swap", preload: false });
 
+// Эфиопское письмо (am, 27.12.2026): в Manrope нет этих букв и знаков «። ፣ ፦» — Noto Sans Ethiopic.
+const notoEthiopic = Noto_Sans_Ethiopic({ subsets: ["ethiopic", "latin"], variable: "--font-ethiopic", display: "swap", preload: false });
+
 // Монгольский (mn, 20.12.2026): Ө ө Ү ү в Manrope есть (fontTools по cyrillic-ext) — свой шрифт не нужен, как в приложении.
 
 /** Шрифт письма языка поверх Manrope: класс next/font и имя CSS-переменной. Нет в таблице — только Manrope. */
@@ -95,6 +98,7 @@ const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>
   tg: { className: inter.variable, cssVar: "--font-inter" },
   hy: { className: notoArmenian.variable, cssVar: "--font-armenian" },
   ka: { className: notoGeorgian.variable, cssVar: "--font-georgian" },
+  am: { className: notoEthiopic.variable, cssVar: "--font-ethiopic" },
 };
 
 export const dynamicParams = false;

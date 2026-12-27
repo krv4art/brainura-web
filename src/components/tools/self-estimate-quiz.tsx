@@ -2402,7 +2402,42 @@ const MN: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+const AM: Strings = {
+  title: "ራስን መገመት፦ ውጤትዎን አስቀድመው ይገምቱ",
+  intro: "ስለ አመክንዮ እና ጠቅላላ እውቀት አሥር አጫጭር ጥያቄዎች። ከመጀመርዎ በፊት ስንቱን በትክክል እንደሚመልሱ ይገምቱ። በመጨረሻ በግምትዎ እና በውጤትዎ መካከል ያለውን ልዩነት ያያሉ።",
+  start: "ይጀምሩ",
+  estimateQ: "ከ10 ጥያቄዎች ስንቱን በትክክል የሚመልሱ ይመስልዎታል?",
+  estimateHint: "አንድ ቁጥር ይምረጡ። የተሳሳተ ግምት የሚባል የለም።",
+  progress: (i, n) => `ጥያቄ ${i} ከ${n}`,
+  resultTitle: "ግምትዎ እና ውጤትዎ",
+  guessed: "ግምት",
+  scored: "ውጤት",
+  verdict: {
+    over: (d) => `ግምትዎ ከውጤትዎ በ${d} ይበልጣል።`,
+    under: (d) => `ግምትዎ ከውጤትዎ በ${d} ያንሳል።`,
+    close: "ግምትዎ ከውጤትዎ ጋር እኩል ነው ወይም በአንድ ብቻ ይለያል። ራስዎን በትክክል ገምተዋል።",
+  },
+  why: "አንድ አጭር ፈተና ስለ እርስዎ ብዙ አይናገርም፦ ተጽእኖው የብዙ ሰዎችን አማካይ የሚገልጽ ነው፣ አሥር ጥያቄም ግምታዊ መለኪያ ነው። የሚጠቅመው የእርግጠኝነት ስሜትን ከውጤት ጋር የማነጻጸር ልማድ ነው።",
+  review: "መልሶች",
+  yourAnswer: "የእርስዎ መልስ",
+  correct: "ትክክለኛው",
+  again: "እንደገና ይሞክሩ",
+  privacy: "መልሶችዎ የትም አይላኩም፣ አይቀመጡምም።",
+  questions: [
+    { q: "ደብተር እና እስክሪብቶ በአንድ ላይ 110 ብር ያወጣሉ። ደብተሩ ከእስክሪብቶው በ100 ብር ይበልጣል። እስክሪብቶው ስንት ብር ነው?", options: ["10 ብር", "5 ብር", "1 ብር", "15 ብር"], answer: 1 },
+    { q: "5 ማተሚያዎች 5 ገጾችን በ5 ደቂቃ ያትማሉ። 100 ማተሚያዎች 100 ገጾችን ለማተም ስንት ደቂቃ ይፈጅባቸዋል?", options: ["100 ደቂቃ", "20 ደቂቃ", "5 ደቂቃ", "1 ደቂቃ"], answer: 2 },
+    { q: "በሐይቅ ላይ ያለ አረም በየቀኑ በእጥፍ ያድጋል። በ48ኛው ቀን ሐይቁን በሙሉ ይሸፍናል። ግማሹን የሸፈነው በስንተኛው ቀን ነው?", options: ["በ24ኛው ቀን", "በ47ኛው ቀን", "በ36ኛው ቀን", "በ46ኛው ቀን"], answer: 1 },
+    { q: "ለፀሐይ በጣም ቅርብ የሆነችው ፕላኔት የትኛዋ ናት?", options: ["ቬነስ", "ማርስ", "ሜርኩሪ", "ምድር"], answer: 2 },
+    { q: "«ጽጌረዳዎች ሁሉ አበቦች ናቸው። አንዳንድ አበቦች ቶሎ ይጠወልጋሉ። ስለዚህ አንዳንድ ጽጌረዳዎች ቶሎ ይጠወልጋሉ።» መደምደሚያው ከተሰጡት ሐሳቦች ይከተላል?", options: ["አዎ፣ የግድ እውነት ነው", "አይ፣ አይከተልም", "በበጋ ብቻ", "አዎ፣ ብዙ ጽጌረዳዎች ካሉ"], answer: 1 },
+    { q: "ቀጣዩ ቁጥር የትኛው ነው፦ 2፣ 6፣ 12፣ 20፣ 30፣ …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "የሰላም እናት አራት ልጆች አሏት፤ ሦስቱ ጠዋት፣ ቀትር እና ምሽት ይባላሉ። የአራተኛዋ ልጅ ስም ማን ነው?", options: ["ሌሊት", "ሰላም", "ቀን", "ማወቅ አይቻልም"], answer: 1 },
+    { q: "የግድግዳ ሰዓት ትንሹ ቆጣሪ 3ን ጥቂት አልፏል፣ ትልቁ ቆጣሪ በትክክል 3 ላይ ነው (3:15)። በሁለቱ ቆጣሪዎች መካከል ያለው ማዕዘን ስንት ነው?", options: ["0°", "7.5°", "15°", "30°"], answer: 1 },
+    { q: "ትክክለኛ ሳንቲም በተከታታይ አምስት ጊዜ በአንድ ዓይነት ገጽ ወደቀ። በሚቀጥለው ጊዜ በዚያው ገጽ የመውደቅ ዕድሉ ስንት ነው?", options: ["ከ50% በታች", "በትክክል 50%", "ከ50% በላይ", "3% ገደማ"], answer: 1 },
+    { q: "የብርሃን ዓመት የምን መለኪያ ነው?", options: ["የጊዜ", "የርቀት", "የፍጥነት", "የብሩህነት"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 
