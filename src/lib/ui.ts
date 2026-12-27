@@ -89,17 +89,17 @@ const EN: Ui = {
     premium: "Premium game",
     howToPlay: (n) => `How to play ${n}`,
     playIn: (n) => `Play ${n} in Brainura`,
-    playInBody: "One of 27 short brain games with levels that adapt as you improve. Five minutes a day, no ads, no account.",
+    playInBody: "One of 28 short brain games with levels that adapt as you improve. Five minutes a day, no ads, no account.",
     playHere: (n) => `Play ${n} online, right here`,
   },
   skills: { Memory: "Memory", Attention: "Attention", Speed: "Speed", Logic: "Logic", Language: "Language", Emotions: "Emotions" },
   download: {
     title: "Five minutes of brain games a day",
-    body: "Brainura has 27 short games for memory, attention, speed and logic, with honest expectations and no ads.",
+    body: "Brainura has 28 short games for memory, attention, speed and logic, with honest expectations and no ads.",
   },
   promo: {
     title: "More brain games in the app",
-    body: "Brainura has 27 short games for memory, attention, speed and logic, a daily plan and levels that adapt to you. 13 games are free.",
+    body: "Brainura has 28 short games for memory, attention, speed and logic, a daily plan and levels that adapt to you. 13 games are free.",
   },
   notFound: { title: "Page not found", body: "This page does not exist or has moved.", home: "Go to the home page" },
   consent: {

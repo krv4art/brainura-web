@@ -48,9 +48,9 @@ const EN: Landing = {
   meta: {
     title: "Brainura — Brain Training in 5 Minutes a Day",
     description:
-      "Train your brain in 5 minutes a day. 27 short games for memory, focus, processing speed and logic. 41 languages, daily plan, streaks, no ads.",
+      "Train your brain in 5 minutes a day. 28 short games for memory, focus, processing speed and logic. 41 languages, daily plan, streaks, no ads.",
   },
-  badge: "27 brain games · No ads",
+  badge: "28 brain games · No ads",
   h1: { before: "Give your brain a ", nowrap: "5-minute", accent: " workout", after: " every day." },
   lead:
     "Brainura is a collection of short brain games for memory, attention, speed and logic. Play solo or challenge a friend, follow a daily plan and watch your streak grow. No ads.",
@@ -69,7 +69,7 @@ const EN: Landing = {
     lead: "A look inside the Android app: your daily workout, the Arena, the game catalog and your rewards.",
     shots: [
       { src: "/screenshots/en/1_hero.jpg", caption: "Your daily 5-minute workout" },
-      { src: "/screenshots/en/2_catalog.jpg", caption: "27 games, one for every skill" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "28 games, one for every skill" },
       { src: "/screenshots/en/3_arena.jpg", caption: "Duel your friends live" },
       { src: "/screenshots/en/4_reward.jpg", caption: "Earn XP, unlock achievements" },
     ],
@@ -82,7 +82,7 @@ const EN: Landing = {
     items: [
       {
         icon: "brain",
-        title: "27 Brain Games",
+        title: "28 Brain Games",
         body:
           "Stroop Test, Schulte Tables, Memory Matrix, Sudoku, Anagrams, Mood Swipe and more. Each one trains memory, attention, speed, logic or emotional intelligence. 13 are free and stay free; the rest are Premium.",
       },
