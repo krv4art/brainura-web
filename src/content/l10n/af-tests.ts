@@ -190,7 +190,7 @@ export const AF_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Oefen jou geheue 'n paar minute per dag",
-      body: "Brainura het geheuespeletjies soos “Kaartpare” en “Breinmatriks” wat saam met jou groei, plus 21 ander kort speletjies vir konsentrasie, spoed en logika. Geen advertensies nie.",
+      body: "Brainura het geheuespeletjies soos “Kaartpare” en “Breinmatriks” wat saam met jou groei, plus 26 ander kort speletjies vir konsentrasie, spoed en logika. Geen advertensies nie.",
     },
     updated: U,
   },
@@ -344,7 +344,7 @@ export const AF_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "'n Betroubare grondslag vir 'n vinnige reaksie is slaap, gereelde oefening en minder afleidings. As jy van so 'n uitdaging hou, het Brainura die speletjie “Refleks” en 22 ander kort speletjies vir geheue, konsentrasie, spoed en logika; die moeilikheid pas by jou aan.",
+            text: "'n Betroubare grondslag vir 'n vinnige reaksie is slaap, gereelde oefening en minder afleidings. As jy van so 'n uitdaging hou, het Brainura die speletjie “Refleks” en 27 ander kort speletjies vir geheue, konsentrasie, spoed en logika; die moeilikheid pas by jou aan.",
           },
         ],
       },
@@ -397,7 +397,7 @@ export const AF_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Oefen jou reaksies elke dag",
-      body: "Brainura het die speletjie “Refleks” en 22 ander kort speletjies vir geheue, konsentrasie en logika. Vyf minute per dag, geen advertensies nie.",
+      body: "Brainura het die speletjie “Refleks” en 27 ander kort speletjies vir geheue, konsentrasie en logika. Vyf minute per dag, geen advertensies nie.",
     },
     updated: U,
   },
@@ -557,7 +557,7 @@ export const AF_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Probeer ook die [Schulte-tabel](/breintoetse/schulte-tabel) vir visuele soektog of die [reaksietyd-toets](/breintoetse/reaksietyd-toets) vir suiwer spoed. In die Brainura-app is “Stroop-toets” een van 23 kort speletjies, met vlakke wat by jou aanpas.",
+            text: "Probeer ook die [Schulte-tabel](/breintoetse/schulte-tabel) vir visuele soektog of die [reaksietyd-toets](/breintoetse/reaksietyd-toets) vir suiwer spoed. In die Brainura-app is “Stroop-toets” een van 28 kort speletjies, met vlakke wat by jou aanpas.",
           },
         ],
       },
@@ -608,7 +608,7 @@ export const AF_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Speel die Stroop-toets elke dag",
-      body: "Die speletjie “Stroop-toets” in Brainura word moeiliker teen jou eie tempo, en 22 ander kort speletjies vir geheue, konsentrasie en logika wag. Geen advertensies nie.",
+      body: "Die speletjie “Stroop-toets” in Brainura word moeiliker teen jou eie tempo, en 27 ander kort speletjies vir geheue, konsentrasie en logika wag. Geen advertensies nie.",
     },
     updated: U,
   },
@@ -797,7 +797,7 @@ export const AF_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Schulte-tabelle elke dag, in jou sak",
-      body: "Die speletjie “Schulte-tabelle” in Brainura groei vlak vir vlak saam met jou, saam met 22 ander kort speletjies vir geheue, konsentrasie en logika. Geen advertensies nie.",
+      body: "Die speletjie “Schulte-tabelle” in Brainura groei vlak vir vlak saam met jou, saam met 27 ander kort speletjies vir geheue, konsentrasie en logika. Geen advertensies nie.",
     },
     updated: U,
   },

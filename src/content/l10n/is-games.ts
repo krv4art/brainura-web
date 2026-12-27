@@ -230,7 +230,7 @@ export const IS_GAMES: LocalizedGame[] = [
         { q: "Hvernig spilar maður paraspil?", a: "Öll spilin liggja með bakhliðina upp. Í hverri umferð snýrðu tveimur: ef þau eru eins tekurðu parið; annars snýrðu þeim aftur við og manst hvar þau lágu. Leiknum lýkur þegar öll pörin eru fundin." },
         { q: "Er paraspil fyrir fullorðna?", a: "Já: það er einföld og skemmtileg leið til að reyna á sjónræna skammtímaminnið og stórar töflur ögra líka reyndum spilurum. Búðu þig undir framfarir í leiknum; loforð um betra minni í daglegu lífi staðfesta rannsóknir ekki." },
         { q: "Hversu mörg spil eru í leiknum?", a: "Í Brainura byrjar leikurinn með 16 spilum (8 pörum) og á hæstu borðunum eru þau 64 (32 pör)." },
-        { q: "Er þetta ókeypis?", a: "Já. Þetta er einn af 12 ókeypis leikjum Brainura, án auglýsinga. Á þessari síðu geturðu líka spilað beint á netinu." },
+        { q: "Er þetta ókeypis?", a: "Já. Þetta er einn af 13 ókeypis leikjum Brainura, án auglýsinga. Á þessari síðu geturðu líka spilað beint á netinu." },
         { q: "Hver er besta aðferðin?", a: "Mundu nokkra staði vel meðan spilin sjást, snúðu nýjum spilum áður en þú giskar og taktu þekkt par strax. Á stórum töflum sigrar aðferð tilviljun." },
       ],
       sources: [SIMONS_2016],
@@ -424,7 +424,7 @@ export const IS_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Hverjar eru reglurnar í sudoku?", a: "9×9 taflan skiptist í níu 3×3 reiti. Í hverri röð, hverjum dálki og hverjum reit á hver tala frá 1 til 9 að standa nákvæmlega einu sinni." },
         { q: "Hvernig leysir maður sudoku hratt?", a: "Fylltu fyrst alla reiti sem hafa einn möguleika og leitaðu svo að földum stökum, tölu fyrir tölu. Minnispunktar spara þér að muna möguleikana og afturkalla-hnappurinn tekur óttann við villur." },
-        { q: "Er til sudoku-app án auglýsinga?", a: "Í Brainura eru engar auglýsingar. Sudoku er ókeypis, eins og 11 aðrir leikir; Premium opnar restina af leikjunum 23." },
+        { q: "Er til sudoku-app án auglýsinga?", a: "Í Brainura eru engar auglýsingar. Sudoku er ókeypis, eins og 12 aðrir leikir; Premium opnar restina af leikjunum 28." },
         { q: "Hvað er skálínu-sudoku?", a: "Afbrigði þar sem auk raða, dálka og reita innihalda líka aðalskálínurnar tvær hverja tölu frá 1 til 9 nákvæmlega einu sinni." },
         { q: "Hefur hvert sudoku lausn?", a: "Já, hver þraut hefur nákvæmlega eina lausn og hana finnurðu með rökhugsun." },
       ],

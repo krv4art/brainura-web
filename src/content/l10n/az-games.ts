@@ -136,7 +136,7 @@ export const AZ_GAMES: LocalizedGame[] = [
         { q: "Sudoku nədir?", a: "Yapon adı ilə tanınan rəqəm tapmacası: 9×9 cədvəli elə doldurmaq lazımdır ki, hər sətirdə, sütunda və 3×3 blokda 1-dən 9-a qədər hər rəqəm bir dəfə olsun. Hesab yoxdur — yalnız məntiq." },
         { q: "Sudoku qaydaları hansılardır?", a: "9×9 cədvəl doqquz 3×3 bloka bölünür. Hər sətirdə, hər sütunda və hər blokda 1-dən 9-a qədər hər rəqəm düz bir dəfə olmalıdır." },
         { q: "Tapmacanı tez necə həll etmək olar?", a: "Əvvəlcə tək namizədli bütün xanaları doldurun, sonra rəqəm-rəqəm gizli təkləri axtarın. Qeydlər namizədləri yadda saxlamaq yükünü götürür, geri qaytarma düyməsi isə səhv qorxusunu." },
-        { q: "Reklamsız sudoku tətbiqi varmı?", a: "Brainura tətbiqində reklam yoxdur. Bu oyun daha 12 oyun kimi pulsuzdur; Premium 27 oyunun qalanını açır." },
+        { q: "Reklamsız sudoku tətbiqi varmı?", a: "Brainura tətbiqində reklam yoxdur. Bu oyun daha 12 oyun kimi pulsuzdur; Premium 28 oyunun qalanını açır." },
         { q: "Diaqonal sudoku nədir?", a: "Sətirlərə, sütunlara və bloklara əlavə olaraq hər iki əsas diaqonalda da 1-dən 9-a qədər hər rəqəmin düz bir dəfə olduğu variant." },
         { q: "Hər tapmacanın bir həlli var?", a: "Bəli, hər tapmacanın düz bir həlli var və o, məntiqlə tapılır." },
       ],

@@ -137,7 +137,7 @@ export const ZHS_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "想从另一个角度看专注力，试试[舒尔特方格](/naoli-ceshi/shuerte-fangge)；想看看自己多能忽略干扰，就做[斯特鲁普测试](/naoli-ceshi/stroop-test)。真正对记忆有帮助的方法，整理在[提高记忆力的方法](/wenzhang/tigao-jiyili)这篇文章里。Brainura App 里还有 22 款简短游戏，从其他角度考考你的大脑。",
+            text: "想从另一个角度看专注力，试试[舒尔特方格](/naoli-ceshi/shuerte-fangge)；想看看自己多能忽略干扰，就做[斯特鲁普测试](/naoli-ceshi/stroop-test)。真正对记忆有帮助的方法，整理在[提高记忆力的方法](/wenzhang/tigao-jiyili)这篇文章里。Brainura App 里还有 25 款简短游戏，从其他角度考考你的大脑。",
           },
         ],
       },
@@ -189,7 +189,7 @@ export const ZHS_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "每天几分钟，训练记忆力",
-      body: "Brainura 有“翻牌配对”“记忆矩阵”等会随你的水平逐关变难的记忆游戏，还有 20 款训练专注力、速度和逻辑的简短游戏。没有广告。",
+      body: "Brainura 有“翻牌配对”“记忆矩阵”等会随你的水平逐关变难的记忆游戏，还有 23 款训练专注力、速度和逻辑的简短游戏。没有广告。",
     },
     updated: U,
   },
@@ -323,7 +323,7 @@ export const ZHS_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "睡好、规律运动、减少干扰，是最靠谱的基本功。如果你喜欢挑战，Brainura 的“**反应力**”游戏和另外 21 款记忆力、专注力、速度和逻辑的简短游戏放在一起，难度会随你的进步调整。",
+            text: "睡好、规律运动、减少干扰，是最靠谱的基本功。如果你喜欢挑战，Brainura 的“**反应力**”游戏和另外 24 款记忆力、专注力、速度和逻辑的简短游戏放在一起，难度会随你的进步调整。",
           },
         ],
       },
@@ -376,7 +376,7 @@ export const ZHS_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "每天练反应",
-      body: "Brainura 有反应游戏“反应力”，还有 21 款训练记忆力、专注力和逻辑的简短益智游戏。每天五分钟，没有广告。",
+      body: "Brainura 有反应游戏“反应力”，还有 24 款训练记忆力、专注力和逻辑的简短益智游戏。每天五分钟，没有广告。",
     },
     updated: U,
   },
@@ -519,7 +519,7 @@ export const ZHS_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "每天练，装进口袋",
-      body: "Brainura 的“舒尔特方格”游戏会随你的水平逐关变难，还有 21 款训练记忆力、专注力和逻辑的简短游戏。没有广告。",
+      body: "Brainura 的“舒尔特方格”游戏会随你的水平逐关变难，还有 24 款训练记忆力、专注力和逻辑的简短游戏。没有广告。",
     },
     updated: U,
   },
@@ -654,7 +654,7 @@ export const ZHS_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "想练视觉搜索，试试[舒尔特方格](/naoli-ceshi/shuerte-fangge)；想测纯粹的速度，试试[反应速度测试](/naoli-ceshi/fanying-sudu-ceshi)。在 Brainura App 里，这个游戏是 22 款简短游戏之一，关卡会随你的进步调整。",
+            text: "想练视觉搜索，试试[舒尔特方格](/naoli-ceshi/shuerte-fangge)；想测纯粹的速度，试试[反应速度测试](/naoli-ceshi/fanying-sudu-ceshi)。在 Brainura App 里，这个游戏是 25 款简短游戏之一，关卡会随你的进步调整。",
           },
         ],
       },
@@ -701,7 +701,7 @@ export const ZHS_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "每天玩斯特鲁普游戏",
-      body: "Brainura 的“斯特鲁普测试”游戏会随你的进步变难，还有 21 款训练记忆力、专注力和逻辑的简短游戏。没有广告。",
+      body: "Brainura 的“斯特鲁普测试”游戏会随你的进步变难，还有 24 款训练记忆力、专注力和逻辑的简短游戏。没有广告。",
     },
     updated: U,
   },

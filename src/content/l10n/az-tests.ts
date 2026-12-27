@@ -200,7 +200,7 @@ export const AZ_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Gündə bir neçə dəqiqə yaddaş məşqi",
-      body: "Brainura tətbiqində sizinlə birlikdə çətinləşən «Cütünü tap» və «Yaddaş matrisi» kimi yaddaş oyunları, həmçinin diqqət, sürət və məntiq üçün daha 25 qısa oyun var. Reklamsız.",
+      body: "Brainura tətbiqində sizinlə birlikdə çətinləşən «Cütünü tap» və «Yaddaş matrisi» kimi yaddaş oyunları, həmçinin diqqət, sürət və məntiq üçün daha 26 qısa oyun var. Reklamsız.",
     },
     updated: U,
   },
@@ -361,7 +361,7 @@ export const AZ_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Vizual axtarış üçün [Şulte cədvəlini](" + P.schulte + "), təmiz sürət üçün [reaksiya testini](" + P.reaction + ") də sınayın. Brainura tətbiqində «Stroop testi» səviyyəsi sizə uyğunlaşan 27 qısa oyundan biridir.",
+            text: "Vizual axtarış üçün [Şulte cədvəlini](" + P.schulte + "), təmiz sürət üçün [reaksiya testini](" + P.reaction + ") də sınayın. Brainura tətbiqində «Stroop testi» səviyyəsi sizə uyğunlaşan 28 qısa oyundan biridir.",
           },
         ],
       },
@@ -412,7 +412,7 @@ export const AZ_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Stroop testini hər gün oynayın",
-      body: "Brainura tətbiqindəki «Stroop testi» oyunu sizinlə birlikdə çətinləşir; yaddaş, diqqət və məntiq üçün daha 26 qısa oyun da sizi gözləyir. Reklamsız.",
+      body: "Brainura tətbiqindəki «Stroop testi» oyunu sizinlə birlikdə çətinləşir; yaddaş, diqqət və məntiq üçün daha 27 qısa oyun da sizi gözləyir. Reklamsız.",
     },
     updated: U,
   },
@@ -566,7 +566,7 @@ export const AZ_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Sürətli reaksiyanın etibarlı əsası yuxu, müntəzəm hərəkət və diqqəti yayındıran şeylərin azlığıdır. Belə çağırışları sevirsinizsə, Brainura tətbiqində «Refleks» oyunu və yaddaş, diqqət, sürət və məntiq üçün daha 26 qısa oyun var; çətinlik sizə uyğunlaşır.",
+            text: "Sürətli reaksiyanın etibarlı əsası yuxu, müntəzəm hərəkət və diqqəti yayındıran şeylərin azlığıdır. Belə çağırışları sevirsinizsə, Brainura tətbiqində «Refleks» oyunu və yaddaş, diqqət, sürət və məntiq üçün daha 27 qısa oyun var; çətinlik sizə uyğunlaşır.",
           },
         ],
       },
@@ -619,7 +619,7 @@ export const AZ_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Reaksiyanızı hər gün məşq etdirin",
-      body: "Brainura tətbiqində «Refleks» oyunu və yaddaş, diqqət və məntiq üçün daha 26 qısa oyun var. Gündə beş dəqiqə, reklamsız.",
+      body: "Brainura tətbiqində «Refleks» oyunu və yaddaş, diqqət və məntiq üçün daha 27 qısa oyun var. Gündə beş dəqiqə, reklamsız.",
     },
     updated: U,
   },
@@ -808,7 +808,7 @@ export const AZ_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Şulte cədvəli hər gün, cibinizdə",
-      body: "Brainura tətbiqindəki «Şulte cədvəli» oyunu səviyyə-səviyyə sizinlə böyüyür; yaddaş, diqqət və məntiq üçün daha 26 qısa oyun da var. Reklamsız.",
+      body: "Brainura tətbiqindəki «Şulte cədvəli» oyunu səviyyə-səviyyə sizinlə böyüyür; yaddaş, diqqət və məntiq üçün daha 27 qısa oyun da var. Reklamsız.",
     },
     updated: U,
   },

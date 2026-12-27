@@ -440,7 +440,7 @@ export const UZ_GAMES: LocalizedGame[] = [
         { q: "Sudoku qoidalari qanday?", a: "To‘qqizta 3×3 kvadratga bo‘lingan 9×9 jadval. Har bir qator, ustun va kvadratda 1 dan 9 gacha har bir raqam aynan bir marta bo‘lishi kerak." },
         { q: "Sudokuni qanday tez yechish mumkin?", a: "Avval bitta nomzodli barcha kataklarni to‘ldiring, keyin raqamma-raqam yashirin yakkalarni qidiring. Belgilar nomzodlarni eslab yurishdan, bekor qilish tugmasi esa xato qilish qo‘rquvidan xalos qiladi." },
         { q: "Yangi boshlovchi sudokuni qanday o‘ynaydi?", a: "Ko‘p raqamlari berilgan oson sudokularni tanlang, raqamma-raqam oldinga yuring va taxmin qilmang. Brainura ilovasining dastlabki darajalarida taymer yo‘q, shuning uchun usullarni shoshmasdan o‘rganasiz." },
-        { q: "Reklamasiz sudoku ilovasi bormi?", a: "Brainura ilovasida reklama yo‘q. Sudoku yana 12 ta o‘yin kabi bepul; Premium esa 27 ta o‘yinning qolganini ochadi." },
+        { q: "Reklamasiz sudoku ilovasi bormi?", a: "Brainura ilovasida reklama yo‘q. Sudoku yana 12 ta o‘yin kabi bepul; Premium esa 28 ta o‘yinning qolganini ochadi." },
         { q: "Diagonal sudoku nima?", a: "Qator, ustun va kvadratlardan tashqari, 1 dan 9 gacha har bir raqam ikki asosiy diagonalda ham aynan bir marta bo‘lishi kerak bo‘lgan variant." },
         { q: "Har bir sudokuning faqat bitta yechimi bormi?", a: "Ha, har bir boshqotirmaning aynan bitta yechimi bor va u mantiq bilan topiladi." },
       ],

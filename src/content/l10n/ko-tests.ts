@@ -137,7 +137,7 @@ export const KO_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "주의력을 다른 각도에서 보려면 [슐테 표](/duneoe-teseuteu/schulte-table)를, 방해를 얼마나 잘 무시하는지 보려면 [스트룹 테스트](/duneoe-teseuteu/stroop-test)를 해 보세요. 기억력에 실제로 도움이 되는 건 [기억력 높이는 방법](/gisa/gieokryeok-nopineun-bangbeop)에 정리했어요. Brainura 앱에는 다른 과제로 머리를 시험해 볼 22개의 짧은 게임이 있어요.",
+            text: "주의력을 다른 각도에서 보려면 [슐테 표](/duneoe-teseuteu/schulte-table)를, 방해를 얼마나 잘 무시하는지 보려면 [스트룹 테스트](/duneoe-teseuteu/stroop-test)를 해 보세요. 기억력에 실제로 도움이 되는 건 [기억력 높이는 방법](/gisa/gieokryeok-nopineun-bangbeop)에 정리했어요. Brainura 앱에는 다른 과제로 머리를 시험해 볼 25개의 짧은 게임이 있어요.",
           },
         ],
       },
@@ -189,7 +189,7 @@ export const KO_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "하루 몇 분, 기억력 훈련",
-      body: "Brainura에는 레벨마다 실력에 맞춰 어려워지는 «카드 매치», «마인드 매트릭스» 같은 기억력 게임과 집중력·속도·논리를 위한 짧은 게임 20개가 더 있어요. 광고 없음.",
+      body: "Brainura에는 레벨마다 실력에 맞춰 어려워지는 «카드 매치», «마인드 매트릭스» 같은 기억력 게임과 집중력·속도·논리를 위한 짧은 게임 23개가 더 있어요. 광고 없음.",
     },
     updated: U,
   },
@@ -326,7 +326,7 @@ export const KO_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "충분한 수면, 규칙적인 운동, 적은 방해가 믿을 만한 기본이에요. 도전을 즐긴다면 Brainura의 **리플렉스** 게임을 해 보세요. 기억력·집중력·속도·논리를 위한 다른 짧은 게임 21개와 함께 있고, 실력이 늘면 난이도도 맞춰 바뀌어요.",
+            text: "충분한 수면, 규칙적인 운동, 적은 방해가 믿을 만한 기본이에요. 도전을 즐긴다면 Brainura의 **리플렉스** 게임을 해 보세요. 기억력·집중력·속도·논리를 위한 다른 짧은 게임 24개와 함께 있고, 실력이 늘면 난이도도 맞춰 바뀌어요.",
           },
         ],
       },
@@ -379,7 +379,7 @@ export const KO_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "매일 반응 훈련",
-      body: "Brainura에는 반응 게임 «리플렉스»와 기억력·집중력·논리를 위한 짧은 두뇌 게임 21개가 더 있어요. 하루 5분, 광고 없음.",
+      body: "Brainura에는 반응 게임 «리플렉스»와 기억력·집중력·논리를 위한 짧은 두뇌 게임 24개가 더 있어요. 하루 5분, 광고 없음.",
     },
     updated: U,
   },
@@ -522,7 +522,7 @@ export const KO_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "매일 주머니 속 훈련",
-      body: "Brainura의 «슐테 표» 게임은 레벨마다 실력에 맞춰 어려워지고, 기억력·집중력·논리를 위한 짧은 게임 21개가 더 있어요. 광고 없음.",
+      body: "Brainura의 «슐테 표» 게임은 레벨마다 실력에 맞춰 어려워지고, 기억력·집중력·논리를 위한 짧은 게임 24개가 더 있어요. 광고 없음.",
     },
     updated: U,
   },
@@ -660,7 +660,7 @@ export const KO_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "시각 탐색은 [슐테 표](/duneoe-teseuteu/schulte-table)로, 순수한 속도는 [반응속도 테스트](/duneoe-teseuteu/baneungsokdo-teseuteu)로 확인해 보세요. Brainura 앱에서 이 게임은 22개 짧은 게임 중 하나이고, 실력이 늘면 레벨도 맞춰 바뀌어요.",
+            text: "시각 탐색은 [슐테 표](/duneoe-teseuteu/schulte-table)로, 순수한 속도는 [반응속도 테스트](/duneoe-teseuteu/baneungsokdo-teseuteu)로 확인해 보세요. Brainura 앱에서 이 게임은 25개 짧은 게임 중 하나이고, 실력이 늘면 레벨도 맞춰 바뀌어요.",
           },
         ],
       },
@@ -707,7 +707,7 @@ export const KO_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "매일 스트룹 게임",
-      body: "Brainura의 «스트룹 테스트» 게임은 실력이 늘수록 어려워지고, 기억력·집중력·논리를 위한 짧은 게임 21개가 더 있어요. 광고 없음.",
+      body: "Brainura의 «스트룹 테스트» 게임은 실력이 늘수록 어려워지고, 기억력·집중력·논리를 위한 짧은 게임 24개가 더 있어요. 광고 없음.",
     },
     updated: U,
   },

@@ -189,7 +189,7 @@ export const IS_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Þjálfaðu minnið í nokkrar mínútur á dag",
-      body: "Í Brainura eru minnisleikir eins og „Paraspil“ og „Minnisgrind“ sem vaxa með þér, auk 21 annars stutts leiks fyrir einbeitingu, hraða og rökhugsun. Engar auglýsingar.",
+      body: "Í Brainura eru minnisleikir eins og „Paraspil“ og „Minnisgrind“ sem vaxa með þér, auk 26 annarra stuttra leikja fyrir einbeitingu, hraða og rökhugsun. Engar auglýsingar.",
     },
     updated: U,
   },
@@ -343,7 +343,7 @@ export const IS_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Áreiðanlegur grunnur að hröðu viðbragði er svefn, regluleg hreyfing og færri truflanir. Ef þér líkar svona áskorun er Brainura með leikinn „Viðbragð“ og 22 aðra stutta leiki fyrir minni, einbeitingu, hraða og rökhugsun; erfiðleikastigið lagar sig að þér.",
+            text: "Áreiðanlegur grunnur að hröðu viðbragði er svefn, regluleg hreyfing og færri truflanir. Ef þér líkar svona áskorun er Brainura með leikinn „Viðbragð“ og 27 aðra stutta leiki fyrir minni, einbeitingu, hraða og rökhugsun; erfiðleikastigið lagar sig að þér.",
           },
         ],
       },
@@ -396,7 +396,7 @@ export const IS_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Þjálfaðu viðbrögðin á hverjum degi",
-      body: "Í Brainura er leikurinn „Viðbragð“ og 22 aðrir stuttir leikir fyrir minni, einbeitingu og rökhugsun. Fimm mínútur á dag, engar auglýsingar.",
+      body: "Í Brainura er leikurinn „Viðbragð“ og 27 aðrir stuttir leikir fyrir minni, einbeitingu og rökhugsun. Fimm mínútur á dag, engar auglýsingar.",
     },
     updated: U,
   },
@@ -556,7 +556,7 @@ export const IS_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Prófaðu líka [Schulte-töfluna](/prof/schulte-tafla) fyrir sjónræna leit eða [viðbragðsprófið](/prof/vidbragdsprof) fyrir hreinan hraða. Í appinu Brainura er „Stroop-próf“ einn af 23 stuttum leikjum, með borðum sem laga sig að þér.",
+            text: "Prófaðu líka [Schulte-töfluna](/prof/schulte-tafla) fyrir sjónræna leit eða [viðbragðsprófið](/prof/vidbragdsprof) fyrir hreinan hraða. Í appinu Brainura er „Stroop-próf“ einn af 28 stuttum leikjum, með borðum sem laga sig að þér.",
           },
         ],
       },
@@ -607,7 +607,7 @@ export const IS_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Spilaðu Stroop-prófið á hverjum degi",
-      body: "Leikurinn „Stroop-próf“ í Brainura þyngist á þínum hraða og 22 aðrir stuttir leikir fyrir minni, einbeitingu og rökhugsun bíða. Engar auglýsingar.",
+      body: "Leikurinn „Stroop-próf“ í Brainura þyngist á þínum hraða og 27 aðrir stuttir leikir fyrir minni, einbeitingu og rökhugsun bíða. Engar auglýsingar.",
     },
     updated: U,
   },
@@ -796,7 +796,7 @@ export const IS_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Schulte-töflur á hverjum degi, í vasanum",
-      body: "Leikurinn „Schulte-töflur“ í Brainura vex með þér borð fyrir borð, ásamt 22 öðrum stuttum leikjum fyrir minni, einbeitingu og rökhugsun. Engar auglýsingar.",
+      body: "Leikurinn „Schulte-töflur“ í Brainura vex með þér borð fyrir borð, ásamt 27 öðrum stuttum leikjum fyrir minni, einbeitingu og rökhugsun. Engar auglýsingar.",
     },
     updated: U,
   },

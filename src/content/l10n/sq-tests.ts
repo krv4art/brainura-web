@@ -200,7 +200,7 @@ export const SQ_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Stërvitje e kujtesës, disa minuta në ditë",
-      body: "Aplikacioni Brainura ka lojëra kujtese si «Çiftet e kartave» dhe «Matrica e mendjes», që vështirësohen bashkë me ju, si edhe 21 lojëra të tjera të shkurtra për vëmendjen, shpejtësinë dhe logjikën. Pa reklama.",
+      body: "Aplikacioni Brainura ka lojëra kujtese si «Çiftet e kartave» dhe «Matrica e mendjes», që vështirësohen bashkë me ju, si edhe 26 lojëra të tjera të shkurtra për vëmendjen, shpejtësinë dhe logjikën. Pa reklama.",
     },
     updated: U,
   },
@@ -361,7 +361,7 @@ export const SQ_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Provoni edhe [tabelën Schulte](" + P.schulte + ") për kërkimin vizual dhe [testin e reagimit](" + P.reaction + ") për shpejtësinë e pastër. Në aplikacionin Brainura, «Testi Stroop» është një nga 23 lojërat e shkurtra me nivel që përshtatet me ju.",
+            text: "Provoni edhe [tabelën Schulte](" + P.schulte + ") për kërkimin vizual dhe [testin e reagimit](" + P.reaction + ") për shpejtësinë e pastër. Në aplikacionin Brainura, «Testi Stroop» është një nga 28 lojërat e shkurtra me nivel që përshtatet me ju.",
           },
         ],
       },
@@ -412,7 +412,7 @@ export const SQ_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Luajeni testin Stroop çdo ditë",
-      body: "Loja «Testi Stroop» në aplikacionin Brainura vështirësohet bashkë me ju; ju presin edhe 22 lojëra të tjera të shkurtra për kujtesën, vëmendjen dhe logjikën. Pa reklama.",
+      body: "Loja «Testi Stroop» në aplikacionin Brainura vështirësohet bashkë me ju; ju presin edhe 27 lojëra të tjera të shkurtra për kujtesën, vëmendjen dhe logjikën. Pa reklama.",
     },
     updated: U,
   },
@@ -566,7 +566,7 @@ export const SQ_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Baza e sigurt e një reagimi të shpejtë është gjumi, lëvizja e rregullt dhe pak shpërqendrime. Nëse ju pëlqejnë sfida të tilla, aplikacioni Brainura ka lojën «Refleksi» dhe 22 lojëra të tjera të shkurtra për kujtesën, vëmendjen, shpejtësinë dhe logjikën; vështirësia përshtatet me ju.",
+            text: "Baza e sigurt e një reagimi të shpejtë është gjumi, lëvizja e rregullt dhe pak shpërqendrime. Nëse ju pëlqejnë sfida të tilla, aplikacioni Brainura ka lojën «Refleksi» dhe 27 lojëra të tjera të shkurtra për kujtesën, vëmendjen, shpejtësinë dhe logjikën; vështirësia përshtatet me ju.",
           },
         ],
       },
@@ -619,7 +619,7 @@ export const SQ_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Stërvitni reagimin çdo ditë",
-      body: "Aplikacioni Brainura ka lojën «Refleksi» dhe 22 lojëra të tjera të shkurtra për kujtesën, vëmendjen dhe logjikën. Pesë minuta në ditë, pa reklama.",
+      body: "Aplikacioni Brainura ka lojën «Refleksi» dhe 27 lojëra të tjera të shkurtra për kujtesën, vëmendjen dhe logjikën. Pesë minuta në ditë, pa reklama.",
     },
     updated: U,
   },
@@ -808,7 +808,7 @@ export const SQ_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Tabela Schulte çdo ditë, në xhepin tuaj",
-      body: "Loja «Tabelat Schulte» në aplikacionin Brainura rritet bashkë me ju nivel pas niveli; ka edhe 22 lojëra të tjera të shkurtra për kujtesën, vëmendjen dhe logjikën. Pa reklama.",
+      body: "Loja «Tabelat Schulte» në aplikacionin Brainura rritet bashkë me ju nivel pas niveli; ka edhe 27 lojëra të tjera të shkurtra për kujtesën, vëmendjen dhe logjikën. Pa reklama.",
     },
     updated: U,
   },

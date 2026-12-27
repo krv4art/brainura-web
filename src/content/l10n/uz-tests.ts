@@ -137,7 +137,7 @@ export const UZ_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Diqqat uchun [Shulte jadvali](/aqliy-testlar/shulte-jadvali)ni sinab ko‘ring; xalaqitlarga qanday dosh berishingizni [Stroop testi](/aqliy-testlar/stroop-testi) ko‘rsatadi. Xotiraga haqiqatan nima yordam berishi — [xotirani kuchaytirish](/maqolalar/xotirani-kuchaytirish) haqidagi maqolada. Aqlingizni ko‘proq vazifalarda sinamoqchi bo‘lsangiz, Brainura ilovasida 27 ta qisqa o‘yin bor.",
+            text: "Diqqat uchun [Shulte jadvali](/aqliy-testlar/shulte-jadvali)ni sinab ko‘ring; xalaqitlarga qanday dosh berishingizni [Stroop testi](/aqliy-testlar/stroop-testi) ko‘rsatadi. Xotiraga haqiqatan nima yordam berishi — [xotirani kuchaytirish](/maqolalar/xotirani-kuchaytirish) haqidagi maqolada. Aqlingizni ko‘proq vazifalarda sinamoqchi bo‘lsangiz, Brainura ilovasida 28 ta qisqa o‘yin bor.",
           },
         ],
       },
@@ -189,7 +189,7 @@ export const UZ_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Xotirani kuniga bir necha daqiqa mashq qildiring",
-      body: "Brainura ilovasida siz bilan birga o‘sadigan «Juftini top» va «Aql matritsasi» kabi xotira o‘yinlari, shuningdek diqqat, tezlik va mantiq uchun yana 25 ta qisqa o‘yin bor. Reklamasiz.",
+      body: "Brainura ilovasida siz bilan birga o‘sadigan «Juftini top» va «Aql matritsasi» kabi xotira o‘yinlari, shuningdek diqqat, tezlik va mantiq uchun yana 26 ta qisqa o‘yin bor. Reklamasiz.",
     },
     updated: U,
   },
@@ -350,7 +350,7 @@ export const UZ_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Ko‘rish orqali qidirish uchun [Shulte jadvali](/aqliy-testlar/shulte-jadvali)ni, sof tezlik uchun [reaksiya testi](/aqliy-testlar/reaksiya-testi)ni sinab ko‘ring. Brainura ilovasida «Strup testi» o‘yini — darajasi sizga moslashadigan 27 ta qisqa o‘yindan biri; diqqat uchun yana bir test — «Burdon testi».",
+            text: "Ko‘rish orqali qidirish uchun [Shulte jadvali](/aqliy-testlar/shulte-jadvali)ni, sof tezlik uchun [reaksiya testi](/aqliy-testlar/reaksiya-testi)ni sinab ko‘ring. Brainura ilovasida «Strup testi» o‘yini — darajasi sizga moslashadigan 28 ta qisqa o‘yindan biri; diqqat uchun yana bir test — «Burdon testi».",
           },
         ],
       },
@@ -397,7 +397,7 @@ export const UZ_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "«Strup testi»ni har kuni o‘ynang",
-      body: "Brainura ilovasidagi «Strup testi» o‘yini siz bilan birga asta-sekin qiyinlashadi, xotira, diqqat va mantiq uchun yana 26 ta qisqa o‘yin ham kutmoqda. Reklamasiz.",
+      body: "Brainura ilovasidagi «Strup testi» o‘yini siz bilan birga asta-sekin qiyinlashadi, xotira, diqqat va mantiq uchun yana 27 ta qisqa o‘yin ham kutmoqda. Reklamasiz.",
     },
     updated: U,
   },
@@ -557,7 +557,7 @@ export const UZ_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Bunday test bugun qanday holatda ekaningizni ko‘rsatadi, qadringizni emas. Tez javoblarning mustahkam asosi — uyqu, muntazam jismoniy faollik va kamroq chalg‘ish. Bunday sinovlar sizga yoqsa, Brainura «Refleks» o‘yini va xotira, diqqat, tezlik va mantiq uchun yana 26 ta qisqa o‘yinni taklif qiladi; qiyinlik sizga moslashadi.",
+            text: "Bunday test bugun qanday holatda ekaningizni ko‘rsatadi, qadringizni emas. Tez javoblarning mustahkam asosi — uyqu, muntazam jismoniy faollik va kamroq chalg‘ish. Bunday sinovlar sizga yoqsa, Brainura «Refleks» o‘yini va xotira, diqqat, tezlik va mantiq uchun yana 27 ta qisqa o‘yinni taklif qiladi; qiyinlik sizga moslashadi.",
           },
         ],
       },
@@ -610,7 +610,7 @@ export const UZ_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Reaksiyani har kuni mashq qildiring",
-      body: "Brainura ilovasida «Refleks» o‘yini va xotira, diqqat va mantiq uchun yana 26 ta qisqa o‘yin kutmoqda. Kuniga besh daqiqa, reklamasiz.",
+      body: "Brainura ilovasida «Refleks» o‘yini va xotira, diqqat va mantiq uchun yana 27 ta qisqa o‘yin kutmoqda. Kuniga besh daqiqa, reklamasiz.",
     },
     updated: U,
   },
@@ -799,7 +799,7 @@ export const UZ_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Shulte jadvali har kuni cho‘ntagingizda",
-      body: "Brainura ilovasidagi «Shulte jadvali» o‘yini siz bilan birga darajama-daraja o‘sadi, yonida esa xotira, diqqat va mantiq uchun yana 26 ta qisqa o‘yin bor. Reklamasiz.",
+      body: "Brainura ilovasidagi «Shulte jadvali» o‘yini siz bilan birga darajama-daraja o‘sadi, yonida esa xotira, diqqat va mantiq uchun yana 27 ta qisqa o‘yin bor. Reklamasiz.",
     },
     updated: U,
   },

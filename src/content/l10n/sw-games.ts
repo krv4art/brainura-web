@@ -138,7 +138,7 @@ export const SW_GAMES: LocalizedGame[] = [
         { q: "Sudoku ni nini?", a: "Ni fumbo la namba linalojulikana kwa jina la Kijapani: unajaza gridi ya 9×9 ili kila safu, safuwima na kisanduku cha 3×3 kiwe na kila namba kutoka 1 hadi 9 mara moja. Hakuna hesabu — mantiki tu." },
         { q: "Sheria za sudoku ni zipi?", a: "Gridi ya 9×9 imegawanywa katika visanduku tisa vya 3×3. Kila safu, safuwima na kisanduku lazima kiwe na kila namba kutoka 1 hadi 9 mara moja tu." },
         { q: "Jinsi ya kucheza sudoku na kuitatua haraka?", a: "Kwanza jaza visanduku vyote vyenye namba moja tu inayowezekana, kisha tafuta pekee zilizofichwa namba kwa namba. Madokezo yanakuondolea mzigo wa kukumbuka namba zinazowezekana, na kitufe cha kutendua kinaondoa hofu ya kukosea." },
-        { q: "Kuna programu ya sudoku bila matangazo?", a: "Programu ya Brainura haina matangazo. Mchezo huu ni bure, kama michezo mingine 12; Premium inafungua michezo iliyobaki kati ya 27." },
+        { q: "Kuna programu ya sudoku bila matangazo?", a: "Programu ya Brainura haina matangazo. Mchezo huu ni bure, kama michezo mingine 12; Premium inafungua michezo iliyobaki kati ya 28." },
         { q: "Sudoku ya mshazari ni nini?", a: "Ni toleo ambalo, pamoja na safu, safuwima na visanduku, mishazari yote miwili mikuu pia ina kila namba kutoka 1 hadi 9 mara moja tu." },
         { q: "Kila fumbo lina jibu moja?", a: "Ndiyo, kila fumbo lina jibu moja tu, na linapatikana kwa mantiki." },
       ],

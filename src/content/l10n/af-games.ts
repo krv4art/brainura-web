@@ -230,7 +230,7 @@ export const AF_GAMES: LocalizedGame[] = [
         { q: "Hoe speel 'n mens Kaartpare?", a: "Al die kaarte lê met die agterkant na bo. In elke beurt draai jy twee om: as hulle dieselfde is, vat jy die paar; andersins draai jy hulle terug en onthou waar hulle gelê het. Die speletjie eindig wanneer al die pare gevind is." },
         { q: "Is so 'n geheuespeletjie vir volwassenes?", a: "Ja: dis 'n eenvoudige en prettige manier om jou visuele korttermyngeheue te toets, en groot borde daag ook ervare spelers uit. Verwag vordering in die speletjie; beloftes van 'n beter geheue in die daaglikse lewe bevestig navorsing nie." },
         { q: "Hoeveel kaarte is daar in die speletjie?", a: "In Brainura begin die speletjie met 16 kaarte (8 pare) en op die hoogste vlakke is daar 64 (32 pare)." },
-        { q: "Is dit gratis?", a: "Ja. Dit is een van Brainura se 12 gratis speletjies, sonder advertensies. Op hierdie bladsy kan jy ook sommer aanlyn speel." },
+        { q: "Is dit gratis?", a: "Ja. Dit is een van Brainura se 13 gratis speletjies, sonder advertensies. Op hierdie bladsy kan jy ook sommer aanlyn speel." },
         { q: "Wat is die beste strategie?", a: "Onthou 'n paar plekke goed terwyl die kaarte sigbaar is, draai nuwe kaarte om voordat jy raai, en vat 'n bekende paar dadelik. Op groot borde wen strategie die toeval." },
       ],
       sources: [SIMONS_2016],
@@ -424,7 +424,7 @@ export const AF_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Wat is die reëls van sudoku?", a: "Die 9×9-rooster is in nege 3×3-blokke verdeel. In elke ry, elke kolom en elke blok moet elke getal van 1 tot 9 presies een keer staan." },
         { q: "Hoe los 'n mens sudoku vinnig op?", a: "Vul eers al die blokkies met een moontlikheid in en soek dan verborge enkelinge, getal vir getal. Notas spaar jou die moeite om moontlikhede te onthou, en die ontdoen-knoppie neem die vrees vir foute weg." },
-        { q: "Is daar 'n sudoku-app sonder advertensies?", a: "Brainura het geen advertensies nie. Sudoku is gratis, net soos 11 ander speletjies; Premium sluit die res van die 23 speletjies oop." },
+        { q: "Is daar 'n sudoku-app sonder advertensies?", a: "Brainura het geen advertensies nie. Sudoku is gratis, net soos 12 ander speletjies; Premium sluit die res van die 28 speletjies oop." },
         { q: "Wat is diagonale sudoku?", a: "'n Variant waarin, behalwe die rye, kolomme en blokke, ook die twee hoofdiagonale elke getal van 1 tot 9 presies een keer bevat." },
         { q: "Het elke sudoku 'n oplossing?", a: "Ja, elke raaisel het presies een oplossing, en dit vind jy met logika." },
       ],

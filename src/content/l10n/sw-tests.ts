@@ -200,7 +200,7 @@ export const SW_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Dakika chache za mazoezi ya kumbukumbu kila siku",
-      body: "Programu ya Brainura ina michezo ya kumbukumbu inayokuwa migumu pamoja nawe, kama «Linganisha Kadi» na «Matriki ya Akili», pamoja na michezo mingine mifupi 25 ya umakini, kasi na mantiki. Bila matangazo.",
+      body: "Programu ya Brainura ina michezo ya kumbukumbu inayokuwa migumu pamoja nawe, kama «Linganisha Kadi» na «Matriki ya Akili», pamoja na michezo mingine mifupi 26 ya umakini, kasi na mantiki. Bila matangazo.",
     },
     updated: U,
   },
@@ -345,7 +345,7 @@ export const SW_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Kwa utafutaji wa kuona jaribu pia [jedwali la Schulte](" + P.schulte + "), na kwa kasi tupu [jaribio la mwitikio](" + P.reaction + "). Katika programu ya Brainura, «Jaribio la Stroop» ni mmoja wa michezo mifupi 27 ambayo kiwango chake kinakufuata.",
+            text: "Kwa utafutaji wa kuona jaribu pia [jedwali la Schulte](" + P.schulte + "), na kwa kasi tupu [jaribio la mwitikio](" + P.reaction + "). Katika programu ya Brainura, «Jaribio la Stroop» ni mmoja wa michezo mifupi 28 ambayo kiwango chake kinakufuata.",
           },
         ],
       },
@@ -396,7 +396,7 @@ export const SW_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Cheza Stroop kila siku",
-      body: "Katika programu ya Brainura, mchezo wa «Jaribio la Stroop» unakuwa mgumu pamoja nawe, na michezo mingine mifupi 26 ya kumbukumbu, umakini na mantiki inakusubiri. Bila matangazo.",
+      body: "Katika programu ya Brainura, mchezo wa «Jaribio la Stroop» unakuwa mgumu pamoja nawe, na michezo mingine mifupi 27 ya kumbukumbu, umakini na mantiki inakusubiri. Bila matangazo.",
     },
     updated: U,
   },
@@ -550,7 +550,7 @@ export const SW_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Msingi wa kuaminika wa mwitikio wa haraka ni usingizi, mazoezi ya mwili ya mara kwa mara na usumbufu mdogo. Kama unapenda changamoto za aina hii, programu ya Brainura ina mchezo wa «Mwitikio» na michezo mingine mifupi 26 ya kumbukumbu, umakini, kasi na mantiki; ugumu unajirekebisha kwako.",
+            text: "Msingi wa kuaminika wa mwitikio wa haraka ni usingizi, mazoezi ya mwili ya mara kwa mara na usumbufu mdogo. Kama unapenda changamoto za aina hii, programu ya Brainura ina mchezo wa «Mwitikio» na michezo mingine mifupi 27 ya kumbukumbu, umakini, kasi na mantiki; ugumu unajirekebisha kwako.",
           },
         ],
       },
@@ -603,7 +603,7 @@ export const SW_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Fanya mazoezi ya mwitikio kila siku",
-      body: "Programu ya Brainura ina mchezo wa «Mwitikio» na michezo mingine mifupi 26 ya kumbukumbu, umakini na mantiki. Dakika tano kwa siku, bila matangazo.",
+      body: "Programu ya Brainura ina mchezo wa «Mwitikio» na michezo mingine mifupi 27 ya kumbukumbu, umakini na mantiki. Dakika tano kwa siku, bila matangazo.",
     },
     updated: U,
   },
@@ -792,7 +792,7 @@ export const SW_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Zoezi hili kila siku, mfukoni mwako",
-      body: "Katika programu ya Brainura, mchezo wa «Jedwali la Schulte» unakua pamoja nawe kiwango kwa kiwango, na kuna michezo mingine mifupi 26 ya kumbukumbu, umakini na mantiki. Bila matangazo.",
+      body: "Katika programu ya Brainura, mchezo wa «Jedwali la Schulte» unakua pamoja nawe kiwango kwa kiwango, na kuna michezo mingine mifupi 27 ya kumbukumbu, umakini na mantiki. Bila matangazo.",
     },
     updated: U,
   },
