@@ -2567,7 +2567,45 @@ const MN: Strings = {
     `Зөв хариулт бүр ${m === "grid" ? "нэг нүд" : "нэг тоо"} нэмнэ. Урт бүрт хоёр оролдлого байна; дараалсан хоёр алдааны дараа тест дуусна. Хамгийн сайн үр дүн энэ төхөөрөмж дээр хадгалагдана.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+// ລາວ (27.12.2026): «ທ່ານ», кнопки — короткий глагол; «ຖອຍຫຼັງ» — обратный порядок (STATUS_lo.md).
+const LO: Strings = {
+  modes: { digits: "ຕົວເລກ", backwards: "ຕົວເລກຖອຍຫຼັງ", grid: "ລຳດັບຊ່ອງ" },
+  modeGroup: "ຮູບແບບການທົດສອບ",
+  best: "ດີທີ່ສຸດ:",
+  length: "ຄວາມຍາວ",
+  lastTry: " · ໂອກາດສຸດທ້າຍ",
+  unit: (m, n) => `${n} ${m === "grid" ? "ຊ່ອງ" : "ຕົວ"}`,
+  unitWord: (m) => (m === "grid" ? "ຊ່ອງ" : "ຕົວ"),
+  cell: (n) => `ຊ່ອງ ${n}`,
+  typeInOrder: "ພິມຕົວເລກຕາມລຳດັບ",
+  typeReverse: "ພິມຕົວເລກຖອຍຫຼັງ",
+  check: "ກວດ",
+  tapInOrder: (d, t) => `ແຕະຊ່ອງຕາມລຳດັບເດີມ (${d}/${t})`,
+  intro: {
+    grid: "ຊ່ອງຈະແຈ້ງຂຶ້ນເທື່ອລະຊ່ອງ. ຈາກນັ້ນໃຫ້ແຕະຕາມລຳດັບເດີມ.",
+    backwards: "ຕົວເລກຈະຂຶ້ນມາເທື່ອລະຕົວ. ຈາກນັ້ນໃຫ້ພິມຖອຍຫຼັງ: 4 7 1 ຕ້ອງພິມວ່າ 174.",
+    digits: "ຕົວເລກຈະຂຶ້ນມາເທື່ອລະຕົວ. ຈາກນັ້ນໃຫ້ພິມຕາມລຳດັບເດີມ.",
+  },
+  start: "ເລີ່ມ",
+  correct: "ຖືກຕ້ອງ!",
+  notQuite: "ຍັງບໍ່ຖືກ",
+  next: (w) => `ຕໍ່ໄປ: ${w}`,
+  sequenceWas: "ລຳດັບທີ່ຖືກແມ່ນ",
+  cellsOrder: " (ນັບຊ່ອງຈາກຊ້າຍໄປຂວາ, ເທິງລົງລຸ່ມ)",
+  oneMore: (w) => ` ລອງອີກເທື່ອໜຶ່ງໃນຄວາມຍາວ ${w}.`,
+  cont: "ໄປຕໍ່",
+  yourSpan: "ຊ່ວງຄວາມຈຳຂອງທ່ານ",
+  tryAgain: "ລອງອີກຄັ້ງ",
+  typical: {
+    digits: "ຜູ້ໃຫຍ່ສ່ວນຫຼາຍຈື່ຕົວເລກຕາມລຳດັບໄດ້ປະມານ 6–8 ຕົວ.",
+    backwards: "ການທວນຕົວເລກຖອຍຫຼັງຍາກກວ່າ: ຜູ້ໃຫຍ່ສ່ວນຫຼາຍເຮັດໄດ້ປະມານ 4–6 ຕົວ.",
+    grid: "ໃນການທົດສອບລຳດັບແບບນີ້ ຜູ້ໃຫຍ່ສ່ວນຫຼາຍຈື່ໄດ້ປະມານ 5–7 ຊ່ອງ.",
+  },
+  note: (m) =>
+    `ຕອບຖືກໜຶ່ງເທື່ອ ລຳດັບຈະຍາວຂຶ້ນອີກໜຶ່ງ${m === "grid" ? "ຊ່ອງ" : "ຕົວ"}. ແຕ່ລະຄວາມຍາວມີສອງໂອກາດ: ຜິດສອງເທື່ອຕິດກັນ ການທົດສອບຈະຈົບ. ຜົນທີ່ດີທີ່ສຸດບັນທຶກໄວ້ໃນອຸປະກອນນີ້.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, lo: LO };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

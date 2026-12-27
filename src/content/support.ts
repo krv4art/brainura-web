@@ -2278,7 +2278,42 @@ const MK: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+// ລາວ (27.12.2026). Лаосского нет ни в приложении, ни в iOS — названия кнопок и пунктов меню даны по-английски, как их видит человек.
+const LO: Support = {
+  meta: { title: "ຊ່ວຍເຫຼືອ", description: "ຝ່າຍຊ່ວຍເຫຼືອ Brainura: ສົ່ງອີເມວຫາພວກເຮົາ ຫຼື ເບິ່ງຄຳຖາມທີ່ພົບເລື້ອຍ: ການຍົກເລີກການສະໝັກໃຊ້, ການກູ້ຄືນການຊື້, ຂໍ້ມູນຂອງທ່ານ ແລະ ການຂໍເງິນຄືນ." },
+  h1: { before: "ພວກເຮົາ", accent: "ພ້ອມຊ່ວຍ" },
+  lead: "ຄຳຕອບສ່ວນຫຼາຍຢູ່ຂ້າງລຸ່ມ. ຖ້າບໍ່ພົບສິ່ງທີ່ຕ້ອງການ ສົ່ງອີເມວຫາພວກເຮົາໄດ້ເລີຍ: ພວກເຮົາຈະຕອບພາຍໃນໜຶ່ງມື້ເຮັດວຽກ.",
+  email: { title: "ຕິດຕໍ່ທາງອີເມວ", body: "ຂຽນມາທີ່ອີເມວຂ້າງລຸ່ມໄດ້ທຸກເວລາ. ພວກເຮົາອ່ານທຸກຂໍ້ຄວາມ." },
+  faqTitle: "ຄຳຖາມທີ່ພົບເລື້ອຍ",
+  items: [
+    {
+      q: "ຍົກເລີກການສະໝັກໃຊ້ໄດ້ແນວໃດ?",
+      a: "ການສະໝັກໃຊ້ຈັດການຜ່ານ App Store (iOS) ແລະ Google Play (Android). ໃນ iPhone: Settings → ຊື່ຂອງທ່ານ → Subscriptions → Brainura → Cancel Subscription. ໃນ Android: Google Play → ຮູບໂປຣໄຟລ໌ → Payments & subscriptions → Subscriptions → Brainura → Cancel subscription. ທ່ານຍັງໃຊ້ Premium ໄດ້ຈົນຈົບໄລຍະທີ່ຈ່າຍແລ້ວ.",
+    },
+    {
+      q: "ຊື້ Premium ແລ້ວ ແຕ່ໃນແອັບຍັງບໍ່ເຮັດວຽກ",
+      a: `ເປີດໜ້າ Premium ໃນແອັບ Brainura ແລ້ວແຕະ “Restore Purchases”. ຖ້າຍັງບໍ່ໄດ້ ໃຫ້ປິດແອັບໃຫ້ສະໜິດແລ້ວເປີດໃໝ່. ຖ້າຍັງບໍ່ໄດ້ອີກ ສົ່ງໃບບິນການຊື້ມາທີ່ ${SUPPORT_EMAIL} ພວກເຮົາຈະກວດສອບພາຍໃນ 24 ຊົ່ວໂມງ.`,
+    },
+    {
+      q: "ຍ້າຍຄວາມຄືບໜ້າລະຫວ່າງ iPhone ກັບ Android ໄດ້ບໍ່?",
+      a: "ຕອນນີ້ຍັງບໍ່ໄດ້. Brainura ບໍ່ມີບັນຊີຜູ້ໃຊ້ ຄວາມຄືບໜ້າຈຶ່ງຢູ່ໃນອຸປະກອນທີ່ທ່ານຫຼິ້ນ. ການສະໝັກໃຊ້ຊື້ຜ່ານ Apple ຫຼື Google ດັ່ງນັ້ນ ການຊື້ໃນລະບົບໜຶ່ງຈະບໍ່ຍ້າຍໄປອີກລະບົບໂດຍອັດຕະໂນມັດ.",
+    },
+    {
+      q: "ຖ້າລຶບແອັບ ຂໍ້ມູນຂອງຂ້ອຍຈະເປັນແນວໃດ?",
+      a: `ເມື່ອລຶບແອັບ ທຸກຢ່າງທີ່ເກັບໄວ້ໃນອຸປະກອນຈະຫາຍໄປ. ຖ້າຢາກເກັບແອັບໄວ້ແຕ່ລ້າງພຽງຄວາມຄືບໜ້າ: Settings → “Danger Zone” → “Reset Progress on This Device”. ຖ້າຕ້ອງການລຶບຂໍ້ມູນທີ່ຊິງກັບເຊີບເວີຂອງພວກເຮົານຳ ສົ່ງອີເມວຫົວຂໍ້ “Data Deletion Request” ມາທີ່ ${SUPPORT_EMAIL} ພວກເຮົາຈະລຶບພາຍໃນ 30 ມື້. Brainura ບໍ່ມີບັນຊີຜູ້ໃຊ້ ກະລຸນາໃສ່ຊື່ຫຼິ້ນໃນແອັບຂອງທ່ານມານຳ (ຖ້າຕັ້ງໄວ້) ເພື່ອໃຫ້ພວກເຮົາຊອກຫາຂໍ້ມູນຂອງທ່ານພົບ.`,
+    },
+    {
+      q: "ຂໍເງິນຄືນໄດ້ແນວໃດ?",
+      a: "ການຄືນເງິນຄ່າສະໝັກໃຊ້ພິຈາລະນາໂດຍ Apple ແລະ Google ໂດຍກົງ: reportaproblem.apple.com (iOS) ຫຼື play.google.com/store/account (Android). ໂດຍທົ່ວໄປມັກຄືນເງິນໃຫ້ສຳລັບໄລຍະທີ່ຍັງບໍ່ໄດ້ໃຊ້. ພວກເຮົາບໍ່ສາມາດຄືນເງິນການຊື້ຜ່ານ App Store ຫຼື Google Play ໄດ້ເອງ.",
+    },
+    {
+      q: "Brainura ເໝາະກັບຜູ້ສູງອາຍຸ ຫຼື ຜູ້ມີພາວະສະໝອງເສື່ອມບໍ່?",
+      a: "Brainura ເປັນແອັບສຳລັບຝຶກ ແລະ ຄວາມບັນເທີງ ບໍ່ແມ່ນອຸປະກອນທາງການແພດ. ມັນບໍ່ໄດ້ອອກແບບມາເພື່ອວິນິດໄສ, ບຳບັດ ຫຼື ປິ່ນປົວບັນຫາດ້ານຄວາມຈຳ ຫຼື ການຄິດໃດໆ. ຖ້າກັງວົນວ່າຄວາມຈຳ ຫຼື ການຄິດຂອງທ່ານປ່ຽນໄປ ຄວນປຶກສາທ່ານໝໍ.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, lo: LO };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

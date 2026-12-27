@@ -1026,7 +1026,23 @@ const MN: Strings = {
   ms: "мс",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+// ລາວ (27.12.2026)
+const LO: Strings = {
+  idle: ["ທົດສອບປະຕິກິລິຍາ", "ຄລິກ ຫຼື ແຕະບ່ອນນີ້ (ຫຼື ກົດ Space) ເພື່ອເລີ່ມ. ລໍຖ້າຈົນເປັນສີຂຽວ ແລ້ວຄລິກໃຫ້ໄວທີ່ສຸດ."],
+  wait: "ລໍຖ້າສີຂຽວ…",
+  go: "ຄລິກ!",
+  early: ["ໄວເກີນໄປ!", "ທ່ານຄລິກກ່ອນທີ່ຈະເປັນສີຂຽວ. ຄລິກເພື່ອຫຼິ້ນຮອບນີ້ຄືນໃໝ່."],
+  shown: (a, t) => `ເທື່ອທີ ${a} ຈາກ ${t}. ຄລິກເພື່ອໄປຕໍ່.`,
+  doneTitle: (avg) => `ສະເລ່ຍ ${avg} ມິລລິວິນາທີ`,
+  doneSub: "ຄລິກເພື່ອລອງອີກຄັ້ງ.",
+  bestAvg: "ຄ່າສະເລ່ຍທີ່ດີທີ່ສຸດຂອງທ່ານ:",
+  fastest: "ໄວທີ່ສຸດ:",
+  slowest: "ຊ້າທີ່ສຸດ:",
+  deviceNote: "ອຸປະກອນແຕ່ລະເຄື່ອງມີຄວາມໜ່ວງຂອງມັນເອງ ຈຶ່ງຄວນທຽບຜົນກັບຕົນເອງໃນເຄື່ອງດຽວກັນ ບໍ່ແມ່ນທຽບກັບຄົນອື່ນ.",
+  ms: "ມິລລິວິນາທີ",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, lo: LO };
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
