@@ -881,6 +881,17 @@ const AF: Strings = {
   hint: "Skuif al die teëls met die pyltjiesleutels of deur te swiep. Twee teëls met dieselfde getal smelt saam tot een. Dink 'n paar skuiwe vooruit: hou die grootste teël in een hoek en bou daarnatoe op.",
   board: "Speelbord met getalle. Skuif die teëls met die pyltjiesleutels.",
 };
+const GL: Strings = {
+  score: "Puntos",
+  best: "Marca",
+  start: "Comezar",
+  newGame: "Partida nova",
+  over: (s) => `Non quedan movementos · ${s} puntos – outra vez`,
+  won: "Chegaches a 2048!",
+  keepGoing: "Seguir xogando",
+  hint: "Coas frechas ou pasando o dedo, empurras todas as fichas á vez. Dúas fichas co mesmo número xúntanse nunha. Pensa varios movementos por diante: deixa a ficha máis alta nunha esquina e constrúe arredor dela.",
+  board: "Taboleiro de números. Move as fichas coas frechas.",
+};
 
 const MN: Strings = {
   score: "Оноо",
@@ -894,7 +905,7 @@ const MN: Strings = {
   board: "Тооны талбар. Хавтангуудыг сумаар хөдөлгөнө үү.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, gl: GL };
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

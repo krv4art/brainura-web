@@ -2243,6 +2243,41 @@ const AF: Support = {
     },
   ],
 };
+// Galego (27.12.2026): botóns coma na app (premium.json / settings.json): «Restaurar compras», «Zona de perigo»,
+// «Reiniciar o progreso». iOS non está en galego, así que as rutas da App Store van tal como as ve quen ten o iPhone en castelán.
+const GL: Support = {
+  meta: { title: "Axuda", description: "Axuda de Brainura: escríbenos un correo ou consulta as preguntas frecuentes. Cancelar a subscrición, restaurar compras e borrar datos." },
+  h1: { before: "Estamos aquí para ", accent: "axudarche" },
+  lead: "A maioría das respostas están abaixo. Se non atopas a túa, escríbenos un correo: respondemos nun día laborable.",
+  email: { title: "Axuda por correo", body: "Escríbenos cando queiras ao enderezo de abaixo: lemos todas as mensaxes." },
+  faqTitle: "Preguntas frecuentes",
+  items: [
+    {
+      q: "Como cancelo a subscrición?",
+      a: "As subscricións xestiónanse na App Store (iOS) e en Google Play (Android). iPhone (o sistema non está en galego; en castelán): Ajustes → o teu nome → Suscripciones → Brainura → Cancelar suscripción. Android: Google Play → icona do perfil → Pagamentos e subscricións → Subscricións → Brainura → Cancelar subscrición. Premium segue activo ata o final do período pagado.",
+    },
+    {
+      q: "Paguei Premium pero non funciona na aplicación.",
+      a: `Abre a pantalla Premium na aplicación Brainura e toca «Restaurar compras». Se non funciona, pecha a aplicación de todo e vólvea abrir. Aínda non? Escribe a ${SUPPORT_EMAIL} e achega o recibo da compra: resolverémolo en 24 horas.`,
+    },
+    {
+      q: "Podo pasar o progreso entre iPhone e Android?",
+      a: "Aínda non. Brainura non ten contas, así que o progreso queda no dispositivo onde o acumulaches. A subscrición cómprase a través de Apple ou de Google, polo que unha compra nunha plataforma non pasa automaticamente á outra.",
+    },
+    {
+      q: "Que pasa cos meus datos se borro a aplicación?",
+      a: `Ao borrar a aplicación, bórrase tamén todo o que estaba gardado no dispositivo. Se queres borrar o progreso pero conservar a aplicación, abre Configuración → «Zona de perigo» → «Reiniciar o progreso». Se tamén queres borrar os datos sincronizados co noso servidor, escribe a ${SUPPORT_EMAIL} co asunto «Data Deletion Request»: borrarémolos en 30 días. Como Brainura non ten contas, indica o alcume que usas na aplicación, se tes un: así poderemos atopar os teus datos.`,
+    },
+    {
+      q: "Como consigo un reembolso?",
+      a: "Os reembolsos de subscricións decídenos directamente Apple e Google: reportaproblem.apple.com (iOS) ou play.google.com/store/account (Android). Normalmente devólvese o período de facturación non utilizado. Nós non podemos reembolsar compras feitas na App Store ou en Google Play.",
+    },
+    {
+      q: "Brainura é axeitada para persoas maiores ou con demencia?",
+      a: "Brainura é unha aplicación de adestramento e entretemento, non un dispositivo médico. Non serve para diagnosticar, tratar nin curar trastornos cognitivos. Se che preocupa a memoria ou o pensamento, fálao cun médico.",
+    },
+  ],
+};
 
 const MK: Support = {
   meta: { title: "Поддршка", description: "Поддршка за Brainura: пишете ни по е-пошта или погледнете ги честите прашања. Откажување претплата, враќање купувања, враќање пари и бришење податоци." },
@@ -2278,7 +2313,7 @@ const MK: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, gl: GL };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

@@ -1174,6 +1174,22 @@ const AF: Strings = {
   share: (m, s) => `Kaartpare: al die pare in ${m} ${m === 1 ? "beurt" : "beurte"} en ${s} sek. 🧠 Kan jy dit beter doen?`,
   challenge: "Kan jy dit beter doen?",
 };
+const GL: Strings = {
+  size: "Cartas:",
+  pairs: (n) => `${n} parellas`,
+  moves: (n) => (n === 1 ? "1 movemento" : `${n} movementos`),
+  found: (d, t) => `Parellas ${d}/${t}`,
+  best: "Marca:",
+  start: "Comezar",
+  result: (m, s) => `${m} movementos · ${s} s – outra vez`,
+  hint: "Dálles a volta ás cartas de dúas en dúas. As imaxes iguais quedan abertas, as outras tápanse de novo. Lembra onde está cada imaxe e baleira o taboleiro cos mínimos movementos.",
+  card: "Carta",
+  sec: "s",
+  name: "Xogo de parellas",
+  stat: (m, s) => `${m} movementos · ${s} s`,
+  share: (m, s) => `Xogo de parellas: todas as parellas en ${m} movementos e ${s} segundos 🧠 Podes facelo mellor?`,
+  challenge: "Podes facelo mellor?",
+};
 
 const MN: Strings = {
   size: "Карт:",
@@ -1192,7 +1208,7 @@ const MN: Strings = {
   challenge: "Та үүнээс илүү хийж чадах уу?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, gl: GL };
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

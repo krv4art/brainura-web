@@ -471,7 +471,19 @@ const WORDS_MN = [
   "харандаа", "цахилгаан", "хөдөлгүүр", "сонирхол", "эрдэмтэн", "тамирчин", "уралдаан", "мэдээлэл", "жуулчлал", "мэргэжил",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE, fa: WORDS_EN, ur: WORDS_EN, hi: WORDS_EN, mr: WORDS_EN, ne: WORDS_EN, bn: WORDS_EN, ta: WORDS_EN, te: WORDS_EN, gu: WORDS_EN, kn: WORDS_EN, ml: WORDS_EN, th: WORDS_EN, ko: WORDS_EN, pa: WORDS_EN, km: WORDS_EN, ky: WORDS_KY, my: WORDS_EN, az: WORDS_AZ, be: WORDS_BE , uz: WORDS_UZ, kk: WORDS_KK, tg: WORDS_TG, zh: WORDS_EN, zhs: WORDS_EN, is: WORDS_IS, hy: WORDS_HY, ka: WORDS_KA, sw: WORDS_SW, sq: WORDS_SQ, af: WORDS_AF, mk: WORDS_MK, mn: WORDS_MN };
+// Galego (27.12.2026): do banco da app, sen palabras con til nin Ñ e sen as que teñen outro anagrama (carro/corra,
+// canle/lance, copa/capo, cidade/decida, mercado/demarco, cebola/cabelo, estrela/estelar,
+// leite/elite, praia/paria, gaita/taiga, folla/fallo) — revisado co dicionario Hunspell gl.
+const WORDS_GL = [
+  "auga", "bico", "ameixa", "nube", "figueira", "formiga", "uvas", "verde", "campo", "guitarra",
+  "tixola", "paraugas", "trevo", "tesoira", "peixe", "polbo", "lume", "neve", "chuva", "xogo",
+  "libro", "zapato", "balea", "avoa", "martelo", "festa", "cuncha", "dedo", "queixo", "cereixa",
+  "amigos", "amizade", "carballo", "espello", "bosque", "parque", "cambio", "madeira", "flores", "cultura",
+  "domingo", "familia", "xanela", "cadeira", "gaivota", "mochila", "camisa", "botella", "tomate", "laranxa",
+  "ovella", "pataca", "coruxa", "burbulla", "inverno", "outono", "escuma", "planeta", "pintura", "palabra",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE, fa: WORDS_EN, ur: WORDS_EN, hi: WORDS_EN, mr: WORDS_EN, ne: WORDS_EN, bn: WORDS_EN, ta: WORDS_EN, te: WORDS_EN, gu: WORDS_EN, kn: WORDS_EN, ml: WORDS_EN, th: WORDS_EN, ko: WORDS_EN, pa: WORDS_EN, km: WORDS_EN, ky: WORDS_KY, my: WORDS_EN, az: WORDS_AZ, be: WORDS_BE , uz: WORDS_UZ, kk: WORDS_KK, tg: WORDS_TG, zh: WORDS_EN, zhs: WORDS_EN, is: WORDS_IS, hy: WORDS_HY, ka: WORDS_KA, sw: WORDS_SW, sq: WORDS_SQ, af: WORDS_AF, mk: WORDS_MK, mn: WORDS_MN, gl: WORDS_GL };
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -1051,6 +1063,17 @@ const AF: Strings = {
   hint: "Maak in 60 sekondes soveel woorde as wat jy kan uit die deurmekaar letters. Tik die letters in volgorde of tik die woord in. Vashaak? Slaan dit oor: die tyd loop aan, so moenie te lank by een woord bly nie.",
   sec: "sek.",
 };
+const GL: Strings = {
+  words: (n) => (n === 1 ? "1 palabra" : `${n} palabras`),
+  best: "Marca:",
+  start: "Comezar · 60 s",
+  result: (n) => `${n === 1 ? "1 palabra" : `${n} palabras`} en 60 segundos – outra vez`,
+  skip: "Omitir",
+  clear: "Borrar",
+  answerWas: (w) => `A palabra era «${w}»`,
+  hint: "Ordena as letras mesturadas para formar todas as palabras que poidas en 60 segundos. Toca as letras en orde ou escribe a palabra co teclado. Se te trabas, omítea: o tempo corre, non quedes nunha soa palabra.",
+  sec: "s",
+};
 
 // Монгол: тооны дараа нэр үг ганц тоонд (5 үг).
 const MN: Strings = {
@@ -1065,7 +1088,7 @@ const MN: Strings = {
   sec: "сек",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE, fa: EN, ur: EN, hi: EN, mr: EN, ne: EN, bn: EN, ta: EN, te: EN, gu: EN, kn: EN, ml: EN, th: EN, ko: EN, pa: EN, km: EN, ky: KY, my: EN, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, zh: EN, zhs: EN, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE, fa: EN, ur: EN, hi: EN, mr: EN, ne: EN, bn: EN, ta: EN, te: EN, gu: EN, kn: EN, ml: EN, th: EN, ko: EN, pa: EN, km: EN, ky: KY, my: EN, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, zh: EN, zhs: EN, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, gl: GL };
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

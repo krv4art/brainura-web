@@ -1600,6 +1600,28 @@ const AF: Strings = {
   smallest: "Jou kleinste effek tot dusver:",
   ms: "ms",
 };
+const GL: Strings = {
+  colors: {
+    red: { label: "Vermello", hotkey: "1" },
+    green: { label: "Verde", hotkey: "2" },
+    blue: { label: "Azul", hotkey: "3" },
+    yellow: { label: "Amarelo", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "Os nomes das cores están escritos con tinta de cores. Fai clic na ",
+    "cor da tinta",
+    `, non na palabra. ${n} palabras, coa maior rapidez e precisión que poidas. Teclado: ${keys}.`,
+  ],
+  start: "Comezar o test de Stroop",
+  effect: "O teu efecto Stroop",
+  matching: "Coincidentes",
+  mismatched: "Non coincidentes",
+  accuracy: "Precisión",
+  again: "Volver tentar",
+  explain: "O efecto Stroop mostra canto máis tardas en responder cando a palabra e a cor da tinta non coinciden. Só contan as respostas correctas.",
+  smallest: "O teu efecto máis pequeno ata agora:",
+  ms: "ms",
+};
 
 const MN: Strings = {
   colors: {
@@ -1624,7 +1646,7 @@ const MN: Strings = {
   ms: "мс",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, gl: GL };
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

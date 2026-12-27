@@ -1918,6 +1918,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Help breinoefeninge, gebruik ons net 10% van ons brein, bestaan leerstyle? Gewilde bewerings vergelyk met die data.",
     },
   },
+  gl: {
+    // 27.12.2026: rúbricas segundo as palabras clave principais dos artigos (memoria de traballo, efecto Dunning-Kruger, técnica pomodoro, lectura rápida).
+    memory: {
+      slug: "memoria",
+      name: "Memoria",
+      h1: "Memoria: como funciona e como usala mellor",
+      title: "Memoria: artigos sobre como funciona",
+      description: "Memoria de traballo, memoria a curto e longo prazo, esquecemento e técnicas para memorizar: explicado con claridade, cada afirmación con estudos.",
+    },
+    attention: {
+      slug: "atencion",
+      name: "Atención e concentración",
+      h1: "Atención e concentración: que axuda de verdade",
+      title: "Atención e concentración: artigos",
+      description: "Como funciona a atención, por que facer varias cousas á vez rouba tempo e que técnicas de concentración teñen base. Do pomodoro aos tests de atención.",
+    },
+    thinking: {
+      slug: "como-pensamos",
+      name: "Como pensamos",
+      h1: "Como pensamos: nesgos, atallos e intuición",
+      title: "Como pensamos: nesgos cognitivos",
+      description: "Nesgos cognitivos, atallos mentais e intuición: que sabe a psicoloxía, con pequenos experimentos que podes probar na casa.",
+    },
+    reading: {
+      slug: "lectura",
+      name: "Lectura e estudo",
+      h1: "Lectura e estudo: velocidade, comprensión, memoria",
+      title: "Lectura, comprensión e estudo",
+      description: "Funciona a lectura rápida, como se moven os ollos pola liña, a que velocidade lemos e como estudar mellor: baseado en estudos.",
+    },
+    myths: {
+      slug: "mitos-sobre-o-cerebro",
+      name: "Mitos sobre o cerebro",
+      h1: "Mitos sobre o cerebro: que di a investigación",
+      title: "Mitos e feitos sobre o cerebro",
+      description: "Axuda o adestramento cerebral, usamos só o 10 % do cerebro, existen os estilos de aprendizaxe? Crenzas populares fronte aos datos.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",

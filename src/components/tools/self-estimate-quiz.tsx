@@ -2365,6 +2365,40 @@ const AF: Strings = {
     { q: "'n Ligjaar is 'n eenheid van…", options: ["tyd", "afstand", "spoed", "helderheid"], answer: 1 },
   ],
 };
+const GL: Strings = {
+  title: "Próbao: primeiro estima o teu resultado",
+  intro: "Dez preguntas curtas de lóxica e cultura xeral. Antes de comezar, estima cantas respostas correctas esperas. Ao final verás a diferenza entre a estimación e o resultado.",
+  start: "Comezar",
+  estimateQ: "Cantas respostas correctas de dez esperas?",
+  estimateHint: "Escolle un número. Non hai estimacións incorrectas.",
+  progress: (i, n) => `Pregunta ${i}/${n}`,
+  resultTitle: "A túa estimación e o teu resultado",
+  guessed: "Estimación",
+  scored: "Resultado",
+  verdict: {
+    over: (d) => `A estimación supera o resultado: diferenza de ${d}.`,
+    under: (d) => `A estimación é inferior ao resultado: diferenza de ${d}.`,
+    close: "A estimación non se afasta do resultado máis dunha resposta. É unha autoavaliación precisa.",
+  },
+  why: "Un só test di pouco de ti: o efecto describe medias de grupos grandes, e dez preguntas son unha medida aproximada. O hábito útil é comparar a confianza co resultado.",
+  review: "Respostas",
+  yourAnswer: "A túa resposta",
+  correct: "correcta",
+  again: "Volver tentar",
+  privacy: "As túas respostas non se envían a ningures nin se gardan.",
+  questions: [
+    { q: "Un caderno e un lapis custan 1,10 € en total. O caderno custa 1 € máis ca o lapis. Canto custa o lapis?", options: ["10 céntimos", "5 céntimos", "1 €", "15 céntimos"], answer: 1 },
+    { q: "5 impresoras imprimen 5 follas en 5 minutos. Canto tardan 100 impresoras en imprimir 100 follas?", options: ["100 minutos", "20 minutos", "5 minutos", "1 minuto"], answer: 2 },
+    { q: "As algas dun estanque duplícanse cada día. O día 48 cobren todo o estanque. Que día cubrían a metade?", options: ["O día 24", "O día 47", "O día 36", "O día 46"], answer: 1 },
+    { q: "Que planeta é o máis próximo ao Sol?", options: ["Venus", "Marte", "Mercurio", "A Terra"], answer: 2 },
+    { q: "«Todas as rosas son flores. Algunhas flores murchan axiña. Polo tanto, algunhas rosas murchan axiña.» A conclusión séguese das premisas?", options: ["Si, seguro", "Non, non se segue", "Só no verán", "Si, se hai moitas rosas"], answer: 1 },
+    { q: "Que número vén despois: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "A nai de Ana ten catro fillas. Tres chámanse Alba, Mañá e Tarde. Como se chama a cuarta?", options: ["Noite", "Ana", "Aurora", "Non se pode saber"], answer: 1 },
+    { q: "Un reloxo marca as 3:15. Que ángulo forman a agulla das horas e a dos minutos?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Unha moeda equilibrada saíu cara cinco veces seguidas. Que probabilidade hai de que a seguinte tirada tamén sexa cara?", options: ["Menos do 50 %", "Exactamente o 50 %", "Máis do 50 %", "Un 3 % aproximadamente"], answer: 1 },
+    { q: "Un ano luz é unha unidade de …", options: ["tempo", "distancia", "velocidade", "brillo"], answer: 1 },
+  ],
+};
 
 // Монгол: үнэ төгрөгөөр, зоосны «сүлд» тал.
 const MN: Strings = {
@@ -2402,7 +2436,7 @@ const MN: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, gl: GL };
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 
