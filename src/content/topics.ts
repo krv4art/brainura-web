@@ -2513,6 +2513,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "ეხმარება თუ არა ტვინის ვარჯიშები? მართლა ვიყენებთ ტვინის მხოლოდ 10%-ს, არსებობს სწავლის სტილები? პოპულარული აზრები ფაქტების წინაშე.",
     },
   },
+  zu: {
+    // 27.12.2026: рубрики по главным словам статей (ukuthuthukisa inkumbulo, ukufunda ngokushesha, Pomodoro).
+    memory: {
+      slug: "inkumbulo",
+      name: "Inkumbulo",
+      h1: "Inkumbulo: isebenza kanjani nokuthi uyisebenzise kahle kanjani",
+      title: "Inkumbulo isebenza kanjani: izindatshana",
+      description: "Inkumbulo yokusebenza, eyesikhashana neyesikhathi eside, ukukhohlwa nezindlela zokukhumbula — ngolimi olulula nocwaningo olusekela konke.",
+    },
+    attention: {
+      slug: "ukugxila",
+      name: "Ukunaka nokugxila",
+      h1: "Ukunaka nokugxila: yini esiza ngempela",
+      title: "Ukunaka nokugxila: izindatshana",
+      description: "Ukunaka kusebenza kanjani, kungani ukwenza izinto eziningi kanyekanye kudla isikhathi, nezindlela zokugxila ezisekelwa ucwaningo, njenge-Pomodoro.",
+    },
+    thinking: {
+      slug: "indlela-esicabanga-ngayo",
+      name: "Indlela esicabanga ngayo",
+      h1: "Indlela esicabanga ngayo: amaphutha okucabanga, izindlela ezinqamulelayo nomuzwa wangaphakathi",
+      title: "Indlela esicabanga ngayo: amaphutha okucabanga",
+      description: "Amaphutha okucabanga, izindlela ezinqamulelayo nomuzwa wangaphakathi: okwaziwa yisayensi yengqondo, nezivivinyo ezincane ongazenza ekhaya.",
+    },
+    reading: {
+      slug: "ukufunda",
+      name: "Ukufunda",
+      h1: "Ukufunda: isivinini, ukuqonda nokukhumbula",
+      title: "Ukufunda, ukuqonda nokukhumbula: izindatshana",
+      description: "Ingabe izindlela zokufunda ngokushesha ziyasebenza, amehlo ahamba kanjani emgqeni nokuthi sifunda ngesivinini esingakanani — ngokocwaningo.",
+    },
+    myths: {
+      slug: "izinkolelo-ngobuchopho",
+      name: "Izinkolelo ngobuchopho",
+      h1: "Izinkolelo ngobuchopho: ucwaningo luthini",
+      title: "Izinkolelo namaqiniso ngobuchopho",
+      description: "Ingabe ukuqeqesha ubuchopho kuyasiza? Sisebenzisa u-10% kuphela wobuchopho? Zikhona izitayela zokufunda? Izinkolelo ezidumile ziqhathaniswa namaqiniso.",
+    },
+  },
   sw: {
     // 19.12.2026: makundi kwa maneno makuu ya makala (jinsi ya kuongeza kumbukumbu, kusoma kwa haraka, Pomodoro).
     memory: {
