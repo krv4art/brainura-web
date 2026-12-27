@@ -1026,7 +1026,22 @@ const MN: Strings = {
   ms: "мс",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+const RM: Strings = {
+  idle: ["Test da reacziun", "Clicca u tutga qua (u smatga la tasta da spazi) per cumenzar. Spetga il verd e clicca lura uschè svelt sco pussaivel."],
+  wait: "Spetga il verd…",
+  go: "CLICCA!",
+  early: ["Memia baud!", "Ti has cliccà avant ch'il champ è daventà verd. Clicca per repeter la runda."],
+  shown: (a, t) => `Emprova ${a} da ${t}. Clicca per cuntinuar.`,
+  doneTitle: (avg) => `Media ${avg} ms`,
+  doneSub: "Clicca per empruvar anc ina giada.",
+  bestAvg: "Tia meglra media:",
+  fastest: "Il pli svelt:",
+  slowest: "il pli plaun:",
+  deviceNote: "Tes apparat agiuntescha ses agen retard. Cumpareglia pia tes temps sin il medem apparat, betg cun quels d'autras persunas.",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, rm: RM, mk: MK, mn: MN };
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

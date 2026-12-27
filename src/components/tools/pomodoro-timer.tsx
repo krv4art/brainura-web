@@ -1790,7 +1790,33 @@ const MN: Strings = {
   note: "Энэ таб интернэтгүй, бүртгэлгүй ажиллана. Тохиргоо болон өнөөдрийн тоолуур зөвхөн таны хөтөч дээр хадгалагдана.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+const RM: Strings = {
+  phase: { focus: "Concentraziun", short: "Curta pausa", long: "Lunga pausa" },
+  tab: { focus: "Lavur", short: "Pausa", long: "Lunga pausa" },
+  start: "Cumenzar",
+  pause: "Pausa",
+  resume: "Cuntinuar",
+  reset: "Reinizialisar",
+  skip: "Sursiglir",
+  settings: "Preferenzas",
+  done: "Finì",
+  focusMin: "Lavur, minutas",
+  shortMin: "Curta pausa, minutas",
+  longMin: "Lunga pausa, minutas",
+  longEvery: "Lunga pausa suenter",
+  sound: "Signal a la fin",
+  restore: "Enavos sin 25 / 5 / 15",
+  today: (n) => `Pomodoros oz: ${n}`,
+  cycle: (i, n) => `Pomodoro ${i} da ${n}`,
+  ended: {
+    focus: "Pomodoro finì. Temp per ina pausa.",
+    short: "La pausa è finida. Cumenzain nus il proxim pomodoro?",
+    long: "La lunga pausa è finida. Cumenza ina nova runda, cura che ti vuls.",
+  },
+  note: "Funcziuna en quest tab senza internet e senza registraziun. Las preferenzas ed il dumber dad oz restan mo en tes navigatur.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, rm: RM, mk: MK, mn: MN };
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

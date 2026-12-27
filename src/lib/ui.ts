@@ -4387,6 +4387,71 @@ const MK: Ui = {
   },
 };
 
+// rm: 27.12.2026 — Rumantsch Grischun, «ti»; кнопки — инфинитив (Cumenzar, Sursiglir).
+const RM: Ui = {
+  nav: { home: "Pagina iniziala", features: "Funcziuns", games: "Gieus", tests: "Tests", learn: "Artitgels", support: "Agid", download: "Telechargiar", menu: "Menu" },
+  footer: {
+    brainGames: "Gieus dal tscharvè",
+    brainTests: "Tests cognitivs",
+    learn: "Artitgels",
+    privacy: "Protecziun da datas",
+    terms: "Cundiziuns d'utilisaziun",
+    support: "Agid",
+    rights: "Tut ils dretgs resalvads.",
+  },
+  faq: "Dumondas frequentas",
+  sources: "Funtaunas",
+  tryNext: "Emprova era",
+  store: { play: "Telechargiar sin Google Play", appStore: "Telechargiar en l'App Store", chrome: "Agiuntar a Chrome", note: "Gratuit · senza reclama · senza conto" },
+  article: {
+    team: "Il team da Brainura",
+    minRead: (n) => `${n} min. lectura`,
+    toc: "En quest artitgel",
+    takeaways: "En curt",
+    updated: "Actualisà",
+  },
+  blocks: { callout: { tip: "Cussegl", note: "Bun da savair", warning: "Attenziun" }, myth: "Mitus", fact: "Tge che la perscrutaziun di" },
+  hub: {
+    homeTitle: "Gieus dal tscharvè e tests cognitivs",
+    homeLead: "Tests gratuits online, curts gieus dal tscharvè ed artitgels chapibels davart memoria, concentraziun e lectura.",
+    testsTitle: "Tests cognitivs gratuits online",
+    testsLead: "Curts tests tenor incumbensas classicas da la psicologia cognitiva: memoria, reacziun, test da Stroop e tabella da Schulte. Senza registraziun.",
+    gamesTitle: "Gieus dal tscharvè per creschids",
+    gamesLead: "Curts gieus dal tscharvè per memoria, concentraziun, sveltezza e logica en l'app Brainura. Intgins pos ti giugar directamain qua, cun reglas e cussegls.",
+    learnTitle: "Artitgels",
+    learnLead: "Artitgels chapibels davart memoria, concentraziun e lectura, cun la perscrutaziun davos: leger pli svelt, memoria da lavur, Dunning-Kruger e dapli.",
+    takeTest: "Far il test",
+    read: "Leger",
+    about: "Dapli infurmaziuns",
+  },
+  game: {
+    free: "Gratuit en l'app",
+    premium: "Gieu Premium",
+    howToPlay: (n) => `${n}: uschia giogas ti`,
+    playIn: (n) => `Giugar en Brainura: ${n}`,
+    playInBody: "In da 28 curts gieus dal tscharvè, cun nivels che s'adattan a tai. Tschintg minutas per di, senza reclama e senza conto.",
+    playHere: (n) => `${n}: giugar qua online`,
+  },
+  skills: { Memory: "Memoria", Attention: "Concentraziun", Speed: "Sveltezza", Logic: "Logica", Language: "Lingua", Emotions: "Emoziuns" },
+  download: {
+    title: "Tschintg minutas per di per tes tscharvè",
+    body: "Brainura ha 28 curts gieus per memoria, concentraziun, sveltezza e logica, senza reclama e senza grondas empermischuns.",
+  },
+  promo: {
+    title: "Dapli gieus dal tscharvè en l'app",
+    body: "Brainura ha 28 curts gieus per memoria, concentraziun, sveltezza e logica, in plan per mintga di e nivels che s'adattan a tai. 13 gieus èn gratuits.",
+  },
+  notFound: { title: "Betg chattà la pagina", body: "Questa pagina n'exista betg u è vegnida spustada.", home: "Tar la pagina iniziala" },
+  consent: {
+    text: "Nus duvrain cookies da Google Analytics per vesair tge paginas ch'èn utilas. Nus na duvrain els betg per reclama.",
+    accept: "Acceptar",
+    decline: "Refusar",
+    more: "Protecziun da datas",
+    settings: "Preferenzas da cookies",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -4451,5 +4516,6 @@ export const UI: Record<Locale, Ui> = {
   zhs: ZHS,
   is: IS,
   af: AF,
+  rm: RM,
   qa: EN,
 };

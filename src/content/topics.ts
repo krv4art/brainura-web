@@ -1918,6 +1918,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Help breinoefeninge, gebruik ons net 10% van ons brein, bestaan leerstyle? Gewilde bewerings vergelyk met die data.",
     },
   },
+  rm: {
+    // 27.12.2026: rubricas tenor ils pleds-clav dals artitgels (memoria da lavur, effect Dunning-Kruger, metoda Pomodoro, leger pli svelt).
+    memory: {
+      slug: "memoria",
+      name: "Memoria",
+      h1: "Memoria: co ch'ella funcziuna e co la duvrar meglier",
+      title: "Memoria: artitgels davart co ch'ella funcziuna",
+      description: "Memoria da lavur, memoria curta e lunga, emblidar e tecnicas per tegnair endament: declerà simpel e cun perscrutaziun davos mintga constataziun.",
+    },
+    attention: {
+      slug: "concentraziun",
+      name: "Attenziun e concentraziun",
+      h1: "Attenziun e concentraziun: tge che gida propi",
+      title: "Attenziun e concentraziun: artitgels",
+      description: "Co che l'attenziun funcziuna, pertge che far pliras chaussas a medem temp custa temp e tge tecnicas da concentraziun che la perscrutaziun sustegna.",
+    },
+    thinking: {
+      slug: "co-che-nus-pensain",
+      name: "Co che nus pensain",
+      h1: "Co che nus pensain: sbagls da patratg, reglas simplas ed intuiziun",
+      title: "Co che nus pensain: sbagls da patratg declerads",
+      description: "Sbagls da patratg, scursanidas cognitivas ed intuiziun: tge che la psicologia sa, cun pitschens experiments che ti pos far a chasa.",
+    },
+    reading: {
+      slug: "leger-ed-emprender",
+      name: "Leger ed emprender",
+      h1: "Leger ed emprender: sveltezza, chapientscha, memoria",
+      title: "Leger pli svelt, chapir ed emprender",
+      description: "Funcziuna la lectura svelta, co sa movan ils egls per lung da la lingia e co emprenda ins meglier, tenor la perscrutaziun da la lectura.",
+    },
+    myths: {
+      slug: "mitus-dal-tscharve",
+      name: "Mitus davart il tscharvè",
+      h1: "Mitus davart il tscharvè: tge che la perscrutaziun di",
+      title: "Mitus davart il tscharvè e quai ch'è vair",
+      description: "Gida il trenament dal tscharvè, duvrain nus mo 10% dal tscharvè, datti tips d'emprender? Pretensiuns popularas cumparegliadas cun las datas.",
+    },
+  },
   qa: {
     reading: {
       slug: "reading-qa",
