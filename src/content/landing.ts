@@ -8108,7 +8108,131 @@ const MN: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+// Euskara (27.12.2026): 28 joko (irakurketa-jokoak ere bai, 1.4.17 bertsiotik), 13 betiko doan. Screenshotak ingelesez daude oraindik:
+// euskarazkoak dendako multzotik jarriko dira (public/screenshots/eu/, STATUS_eu.md).
+const EU: Landing = {
+  meta: {
+    title: "Brainura – garun-entrenamendua, egunean 5 minutu",
+    description:
+      "Landu garuna egunean bost minutuz: 28 joko labur memoria, arreta, pentsatzeko abiadura eta logika lantzeko. Euskaraz, eguneko planarekin eta iragarkirik gabe.",
+  },
+  badge: "28 joko garunerako · Iragarkirik gabe",
+  h1: { before: "Entrenatu garuna ", nowrap: "egunean", accent: " 5 minutuz", after: "." },
+  lead:
+    "Brainura memoria, arreta, abiadura eta logika lantzeko joko laburren bilduma da. Jokatu bakarrik edo bota erronka lagunei, jarraitu eguneko planari eta ikusi nola hazten den zure segida. Iragarkirik gabe.",
+  stores: {
+    playTop: "Eskuratu hemen:",
+    playName: "Google Play",
+    appleTop: "Deskargatu hemen:",
+    appleName: "App Store",
+    chromeTop: "Gehitu nabigatzailean",
+    chromeName: "Chrome luzapena",
+    note: "Instalatzea doan da · 13 joko betiko doan",
+  },
+  areas: ["Memoria", "Arreta", "Pentsatzeko abiadura", "Logika", "Adimen emozionala"],
+  screenshots: {
+    title: "Honelakoa da",
+    lead: "Begirada bat Android aplikazioari: eguneko entrenamendua, Arena, jokoen katalogoa eta sariak.",
+    shots: [
+      { src: "/screenshots/en/1_hero.jpg", caption: "Eguneko entrenamendua, 5 minututan" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "28 joko, trebetasun bakoitzerako" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "Zuzeneko dueluak lagunekin" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "Irabazi XP eta desblokeatu lorpenak" },
+    ],
+  },
+  features: {
+    title: "Zer aurkituko duzu",
+    accent: "aplikazioan",
+    lead:
+      "Psikologia kognitiboaren zeregin klasikoetan oinarritutako joko laburrak, lantzen duten trebetasunaren arabera sailkatuta: memoria, arreta, pentsatzeko abiadura, logika eta adimen emozionala.",
+    items: [
+      {
+        icon: "brain",
+        title: "28 joko garunerako",
+        body:
+          "Stroop testa, Schulte taulak, Memoria-matrizea, sudokua, anagramak, Asmatu emozioa eta askoz gehiago. Joko bakoitzak memoria, arreta, abiadura, logika edo adimen emozionala lantzen du. 13 joko betiko doan dira; gainerakoak Premium harpidetzan daude.",
+      },
+      {
+        icon: "timer",
+        title: "Bost minutuko eguneko plana",
+        body: "Saio laburrak, egun bakoitzerako plan bat eta oroigarria zuk aukeratutako orduan. Luzatu segida, arratsaldea galdu gabe.",
+      },
+      {
+        icon: "users",
+        title: "Dueluak lagunekin",
+        body:
+          "Arenako eguneko erronkan denek zeregin bera ebazten dute; zuzeneko dueluetan, lagun baten aurka jokatzen duzu zuzenean. Android gailuetan eskuragarri.",
+      },
+      {
+        icon: "target",
+        title: "Zuri egokitzen zaizun zailtasuna",
+        body:
+          "Joko gehienek 80 maila izan ditzakete. Ondo badoa, maila igo egiten da; bestela, jaitsi: ez aspertzeko bezain zaila, baina irteerarik gabeko biderik gabe.",
+      },
+      {
+        icon: "trophy",
+        title: "Segidak, XP eta lorpenak",
+        body: "100 lorpen baino gehiagok, eguneko segidek eta esperientzia-puntuek agerian uzten dute zure iraunkortasuna.",
+      },
+      {
+        icon: "shield",
+        title: "Iragarkirik gabe, euskaraz eta 40 hizkuntza baino gehiagotan",
+        body:
+          "Jokoen artean ez dago iragarkirik. Aplikazioa euskaraz eta 40 hizkuntza baino gehiagotan dago, ingelesetik eta gaztelaniatik finlandierara, hindira eta thaiera arte.",
+      },
+    ],
+  },
+  faq: {
+    title: "Ohiko galderak",
+    lead: "Erantzun laburrak. Zerbait falta bada, begiratu hemen: {support}.",
+    supportLink: "laguntza-orria",
+    items: [
+      {
+        q: "Zenbat denbora behar da?",
+        a: "Saio batek bost minutu inguru irauten du: aukeratu gogoko jokoa edo jarraitu eguneko planari. Gehiago nahi baduzu, jarraitu jokatzen.",
+      },
+      {
+        q: "Benetan zientzian oinarrituta dago?",
+        a: "Jokoak psikologia kognitiboaren zeregin klasikoetan oinarrituta daude: Stroop testa, Schulte taula, erreakzio denboraren eta laneko memoriaren ariketak. Brainura entrenatzeko eta entretenitzeko aplikazioa da, ez gailu medikoa, eta ez dugu esaten gaixotasunik diagnostikatzen, tratatzen edo prebenitzen duenik.",
+      },
+      {
+        q: "Zenbat balio du aplikazioak?",
+        a: "Instalatzea doan da. 13 joko betiko doan dira. Gainerakoak Premium harpidetzan daude, hilero edo urtero ordaintzekoa. Prezioa herrialdearen araberakoa da eta dendan agertzen da (adibidez, AEBetan 5,99 USD hilean edo 21,99 USD urtean).",
+      },
+      {
+        q: "Konturik behar al dut?",
+        a: "Ez. Ez dago izena eman beharrik: ireki aplikazioa eta hasi. Joko gehienek internetik gabe funtzionatzen dute; Arenak eta beste funtzio batzuek konexioa behar dute.",
+      },
+      {
+        q: "Aurrerapena sinkronizatzen da iPhone eta Android artean?",
+        a: "Oraingoz ez. Brainurak ez du erabiltzaile-konturik; beraz, aurrerapena jokatu duzun gailuan geratzen da. Harpidetzak Apple edo Google bidez erosten dira, eta plataforma batean egindako erosketa ez da automatikoki bestera pasatzen.",
+      },
+      {
+        q: "Norentzat da aplikazioa?",
+        a: "Eguneroko garun-entrenamendu laburra nahi duen edonorentzat. Zailtasuna oso errazetik oso zailera doa: hasiberriek zein buru-hausgarrien zaleek aurkituko dute beren maila.",
+      },
+      {
+        q: "Zer da Chrome luzapena?",
+        a: "6 joko dituen doako luzapena, lanaldiaren erdian garunari atseden laburra emateko. Instalatu Chrome Web Store dendatik, goiko botoiarekin.",
+      },
+    ],
+  },
+  cta: {
+    title: "Hasi gaur zure lehen bost minutuko saioa",
+    body: "Instalatzea doan da. 13 joko betiko doan.",
+    play: "Eskuratu Google Play dendan",
+    apple: "Deskargatu App Store dendan",
+    chrome: "Gehitu Chrome luzapena",
+    help: "Laguntza behar duzu? {link}.",
+    helpLink: "Idatzi iezaguzu",
+  },
+  catalog: {
+    title: "Testak, jokoak eta artikuluak",
+    lead: "Probatu garun-entrenamendua zuzenean nabigatzailean eta ikusi nola funtzionatzen duen.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

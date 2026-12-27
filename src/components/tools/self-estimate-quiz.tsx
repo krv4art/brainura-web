@@ -2402,7 +2402,42 @@ const MN: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+const EU: Strings = {
+  title: "Probatu: asmatu lehenik zure emaitza",
+  intro: "Logikari eta kultura orokorrari buruzko hamar galdera labur. Hasi aurretik, esan zenbat asmatuko dituzula uste duzun. Amaieran, zure iragarpenaren eta emaitzaren arteko aldea ikusiko duzu.",
+  start: "Hasi",
+  estimateQ: "Hamar galderetatik zenbat asmatuko dituzula uste duzu?",
+  estimateHint: "Aukeratu zenbaki bat. Ez dago iragarpen okerrik.",
+  progress: (i, n) => `Galdera: ${i}/${n}`,
+  resultTitle: "Zure iragarpena eta zure emaitza",
+  guessed: "Iragarpena",
+  scored: "Emaitza",
+  verdict: {
+    over: (d) => `Iragarpena emaitza baino handiagoa izan da. Aldea: ${d}.`,
+    under: (d) => `Iragarpena emaitza baino txikiagoa izan da. Aldea: ${d}.`,
+    close: "Iragarpenaren eta emaitzaren artean erantzun bateko aldea dago gehienez. Autoebaluazio zehatza da.",
+  },
+  why: "Test bakar batek gutxi dio zuri buruz: efektuak jende askoren batez bestekoa deskribatzen du, eta hamar galdera neurketa zakarra dira. Ohitura da baliagarria: ziurtasun-sentsazioa emaitzarekin alderatzea.",
+  review: "Erantzunak",
+  yourAnswer: "Zure erantzuna",
+  correct: "zuzena",
+  again: "Saiatu berriro",
+  privacy: "Zure erantzunak ez dira inora bidaltzen, ezta gordetzen ere.",
+  questions: [
+    { q: "Koaderno batek eta arkatz batek 1,10 € balio dute guztira. Koadernoak arkatzak baino 1 € gehiago balio du. Zenbat balio du arkatzak?", options: ["10 zentimo", "5 zentimo", "1 €", "15 zentimo"], answer: 1 },
+    { q: "5 inprimagailuk 5 orri inprimatzen dituzte 5 minututan. Zenbat denbora behar dute 100 inprimagailuk 100 orri inprimatzeko?", options: ["100 minutu", "20 minutu", "5 minutu", "minutu 1"], answer: 2 },
+    { q: "Urmael bateko algak bikoiztu egiten dira egunero. 48. egunean urmael osoa estaltzen dute. Zein egunetan estaltzen zuten erdia?", options: ["24. egunean", "47. egunean", "36. egunean", "46. egunean"], answer: 1 },
+    { q: "Zein planeta dago Eguzkitik hurbilen?", options: ["Artizarra", "Marte", "Merkurio", "Lurra"], answer: 2 },
+    { q: "«Arrosa guztiak loreak dira. Lore batzuk azkar zimeltzen dira. Beraz, arrosa batzuk azkar zimeltzen dira». Ondorioa premisetatik dator?", options: ["Bai, ezinbestean", "Ez, ez dator", "Udan bakarrik", "Bai, arrosa asko badaude"], answer: 1 },
+    { q: "Zein zenbaki dator hurrena: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Mirenen amak lau seme-alaba ditu. Hiruren izenak Udaberri, Uda eta Udazken dira. Zein da laugarrenaren izena?", options: ["Negu", "Miren", "Eguzki", "Ezin da jakin"], answer: 1 },
+    { q: "Erlojuak 3:15 markatzen du. Zein angelu osatzen dute orduen eta minutuen orratzek?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Txanpon orekatu bat bost aldiz jarraian aurpegiz erori da. Zein da hurrengoan ere aurpegiz erortzeko probabilitatea?", options: ["% 50 baino txikiagoa", "% 50, hain zuzen", "% 50 baino handiagoa", "% 3 inguru"], answer: 1 },
+    { q: "Argi-urtea zeren unitatea da?", options: ["denborarena", "distantziarena", "abiadurarena", "distirarena"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU };
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

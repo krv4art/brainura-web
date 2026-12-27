@@ -78,6 +78,7 @@ import { KA } from "./ka";
 import { SW } from "./sw";
 import { SQ } from "./sq";
 import { AF } from "./af";
+import { EU } from "./eu";
 import { MK } from "./mk";
 import { MN } from "./mn";
 
@@ -181,6 +182,7 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   sw: SW,
   sq: SQ,
   af: AF,
+  eu: EU,
   mk: MK,
   mn: MN,
   qa: QA,

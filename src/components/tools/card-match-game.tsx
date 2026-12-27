@@ -1192,7 +1192,24 @@ const MN: Strings = {
   challenge: "Та үүнээс илүү хийж чадах уу?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+const EU: Strings = {
+  size: "Kartak:",
+  pairs: (n) => (n === 1 ? "bikote 1" : `${n} bikote`),
+  moves: (n) => (n === 1 ? "saiakera 1" : `${n} saiakera`),
+  found: (d, t) => `Bikoteak: ${d}/${t}`,
+  best: "Marka:",
+  start: "Hasi",
+  result: (m, s) => `${m === 1 ? "saiakera 1" : `${m} saiakera`} · ${s} s – jokatu berriro`,
+  hint: "Eman buelta bi kartari aldi bakoitzean. Berdinak badira, agerian geratzen dira; bestela, berriro ezkutatzen dira. Gogoratu irudi bakoitza non zegoen eta garbitu taula ahalik eta saiakera gutxienekin.",
+  card: "Karta",
+  sec: "s",
+  name: "Karta bikoteak",
+  stat: (m, s) => `${m === 1 ? "saiakera 1" : `${m} saiakera`} · ${s} s`,
+  share: (m, s) => `Karta bikoteak: bikote guztiak, saiakerak: ${m}, denbora: ${s} s. 🧠 Hobetuko al duzu?`,
+  challenge: "Hobetuko al duzu?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU };
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

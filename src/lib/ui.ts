@@ -4387,6 +4387,72 @@ const MK: Ui = {
   },
 };
 
+// Euskara (eu.brainura.app), 27.12.2026. «zu», euskara batua; botoiak aplikazioan bezala, aditz soila (Hasi, Gorde, Deskargatu).
+// Zenbakiaren ondoren izena mugagabean (28 joko); kasu-atzizkirik ez {n} bezalako ordezkoei itsatsita.
+const EU: Ui = {
+  nav: { home: "Hasiera", features: "Ezaugarriak", games: "Jokoak", tests: "Testak", learn: "Artikuluak", support: "Laguntza", download: "Deskargatu", menu: "Menua" },
+  footer: {
+    brainGames: "Logika jokoak",
+    brainTests: "Test kognitiboak",
+    learn: "Artikuluak",
+    privacy: "Pribatutasun-politika",
+    terms: "Erabilera-baldintzak",
+    support: "Laguntza",
+    rights: "Eskubide guztiak erreserbatuta.",
+  },
+  faq: "Ohiko galderak",
+  sources: "Iturriak",
+  tryNext: "Probatu hau ere",
+  store: { play: "Eskuratu Google Play dendan", appStore: "Deskargatu App Store dendan", chrome: "Gehitu Chrome nabigatzailean", note: "Doan · iragarkirik gabe · konturik gabe" },
+  article: {
+    team: "Brainura taldea",
+    minRead: (n) => `${n} min irakurtzeko`,
+    toc: "Artikulu honetan",
+    takeaways: "Laburbilduz",
+    updated: "Eguneratua:",
+  },
+  blocks: { callout: { tip: "Aholkua", note: "Jakin beharrekoa", warning: "Kontuz" }, myth: "Mitoa", fact: "Zer dioen ikerketak" },
+  hub: {
+    homeTitle: "Logika jokoak eta test kognitiboak",
+    homeLead: "Doako testak online, garuna lantzeko joko laburrak eta memoriari, arretari eta irakurketari buruzko artikulu argiak.",
+    testsTitle: "Doako test kognitiboak online",
+    testsLead: "Psikologia kognitiboaren zeregin klasikoetan oinarritutako test laburrak: memoria testa, erreakzio denbora, Stroop testa eta Schulte taula. Izena eman gabe.",
+    gamesTitle: "Logika jokoak eta garuna lantzeko jokoak",
+    gamesLead: "Eguneroko joko laburrak helduentzat, euskaraz: memoria, arreta, abiadura eta logika Brainura aplikazioan. Batzuk hementxe joka ditzakezu, arau eta aholkuekin.",
+    learnTitle: "Artikuluak",
+    learnLead: "Memoriari, arretari eta irakurketari buruzko artikulu argiak, ikerketekin: irakurketa azkarra, laneko memoria, Dunning-Kruger efektua eta gehiago.",
+    takeTest: "Egin testa",
+    read: "Irakurri",
+    about: "Informazio gehiago",
+  },
+  game: {
+    free: "Doan aplikazioan",
+    premium: "Premium jokoa",
+    howToPlay: (n) => `${n}: nola jokatu`,
+    playIn: (n) => `${n}: jokatu Brainura aplikazioan`,
+    playInBody: "28 joko laburretako bat, zuri egokitzen zaizkizun mailekin. Bost minutu egunean, iragarkirik eta konturik gabe.",
+    playHere: (n) => `${n}: jokatu hementxe online`,
+  },
+  skills: { Memory: "Memoria", Attention: "Arreta", Speed: "Abiadura", Logic: "Logika", Language: "Hizkuntza", Emotions: "Emozioak" },
+  download: {
+    title: "Bost minutu egunean zure garunarentzat",
+    body: "Brainura 28 joko labur dira memoria, arreta, abiadura eta logika lantzeko, iragarkirik eta promesa handirik gabe.",
+  },
+  promo: {
+    title: "Garuna lantzeko joko gehiago aplikazioan",
+    body: "Brainura aplikazioak 28 joko labur ditu memoria, arreta, abiadura eta logika lantzeko, eguneko plana eta zuri egokitzen zaizkizun mailak. 13 joko doakoak dira.",
+  },
+  notFound: { title: "Ez da orria aurkitu", body: "Orri hau ez da existitzen edo lekuz aldatu da.", home: "Itzuli hasierara" },
+  consent: {
+    text: "Google Analytics-en cookieak erabiltzen ditugu, zein orri diren erabilgarriak ikusteko. Ez ditugu publizitaterako erabiltzen.",
+    accept: "Onartu",
+    decline: "Baztertu",
+    more: "Pribatutasun-politika",
+    settings: "Cookieen ezarpenak",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 export const UI: Record<Locale, Ui> = {
   en: EN,
   ru: RU,
@@ -4451,5 +4517,6 @@ export const UI: Record<Locale, Ui> = {
   zhs: ZHS,
   is: IS,
   af: AF,
+  eu: EU,
   qa: EN,
 };

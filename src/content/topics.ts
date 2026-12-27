@@ -1880,6 +1880,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Hjálpar heilaþjálfun, notum við bara 10% heilans, eru til námsstílar? Vinsælar fullyrðingar bornar saman við gögn.",
     },
   },
+  eu: {
+    // 27.12.2026: atalak artikuluen gako nagusien arabera (laneko memoria, Dunning-Kruger efektua, pomodoro teknika, irakurketa azkarra).
+    memory: {
+      slug: "memoria",
+      name: "Memoria",
+      h1: "Memoria: nola funtzionatzen duen eta nola erabili hobeto",
+      title: "Memoria: nola funtzionatzen duen azaltzen duten artikuluak",
+      description: "Laneko memoria, epe laburreko eta luzeko memoria, ahaztea eta buruz ikasteko teknikak: argi azalduta, baieztapen bakoitza ikerketekin.",
+    },
+    attention: {
+      slug: "arreta",
+      name: "Arreta eta kontzentrazioa",
+      h1: "Arreta eta kontzentrazioa: zerk laguntzen duen benetan",
+      title: "Arreta eta kontzentrazioa: artikuluak",
+      description: "Nola funtzionatzen duen arretak, zergatik kentzen duen denbora hainbat gauza batera egiteak eta zein kontzentrazio-teknikak duten oinarria.",
+    },
+    thinking: {
+      slug: "nola-pentsatzen-dugu",
+      name: "Nola pentsatzen dugu",
+      h1: "Nola pentsatzen dugu: alborapenak, lasterbideak eta intuizioa",
+      title: "Nola pentsatzen dugu: alborapen kognitiboak",
+      description: "Alborapen kognitiboak, buruko lasterbideak eta intuizioa: zer dakien psikologiak, etxean proba ditzakezun esperimentu txikiekin.",
+    },
+    reading: {
+      slug: "irakurketa",
+      name: "Irakurketa eta ikasketa",
+      h1: "Irakurketa eta ikasketa: abiadura, ulermena, memoria",
+      title: "Irakurketa, ulermena eta ikasketa",
+      description: "Funtzionatzen al du irakurketa azkarrak, nola mugitzen diren begiak lerroan eta nola ikasi hobeto: ikerketetan oinarrituta.",
+    },
+    myths: {
+      slug: "garunari-buruzko-mitoak",
+      name: "Garunari buruzko mitoak",
+      h1: "Garunari buruzko mitoak: zer dioen ikerketak",
+      title: "Garunari buruzko mitoak eta datuak",
+      description: "Laguntzen al du garun-entrenamenduak, garunaren % 10 bakarrik erabiltzen al dugu, ba al dago ikasteko estilorik? Uste zabalduak datuekin alderatuta.",
+    },
+  },
   af: {
     // 20.12.2026: rubrieke volgens die artikels se hoofsleutelwoorde (werkgeheue, Dunning-Kruger-effek, Pomodoro-tegniek, spoedlees). KP-frekwensies kom nog.
     memory: {

@@ -2278,7 +2278,41 @@ const MK: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+const EU: Support = {
+  meta: { title: "Laguntza", description: "Brainuraren laguntza: idatzi iezaguzu edo begiratu ohiko galderak. Harpidetza bertan behera uztea, erosketak leheneratzea eta datuak ezabatzea." },
+  h1: { before: "Hemen gaude ", accent: "laguntzeko" },
+  lead: "Erantzun gehienak behean dituzu. Zurea aurkitzen ez baduzu, idatzi iezaguzu: lanegun bateko epean erantzuten dugu.",
+  email: { title: "Laguntza posta bidez", body: "Idatzi beheko helbidera nahi duzunean: mezu guztiak irakurtzen ditugu." },
+  faqTitle: "Ohiko galderak",
+  items: [
+    {
+      q: "Nola utzi dezaket bertan behera harpidetza?",
+      a: "Harpidetzak App Store (iOS) eta Google Play (Android) dendetan kudeatzen dira. iPhone: Ezarpenak → zure izena → Harpidetzak → Brainura → Utzi harpidetza. Android: Google Play → profilaren ikonoa → Ordainketak eta harpidetzak → Harpidetzak → Brainura → Utzi harpidetza. Premium aktibo egongo da ordaindutako aldia amaitu arte.",
+    },
+    {
+      q: "Premium erosi dut, baina ez dabil aplikazioan.",
+      a: `Ireki Premium pantaila Brainura aplikazioan eta sakatu «Leheneratu erosketak». Horrek ez badu konpontzen, itxi aplikazioa guztiz eta ireki berriro. Oraindik ez? Idatzi ${SUPPORT_EMAIL} helbidera eta erantsi erosketaren ordainagiria: 24 orduko epean konponduko dugu.`,
+    },
+    {
+      q: "Pasa dezaket aurrerapena iPhone eta Android artean?",
+      a: "Oraingoz ez. Brainurak ez du erabiltzaile-konturik; beraz, aurrerapena jokatu duzun gailuan geratzen da. Harpidetzak Apple edo Google bidez erosten dira, eta plataforma batean egindako erosketa ez da automatikoki bestera pasatzen.",
+    },
+    {
+      q: "Zer gertatzen da nire datuekin aplikazioa ezabatzen badut?",
+      a: `Aplikazioa ezabatzean, gailuan gordetako guztia ere desagertzen da. Aurrerapena bakarrik ezabatu nahi baduzu, aplikazioa kendu gabe, ireki Ezarpenak → «Arrisku-eremua» → «Berrezarri aurrerapena». Gure zerbitzariarekin sinkronizatutako datuak ere ezabatzea nahi baduzu, idatzi ${SUPPORT_EMAIL} helbidera, «Data Deletion Request» gaiarekin: 30 eguneko epean ezabatuko ditugu. Brainurak konturik ez duenez, adierazi aplikazioan erabiltzen duzun goitizena, baldin badaukazu: horrela aurkituko ditugu zure datuak.`,
+    },
+    {
+      q: "Nola eskura dezaket diru-itzulketa?",
+      a: "Harpidetzen diru-itzulketak Applek eta Googlek kudeatzen dituzte zuzenean: reportaproblem.apple.com (iOS) edo play.google.com/store/account (Android). Normalean, erabili gabeko ordainketa-aldia itzultzen da. Guk ezin dugu App Store edo Google Play dendetan egindako erosketen dirua itzuli.",
+    },
+    {
+      q: "Egokia al da Brainura adinekoentzat edo dementzia dutenentzat?",
+      a: "Brainura entrenatzeko eta entretenitzeko aplikazioa da, ez gailu medikoa. Ez du balio narriadura kognitiboa diagnostikatzeko, tratatzeko edo sendatzeko. Zure memoriak edo pentsamenduak kezkatzen bazaitu, hitz egin medikuarekin.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

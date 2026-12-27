@@ -2567,7 +2567,44 @@ const MN: Strings = {
     `Зөв хариулт бүр ${m === "grid" ? "нэг нүд" : "нэг тоо"} нэмнэ. Урт бүрт хоёр оролдлого байна; дараалсан хоёр алдааны дараа тест дуусна. Хамгийн сайн үр дүн энэ төхөөрөмж дээр хадгалагдана.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+const EU: Strings = {
+  modes: { digits: "Zifrak", backwards: "Atzekoz aurrera", grid: "Gelaxkak ordenan" },
+  modeGroup: "Test mota",
+  best: "Marka:",
+  length: "Luzera",
+  lastTry: " · azken saiakera",
+  unit: (m, n) => (m === "grid" ? (n === 1 ? "gelaxka 1" : `${n} gelaxka`) : n === 1 ? "zifra 1" : `${n} zifra`),
+  unitWord: (m) => (m === "grid" ? "gelaxka" : "zifra"),
+  cell: (n) => `${n}. gelaxka`,
+  typeInOrder: "Idatzi zifrak ordena berean",
+  typeReverse: "Idatzi zifrak atzekoz aurrera",
+  check: "Egiaztatu",
+  tapInOrder: (d, t) => `Sakatu gelaxkak ordena berean (${d}/${t})`,
+  intro: {
+    grid: "Gelaxkak banan-banan pizten dira. Ondoren, sakatu ordena berean.",
+    backwards: "Zifrak banan-banan agertzen dira. Ondoren, idatzi atzekoz aurrera: 4 7 1 → 174.",
+    digits: "Zifrak banan-banan agertzen dira. Ondoren, idatzi ordena berean.",
+  },
+  start: "Hasi",
+  correct: "Zuzena!",
+  notQuite: "Ia-ia",
+  next: (w) => `Hurrengoa: ${w}.`,
+  sequenceWas: "Segida hau zen:",
+  cellsOrder: " (gelaxkak ezkerretik eskuinera eta goitik behera zenbatuta)",
+  oneMore: (w) => `. Beste saiakera bat: ${w}.`,
+  cont: "Jarraitu",
+  yourSpan: "Zure memoria-ahalmena",
+  tryAgain: "Saiatu berriro",
+  typical: {
+    digits: "Heldu gehienek 6–8 zifra errepikatzen dituzte ordena zuzenean.",
+    backwards: "Atzekoz aurrera zailagoa da: heldu gehienek 4–6 zifra errepikatzen dituzte.",
+    grid: "Honelako zereginetan, heldu gehienek 5–7 gelaxka errepikatzen dituzte.",
+  },
+  note: (m) =>
+    `Erantzun zuzen bakoitzak ${m === "grid" ? "gelaxka bat" : "zifra bat"} gehitzen du. Luzera bakoitzeko bi saiakera dituzu; jarraian bi akats eginez gero, testa amaitzen da. Zure emaitzarik onena gailu honetan bakarrik gordetzen da.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];
