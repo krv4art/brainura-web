@@ -80,6 +80,7 @@ import { SQ } from "./sq";
 import { AF } from "./af";
 import { MK } from "./mk";
 import { MN } from "./mn";
+import { SI } from "./si";
 
 /** Инструменты в браузере — у каждого свой словарь строк по языкам. */
 export type ToolKey = "memory-test" | "reading-speed-test" | "reaction-time-test" | "schulte-table" | "stroop-test";
@@ -183,5 +184,6 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   af: AF,
   mk: MK,
   mn: MN,
+  si: SI,
   qa: QA,
 };

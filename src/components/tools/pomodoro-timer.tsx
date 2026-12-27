@@ -1790,7 +1790,33 @@ const MN: Strings = {
   note: "Энэ таб интернэтгүй, бүртгэлгүй ажиллана. Тохиргоо болон өнөөдрийн тоолуур зөвхөн таны хөтөч дээр хадгалагдана.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+const SI: Strings = {
+  phase: { focus: "අවධානය", short: "කෙටි විවේකය", long: "දිගු විවේකය" },
+  tab: { focus: "වැඩ", short: "විවේකය", long: "දිගු විවේකය" },
+  start: "අරඹන්න",
+  pause: "විරාම කරන්න",
+  resume: "දිගටම කරන්න",
+  reset: "යළි අරඹන්න",
+  skip: "මඟ හරින්න",
+  settings: "සැකසීම්",
+  done: "හරි",
+  focusMin: "වැඩ කාලය, මිනිත්තු",
+  shortMin: "කෙටි විවේකය, මිනිත්තු",
+  longMin: "දිගු විවේකය, මිනිත්තු",
+  longEvery: "දිගු විවේකයට පෙර වට ගණන",
+  sound: "අවසානයේ ශබ්දය",
+  restore: "නැවත 25 / 5 / 15",
+  today: (n) => `අද පොමොඩෝරෝ: ${n}`,
+  cycle: (i, n) => `පොමොඩෝරෝ ${i}/${n}`,
+  ended: {
+    focus: "පොමොඩෝරෝව අවසන්. දැන් විවේක ගන්න.",
+    short: "විවේකය අවසන්. ඊළඟ පොමොඩෝරෝවට සූදානම්ද?",
+    long: "දිගු විවේකය අවසන්. සූදානම් වූ විට නව වටයක් අරඹන්න.",
+  },
+  note: "අන්තර්ජාලය නැතිවද, ලියාපදිංචියකින් තොරවද මෙම ටැබයේම ක්‍රියා කරයි. සැකසීම් සහ අද ගණන සුරැකෙන්නේ ඔබේ බ්‍රවුසරයේ පමණි.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, si: SI };
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

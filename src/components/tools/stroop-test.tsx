@@ -1624,7 +1624,30 @@ const MN: Strings = {
   ms: "мс",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN };
+const SI: Strings = {
+  colors: {
+    red: { label: "රතු", hotkey: "1" },
+    green: { label: "කොළ", hotkey: "2" },
+    blue: { label: "නිල්", hotkey: "3" },
+    yellow: { label: "කහ", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "පාටක නමක් දිස් වේ. වචනය නොව, ",
+    "තීන්තයේ පාට",
+    ` තෝරන්න. වචන ${n}යි, වේගයෙන් සහ නිවැරදිව. යතුරු: ${keys}.`,
+  ],
+  start: "Stroop පරීක්ෂණය අරඹන්න",
+  effect: "ඔබේ Stroop ආචරණය",
+  matching: "ගැළපෙන",
+  mismatched: "නොගැළපෙන",
+  accuracy: "නිරවද්‍යතාව",
+  again: "නැවත උත්සාහ කරන්න",
+  explain: "වචනය සහ තීන්තයේ පාට නොගැළපෙන විට පිළිතුර කොපමණ ප්‍රමාද වේද යන්න Stroop ආචරණයෙන් පෙන්වයි. ගණන් ගන්නේ නිවැරදි පිළිතුරු පමණි.",
+  smallest: "මෙතෙක් ඔබේ අඩුම ආචරණය:",
+  ms: "මි.තත්.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, si: SI };
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
