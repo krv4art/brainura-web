@@ -1,5 +1,5 @@
 // Страницы игр на isiZulu, часть 2 (27.12.2026). Обращение «wena». «Зеркального чтения» (mirror-reading) нет: текстов на зулу нет.
-// Рядом с зулусским названием игры — английское: так она подписана в приложении (языка zu там нет).
+// Имена игр — как в приложении (exercise_names/zu.dart).
 
 import type { LocalizedGame } from "./index";
 import { shot, PREMIUM, T } from "./zu-games";
@@ -20,7 +20,7 @@ export const ZU_GAMES_2: LocalizedGame[] = [
       h1: "I-Shikaku: iphazili yokucabanga yonxande",
       cluster: "Shikaku · amaphazili okucabanga · amaphazili aseJapane",
       lead:
-        "I-Shikaku iyiphazili yaseJapane yokucabanga: hlukanisa igridi ibe onxande ukuze unxande ngamunye abe nenombolo eyodwa ncamashi, futhi leyo nombolo ilingane nenani lezikwele zakhe. Ubala izikwele kuphela, konke okunye ukucabanga. Ku-Brainura umdlalo ubizwa ngo-“Quarters”.",
+        "I-Shikaku iyiphazili yaseJapane yokucabanga: hlukanisa igridi ibe onxande ukuze unxande ngamunye abe nenombolo eyodwa ncamashi, futhi leyo nombolo ilingane nenani lezikwele zakhe. Ubala izikwele kuphela, konke okunye ukucabanga. Ku-Brainura umdlalo ubizwa ngo-“Onxande”.",
       howToPlay: [
         { title: "Dweba", text: "Hudula umunwe phezu kwegridi ukuze udwebe unxande." },
         { title: "Inombolo eyodwa", text: "Kunxande ngamunye kunenombolo eyodwa ncamashi." },
@@ -100,7 +100,7 @@ export const ZU_GAMES_2: LocalizedGame[] = [
   {
     key: "mirror-drawing",
     slug: "ukudweba-esibukweni",
-    name: "Umdwebo Wesibuko",
+    name: "Ukudweba Esibukweni",
     blurb: "Dweba enye ingxenye yesithombe, efana nengxenye yokuqala njengasesibukweni.",
     page: {
       title: "Ukudweba esibukweni (mirror drawing): imithetho",
@@ -109,7 +109,7 @@ export const ZU_GAMES_2: LocalizedGame[] = [
       h1: "Ukudweba esibukweni: qedela isithombe",
       cluster: "ukudweba esibukweni · mirror drawing · symmetry",
       lead:
-        "Ingxenye yesithombe isegridini. Dweba enye ingxenye: umfanekiso oqondile njengokungathi isibuko simi emgqeni wamachashazi, ngomunwe wakho, isikwele ngesikwele. Ku-Brainura umdlalo ubizwa ngo-“Mirror Drawing”.",
+        "Ingxenye yesithombe isegridini. Dweba enye ingxenye: umfanekiso oqondile njengokungathi isibuko simi emgqeni wamachashazi, ngomunwe wakho, isikwele ngesikwele.",
       howToPlay: [
         { title: "Qala emgqeni wesibuko", text: "Thepha indawo yokuqala emgqeni wamachashazi." },
         { title: "Dweba", text: "Hambisa umunwe. Umugqa uhlala uqondile, ikhona livaleka uma ushintsha uhlangothi." },
@@ -193,7 +193,7 @@ export const ZU_GAMES_2: LocalizedGame[] = [
   {
     key: "read-the-face",
     slug: "ukubona-imizwa",
-    name: "Qagela Umuzwa",
+    name: "Funda Ubuso",
     blurb: "Yisho umuzwa osebusweni, kusukela ekumamathekeni okukhulu kuya ekwedeleleni okufihlekile.",
     page: {
       title: "Ukubona imizwa ebusweni: umdlalo nezibonelo",
@@ -202,7 +202,7 @@ export const ZU_GAMES_2: LocalizedGame[] = [
       h1: "Ukubona imizwa: funda ubuso bomuntu",
       cluster: "ukubona imizwa · facial expressions · imizwa ebusweni",
       lead:
-        "Umgomo ulula: kuvela ubuso, wena usho umuzwa obuwubonisayo. Emalevelini aphezulu izimpawu ziba zincane, zivele ingxenyana yomzuzwana noma ubone amehlo kuphela. Uzijwayeza ukufunda imizwa ebusweni ngemizuliswano emifushane. Ku-Brainura umdlalo ubizwa ngo-“Read the Face”.",
+        "Umgomo ulula: kuvela ubuso, wena usho umuzwa obuwubonisayo. Emalevelini aphezulu izimpawu ziba zincane, zivele ingxenyana yomzuzwana noma ubone amehlo kuphela. Uzijwayeza ukufunda imizwa ebusweni ngemizuliswano emifushane. Ku-Brainura umdlalo ubizwa ngo-“Funda Ubuso”.",
       howToPlay: [
         { title: "Buka", text: "Kuvela ubuso. Thepha umuzwa obuwubonisayo." },
         { title: "Phendula ngokushesha", text: "Uma uphendula ngokushesha, uthola amaphuzu amaningi." },
@@ -266,7 +266,7 @@ export const ZU_GAMES_2: LocalizedGame[] = [
         { q: "Ayini ama-micro-expression?", a: "Yimizwa emifushane kakhulu evela ebusweni umuntu engahlosile, ngaphambi kokuba ayifihle. Umbono udumile, kodwa ucwaningo aluwusekeli ukusetshenziselwa ukuthola amanga." },
         { q: "Yimiphi imizwa ekhona emdlalweni?", a: "Injabulo, usizi, intukuthelo, ukwesaba, ukumangala, ukunengwa nokwedelela, ngamandla ahlukahlukene." },
         { q: "Ingabe lolu uvivinyo lwe-emotional intelligence?", a: "Cha. Lezo zivivinyo ziyimibuzo ngokuziphatha nobudlelwano. Lona umdlalo wokufunda ubuso." },
-        { q: "Umahhala?", a: "Lona umdlalo we-Premium. U-“Mood Swipe”, umdlalo osheshayo wemizwa emnandi nengemnandi, nawo uyingxenye ye-Premium." },
+        { q: "Umahhala?", a: "Lona umdlalo we-Premium. U-“Swayipha Umuzwa”, umdlalo osheshayo wemizwa emnandi nengemnandi, nawo uyingxenye ye-Premium." },
       ],
       sources: [
         {
@@ -281,7 +281,7 @@ export const ZU_GAMES_2: LocalizedGame[] = [
   {
     key: "line-tracing",
     slug: "landela-umugqa",
-    name: "Umugqa Owodwa",
+    name: "Landela Umugqa",
     blurb: "Landela umugqa owodwa phakathi kweminingi ngamehlo uthole lapho ugcina khona.",
     page: {
       title: "Landela umugqa (line tracing): umdlalo wamehlo",
@@ -290,7 +290,7 @@ export const ZU_GAMES_2: LocalizedGame[] = [
       h1: "Landela umugqa ngamehlo akho",
       cluster: "landela umugqa · line tracing · ukubona nokunaka",
       lead:
-        "Izinombolo kwesokunxele, izinhlamvu kwesokudla, phakathi inqwaba yemigqa ephambanayo. Khetha owodwa, uwulandele ngamehlo kuphela, uthephe uhlamvu lapho ugcina khona. Akuwona umsebenzi wasenkulisa: kunokuphambana okuningi nesikhathi esihambayo. Ku-Brainura umdlalo ubizwa ngo-“Line Tracing”.",
+        "Izinombolo kwesokunxele, izinhlamvu kwesokudla, phakathi inqwaba yemigqa ephambanayo. Khetha owodwa, uwulandele ngamehlo kuphela, uthephe uhlamvu lapho ugcina khona. Akuwona umsebenzi wasenkulisa: kunokuphambana okuningi nesikhathi esihambayo.",
       howToPlay: [
         { title: "Thola isiqalo", text: "Ngaphansi kwemigqa kuvela inombolo. Thola umugqa wayo kwesokunxele." },
         { title: "Ngamehlo kuphela", text: "Gcina amehlo emgqeni ngaso sonke isikhathi, ungasebenzisi umunwe." },
@@ -317,7 +317,7 @@ export const ZU_GAMES_2: LocalizedGame[] = [
         },
         {
           id: "amacebiso",
-          h2: "Landela umugqa ungawulahli: amacebiso",
+          h2: "Ungawulahli umugqa: amacebiso",
           blocks: [
             {
               t: "ul",
@@ -468,7 +468,7 @@ export const ZU_GAMES_2: LocalizedGame[] = [
       h1: "Umdlalo wenyoka onezibalo: Inyoka Yezibalo",
       cluster: "umdlalo wenyoka · snake game · imidlalo yezibalo",
       lead:
-        "Yinyoka oyaziyo, kodwa ngendlela entsha: phezulu kunesibalo, inyoka kufanele idle impendulo efanele. Uma iluma inombolo engalungile, umdlalo uphelile. Ku-Brainura ubizwa ngo-“Math Snake”.",
+        "Yinyoka oyaziyo, kodwa ngendlela entsha: phezulu kunesibalo, inyoka kufanele idle impendulo efanele. Uma iluma inombolo engalungile, umdlalo uphelile. Ku-Brainura ubizwa ngo-“Inyoka Yezibalo”.",
       howToPlay: [
         { title: "Bala", text: "Xazulula isibalo esivela phezulu." },
         { title: "Qondisa", text: "Hambisa inyoka ngemicibisholo uye empendulweni efanele." },
@@ -516,7 +516,7 @@ export const ZU_GAMES_2: LocalizedGame[] = [
               t: "callout",
               kind: "note",
               title: "Umdlalo we-Premium",
-              text: "Imidlalo ye-Premium iyingxenye yokubhaliselwe kwe-Premium. Isiqalo esihle ngu-“Quick Math”, umdlalo wamahhala wezibalo zekhanda.",
+              text: "Imidlalo ye-Premium iyingxenye yokubhaliselwe kwe-Premium. Isiqalo esihle ngu-“Izibalo Ezisheshayo”, umdlalo wamahhala wezibalo zekhanda.",
             },
           ],
         },
@@ -525,7 +525,7 @@ export const ZU_GAMES_2: LocalizedGame[] = [
         { q: "Hlobo luni lwezibalo olukhona?", a: "Izibalo zekhanda ezisheshayo eziba nzima njengoba umdlalo uqhubeka." },
         { q: "Uhluke kanjani enyokeni evamile?", a: "Ukulawula kuyafana, kodwa kunokudla okukodwa kuphela okufanele: impendulo yesibalo. Zonke ezinye izinombolo ziqeda umdlalo, ngakho bala kuqala." },
         { q: "Ngingawudlala kuleli khasi?", a: "Cha, umdlalo ukuhlelo lokusebenza lwe-Brainura. Lapha uthola imithetho namacebiso." },
-        { q: "Umahhala?", a: "Lona umdlalo we-Premium, uyingxenye yokubhaliselwe kwe-Premium. Okunye kwamahhala ngu-“Quick Math”." },
+        { q: "Umahhala?", a: "Lona umdlalo we-Premium, uyingxenye yokubhaliselwe kwe-Premium. Okunye kwamahhala ngu-“Izibalo Ezisheshayo”." },
       ],
       updated: U,
     },
@@ -535,7 +535,7 @@ export const ZU_GAMES_2: LocalizedGame[] = [
   {
     key: "bourdon-test",
     slug: "uvivinyo-lwe-bourdon",
-    name: "Uvivinyo lwe-Bourdon",
+    name: "Isivivinyo Bourdon",
     blurb: "Uvivinyo lokunaka njengomdlalo: thola ubale zonke izimpawu ezifunwayo ebhodini.",
     page: {
       title: "Uvivinyo lwe-Bourdon (Bourdon test) njengomdlalo",

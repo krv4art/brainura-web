@@ -189,7 +189,7 @@ export const RM_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Trenescha tia memoria intginas minutas per di",
-      body: "Brainura ha gieus da memoria cun chartas e chaschettas che creschan cun tai, plus 26 auters gieus curts per concentraziun, sveltezza e logica. Senza reclama.",
+      body: "Brainura ha gieus da memoria cun chartas e chaschettas che creschan cun tai, plus 22 auters gieus curts per concentraziun, sveltezza e logica. Senza reclama.",
     },
     updated: U,
   },
@@ -343,7 +343,7 @@ export const RM_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Ina basa fidada per ina reacziun svelta èn sien, moviment regular e damain distracziuns. Sche talas sfidas ta plaschan: Brainura ha in gieu da reflex e 27 auters gieus curts per memoria, concentraziun, sveltezza e logica; la difficultad s'adatta a tai.",
+            text: "Ina basa fidada per ina reacziun svelta èn sien, moviment regular e damain distracziuns. Sche talas sfidas ta plaschan: Brainura ha in gieu da reflex e 23 auters gieus curts per memoria, concentraziun, sveltezza e logica; la difficultad s'adatta a tai.",
           },
         ],
       },
@@ -396,7 +396,7 @@ export const RM_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Trenescha tias reacziuns mintga di",
-      body: "Brainura ha in gieu da reflex e 27 auters gieus curts per memoria, concentraziun e logica. Tschintg minutas per di, senza reclama.",
+      body: "Brainura ha in gieu da reflex e 23 auters gieus curts per memoria, concentraziun e logica. Tschintg minutas per di, senza reclama.",
     },
     updated: U,
   },
@@ -557,7 +557,7 @@ export const RM_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Emprova era la [tabella da Schulte](/tests-cognitivs/tabella-da-schulte) per la tschertga visuala u il [test da reacziun](/tests-cognitivs/test-da-reacziun) per la pura sveltezza. En l'app Brainura è l'incumbensa da Stroop in da 28 gieus curts, cun nivels che s'adattan a tai.",
+            text: "Emprova era la [tabella da Schulte](/tests-cognitivs/tabella-da-schulte) per la tschertga visuala u il [test da reacziun](/tests-cognitivs/test-da-reacziun) per la pura sveltezza. En l'app Brainura è l'incumbensa da Stroop in da 24 gieus curts, cun nivels che s'adattan a tai.",
           },
         ],
       },
@@ -608,7 +608,7 @@ export const RM_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Pleds e colurs mintga di",
-      body: "Il gieu da Stroop en Brainura daventa pli grev en tes agen tempo, e 27 auters gieus curts per memoria, concentraziun e logica ta spetgan. Senza reclama.",
+      body: "Il gieu da Stroop en Brainura daventa pli grev en tes agen tempo, e 23 auters gieus curts per memoria, concentraziun e logica ta spetgan. Senza reclama.",
     },
     updated: U,
   },
@@ -797,7 +797,7 @@ export const RM_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Dumbers en urden, mintga di",
-      body: "Las tabellas da Schulte en Brainura creschan cun tai da nivel tar nivel, ensemen cun 27 auters gieus curts per memoria, concentraziun e logica. Senza reclama.",
+      body: "Las tabellas da Schulte en Brainura creschan cun tai da nivel tar nivel, ensemen cun 23 auters gieus curts per memoria, concentraziun e logica. Senza reclama.",
     },
     updated: U,
   },

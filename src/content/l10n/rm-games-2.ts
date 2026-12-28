@@ -99,7 +99,7 @@ export const RM_GAMES_2: LocalizedGame[] = [
   {
     key: "mirror-drawing",
     slug: "dissegnar-en-il-spievel",
-    name: "Maletg reflectà",
+    name: "Dissegnar en il spievel",
     blurb: "Dissegna l'autra mesadad dal maletg, simmetrica a l'axa.",
     page: {
       title: "Dissegnar en il spievel: la mesadad simmetrica",
@@ -118,7 +118,7 @@ export const RM_GAMES_2: LocalizedGame[] = [
       sections: [
         {
           id: "pertge-grev",
-          h2: "Pertge che dissegnar en il spievel è pli grev ch'i para",
+          h2: "Pertge che quai è pli grev ch'i para",
           blocks: [
             {
               t: "p",
@@ -192,7 +192,7 @@ export const RM_GAMES_2: LocalizedGame[] = [
   {
     key: "read-the-face",
     slug: "enconuscher-emoziuns",
-    name: "Tge emoziun è quai?",
+    name: "Leger la fatscha",
     blurb: "Numna l'emoziun sin la fatscha, dal surrir largià fin al fastiz da spretsch.",
     page: {
       title: "Enconuscher emoziuns: in gieu cun fatschas",
@@ -294,7 +294,7 @@ export const RM_GAMES_2: LocalizedGame[] = [
   {
     key: "line-tracing",
     slug: "labirint-da-lingias",
-    name: "Suonda la lingia",
+    name: "Suandar lingias",
     blurb: "Suonda cun ils egls ina lingia tras il labirint e chatta nua ch'ella finescha.",
     page: {
       title: "Labirint da lingias: in exercizi per ils egls",
@@ -477,12 +477,12 @@ export const RM_GAMES_2: LocalizedGame[] = [
   {
     key: "math-snake",
     slug: "gieu-da-la-serp",
-    name: "Serp da matematica",
+    name: "Serp matematica",
     blurb: "Maina la serp tar la resposta correcta: in dumber fauss finescha il gieu.",
     page: {
-      title: "Gieu da la serp cun quints: Serp da matematica",
+      title: "Gieu da la serp cun quints: Serp matematica",
       description:
-        "In gieu da la serp cun quints: maina la serp tar la resposta correcta, in dumber fauss finescha il gieu. Reglas e cussegls per la «Serp da matematica».",
+        "In gieu da la serp cun quints: maina la serp tar la resposta correcta, in dumber fauss finescha il gieu. Reglas e cussegls per la «Serp matematica».",
       h1: "Gieu da la serp cun quints",
       cluster: "gieu da la serp · Snake · gieu da matematica",
       lead:
@@ -552,7 +552,7 @@ export const RM_GAMES_2: LocalizedGame[] = [
       faq: [
         { q: "Tge quints datti en il gieu?", a: "Curts quints a chau che daventan pli grevs, pli ditg ch'il gieu dura." },
         { q: "Tge è la differenza tar il Snake normal?", a: "Ti mainas la serp a medema moda, ma mo in pass è il dretg: la resposta correcta dal quint. Tut ils auters dumbers fineschan il gieu; quinta pia l'emprim e maina lura." },
-        { q: "È «Serp da matematica» gratuit?", a: "El è in gieu Premium che fa part da l'abunament Premium. L'alternativa gratuita è «Quints svelts»." },
+        { q: "È «Serp matematica» gratuit?", a: "El è in gieu Premium che fa part da l'abunament Premium. L'alternativa gratuita è «Quints svelts»." },
       ],
       updated: U,
     },

@@ -265,8 +265,8 @@ export const ZU_ARTICLES_2: Article[] = [
             t: "ul",
             items: [
               "**Izinombolo ngokuhlehla:** buka uchungechunge bese uluthayipha luhlehla. Khetha u-“Ngokuhlehla” [ekuhlolweni kwenkumbulo](/izivivinyo/ukuhlolwa-kwenkumbulo).",
-              "**Izindawo egridini:** khumbula ukuthi yiziphi izikwele ezikhanyile nokulandelana kwazo. Umdlalo “Mind Matrix” ku-Brainura usekelwe kuwo lo mbono.",
-              "**Into engabonakali:** emdlalweni “Fly” ulandela ukunyakaza ekhanda ungakuboni.",
+              "**Izindawo egridini:** khumbula ukuthi yiziphi izikwele ezikhanyile nokulandelana kwazo. Umdlalo “Ibhodi Lenkumbulo” ku-Brainura usekelwe kuwo lo mbono.",
+              "**Into engabonakali:** emdlalweni “Impukane” ulandela ukunyakaza ekhanda ungakuboni.",
               "**Ukubamba umthetho naphezu kwesiphazamiso:** [ovivinyweni lwe-Stroop](/izivivinyo/uvivinyo-lwe-stroop) kufanele ukhethe umbala ngenkathi igama lifuna ukufundwa.",
             ],
           },
@@ -737,7 +737,7 @@ export const ZU_ARTICLES_2: Article[] = [
     sources: [CIRILLO, ARIGA_2011, BIWER_2023],
     related: [
       { href: "/izivivinyo/ithebula-le-schulte", title: "Ithebula le-Schulte", body: "Thola izinombolo ngokulandelana ungasusi amehlo maphakathi." },
-      { href: "/imidlalo-yobuchopho/uvivinyo-lwe-bourdon", title: "Uvivinyo lwe-Bourdon", body: "Thola ubale izimpawu ezifunwayo: umsebenzi odumile wokunaka okuqhubekayo." },
+      { href: "/imidlalo-yobuchopho/uvivinyo-lwe-bourdon", title: "Isivivinyo Bourdon", body: "Thola ubale izimpawu ezifunwayo: umsebenzi odumile wokunaka okuqhubekayo." },
       { href: "/izindatshana/inkumbulo-yokusebenza", title: "Inkumbulo yokusebenza", body: "Kungani ukushintsha phakathi kwemisebenzi kudla ukunaka." },
     ],
     published: "2026-12-27",

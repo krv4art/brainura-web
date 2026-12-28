@@ -8360,14 +8360,14 @@ const EU: Landing = {
   },
 };
 
-// si (27.12.2026): в приложении сингальского нет — «41 язык» без сингальского и честный вопрос в FAQ.
+// si: сингальский в приложении с Android 1.4.19 (28.12.2026), на iOS ещё нет — об этом вопрос в FAQ. 23 игры, 11 бесплатных.
 const SI: Landing = {
   meta: {
     title: "Brainura – දිනකට මිනිත්තු 5ක මොළයේ ව්‍යායාම",
     description:
-      "දිනකට මිනිත්තු පහකින් මොළය පුහුණු කරන්න: මතකය, අවධානය, සිතීමේ වේගය සහ තර්කනය සඳහා කෙටි ක්‍රීඩා 25ක්. දෛනික සැලැස්ම, අඛණ්ඩ දින, දැන්වීම් නැත.",
+      "දිනකට මිනිත්තු පහකින් මොළය පුහුණු කරන්න: මතකය, අවධානය, සිතීමේ වේගය සහ තර්කනය සඳහා කෙටි ක්‍රීඩා 23ක්. දෛනික සැලැස්ම, අඛණ්ඩ දින, දැන්වීම් නැත.",
   },
-  badge: "මොළයට ක්‍රීඩා 25ක් · දැන්වීම් නැත",
+  badge: "මොළයට ක්‍රීඩා 23ක් · දැන්වීම් නැත",
   h1: { before: "සෑම දිනකම මොළයට ", nowrap: "මිනිත්තු 5ක", accent: " ව්‍යායාමයක්", after: "" },
   lead:
     "Brainura යනු මතකය, අවධානය, වේගය සහ තර්කනය සඳහා වූ කෙටි ක්‍රීඩා එකතුවකි. තනිව ක්‍රීඩා කරන්න, නැතහොත් මිතුරෙකුට අභියෝග කරන්න. දෛනික සැලැස්ම අනුගමනය කර ඔබේ අඛණ්ඩ දින ගණන වැඩෙන හැටි බලන්න. දැන්වීම් නැත.",
@@ -8378,7 +8378,7 @@ const SI: Landing = {
     appleName: "App Store",
     chromeTop: "Chrome වෙත එක් කරන්න",
     chromeName: "Chrome දිගුව",
-    note: "ස්ථාපනය නොමිලේ · ක්‍රීඩා 12ක් සැමදා නොමිලේ",
+    note: "ස්ථාපනය නොමිලේ · ක්‍රීඩා 11ක් සැමදා නොමිලේ",
   },
   areas: ["මතකය", "අවධානය", "සිතීමේ වේගය", "තර්කනය", "චිත්තවේගීය බුද්ධිය"],
   screenshots: {
@@ -8399,9 +8399,9 @@ const SI: Landing = {
     items: [
       {
         icon: "brain",
-        title: "මොළයට ක්‍රීඩා 25ක්",
+        title: "මොළයට ක්‍රීඩා 23ක්",
         body:
-          "Stroop පරීක්ෂණය, Schulte වගු, මතක කොටු, සුඩෝකු, වචන කණ්ඩායම්, මනෝභාවය සහ තවත් බොහෝ ක්‍රීඩා. සෑම එකක්ම මතකය, අවධානය, වේගය, තර්කනය හෝ චිත්තවේගීය බුද්ධිය පුහුණු කරයි. 12ක් සැමදා නොමිලේ, ඉතිරිය Premium.",
+          "Stroop පරීක්ෂණය, Schulte වගු, මතක න්‍යාසය, සුඩෝකු, වචන කණ්ඩායම්, මනෝභාව කියවීම සහ තවත් බොහෝ ක්‍රීඩා. සෑම එකක්ම මතකය, අවධානය, වේගය, තර්කනය හෝ චිත්තවේගීය බුද්ධිය පුහුණු කරයි. 11ක් සැමදා නොමිලේ, ඉතිරිය Premium.",
       },
       {
         icon: "timer",
@@ -8448,7 +8448,7 @@ const SI: Landing = {
       },
       {
         q: "මිල කීයද?",
-        a: "ස්ථාපනය නොමිලේ, ක්‍රීඩා 12ක් සැමදා නොමිලේ. ඉතිරි ක්‍රීඩා Premium, එනම් දායකත්වයකි. Android හි එය මාසික හෝ වාර්ෂිකය: ඇමෙරිකා එක්සත් ජනපදයේ මසකට $5.99 හෝ වසරකට $21.99, මිල රට අනුව වෙනස් වේ. iPhone යෙදුම දැනට නොමිලේ.",
+        a: "ස්ථාපනය නොමිලේ, ක්‍රීඩා 11ක් සැමදා නොමිලේ. ඉතිරි ක්‍රීඩා Premium, එනම් දායකත්වයකි. Android හි එය මාසික හෝ වාර්ෂිකය: ඇමෙරිකා එක්සත් ජනපදයේ මසකට $5.99 හෝ වසරකට $21.99, මිල රට අනුව වෙනස් වේ. iPhone යෙදුම දැනට නොමිලේ.",
       },
       {
         q: "ගිණුමක් අවශ්‍යද?",
@@ -8456,7 +8456,7 @@ const SI: Landing = {
       },
       {
         q: "යෙදුම සිංහලෙන් තිබේද?",
-        a: "තවම නැත. වෙබ් අඩවිය සිංහලෙන් තිබුණත්, සිංහල දුරකථනයක යෙදුම දැනට විවෘත වන්නේ ඉංග්‍රීසියෙනි.",
+        a: "ඔව්, Android හි: සිංහල දුරකථනයක යෙදුම සිංහලෙන් විවෘත වේ. iPhone හි යෙදුම දැනට ඉංග්‍රීසියෙනි.",
       },
       {
         q: "iPhone සහ Android අතර ප්‍රගතිය සමමුහුර්ත වනවාද?",
@@ -8474,7 +8474,7 @@ const SI: Landing = {
   },
   cta: {
     title: "ඔබේ පළමු මිනිත්තු 5 සැසිය අදම අරඹන්න",
-    body: "ස්ථාපනය නොමිලේ. ක්‍රීඩා 12ක් සැමදා නොමිලේ.",
+    body: "ස්ථාපනය නොමිලේ. ක්‍රීඩා 11ක් සැමදා නොමිලේ.",
     play: "Google Play වෙතින් ලබාගන්න",
     apple: "App Store වෙතින් බාගන්න",
     chrome: "Chrome දිගුව එක් කරන්න",
@@ -8485,16 +8485,15 @@ const SI: Landing = {
 };
 
 // am: 27.12.2026 — амхарский. Лендинг — описание продукта, не SEO-страница. Обращение «እርስዎ», кавычки «…».
-// ⚠️ В приложении амхарского ещё нет: «25 ጨዋታዎች» — нижняя граница (сейчас человек получит английский интерфейс и 28 игр,
-// после локализации — не меньше 25), в FAQ прямо сказано про английский интерфейс. При выходе `am` в приложении — убрать этот
-// вопрос и `store.note` в ui.ts (STATUS_am.md). Скриншоты английские: набора `am` нет.
+// Амхарский в приложении с Android 1.4.19 (28.12.2026): 26 игр, 13 бесплатных навсегда. На iOS языка ещё нет — об этом вопрос
+// в FAQ. Скриншоты английские: набора `am` нет.
 const AM: Landing = {
   meta: {
     title: "Brainura – በቀን 5 ደቂቃ አእምሮዎን ያሠልጥኑ",
     description:
-      "በቀን አምስት ደቂቃ አእምሮዎን ያሠልጥኑ፦ ለማስታወስ፣ ለትኩረት፣ ለአስተሳሰብ ፍጥነት እና ለአመክንዮ 25 አጫጭር የአእምሮ ጨዋታዎች። ዕለታዊ ዕቅድ፣ ተከታታይ ቀናት፣ ያለ ማስታወቂያ።",
+      "በቀን አምስት ደቂቃ አእምሮዎን ያሠልጥኑ፦ ለማስታወስ፣ ለትኩረት፣ ለአስተሳሰብ ፍጥነት እና ለአመክንዮ 26 አጫጭር የአእምሮ ጨዋታዎች። ዕለታዊ ዕቅድ፣ ተከታታይ ቀናት፣ ያለ ማስታወቂያ።",
   },
-  badge: "25 የአእምሮ ጨዋታዎች · ያለ ማስታወቂያ",
+  badge: "26 የአእምሮ ጨዋታዎች · ያለ ማስታወቂያ",
   h1: { before: "አእምሮዎን በቀን ", nowrap: "5 ደቂቃ", accent: " ያሠልጥኑ", after: "።" },
   lead:
     "Brainura ማስታወስን፣ ትኩረትን፣ ፍጥነትን እና አመክንዮን የሚያለማምዱ አጫጭር የአእምሮ ጨዋታዎች ስብስብ ነው። ብቻዎን ይጫወቱ ወይም ጓደኞችዎን ይፈትኑ፣ ዕለታዊ ዕቅዱን ይከተሉ እና ተከታታይ ቀናትዎ ሲያድጉ ይመልከቱ። ማስታወቂያ የለም።",
@@ -8505,7 +8504,7 @@ const AM: Landing = {
     appleName: "App Store",
     chromeTop: "ወደ Chrome ያክሉ",
     chromeName: "የChrome ቅጥያ",
-    note: "በነፃ ይጫናል · 12 ጨዋታዎች ሁልጊዜ ነፃ ናቸው",
+    note: "በነፃ ይጫናል · 13 ጨዋታዎች ሁልጊዜ ነፃ ናቸው",
   },
   areas: ["ማስታወስ", "ትኩረት", "የአስተሳሰብ ፍጥነት", "አመክንዮ", "ስሜታዊ ብልህነት"],
   screenshots: {
@@ -8526,9 +8525,9 @@ const AM: Landing = {
     items: [
       {
         icon: "brain",
-        title: "25 የአእምሮ ጨዋታዎች",
+        title: "26 የአእምሮ ጨዋታዎች",
         body:
-          "የStroop ፈተና፣ የSchulte ሰንጠረዥ፣ የአእምሮ ማትሪክስ፣ ሱዶኩ፣ ስሜቱን ይገምቱ እና ሌሎች ብዙ። እያንዳንዱ ጨዋታ ማስታወስን፣ ትኩረትን፣ ፍጥነትን፣ አመክንዮን ወይም ስሜታዊ ብልህነትን ያለማምዳል። 12 ጨዋታዎች ሁልጊዜ ነፃ ናቸው፤ ሌሎቹ የPremium አካል ናቸው።",
+          "የStroop ፈተና፣ የSchulte ሰንጠረዥ፣ የአእምሮ ማትሪክስ፣ ሱዶኩ፣ ስሜቱን ይገምቱ እና ሌሎች ብዙ። እያንዳንዱ ጨዋታ ማስታወስን፣ ትኩረትን፣ ፍጥነትን፣ አመክንዮን ወይም ስሜታዊ ብልህነትን ያለማምዳል። 13 ጨዋታዎች ሁልጊዜ ነፃ ናቸው፤ ሌሎቹ የPremium አካል ናቸው።",
       },
       {
         icon: "timer",
@@ -8556,7 +8555,7 @@ const AM: Landing = {
         icon: "shield",
         title: "ያለ ማስታወቂያ፣ ያለ ምዝገባ",
         body:
-          "በጨዋታዎች መካከል ማስታወቂያ የለም፣ መለያ መክፈትም አያስፈልግም። መተግበሪያው ከ40 በላይ በሆኑ ቋንቋዎች ይገኛል፤ አማርኛ ገና አልተካተተም፣ ስለዚህ ለጊዜው በእንግሊዝኛ ይከፈታል።",
+          "በጨዋታዎች መካከል ማስታወቂያ የለም፣ መለያ መክፈትም አያስፈልግም። መተግበሪያው ከ40 በላይ በሆኑ ቋንቋዎች ይገኛል፤ በAndroid ላይ አማርኛም አለ።",
       },
     ],
   },
@@ -8571,7 +8570,7 @@ const AM: Landing = {
       },
       {
         q: "መተግበሪያው በአማርኛ ነው?",
-        a: "ገና አይደለም። ይህ ድረ ገጽ እና እዚህ ያሉት ፈተናዎች እና ጨዋታዎች በአማርኛ ናቸው፤ መተግበሪያው ግን ለጊዜው በእንግሊዝኛ ይከፈታል። አብዛኞቹ ጨዋታዎች በቁጥሮች፣ በሥዕሎች እና በቅርጾች ስለሚሠሩ ብዙ እንግሊዝኛ አይጠይቁም።",
+        a: "አዎ፣ በAndroid ላይ፦ የስልክዎ ቋንቋ አማርኛ ከሆነ መተግበሪያው በአማርኛ ይከፈታል። በiPhone ላይ ግን ለጊዜው በእንግሊዝኛ ነው።",
       },
       {
         q: "በእርግጥ በሳይንስ ላይ የተመሠረተ ነው?",
@@ -8579,7 +8578,7 @@ const AM: Landing = {
       },
       {
         q: "ዋጋው ስንት ነው?",
-        a: "መተግበሪያውን መጫን ነፃ ነው። 12 ጨዋታዎች ሁልጊዜ ነፃ ናቸው። ሌሎቹ በወር ወይም በዓመት የሚከፈል የPremium ምዝገባ አካል ናቸው። ዋጋው ከአገር አገር ይለያያል፣ በመደብሩ ውስጥም ይታያል (ለምሳሌ በአሜሪካ በወር 5.99 ዶላር ወይም በዓመት 21.99 ዶላር)።",
+        a: "መተግበሪያውን መጫን ነፃ ነው። 13 ጨዋታዎች ሁልጊዜ ነፃ ናቸው። ሌሎቹ በወር ወይም በዓመት የሚከፈል የPremium ምዝገባ አካል ናቸው። ዋጋው ከአገር አገር ይለያያል፣ በመደብሩ ውስጥም ይታያል (ለምሳሌ በአሜሪካ በወር 5.99 ዶላር ወይም በዓመት 21.99 ዶላር)።",
       },
       {
         q: "መለያ መክፈት ያስፈልገኛል?",
@@ -8601,7 +8600,7 @@ const AM: Landing = {
   },
   cta: {
     title: "የመጀመሪያውን የአምስት ደቂቃ ልምምድ ዛሬ ይጀምሩ",
-    body: "በነፃ ይጫናል። 12 ጨዋታዎች ሁልጊዜ ነፃ ናቸው።",
+    body: "በነፃ ይጫናል። 13 ጨዋታዎች ሁልጊዜ ነፃ ናቸው።",
     play: "ከGoogle Play ያግኙ",
     apple: "ከApp Store ያውርዱ",
     chrome: "የChrome ቅጥያውን ያክሉ",
@@ -8614,15 +8613,15 @@ const AM: Landing = {
   },
 };
 
-// isiZulu (zu.brainura.app), 27.12.2026. Языка zu в приложении нет: «izilimi ezingu-41» — без зулу в перечне, и об этом честно
-// сказано в FAQ (убрать вопрос, когда zu появится в приложении). 28 игр, 13 бесплатных. Скриншоты английские.
+// isiZulu (zu.brainura.app). Зулу в приложении с Android 1.4.19 (28.12.2026): 24 игры, 12 бесплатных навсегда. На iOS языка ещё
+// нет — об этом вопрос в FAQ. Скриншоты английские.
 const ZU: Landing = {
   meta: {
     title: "Brainura — ukuqeqesha ubuchopho imizuzu engu-5 ngosuku",
     description:
-      "Qeqesha ubuchopho bakho imizuzu engu-5 ngosuku: imidlalo emifushane engu-28 yenkumbulo, ukunaka, isivinini nokucabanga. Uhlelo lwansuku zonke, azikho izikhangiso.",
+      "Qeqesha ubuchopho bakho imizuzu engu-5 ngosuku: imidlalo emifushane engu-24 yenkumbulo, ukunaka, isivinini nokucabanga. Uhlelo lwansuku zonke, azikho izikhangiso.",
   },
-  badge: "Imidlalo yobuchopho engu-28 · Azikho izikhangiso",
+  badge: "Imidlalo yobuchopho engu-24 · Azikho izikhangiso",
   h1: { before: "Qeqesha ubuchopho bakho ", nowrap: "imizuzu engu-5", accent: " ngosuku", after: "." },
   lead:
     "I-Brainura iyiqoqo lemidlalo emifushane yobuchopho yenkumbulo, ukunaka, isivinini nokucabanga. Dlala wedwa noma uphonsele abangani inselelo, landela uhlelo lwansuku zonke ubone izinsuku zakho ezilandelanayo zikhula. Azikho izikhangiso.",
@@ -8633,7 +8632,7 @@ const ZU: Landing = {
     appleName: "App Store",
     chromeTop: "Engeza ku-Chrome",
     chromeName: "Isandiso se-Chrome",
-    note: "Ukufaka kumahhala · imidlalo engu-13 imahhala futhi izohlala imahhala",
+    note: "Ukufaka kumahhala · imidlalo engu-12 imahhala futhi izohlala imahhala",
   },
   areas: ["Inkumbulo", "Ukunaka", "Isivinini sokucabanga", "Ukucabanga ngokuhluzeka", "Ukuqonda imizwa"],
   screenshots: {
@@ -8641,7 +8640,7 @@ const ZU: Landing = {
     lead: "Bheka ngaphakathi kohlelo lokusebenza lwe-Android: umqeqesho wosuku, i-Arena, ikhathalogi yemidlalo nemiklomelo.",
     shots: [
       { src: "/screenshots/en/1_hero.jpg", caption: "Umqeqesho wakho wansuku zonke wemizuzu engu-5" },
-      { src: "/screenshots/en/2_catalog.jpg", caption: "Imidlalo engu-28, yekhono ngalinye" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "Imidlalo engu-24, yekhono ngalinye" },
       { src: "/screenshots/en/3_arena.jpg", caption: "Qhudelana nabangani bukhoma" },
       { src: "/screenshots/en/4_reward.jpg", caption: "Thola i-XP, uvule impumelelo" },
     ],
@@ -8654,9 +8653,9 @@ const ZU: Landing = {
     items: [
       {
         icon: "brain",
-        title: "Imidlalo yobuchopho engu-28",
+        title: "Imidlalo yobuchopho engu-24",
         body:
-          "Uvivinyo lwe-Stroop, amathebula e-Schulte, i-Mind Matrix, i-Sudoku, ama-anagram, “Qagela Umuzwa” neminye. Umdlalo ngamunye uqeqesha inkumbulo, ukunaka, isivinini, ukucabanga noma ukuqonda imizwa. Engu-13 imahhala futhi izohlala imahhala; eminye iyi-Premium.",
+          "Uvivinyo lwe-Stroop, amathebula e-Schulte, “Ibhodi Lenkumbulo”, i-Sudoku, ama-anagram, “Funda Ubuso” neminye. Umdlalo ngamunye uqeqesha inkumbulo, ukunaka, isivinini, ukucabanga noma ukuqonda imizwa. Engu-12 imahhala futhi izohlala imahhala; eminye iyi-Premium.",
       },
       {
         icon: "timer",
@@ -8703,7 +8702,7 @@ const ZU: Landing = {
       },
       {
         q: "Ibiza malini?",
-        a: "Ukufaka kumahhala. Imidlalo engu-13 imahhala futhi izohlala imahhala. Eminye iyi-Premium, okubhaliselwe kwenyanga noma konyaka ku-Android. Amanani ahlukile ezweni ngalinye futhi aboniswa esitolo (isibonelo, e-US ngu-$5.99 ngenyanga noma u-$21.99 ngonyaka). Uhlelo lokusebenza lwe-iPhone lumahhala okwamanje.",
+        a: "Ukufaka kumahhala. Imidlalo engu-12 imahhala futhi izohlala imahhala. Eminye iyi-Premium, okubhaliselwe kwenyanga noma konyaka ku-Android. Amanani ahlukile ezweni ngalinye futhi aboniswa esitolo (isibonelo, e-US ngu-$5.99 ngenyanga noma u-$21.99 ngonyaka). Uhlelo lokusebenza lwe-iPhone lumahhala okwamanje.",
       },
       {
         q: "Ngidinga i-akhawunti?",
@@ -8711,7 +8710,7 @@ const ZU: Landing = {
       },
       {
         q: "Ingabe uhlelo lokusebenza lukhona ngesiZulu?",
-        a: "Okwamanje cha: luvuleka ngesiNgisi noma ngolunye ulimi olukhethile. Imidlalo eminingi isebenzisa izinombolo, imibala nezithombe, kanti kule webhusayithi uthola imithetho, amacebiso nezivivinyo ngesiZulu.",
+        a: "Yebo, ku-Android: uma ulimi lwefoni yakho luyisiZulu, uhlelo lokusebenza luvuleka ngesiZulu. Ku-iPhone okwamanje luvuleka ngesiNgisi.",
       },
       {
         q: "Inqubekelaphambili iyavumelaniswa phakathi kwe-iPhone ne-Android?",
@@ -8729,7 +8728,7 @@ const ZU: Landing = {
   },
   cta: {
     title: "Qala isikhathi sakho sokuqala semizuzu emihlanu namuhla",
-    body: "Ukufaka kumahhala. Imidlalo engu-13 imahhala futhi izohlala imahhala.",
+    body: "Ukufaka kumahhala. Imidlalo engu-12 imahhala futhi izohlala imahhala.",
     play: "Ithole ku-Google Play",
     apple: "Yilande ku-App Store",
     chrome: "Engeza isandiso se-Chrome",
@@ -8742,15 +8741,15 @@ const ZU: Landing = {
   },
 };
 
-// ລາວ (27.12.2026): 25 игр (гейт абугиды, как у th/km), 12 бесплатных навсегда. 🔒 Лаосского в приложении ещё нет:
-// «41 ພາສາ» — без лаосского в перечне; после запуска lo — дописать. Скриншоты английские (public/screenshots/lo нет).
+// ລາວ: лаосский в приложении с Android 1.4.19 (28.12.2026): 23 игры, 11 бесплатных навсегда; на iOS языка ещё нет.
+// Скриншоты английские (public/screenshots/lo нет).
 const LO: Landing = {
   meta: {
     title: "Brainura – ຝຶກສະໝອງມື້ລະ 5 ນາທີ",
     description:
-      "ຝຶກສະໝອງມື້ລະຫ້ານາທີດ້ວຍ 25 ເກມສັ້ນໆ: ຄວາມຈຳ, ສະມາທິ, ຄວາມໄວໃນການຄິດ ແລະ ເຫດຜົນ. ມີແຜນປະຈຳວັນ, ສະຖິຕິມື້ຕໍ່ເນື່ອງ ແລະ ບໍ່ມີໂຄສະນາ.",
+      "ຝຶກສະໝອງມື້ລະຫ້ານາທີດ້ວຍ 23 ເກມສັ້ນໆ: ຄວາມຈຳ, ສະມາທິ, ຄວາມໄວໃນການຄິດ ແລະ ເຫດຜົນ. ມີແຜນປະຈຳວັນ, ສະຖິຕິມື້ຕໍ່ເນື່ອງ ແລະ ບໍ່ມີໂຄສະນາ.",
   },
-  badge: "25 ເກມຝຶກສະໝອງ · ບໍ່ມີໂຄສະນາ",
+  badge: "23 ເກມຝຶກສະໝອງ · ບໍ່ມີໂຄສະນາ",
   h1: { before: "ຝຶກສະໝອງ ", nowrap: "5 ນາທີ", accent: " ທຸກມື້", after: "" },
   lead:
     "Brainura ແມ່ນຊຸດເກມຝຶກສະໝອງສັ້ນໆສຳລັບຄວາມຈຳ, ສະມາທິ, ຄວາມໄວ ແລະ ເຫດຜົນ. ຫຼິ້ນຄົນດຽວ ຫຼື ທ້າໝູ່, ເຮັດຕາມແຜນປະຈຳວັນ ແລ້ວເບິ່ງສະຖິຕິມື້ຕໍ່ເນື່ອງຂອງທ່ານເພີ່ມຂຶ້ນ. ບໍ່ມີໂຄສະນາ.",
@@ -8761,7 +8760,7 @@ const LO: Landing = {
     appleName: "App Store",
     chromeTop: "ເພີ່ມໃສ່ Chrome",
     chromeName: "ສ່ວນຂະຫຍາຍ Chrome",
-    note: "ຕິດຕັ້ງຟຣີ · 12 ເກມຟຣີຕະຫຼອດໄປ",
+    note: "ຕິດຕັ້ງຟຣີ · 11 ເກມຟຣີຕະຫຼອດໄປ",
   },
   areas: ["ຄວາມຈຳ", "ສະມາທິ", "ຄວາມໄວໃນການຄິດ", "ເຫດຜົນ", "ຄວາມສະຫຼາດທາງອາລົມ"],
   screenshots: {
@@ -8782,9 +8781,9 @@ const LO: Landing = {
     items: [
       {
         icon: "brain",
-        title: "25 ເກມຝຶກສະໝອງ",
+        title: "23 ເກມຝຶກສະໝອງ",
         body:
-          "ແບບທົດສອບ Stroop, ຕາຕະລາງ Schulte, ຕາຕະລາງຄວາມຈຳ, Sudoku, ຈັດກຸ່ມຄຳ, ອ່ານອາລົມ ແລະ ອີກຫຼາຍ. ແຕ່ລະເກມຝຶກຄວາມຈຳ, ສະມາທິ, ຄວາມໄວ, ເຫດຜົນ ຫຼື ຄວາມສະຫຼາດທາງອາລົມ. 12 ເກມຟຣີຕະຫຼອດໄປ, ທີ່ເຫຼືອເປັນ Premium.",
+          "ແບບທົດສອບ Stroop, ຕາຕະລາງ Schulte, ຕາໜ່າງຄວາມຈຳ, Sudoku, ກຸ່ມຄຳ, ທາຍອາລົມ ແລະ ອີກຫຼາຍ. ແຕ່ລະເກມຝຶກຄວາມຈຳ, ສະມາທິ, ຄວາມໄວ, ເຫດຜົນ ຫຼື ຄວາມສະຫຼາດທາງອາລົມ. 11 ເກມຟຣີຕະຫຼອດໄປ, ທີ່ເຫຼືອເປັນ Premium.",
       },
       {
         icon: "timer",
@@ -8831,7 +8830,7 @@ const LO: Landing = {
       },
       {
         q: "ລາຄາເທົ່າໃດ?",
-        a: "ຕິດຕັ້ງຟຣີ ແລະ 12 ເກມຟຣີຕະຫຼອດໄປ. ເກມທີ່ເຫຼືອເປັນ Premium ຄືການສະໝັກໃຊ້: ໃນ Android ມີແບບລາຍເດືອນ ແລະ ລາຍປີ. ລາຄາຕ່າງກັນຕາມປະເທດ ແລະ ສະແດງໃນສະໂຕຣ໌ (ຕົວຢ່າງ ໃນສະຫະລັດ $5.99 ຕໍ່ເດືອນ ຫຼື $21.99 ຕໍ່ປີ). ແອັບ iPhone ຕອນນີ້ໃຊ້ໄດ້ຟຣີ.",
+        a: "ຕິດຕັ້ງຟຣີ ແລະ 11 ເກມຟຣີຕະຫຼອດໄປ. ເກມທີ່ເຫຼືອເປັນ Premium ຄືການສະໝັກໃຊ້: ໃນ Android ມີແບບລາຍເດືອນ ແລະ ລາຍປີ. ລາຄາຕ່າງກັນຕາມປະເທດ ແລະ ສະແດງໃນສະໂຕຣ໌ (ຕົວຢ່າງ ໃນສະຫະລັດ $5.99 ຕໍ່ເດືອນ ຫຼື $21.99 ຕໍ່ປີ). ແອັບ iPhone ຕອນນີ້ໃຊ້ໄດ້ຟຣີ.",
       },
       {
         q: "ຕ້ອງມີບັນຊີບໍ່?",
@@ -8853,7 +8852,7 @@ const LO: Landing = {
   },
   cta: {
     title: "ເລີ່ມຝຶກ 5 ນາທີທຳອິດຂອງທ່ານມື້ນີ້",
-    body: "ຕິດຕັ້ງຟຣີ. 12 ເກມຟຣີຕະຫຼອດໄປ.",
+    body: "ຕິດຕັ້ງຟຣີ. 11 ເກມຟຣີຕະຫຼອດໄປ.",
     play: "ດາວໂຫຼດໃນ Google Play",
     apple: "ດາວໂຫຼດໃນ App Store",
     chrome: "ເພີ່ມສ່ວນຂະຫຍາຍ Chrome",
@@ -8863,15 +8862,15 @@ const LO: Landing = {
   catalog: { title: "ແບບທົດສອບ, ເກມ ແລະ ບົດຄວາມ", lead: "ລອງຝຶກສະໝອງໃນບຣາວເຊີໄດ້ທັນທີ ແລ້ວເບິ່ງວ່າເປັນແນວໃດ." },
 };
 
-// rm: 27.12.2026 — 28 gieus, 13 gratuits (sco en las autras linguas). Скриншоты английские: в приложении rm ещё нет, и лендинг
-// говорит об этом прямо (карточка «linguas» и FAQ). Когда локаль появится — убрать оба места (STATUS_rm.md).
+// rm: ретороманский в приложении с Android 1.4.19 (28.12.2026): 24 игры, 12 бесплатных навсегда. На iOS языка ещё нет — об этом
+// вопрос в FAQ. Скриншоты английские.
 const RM: Landing = {
   meta: {
     title: "Brainura – Trenescha tes tscharvè 5 minutas per di",
     description:
-      "Trenescha tes tscharvè tschintg minutas per di: 28 curts gieus per memoria, concentraziun, sveltezza e logica, cun in plan per mintga di e senza reclama.",
+      "Trenescha tes tscharvè tschintg minutas per di: 24 curts gieus per memoria, concentraziun, sveltezza e logica, cun in plan per mintga di e senza reclama.",
   },
-  badge: "28 gieus dal tscharvè · Senza reclama",
+  badge: "24 gieus dal tscharvè · Senza reclama",
   h1: { before: "Trenescha tes tscharvè ", nowrap: "5 minutas", accent: " per di", after: "." },
   lead:
     "Brainura è ina collecziun da curts gieus che treneschan memoria, concentraziun, sveltezza e logica. Gioga sulet u sfida tias amias e tes amis, suonda il plan per mintga di e guarda co che tia seria crescha. Senza reclama.",
@@ -8882,7 +8881,7 @@ const RM: Landing = {
     appleName: "App Store",
     chromeTop: "Agiuntar a Chrome",
     chromeName: "Extensiun da Chrome",
-    note: "Installaziun gratuita · 13 gieus èn e restan gratuits",
+    note: "Installaziun gratuita · 12 gieus èn e restan gratuits",
   },
   areas: ["Memoria", "Concentraziun", "Sveltezza", "Logica", "Intelligenza emoziunala"],
   screenshots: {
@@ -8890,7 +8889,7 @@ const RM: Landing = {
     lead: "In'egliada en l'app per Android (qua per englais): trenament da mintga di, l'Arena, la collecziun da gieus e las recumpensas.",
     shots: [
       { src: "/screenshots/en/1_hero.jpg", caption: "Trenament da mintga di en 5 minutas" },
-      { src: "/screenshots/en/2_catalog.jpg", caption: "28 gieus per differentas abilitads" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "24 gieus per differentas abilitads" },
       { src: "/screenshots/en/3_arena.jpg", caption: "Duels directs cun amias ed amis" },
       { src: "/screenshots/en/4_reward.jpg", caption: "Rimna XP e serra si success" },
     ],
@@ -8903,9 +8902,9 @@ const RM: Landing = {
     items: [
       {
         icon: "brain",
-        title: "28 gieus dal tscharvè",
+        title: "24 gieus dal tscharvè",
         body:
-          "Test da Stroop, tabellas da Schulte, sudoku, anagrams, pèrs da chartas, emoziuns e bler dapli. Mintga gieu trenescha memoria, concentraziun, sveltezza, logica u intelligenza emoziunala. 13 gieus èn e restan gratuits; ils auters fan part da Premium.",
+          "Test da Stroop, tabellas da Schulte, sudoku, anagrams, pèrs da chartas, emoziuns e bler dapli. Mintga gieu trenescha memoria, concentraziun, sveltezza, logica u intelligenza emoziunala. 12 gieus èn e restan gratuits; ils auters fan part da Premium.",
       },
       {
         icon: "timer",
@@ -8933,7 +8932,7 @@ const RM: Landing = {
         icon: "shield",
         title: "Senza reclama, en passa 40 linguas",
         body:
-          "Nagina reclama tranter ils gieus. L'app datti en passa 40 linguas, tranter auter per tudestg, talian e franzos. In'interfatscha rumantscha n'ha ella anc betg; las engiavineras cun dumbers e maletgs funcziunan en mintga lingua.",
+          "Nagina reclama tranter ils gieus. L'app datti en passa 40 linguas, tranter auter per tudestg, talian e franzos, e sin Android era per rumantsch.",
       },
     ],
   },
@@ -8948,7 +8947,7 @@ const RM: Landing = {
       },
       {
         q: "Datti l'app era per rumantsch?",
-        a: "Anc betg: questa pagina è per rumantsch, l'app sezza anc betg. En las preferenzas pos ti tscherner tranter passa 40 linguas, tranter auter tudestg, talian e franzos.",
+        a: "Gea, sin Android: tscherna «Rumantsch» en las preferenzas da l'app. Sin iPhone n'è il rumantsch anc betg disponibel.",
       },
       {
         q: "È quai propi scientific?",
@@ -8956,7 +8955,7 @@ const RM: Landing = {
       },
       {
         q: "Quant custa l'app?",
-        a: "L'installaziun è gratuita. 13 gieus èn e restan gratuits. Ils auters fan part da Premium, in abunament che ti pos far per in mais u per in onn. Il pretsch variescha tenor pajais e vegn mussà en il shop (en ils Stadis Unids per exempel 5.99 USD per mais u 21.99 USD per onn).",
+        a: "L'installaziun è gratuita. 12 gieus èn e restan gratuits. Ils auters fan part da Premium, in abunament che ti pos far per in mais u per in onn. Il pretsch variescha tenor pajais e vegn mussà en il shop (en ils Stadis Unids per exempel 5.99 USD per mais u 21.99 USD per onn).",
       },
       {
         q: "Hai jau basegn d'in conto?",
@@ -8978,7 +8977,7 @@ const RM: Landing = {
   },
   cta: {
     title: "Fa oz tia emprima sessiun da tschintg minutas",
-    body: "Installaziun gratuita. 13 gieus èn e restan gratuits.",
+    body: "Installaziun gratuita. 12 gieus èn e restan gratuits.",
     play: "Telechargiar sin Google Play",
     apple: "Telechargiar en l'App Store",
     chrome: "Agiuntar l'extensiun da Chrome",

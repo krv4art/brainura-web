@@ -256,7 +256,7 @@ export const AM_ARTICLES: Article[] = [
           {
             t: "steps",
             items: [
-              { title: "በጨዋታ ያሟሙቁ (2 ደቂቃ)", text: "የሚወዱትን ይምረጡ፦ እንቆቅልሽ፣ የካርድ ጥንዶች ወይም የSchulte ሰንጠረዥ።" },
+              { title: "በጨዋታ ያሟሙቁ (2 ደቂቃ)", text: "የሚወዱትን ይምረጡ፦ እንቆቅልሽ፣ ጥንድ ፍለጋ ወይም የSchulte ሰንጠረዥ።" },
               { title: "እውነተኛ ነገር ያስታውሱ (2 ደቂቃ)", text: "ማስታወሻ ሳያዩ ትናንት የተማሯቸውን ሦስት ነገሮች ይጻፉ።" },
               { title: "ድግግሞሹን ያቅዱ (1 ደቂቃ)", text: "ከጥቂት ቀናት በኋላ የሚደግሙትን ይመዝግቡ፦ የተከፋፈለ ድግግሞሽ እንዲህ ይሠራል።" },
             ],
@@ -318,7 +318,7 @@ export const AM_ARTICLES: Article[] = [
     related: [
       { href: "/ye-aemiro-fetena/ye-mastawes-fetena", title: "የማስታወስ ችሎታ ፈተና በኦንላይን", body: "የአጭር ጊዜ እና የሥራ ትውስታዎን በሁለት ደቂቃ ይለኩ።" },
       { href: "/tsihufoch/working-memory", title: "የሥራ ትውስታ", body: "ምን እንደሆነ እና በእርግጥ የሚረዳው።" },
-      { href: "/ye-aemiro-chewata/ye-mastawes-chewata", title: "የካርድ ጥንዶች በኦንላይን", body: "ወዲያውኑ መጫወት የሚችሉት የማስታወስ ጨዋታ።" },
+      { href: "/ye-aemiro-chewata/ye-mastawes-chewata", title: "ጥንድ ፍለጋ በኦንላይን", body: "ወዲያውኑ መጫወት የሚችሉት የማስታወስ ጨዋታ።" },
     ],
     published: "2026-12-27",
   },

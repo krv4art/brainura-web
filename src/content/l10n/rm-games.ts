@@ -1,6 +1,6 @@
 // Ретороманский (rm, Rumantsch Grischun): страницы игр, часть 1. 27.12.2026, набор как у af (без «чтения в зеркале»).
-// Механика игр — как на английских страницах. В приложении rm ещё нет: имена игр придуманы здесь и записаны в STATUS_rm.md,
-// оттуда их брать в exercise_names/rm.dart. Про интерфейс на ретороманском не пишем. Деление «:», тысячи через ’.
+// Механика игр — как на английских страницах. Имена игр — как в приложении
+// (exercise_names/rm.dart, Android с 1.4.19); на iOS языка rm ещё нет. Деление «:», тысячи через ’.
 
 import type { Block } from "@/components/seo/blocks";
 import type { LocalizedGame } from "./index";
@@ -230,7 +230,7 @@ export const RM_GAMES: LocalizedGame[] = [
         { q: "Co gioga ins il Memory?", a: "Tut las chartas èn zuppadas. En mintga tratg volvas ti duas: sch'ellas èn tuttina, has ti chattà in pèr; uschiglio las volvas ti enavos e tegnas endament nua ch'ellas eran. Il gieu finescha, cura che tut ils pèrs èn chattads." },
         { q: "È in gieu da memoria er insatge per creschids?", a: "Gea: el è ina moda simpla ed allegraivla d'empruvar la memoria curta visuala, e gronds champs sfidan era giugadras e giugaders versads. Spetga progress en il gieu; empermischuns d'ina meglra memoria en la vita da mintgadi na conferma la perscrutaziun betg." },
         { q: "Quantas chartas datti?", a: "En Brainura cumenza il gieu cun 16 chartas (8 pèrs), ed en ils nivels ils pli auts èn quai 64 (32 pèrs)." },
-        { q: "È il gieu gratuit?", a: "Gea. El è in dals 13 gieus gratuits da Brainura, senza reclama. Sin questa pagina pos ti era giugar directamain online." },
+        { q: "È il gieu gratuit?", a: "Gea. El è in dals 12 gieus gratuits da Brainura, senza reclama. Sin questa pagina pos ti era giugar directamain online." },
         { q: "Tge è la meglra strategia?", a: "Memorisescha bain paucs lieus, uschè ditg che las chartas èn avertas, volva novas chartas avant che sminar e prenda in pèr enconuschent dalunga. Sin gronds champs vala la strategia dapli che la fortuna." },
       ],
       sources: [SIMONS_2016],
@@ -242,7 +242,7 @@ export const RM_GAMES: LocalizedGame[] = [
   {
     key: "merge-numbers",
     slug: "gieu-2048",
-    name: "Unir dumbers",
+    name: "Unir numers",
     blurb: "Stumpla las plattinas, unescha dumbers eguals e va uschè lontan sco pussaivel.",
     page: {
       title: "Gieu 2048 online: reglas, strategia e cussegls",
@@ -273,7 +273,7 @@ export const RM_GAMES: LocalizedGame[] = [
             },
             {
               t: "p",
-              text: "En la versiun da Brainura na datti nagins nivels: mintga partida è la medema engiavinera e la difficultad è il champ sez. **I na dat nagin limit da temp e nagin limit da tratgs**: «Unir dumbers» è pia il gieu ruassaivel da Brainura. El recumpensa tgi che pensa intgins tratgs ordavant, betg reflexs svelts.",
+              text: "En la versiun da Brainura na datti nagins nivels: mintga partida è la medema engiavinera e la difficultad è il champ sez. **I na dat nagin limit da temp e nagin limit da tratgs**: «Unir numers» è pia il gieu ruassaivel da Brainura. El recumpensa tgi che pensa intgins tratgs ordavant, betg reflexs svelts.",
             },
             shot("Unir dumbers", "поле 4×4 с плитками, крупная плитка в углу"),
           ],
@@ -327,7 +327,7 @@ export const RM_GAMES: LocalizedGame[] = [
         },
       ],
       faq: [
-        { q: "È «Unir dumbers» il medem sco 2048?", a: "Las reglas èn las medemas: stumplar, unir dumbers eguals e betg laschar emplenir il champ. En Brainura survegns ti stailas per las plattinas 256, 512 e 1024, betg pir per 2048." },
+        { q: "È «Unir numers» il medem sco 2048?", a: "Las reglas èn las medemas: stumplar, unir dumbers eguals e betg laschar emplenir il champ. En Brainura survegns ti stailas per las plattinas 256, 512 e 1024, betg pir per 2048." },
         { q: "Datti in limit da temp?", a: "Na. Nagin temp e nagin limit da tratgs: ti pos ponderar mintga tratg en ruaus." },
         { q: "Tge è il record?", a: "La plattina 2048 è mo la finamira classica: cun ina buna strategia cuntanscha il champ dumbers bler pli gronds, e persunas versadas arrivan a plattinas sco 4096 e 8192. En Brainura quinta tes agen record." },
         { q: "Co gudogna ins?", a: "Tegna la plattina la pli gronda en in chantun, construescha ina retscha descendenta per lung da quest ur ed evitescha tratgs che prendan la gronda plattina or dal chantun." },
@@ -399,7 +399,7 @@ export const RM_GAMES: LocalizedGame[] = [
               items: [
                 { value: "0", label: "reclamas, dal tut naginas" },
                 { value: "1", label: "schliaziun per engiavinera, chattada cun logica" },
-                { value: "Gratuit", label: "in da 13 gieus gratuits" },
+                { value: "Gratuit", label: "in da 12 gieus gratuits" },
               ],
             },
             shot("Sudoku", "поле 9×9 с заметками в нескольких клетках и панель цифр под ним"),
@@ -424,7 +424,7 @@ export const RM_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Tge èn las reglas dal sudoku?", a: "Il giatter da 9×9 è partì en nov blocs da 3×3. En mintga retscha, mintga colonna e mintga bloc sto mintga dumber dad 1 fin 9 star exactamain ina giada." },
         { q: "Co schlia ins in sudoku svelt?", a: "Emplenescha l'emprim tut las chaschettas cun ina suletta pussaivladad e tschertga lura singuls zuppads, dumber per dumber. Las notizias ta spargnan da tegnair endament las pussaivladads, ed il buttun per far enavos prenda la tema dals sbagls." },
-        { q: "Datti in'app senza reclama?", a: "Brainura n'ha nagina reclama. Il sudoku è gratuit, sco era 12 auters gieus; Premium avra il rest dals 28 gieus." },
+        { q: "Datti in'app senza reclama?", a: "Brainura n'ha nagina reclama. Il sudoku è gratuit, sco era 11 auters gieus; Premium avra il rest dals 24 gieus." },
         { q: "Tge è in sudoku diagonal?", a: "Ina varianta, en la quala era las duas diagonalas principalas cuntegnan mintga dumber dad 1 fin 9 exactamain ina giada, ultra da las retschas, colonnas e dals blocs." },
         { q: "Ha mintga sudoku ina schliaziun?", a: "Gea, mintg'engiavinera en Brainura ha exactamain ina schliaziun, e quella chattas ti cun logica." },
       ],
@@ -513,7 +513,7 @@ export const RM_GAMES: LocalizedGame[] = [
           blocks: [
             {
               t: "p",
-              text: "Las collecziuns da pleds en l'app n'èn betg translaziuns. Mintga lingua ha ses agens pleds e sias atgnas categorias, perquai che bunas traplas funcziunan mo en ina lingua: gieus cun duas significaziuns survivan darar ina translaziun. Ina collecziun rumantscha na datti anc betg; las reglas ed ils exempels sin questa pagina gidan en mintga lingua.",
+              text: "Las collecziuns da pleds en l'app n'èn betg translaziuns. Mintga lingua ha ses agens pleds e sias atgnas categorias, perquai che bunas traplas funcziunan mo en ina lingua: gieus cun duas significaziuns survivan darar ina translaziun. Sin Android datti era ina collecziun rumantscha; las reglas ed ils exempels sin questa pagina gidan en mintga lingua.",
             },
           ],
         },
@@ -531,7 +531,7 @@ export const RM_GAMES: LocalizedGame[] = [
   {
     key: "math-cross",
     slug: "pleds-cruschads-cun-dumbers",
-    name: "Crusch da matematica",
+    name: "Quints cruschads",
     blurb: "Metta ils dumbers uschia che tut ils quints èn gists, en retschas e colonnas.",
     page: {
       title: "Pleds cruschads cun dumbers: reglas e cussegls",
@@ -540,7 +540,7 @@ export const RM_GAMES: LocalizedGame[] = [
       h1: "Pleds cruschads cun dumbers: reglas e cussegls",
       cluster: "pleds cruschads cun dumbers · gieus da matematica · engiavineras cun dumbers",
       lead:
-        "«Crusch da matematica» funcziuna sco pleds cruschads, ma cun dumbers: mintga retscha e mintga colonna è in quint, ed ils dumbers da la reserva ston vegnir uschia en las chaschettas vidas che tut las equaziuns èn gistas. Mintga dumber da la reserva dovras ti exactamain ina giada.",
+        "«Quints cruschads» funcziunan sco pleds cruschads, ma cun dumbers: mintga retscha e mintga colonna è in quint, ed ils dumbers da la reserva ston vegnir uschia en las chaschettas vidas che tut las equaziuns èn gistas. Mintga dumber da la reserva dovras ti exactamain ina giada.",
       howToPlay: [
         { title: "Guarda il giatter", text: "Mintga retscha e mintga colonna è in quint." },
         { title: "Metta in dumber", text: "Clicca sin in dumber en la reserva e lura sin ina chaschetta vida." },
@@ -625,7 +625,7 @@ export const RM_GAMES: LocalizedGame[] = [
         },
       ],
       faq: [
-        { q: "Tge è ina «Crusch da matematica»?", a: "In giatter, nua che retschas e colonnas furman quints empè da pleds. Ils dumbers che mancan mettas ti uschia che mintga equaziun è gista." },
+        { q: "Tge èn «Quints cruschads»?", a: "In giatter, nua che retschas e colonnas furman quints empè da pleds. Ils dumbers che mancan mettas ti uschia che mintga equaziun è gista." },
         { q: "Co schlia ins talas engiavineras?", a: "Cumenza cun quints, nua che mo in dumber manca, e cumpareglia lura cun la reserva: mintga dumber vegn duvrà ina giada. Cruschadas da dus quints ta gidan a stritgar pussaivladads faussas." },
         { q: "Pertge è 3 + 4 × 2 qua 14?", a: "Mintga quint en il giatter vegn fatg strictamain da sanestra a dretga, senza prioritad: l'emprim 3 + 4 = 7, lura 7 × 2 = 14." },
         { q: "È il gieu gratuit?", a: "El è in gieu Premium che fa part da l'abunament Premium." },
@@ -722,7 +722,7 @@ export const RM_GAMES: LocalizedGame[] = [
         },
       ],
       faq: [
-        { q: "Tge exercizi per quintar va bain per creschids?", a: "In exercizi che s'adatta a tes nivel ed agiuntescha in zic squitsch da temp. «Quints svelts» en Brainura fa omadus, e «Crusch da matematica» agiuntescha in'engiavinera, nua che mintga dumber sto ir a prà en dus quints." },
+        { q: "Tge exercizi per quintar va bain per creschids?", a: "In exercizi che s'adatta a tes nivel ed agiuntescha in zic squitsch da temp. «Quints svelts» en Brainura fa omadus, e «Quints cruschads» agiuntescha in'engiavinera, nua che mintga dumber sto ir a prà en dus quints." },
         { q: "Tge operaziuns datti?", a: "L'emprim l'adiziun, lura la subtracziun (a partir dal nivel 11), la multiplicaziun (a partir da 31) e la divisiun (a partir da 41)." },
         { q: "Co emprenda ins a quintar svelt?", a: "Cun curts exercizis mintga di ed intgins trics: arrundar e curreger, parter dumbers ed enconuscher puncts fixs sco ils quadrats fin 15. Dà l'emprim paisa a la precisiun, la sveltezza vegn suenter." },
         { q: "È il gieu gratuit?", a: "Gea, el è in dals gieus gratuits da Brainura, senza reclama." },
