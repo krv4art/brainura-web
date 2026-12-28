@@ -95,7 +95,7 @@ export function PageCalculator({ text: t, units }: { text: CalcText; units: Unit
       </button>
       <div className="mt-5 rounded-2xl bg-white p-5 text-center shadow-sm" aria-live="polite">
         <p className="text-sm font-semibold text-[var(--color-text-secondary)]">{t.total}</p>
-        <p className="text-gradient mt-1 text-4xl font-black tabular-nums sm:text-5xl">{total}</p>
+        <p className="text-gradient mt-1 py-1 text-4xl leading-normal font-black tabular-nums sm:text-5xl sm:leading-normal">{total}</p>
       </div>
     </div>
   );

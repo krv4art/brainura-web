@@ -116,7 +116,7 @@ export function TaskSwitchTest({ text: t, ms }: { text: SwitchText; ms: string }
       {phase === "done" ? (
         <div className="text-center">
           <p className="text-sm font-semibold text-[var(--color-text-secondary)]">{t.cost}</p>
-          <p className="text-gradient mt-1 text-5xl font-black tabular-nums">{fmt(switched - repeat)}</p>
+          <p className="text-gradient mt-1 py-1 text-5xl leading-normal font-black tabular-nums">{fmt(switched - repeat)}</p>
           <dl className="mx-auto mt-5 grid max-w-md grid-cols-3 gap-2">
             {([[t.repeat, fmt(repeat)], [t.switch, fmt(switched)], [t.errors, String(errors)]] as const).map(([k, v]) => (
               <div key={k} className="flex flex-col-reverse justify-end rounded-2xl bg-white p-3 shadow-sm">
