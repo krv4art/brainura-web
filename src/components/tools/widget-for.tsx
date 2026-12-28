@@ -28,7 +28,7 @@ export function WidgetFor({ id, lang }: { id: WidgetId; lang: Locale }) {
       return (
         <PageCalculator
           text={BATCH2[lang]!.read.calc}
-          units={{ h: unitTemplate(lang, "hour"), m: unitTemplate(lang, "minute"), s: unitTemplate(lang, "second") }}
+          units={{ h1: unitTemplate(lang, "hour", true), h: unitTemplate(lang, "hour"), m: unitTemplate(lang, "minute"), s: unitTemplate(lang, "second") }}
         />
       );
     case "task-switching":

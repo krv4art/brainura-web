@@ -8,6 +8,8 @@ import { Square, Timer } from "lucide-react";
 import type { CalcText } from "@/content/batch2/types";
 
 export interface UnitTemplates {
+  /** Форма для одного часа. */
+  h1: string;
   h: string;
   m: string;
   s: string;
@@ -33,7 +35,8 @@ export function PageCalculator({ text: t, units }: { text: CalcText; units: Unit
   const short = (sec: number) =>
     [Math.floor(sec / 60) ? put(units.m, Math.floor(sec / 60)) : "", sec % 60 ? put(units.s, sec % 60) : ""].filter(Boolean).join(" ") || put(units.s, 0);
   const minutes = Math.round((pages * pace) / 60);
-  const total = [Math.floor(minutes / 60) ? put(units.h, Math.floor(minutes / 60)) : "", minutes % 60 || minutes === 0 ? put(units.m, minutes % 60) : ""]
+  const hours = Math.floor(minutes / 60);
+  const total = [hours ? put(hours === 1 ? units.h1 : units.h, hours) : "", minutes % 60 || minutes === 0 ? put(units.m, minutes % 60) : ""]
     .filter(Boolean)
     .join(" ");
 
