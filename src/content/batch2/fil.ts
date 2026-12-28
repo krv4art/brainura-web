@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const FIL: Batch2 = {
+  read: {
+    slug: "gaano-katagal-basahin-ang-100-pahina",
+    name: "Gaano katagal basahin ang 100 pahina",
+    blurb: "Calculator para sa sarili mong bilis at talahanayan mula 10 hanggang 500 pahina.",
+    title: "Gaano Katagal Basahin ang 100 Pahina? Calculator",
+    description: "Dalawa hanggang tatlong oras ang kailangan ng karamihan para sa 100 pahina. Orasan ang isang pahina ng libro mo at alamin ang oras para sa 10–500 pahina.",
+    h1: "Gaano katagal basahin ang 100 pahina?",
+    lead: "Binabasa ng karamihan ang 100 pahina ng nobela sa loob ng **dalawa hanggang tatlong oras**, o isa hanggang dalawang minuto bawat pahina. Maaaring umabot ng limang oras o higit pa ang textbook. Orasan sa ibaba ang isang pahina ng libro mo para malaman ang sarili mong oras.",
+    calc: { pages: "Bilang ng pahina", perPage: "Oras bawat pahina", measure: "Orasan ang isang pahina", stop: "Itigil", total: "Kakailanganin mo" },
+    takeaways: [
+      "Ang magaan na nobela ay nababasa sa **1–1.5 minuto bawat pahina**, kaya mga dalawang oras ang 100 pahina.",
+      "Doble o triple ang oras para sa teknikal na babasahin o textbook.",
+      "Pinakatumpak kung susukatin sa sarili mong libro: mas malaki ang epekto ng laki ng titik at format kaysa inaakala.",
+    ],
+    table: {
+      h2: "Oras ng pagbabasa ng 10, 50, 100, 300 at 500 pahina",
+      p: "Hanapin ang bilis mo sa unang hanay sa itaas. Mabilis na pagbabasa ng magaan na kuwento ang isang minuto bawat pahina, relaks ang dalawa, at karaniwan ang tatlo kapag nag-aaral.",
+      pages: "Pahina",
+      perPage: "Oras ng pagbabasa ayon sa bilis bawat pahina",
+      note: "Oras ng pagbabasa lang, hindi kasama ang pahinga.",
+    },
+    own: {
+      h2: "Paano malalaman ang sarili mong bilis",
+      steps: [
+        ["Buksan ang librong binabasa mo ngayon", "Ang format, laki ng titik at paksa ang pinakamalaking nagpapabago sa resulta."],
+        ["Orasan ang isang buong pahina", "Pindutin ang button sa calculator, magbasa gaya ng dati, at pindutin ang “Itigil”. Hindi kasama ang mga pahinang may larawan at ang kalahating blangkong dulo ng kabanata."],
+        ["Ulitin sa dalawa pang pahina", "Kunin ang gitnang resulta. Maaaring sobrang dali o sobrang hirap ng iisang pahina."],
+      ],
+      tip: "Magbasa para maintindihan, hindi para talunin ang orasan. Kung hindi mo kayang ibuod ang pahina sa isang pangungusap, hindi bilang ang oras.",
+    },
+    slow: {
+      h2: "Bakit mas matagal basahin ang ilang pahina",
+      items: [
+        "**Di-pamilyar na paksa.** Napapahinto at napapabalik ka dahil sa mga bagong termino.",
+        "**Siksik na pahina.** Kapag maliit ang titik, maaaring doble ang dami ng salita.",
+        "**Layunin.** Mas mabagal magbasa para sa exam kaysa para sa libangan, at tama lang iyon.",
+        "**Abala.** Sa bawat silip sa telepono, may ilang linyang uulitin.",
+      ],
+    },
+    day: {
+      h2: "Kaya bang magbasa ng 100 pahina sa isang araw?",
+      p: "Oo, kung may dalawa hanggang tatlong oras kang libre. Mas madali kung hahati-hatiin:",
+      items: [
+        "25 pahina sa umaga, 25 sa tanghali at 50 sa gabi;",
+        "sa 100 pahina bawat araw, tatlong araw lang ang nobelang may 300 pahina;",
+        "kahit 20 minuto bawat araw ay 10–15 pahina na, o isang librong may 300 pahina sa tatlo hanggang apat na linggo.",
+      ],
+    },
+    faq: [
+      ["Kaya bang basahin ang 100 pahina sa isang oras?", "36 segundo iyon bawat pahina, halos doble ng karaniwang bilis. Puwedeng pasadahan nang ganoon ang madali at pamilyar na teksto, pero bumababa ang pag-unawa. Ito ang ipinapakita ng mga pag-aaral sa speed reading."],
+      ["Gaano katagal basahin ang 300 pahina?", "Limang oras kung isang minuto bawat pahina at sampung oras kung dalawang minuto. Para sa karaniwang nobela, maglaan ng anim hanggang walong oras."],
+      ["Ilang pahina ang mababasa sa 30 minuto?", "Karaniwang 15–30 pahina ng nobela o mga 10 pahina ng textbook."],
+      ["Marami ba ang 100 pahina bawat araw?", "Mabigat na bilis iyon: dalawa hanggang tatlong oras ng pagbabasa araw-araw. Bilang ugali, mas madaling panatilihin ang 10–20 pahina bawat araw."],
+    ],
+  },
+  react: {
+    slug: "reaction-time-ayon-sa-edad",
+    name: "Reaction time ayon sa edad",
+    blurb: "Karaniwang reaction time mula 18 hanggang 65 taong gulang sa isang talahanayan, may kasamang test.",
+    title: "Karaniwang Reaction Time Ayon sa Edad: Talahanayan",
+    description: "Karaniwang reaction time ayon sa edad: mula 218 ms sa 18–24 hanggang 239 ms sa 59–65 taong gulang. May talahanayan, test at paliwanag sa resulta sa bahay.",
+    h1: "Karaniwang reaction time ayon sa edad",
+    lead: "Sa pag-aaral sa 1469 tao, ang karaniwang reaction time ay **218 ms sa edad 18–24 at 239 ms sa edad 59–65**. Kalahating millisecond lang iyon bawat taon. Sagutan ang test, saka hanapin ang edad mo sa talahanayan.",
+    takeaways: [
+      "**21 ms** lang ang agwat ng pinakabata at pinakamatandang grupo, mas maliit kaysa inaasahan ng karamihan.",
+      "Mas mataas ang resulta ng online test kaysa sa laboratoryo dahil may sariling pagkaantala ang screen, mouse at browser.",
+      "Madalas na mas malaki ang pagkakaiba ng dalawang magkaedad kaysa ng dalawang magkatabing grupo ng edad.",
+    ],
+    table: {
+      h2: "Talahanayan ng reaction time ayon sa edad",
+      p: "Simple ang gawain: pindutin ang button sa sandaling lumabas ang target sa screen. Average ng bawat grupo ang nasa talahanayan.",
+      age: "Edad",
+      time: "Karaniwang reaction time",
+      note: "Woods et al., 2015: 1469 tao, kagamitang panlaboratoryo. Sa loob ng isang grupo, karaniwan ang pagkakaibang 20–28 ms pataas o pababa.",
+    },
+    why: {
+      h2: "Bakit mas mataas ang resulta mo online",
+      p: "Sa laboratoryo, sinusukat ang pagkaantala ng kagamitan at pinananatiling pinakamababa. Sa bahay, medyo huling iginuguhit ng monitor ang larawan, at hindi agad iniuulat ng mouse o touchscreen ang pagpindot. Kaya karaniwang resulta ang 250–350 ms sa browser at hindi masamang senyales.",
+      tip: "Ikumpara ang sarili sa mga dati mong resulta sa parehong device, hindi sa talahanayan hanggang millisecond.",
+    },
+    slows: {
+      h2: "Ano talaga ang bumabagal habang tumatanda",
+      p: "Hinati ng mga mananaliksik sa dalawa ang reaksiyon: ang pagpansin sa senyales at ang paggalaw ng daliri. Nakakagulat ang resulta.",
+      items: [
+        "**Ang pagpansin sa senyales** ay umabot ng mga 131 ms at hindi nagbago sa edad.",
+        "**Ang mismong paggalaw** ang bumagal, at ito ang paliwanag sa malaking bahagi ng agwat.",
+        "**Ang pagpili** sa ilang sagot ay bumabagal sa buong buhay bilang nasa hustong gulang, samantalang halos hindi nagbabago ang simpleng reaksiyon hanggang mga 50 taon. Ipinakita ito ng survey sa 7130 nasa hustong gulang sa United Kingdom.",
+      ],
+    },
+    fair: {
+      h2: "Paano sukatin nang tama ang reaction time",
+      steps: [
+        ["Gamitin ang parehong device", "Magkaiba ang numero ng telepono at computer para sa iisang tao."],
+        ["Mag-warm up", "Huwag bilangin ang unang round."],
+        ["Tingnan ang average", "Hindi gaanong makahulugan ang isang masuwerteng click. Ulitin ang test sa iba't ibang araw."],
+      ],
+    },
+    faq: [
+      ["Mabagal ba ang 250 ms?", "Hindi. Magandang resulta iyon para sa online test: galing sa screen at mouse ang bahagi ng oras."],
+      ["Sa anong edad pinakamabilis ang reaksiyon?", "Sa pag-aaral na ito, pinakamabilis ang pinakabatang grupo, 18–24 taong gulang: 218 ms. 3 ms lang ang lamang nito sa sumunod."],
+      ["Ano ang reaction time sa edad na 70?", "Hanggang 65 lang ang talahanayan, kaya hindi kami nagbibigay ng eksaktong numero. Ipinapakita ng ibang survey na mas kapansin-pansin ang pagbagal paglampas ng 50 at mas nagkakaiba-iba ang mga tao."],
+      ["Mapapabuti ba ang reaction time?", "Bibilis ka sa test na sinasanay mo. Nakakatulong din ang sapat na tulog at mas kaunting abala. Hindi pa napapatunayan na pinabibilis ng ganitong pagsasanay ang lahat ng iba pa."],
+    ],
+  },
+  digit: {
+    slug: "digit-span-test",
+    name: "Digit span test",
+    blurb: "Ilang numero ang kaya mong tandaan, paabante at pabaligtad?",
+    title: "Digit Span Test Online: Paabante at Pabaligtad",
+    description: "Libreng digit span test o memory test sa numero: ulitin ang mga numero nang paabante at pabaligtad. Alamin ang average ayon sa edad at ang magandang resulta.",
+    h1: "Digit span test: paabante at pabaligtad",
+    lead: "Isa-isang lumalabas ang mga numero, uulitin mo ang hanay, at humahaba ito sa bawat pagkakataon. Karamihan sa nasa hustong gulang ay nakakatanda ng **5–7 numero nang paabante** at **3–5 nang pabaligtad**. Pumili ng mode at alamin ang lawak ng memorya mo.",
+    takeaways: [
+      "**Paabante:** makikita kung gaano karami ang kaya mong hawakan sa loob ng ilang segundo.",
+      "**Pabaligtad:** karaniwang kulang ng isa o dalawang numero dahil kailangan pang baligtarin ang hanay.",
+      "Nababago ang resulta ng tulog, ingay at mga tuntunin ng test. Humusga pagkatapos ng ilang subok.",
+    ],
+    how: {
+      h2: "Paano gawin ang digit span test",
+      steps: [
+        ["Pumili ng ayos", "Magsimula sa paabante dahil mas madali."],
+        ["Tumingin muna, saka mag-type", "Huwag magsulat at huwag bigkasin nang malakas ang mga numero."],
+        ["Magpatuloy hanggang magkamali nang dalawang sunod", "Ang resulta mo ay ang pinakamahabang hanay na naulit nang tama."],
+      ],
+    },
+    norm: {
+      h2: "Ilang numero ang natatandaan ng tao, ayon sa edad",
+      p: "Ipinapakita ng talahanayan ang pinakamahabang hanay na naulit, sa average, ng mga nasa hustong gulang sa isang pag-aaral.",
+      age: "Edad",
+      forward: "Paabante",
+      backward: "Pabaligtad",
+      note: "Zimmermann et al., 2015: 84 nasa hustong gulang sa Brazil na may hindi bababa sa 9 na taon ng pag-aaral. Maliit ang sample, kaya gabay lang ito. Magkakaiba ang tuntunin ng bawat test, kaya magkakaiba rin ang resulta.",
+    },
+    diff: {
+      h2: "Ano ang pagkakaiba ng paabante at pabaligtad",
+      forward: ["Paabante: hawakan", "Itinatago mo ang mga numero ayon sa ayos na nakita mo. Ito ang short-term memory."],
+      backward: ["Pabaligtad: hawakan at ayusin muli", "Hawak mo ang hanay habang binabaligtad ito. Ito ang working memory, ang ginagamit mo rin sa pagkukuwenta sa isip."],
+    },
+    longer: {
+      h2: "Paano makatanda ng mas maraming numero",
+      items: [
+        "**Igrupo.** Mas madali ang 4 7 1 9 bilang 47 at 19.",
+        "**Maghanap ng kahulugan.** Taon, numero ng bahay, presyo.",
+        "**Ulitin nang may ritmo**, sa isip, hanggang oras nang sumagot.",
+      ],
+      p: "Sa isang kilalang eksperimento, umabot ang isang estudyante mula 7 hanggang 79 numero pagkatapos ng mahigit 230 oras ng pagsasanay. Natutuhan niyang gawing makahulugang grupo ang mga numero. Kasanayan iyon sa numero, hindi mas magaling na memorya sa lahat ng bagay.",
+    },
+    faq: [
+      ["Ano ang magandang resulta?", "Mas mataas sa average ng pag-aaral sa talahanayan ang pitong numero nang paabante at limang pabaligtad. Normal na normal ang anim at apat."],
+      ["Humihina ba ito habang tumatanda?", "Kaunti. Sa pag-aaral sa 362 Italyano na 20 hanggang 90 taong gulang, mas mababa ang resulta ng mga mas matanda. Sa talahanayan sa itaas, maliit ang agwat ng mga grupo."],
+      ["Bakit mas mahirap ang pabaligtad?", "Dalawang bagay ang sabay mong ginagawa: hinahawakan ang mga numero at binabago ang ayos."],
+      ["Nakikita ba ng test ang problema sa memorya?", "Hindi. Para ito sa pagkilala sa sarili at pagsasanay. Kung nag-aalala ka sa memorya mo, kumausap ng doktor."],
+    ],
+  },
+  swap: {
+    slug: "multitasking-test",
+    name: "Multitasking test",
+    blurb: "Sukatin kung ilang millisecond ang nawawala tuwing nagpapalit ka ng gawain.",
+    title: "Multitasking Test: Magkano ang Pagpapalit ng Gawain?",
+    description: "Libreng multitasking test: sa isang minuto, makikita mo kung gaano karaming oras ang nawawala sa bawat palit ng gawain at kung bakit mukha lang itong mabilis.",
+    h1: "Multitasking test: ano ang kapalit ng pagpapalit ng gawain?",
+    lead: "May oras na nawawala sa bawat palit ng gawain, kahit napakasimple ng dalawa. Sinusukat ng **isang minutong test** na ito ang sarili mong switch cost sa millisecond.",
+    tool: {
+      intro: "Sinasabi ng simbolo sa itaas ng hugis kung ano ang titingnan: 🎨 ay kulay, ●■ ay hugis. Kaliwang button: asul o bilog. Kanang button: kahel o parisukat.",
+      start: "Simulan",
+      again: "Subukan ulit",
+      repeat: "Parehong gawain",
+      switch: "Pagkatapos magpalit",
+      cost: "Ang switch cost mo",
+      errors: "Mga mali",
+    },
+    takeaways: [
+      "**Ang switch cost** ay ang agwat ng mga sagot pagkatapos magpalit ng gawain at ng mga sagot kapag pareho pa rin ang gawain.",
+      "Halos lahat ay mayroon nito. Lumiliit ito kapag nakapaghanda, pero hindi nawawala.",
+      "Ang tinatawag nating multitasking ay kadalasang mabilis na pagpapalipat-lipat, at may kapalit ang bawat lipat.",
+    ],
+    measures: {
+      h2: "Ano ang sinusukat ng multitasking test",
+      p: "May dalawang tuntunin: pagbukud-bukurin ayon sa kulay o ayon sa hugis. Minsan umuulit ang tuntunin, minsan nagbabago nang walang babala. Ikinukumpara ng test ang bilis mo sa dalawang sitwasyon.",
+      items: [
+        "**Parehong gawain:** nasa isip mo na ang tuntunin, kaya mas mabilis kang sumagot.",
+        "**Pagkatapos magpalit:** kailangang bitawan ang lumang tuntunin at alalahanin ang bago.",
+        "**Mga mali:** bilang din ang mga ito, at mas marami sila pagkatapos na pagkatapos magpalit.",
+      ],
+    },
+    multi: {
+      h2: "Bakit ka pinababagal ng multitasking",
+      p: "Ilang dekada na itong pinag-aaralan ng mga sikologo gamit ang mga gawaing kasing-simple nito. Mas mabagal at hindi gaanong tumpak ang sagot pagkatapos na pagkatapos magpalit. Kahit alam mo na ang palit at may oras kang maghanda, may natitira pa ring kawalan.",
+      myth: "May mga taong talagang nakagagawa ng dalawang mahirap na bagay nang sabay.",
+      fact: "Nakapaglalakad tayo habang nagsasalita dahil halos hindi kailangan ng atensyon ang paglalakad. Ang dalawang gawaing parehong pinag-iisipan, gaya ng pagsulat ng email at pakikinig sa meeting, ay nagsasalitan.",
+    },
+    media: {
+      h2: "Nakakasira ba ng atensyon ang ilang screen nang sabay?",
+      p: "Noong 2009, nakita ng mga mananaliksik sa Stanford na mas mababa ang resulta sa test ng pagpapalit ng gawain ng mga madalas gumamit ng ilang media nang sabay. Hindi na ganoon kalinaw ang mga sumunod na pag-aaral. Mahinang ugnayan lang sa pagiging madaling maabala ang nakita ng pagsusuri noong 2017 sa lahat ng nailathalang datos. Kaya maaga pa para sabihing sinisira ng mga screen ang atensyon.",
+    },
+    less: {
+      h2: "Bawasan ang palit, bawasan ang kawalan",
+      steps: [
+        ["Pagsama-samahin ang magkakatulad", "Sagutin ang lahat ng mensahe nang isahan, hindi sampung beses sa isang araw."],
+        ["Tapusin ang isang maliit na hakbang", "Huminto sa malinaw na punto, hindi sa gitna ng pangungusap."],
+        ["Mag-iwan ng paalala", "Mas madaling bumalik kung may isang linya tungkol sa susunod na gagawin."],
+        ["Patayin ang mga notification", "Imbitasyon ang bawat isa na magpalit ng gawain."],
+      ],
+    },
+    faq: [
+      ["Ano ang magandang resulta?", "Mas maliit ang agwat ng dalawang oras, mas mabuti. Walang takdang pamantayan ang maikling bersiyong ito, kaya ikumpara sa mga dati mong resulta."],
+      ["Paano kung negatibo ang switch cost ko?", "Nagkakataon iyon sa maikling test. Ulitin nang dalawa o tatlong beses pa."],
+      ["Ano ang halimbawa ng pagpapalit ng gawain?", "Sumusulat ka ng ulat, may dumating na mensahe, sinagot mo, at bumalik ka sa ulat. Dalawang palit iyon."],
+      ["Nasasanay ba ang multitasking?", "Sa test na ito, oo: bumibilis ang sagot sa pagsasanay. Kaunti ang patunay na nadadala ito sa trabaho, kaya mas nakakatulong ang mas madalang na pagpapalit."],
+    ],
+  },
+};

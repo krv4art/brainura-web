@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const VI: Batch2 = {
+  read: {
+    slug: "doc-100-trang-sach-mat-bao-lau",
+    name: "Đọc 100 trang sách mất bao lâu",
+    blurb: "Công cụ tính theo tốc độ của bạn và bảng từ 10 đến 500 trang.",
+    title: "Đọc 100 trang sách mất bao lâu? Công cụ tính",
+    description: "Phần lớn mọi người đọc 100 trang trong hai đến ba giờ. Hãy bấm giờ một trang trong cuốn sách của bạn để biết thời gian cho 10 đến 500 trang.",
+    h1: "Đọc 100 trang sách mất bao lâu?",
+    lead: "Phần lớn mọi người đọc 100 trang tiểu thuyết trong **hai đến ba giờ**, tức một đến hai phút mỗi trang. Giáo trình có thể mất năm giờ hoặc hơn. Hãy bấm giờ một trang trong cuốn sách của bạn ở bên dưới để biết con số của riêng mình.",
+    calc: { pages: "Số trang", perPage: "Thời gian mỗi trang", measure: "Bấm giờ một trang", stop: "Dừng", total: "Bạn sẽ cần" },
+    takeaways: [
+      "Tiểu thuyết dễ đọc mất khoảng **1–1,5 phút mỗi trang**, nên 100 trang mất chừng hai giờ.",
+      "Tài liệu chuyên môn hoặc giáo trình cần gấp hai đến ba lần thời gian đó.",
+      "Chính xác nhất là đo bằng chính cuốn sách của bạn: cỡ chữ và khổ sách ảnh hưởng nhiều hơn ta tưởng.",
+    ],
+    table: {
+      h2: "Thời gian đọc 10, 50, 100, 300 và 500 trang",
+      p: "Tìm tốc độ của bạn ở hàng trên cùng. Một phút mỗi trang là đọc nhanh văn xuôi dễ, hai phút là thong thả, ba phút là bình thường khi học.",
+      pages: "Số trang",
+      perPage: "Thời gian đọc theo tốc độ mỗi trang",
+      note: "Chỉ tính thời gian đọc, không tính lúc nghỉ.",
+    },
+    own: {
+      h2: "Cách biết tốc độ đọc của bạn",
+      steps: [
+        ["Mở cuốn sách bạn đang đọc", "Khổ sách, cỡ chữ và chủ đề làm kết quả thay đổi nhiều nhất."],
+        ["Bấm giờ một trang đầy đủ", "Nhấn nút trong công cụ, đọc như thường lệ rồi nhấn “Dừng”. Không tính trang có hình và trang cuối chương còn trống một nửa."],
+        ["Làm lại với hai trang nữa", "Lấy giá trị ở giữa. Một trang riêng lẻ có thể quá dễ hoặc quá khó."],
+      ],
+      tip: "Hãy đọc để hiểu, đừng chạy đua với đồng hồ. Nếu không tóm tắt được trang đó bằng một câu thì lần đo không tính.",
+    },
+    slow: {
+      h2: "Vì sao có trang đọc lâu hơn trang khác",
+      items: [
+        "**Chủ đề lạ.** Thuật ngữ mới khiến bạn phải dừng lại và đọc lại.",
+        "**Trang dày chữ.** Với cỡ chữ nhỏ, số từ có thể gấp đôi.",
+        "**Mục đích.** Đọc để thi luôn chậm hơn đọc để giải trí, và như vậy là đúng.",
+        "**Bị ngắt quãng.** Cứ mỗi lần liếc điện thoại, bạn lại phải đọc lại vài dòng.",
+      ],
+    },
+    day: {
+      h2: "Có thể đọc 100 trang một ngày không?",
+      p: "Có, nếu bạn có hai đến ba giờ rảnh. Chia nhỏ sẽ dễ hơn đọc một mạch:",
+      items: [
+        "25 trang buổi sáng, 25 trang buổi trưa và 50 trang buổi tối;",
+        "với 100 trang mỗi ngày, cuốn tiểu thuyết 300 trang sẽ xong sau ba ngày;",
+        "chỉ 20 phút mỗi ngày cũng được 10–15 trang, tức một cuốn 300 trang trong ba đến bốn tuần.",
+      ],
+    },
+    faq: [
+      ["Có thể đọc 100 trang trong một giờ không?", "Như vậy là 36 giây mỗi trang, nhanh gần gấp đôi bình thường. Văn bản dễ và quen thuộc có thể đọc lướt như thế, nhưng mức hiểu sẽ giảm. Các nghiên cứu về đọc nhanh cho thấy điều đó."],
+      ["Đọc 300 trang mất bao lâu?", "Năm giờ nếu mỗi trang một phút, mười giờ nếu mỗi trang hai phút. Với tiểu thuyết thông thường, hãy tính sáu đến tám giờ."],
+      ["30 phút đọc được bao nhiêu trang?", "Thường là 15–30 trang tiểu thuyết hoặc khoảng 10 trang giáo trình."],
+      ["Đọc 100 trang một ngày có nhiều không?", "Đó là nhịp khá nặng: mỗi ngày hai đến ba giờ đọc. Để thành thói quen, 10–20 trang mỗi ngày dễ duy trì hơn nhiều."],
+    ],
+  },
+  react: {
+    slug: "thoi-gian-phan-xa-theo-tuoi",
+    name: "Thời gian phản xạ theo tuổi",
+    blurb: "Thời gian phản xạ trung bình từ 18 đến 65 tuổi trong một bảng, kèm bài test để so sánh.",
+    title: "Thời gian phản xạ trung bình theo độ tuổi: bảng và test",
+    description: "Thời gian phản xạ trung bình theo tuổi: từ 218 ms ở tuổi 18–24 đến 239 ms ở tuổi 59–65. Bảng số liệu, bài test và lý do kết quả ở nhà cao hơn.",
+    h1: "Thời gian phản xạ trung bình theo độ tuổi",
+    lead: "Trong một nghiên cứu với 1469 người, thời gian phản xạ trung bình là **218 ms ở tuổi 18–24 và 239 ms ở tuổi 59–65**. Mỗi năm chỉ chênh nửa mili giây. Hãy làm bài test rồi tìm độ tuổi của bạn trong bảng.",
+    takeaways: [
+      "Nhóm trẻ nhất và nhóm lớn tuổi nhất chỉ cách nhau **21 ms**, ít hơn nhiều so với suy nghĩ của số đông.",
+      "Bài test trực tuyến cho số cao hơn phòng thí nghiệm vì màn hình, chuột và trình duyệt đều có độ trễ riêng.",
+      "Hai người cùng tuổi thường khác nhau nhiều hơn hai nhóm tuổi liền kề.",
+    ],
+    table: {
+      h2: "Bảng thời gian phản xạ theo tuổi",
+      p: "Nhiệm vụ rất đơn giản: nhấn nút ngay khi mục tiêu hiện trên màn hình. Bảng dưới đây là số trung bình của từng nhóm.",
+      age: "Tuổi",
+      time: "Thời gian phản xạ trung bình",
+      note: "Woods và cộng sự, 2015: 1469 người, thiết bị phòng thí nghiệm. Trong cùng một nhóm, chênh 20–28 ms lên hoặc xuống là bình thường.",
+    },
+    why: {
+      h2: "Vì sao kết quả trực tuyến của bạn cao hơn",
+      p: "Ở phòng thí nghiệm, độ trễ của thiết bị được đo và giữ ở mức thấp nhất. Ở nhà, màn hình hiển thị hình ảnh hơi muộn, còn chuột hay màn hình cảm ứng không báo cú nhấn ngay lập tức. Vì thế 250–350 ms trên trình duyệt là kết quả bình thường, không phải dấu hiệu xấu.",
+      tip: "Hãy so với kết quả trước đây của chính bạn trên cùng một thiết bị, đừng so với bảng đến từng mili giây.",
+    },
+    slows: {
+      h2: "Điều gì thật sự chậm đi theo tuổi",
+      p: "Các nhà nghiên cứu chia phản xạ thành hai phần: nhận ra tín hiệu và cử động ngón tay. Kết quả khá bất ngờ.",
+      items: [
+        "**Nhận ra tín hiệu** mất khoảng 131 ms và không thay đổi theo tuổi.",
+        "**Bản thân cử động** chậm dần và giải thích phần lớn sự chênh lệch.",
+        "**Lựa chọn** giữa nhiều đáp án chậm dần suốt tuổi trưởng thành, còn phản xạ đơn giản gần như giữ nguyên đến khoảng 50 tuổi. Một khảo sát với 7130 người lớn ở Anh cho thấy điều này.",
+      ],
+    },
+    fair: {
+      h2: "Cách đo thời gian phản xạ cho đúng",
+      steps: [
+        ["Dùng cùng một thiết bị", "Điện thoại và máy tính cho số khác nhau với cùng một người."],
+        ["Khởi động trước", "Đừng tính lượt đầu tiên."],
+        ["Nhìn vào số trung bình", "Một cú nhấn may mắn không nói lên nhiều. Hãy làm lại vào những ngày khác nhau."],
+      ],
+    },
+    faq: [
+      ["250 ms có phải là chậm không?", "Không. Với bài test trực tuyến, đó là kết quả tốt: một phần thời gian là do màn hình và chuột."],
+      ["Phản xạ nhanh nhất ở tuổi nào?", "Trong nghiên cứu này, nhanh nhất là nhóm trẻ nhất, 18–24 tuổi: 218 ms. Nhóm kế tiếp chỉ chậm hơn 3 ms."],
+      ["Thời gian phản xạ ở tuổi 70 là bao nhiêu?", "Bảng dừng ở tuổi 65 nên chúng tôi không đưa ra con số chính xác. Các khảo sát khác cho thấy sau 50 tuổi phản xạ chậm đi rõ hơn và mọi người khác nhau nhiều hơn."],
+      ["Có cải thiện được thời gian phản xạ không?", "Bạn sẽ nhanh hơn ở chính bài test mình luyện. Ngủ đủ và bớt xao nhãng cũng có ích. Chưa có bằng chứng rằng việc luyện này giúp mọi việc khác nhanh hơn."],
+    ],
+  },
+  digit: {
+    slug: "test-tri-nho-so",
+    name: "Test trí nhớ số",
+    blurb: "Bạn giữ được bao nhiêu chữ số trong đầu, theo thứ tự xuôi và ngược?",
+    title: "Test trí nhớ số online: nhớ dãy số xuôi và ngược",
+    description: "Test trí nhớ số miễn phí (digit span): lặp lại dãy số theo thứ tự xuôi và ngược. Xem mức trung bình theo tuổi và thế nào là kết quả tốt.",
+    h1: "Test trí nhớ số: xuôi và ngược",
+    lead: "Các chữ số hiện ra từng cái một, bạn lặp lại dãy số, và mỗi lần dãy lại dài hơn. Phần lớn người lớn nhớ **5–7 chữ số theo thứ tự xuôi** và **3–5 chữ số khi đọc ngược**. Hãy chọn chế độ và khám phá khả năng ghi nhớ của bạn.",
+    takeaways: [
+      "**Đọc xuôi** cho thấy bạn giữ được bao nhiêu trong vài giây.",
+      "**Đọc ngược** thường ít hơn một hoặc hai chữ số vì còn phải đảo dãy số.",
+      "Giấc ngủ, tiếng ồn và luật của bài test đều làm kết quả thay đổi. Hãy đánh giá sau vài lần thử.",
+    ],
+    how: {
+      h2: "Cách làm bài test trí nhớ số",
+      steps: [
+        ["Chọn thứ tự", "Bắt đầu với thứ tự xuôi vì dễ hơn."],
+        ["Nhìn trước, gõ sau", "Đừng ghi chép và đừng đọc to các chữ số."],
+        ["Tiếp tục đến khi sai hai lần liên tiếp", "Kết quả của bạn là dãy dài nhất được lặp lại đúng."],
+      ],
+    },
+    norm: {
+      h2: "Trung bình một người nhớ được bao nhiêu chữ số, theo tuổi",
+      p: "Bảng cho thấy dãy số dài nhất mà người lớn trong một nghiên cứu lặp lại được, tính trung bình.",
+      age: "Tuổi",
+      forward: "Xuôi",
+      backward: "Ngược",
+      note: "Zimmermann và cộng sự, 2015: 84 người lớn ở Brazil, học ít nhất 9 năm. Mẫu nhỏ nên chỉ để tham khảo. Mỗi bài test có luật riêng, vì vậy kết quả cũng khác nhau.",
+    },
+    diff: {
+      h2: "Đọc xuôi và đọc ngược khác nhau thế nào",
+      forward: ["Xuôi: giữ lại", "Bạn giữ các chữ số theo đúng thứ tự đã thấy. Đó là trí nhớ ngắn hạn."],
+      backward: ["Ngược: giữ lại và sắp xếp lại", "Bạn vừa giữ dãy số vừa đảo nó. Đó là trí nhớ làm việc, cũng là thứ bạn dùng khi tính nhẩm."],
+    },
+    longer: {
+      h2: "Cách nhớ được nhiều chữ số hơn",
+      items: [
+        "**Gom nhóm.** 4 7 1 9 dễ nhớ hơn khi thành 47 và 19.",
+        "**Tìm ý nghĩa.** Một năm, một số nhà, một mức giá.",
+        "**Lặp lại theo nhịp**, thầm trong đầu, cho đến lúc trả lời.",
+      ],
+      p: "Trong một thí nghiệm nổi tiếng, một sinh viên đã tăng từ 7 lên 79 chữ số sau hơn 230 giờ luyện tập. Anh học cách biến các chữ số thành những nhóm có ý nghĩa. Đó là kỹ năng với con số, không phải trí nhớ tốt hơn cho mọi thứ.",
+    },
+    faq: [
+      ["Kết quả nào là tốt?", "Bảy chữ số xuôi và năm chữ số ngược cao hơn mức trung bình của nghiên cứu trong bảng. Sáu và bốn là hoàn toàn bình thường."],
+      ["Trí nhớ số có giảm theo tuổi không?", "Có, một chút. Trong nghiên cứu với 362 người Ý từ 20 đến 90 tuổi, người lớn tuổi có kết quả thấp hơn. Trong bảng trên, chênh lệch giữa các nhóm là nhỏ."],
+      ["Vì sao đọc ngược khó hơn?", "Bạn làm hai việc cùng lúc: giữ các chữ số và đổi thứ tự của chúng."],
+      ["Bài test có phát hiện vấn đề về trí nhớ không?", "Không. Nó chỉ để hiểu bản thân và luyện tập. Nếu bạn lo lắng về trí nhớ của mình, hãy nói chuyện với bác sĩ."],
+    ],
+  },
+  swap: {
+    slug: "test-da-nhiem",
+    name: "Test đa nhiệm",
+    blurb: "Đo xem bạn mất bao nhiêu mili giây mỗi lần đổi việc.",
+    title: "Test đa nhiệm: mỗi lần đổi việc bạn mất bao nhiêu?",
+    description: "Test đa nhiệm miễn phí: chỉ một phút để thấy bạn mất bao nhiêu thời gian mỗi lần đổi việc và vì sao làm nhiều việc cùng lúc chỉ có vẻ nhanh.",
+    h1: "Test đa nhiệm: đổi việc khiến bạn mất bao nhiêu?",
+    lead: "Lần đổi việc nào cũng tốn thời gian, ngay cả khi cả hai việc đều rất đơn giản. **Bài test một phút** này đo chi phí chuyển đổi của riêng bạn tính bằng mili giây.",
+    tool: {
+      intro: "Ký hiệu phía trên hình cho biết cần nhìn gì: 🎨 là màu, ●■ là hình dạng. Nút trái: xanh dương hoặc hình tròn. Nút phải: cam hoặc hình vuông.",
+      start: "Bắt đầu",
+      again: "Làm lại",
+      repeat: "Cùng một việc",
+      switch: "Sau khi đổi",
+      cost: "Chi phí chuyển đổi của bạn",
+      errors: "Số lỗi",
+    },
+    takeaways: [
+      "**Chi phí chuyển đổi** là chênh lệch giữa câu trả lời ngay sau khi đổi việc và câu trả lời khi việc vẫn như cũ.",
+      "Gần như ai cũng có. Chuẩn bị trước làm nó nhỏ lại nhưng không mất hẳn.",
+      "Điều ta gọi là đa nhiệm phần lớn chỉ là nhảy qua nhảy lại rất nhanh, và mỗi lần nhảy đều có giá.",
+    ],
+    measures: {
+      h2: "Bài test đa nhiệm đo điều gì",
+      p: "Có hai quy tắc: phân loại theo màu hoặc theo hình dạng. Có lúc quy tắc lặp lại, có lúc thay đổi không báo trước. Bài test so sánh tốc độ của bạn trong hai trường hợp đó.",
+      items: [
+        "**Cùng một việc:** quy tắc đã có sẵn trong đầu nên bạn trả lời nhanh hơn.",
+        "**Sau khi đổi:** phải bỏ quy tắc cũ và nhớ lại quy tắc mới.",
+        "**Lỗi** cũng được tính: ngay sau khi đổi việc, lỗi thường nhiều hơn.",
+      ],
+    },
+    multi: {
+      h2: "Vì sao đa nhiệm làm bạn chậm lại",
+      p: "Các nhà tâm lý học đã nghiên cứu điều này hàng chục năm bằng những nhiệm vụ đơn giản tương tự. Câu trả lời ngay sau khi đổi việc chậm hơn và kém chính xác hơn. Dù biết trước và có thời gian chuẩn bị, một phần tổn thất vẫn còn.",
+      myth: "Có người thật sự làm được hai việc khó cùng một lúc.",
+      fact: "Ta vừa đi vừa nói được vì đi bộ hầu như không cần chú ý. Còn hai việc đều phải suy nghĩ, như viết email và nghe họp, thì phải làm xen kẽ.",
+    },
+    media: {
+      h2: "Dùng nhiều màn hình cùng lúc có hại cho sự chú ý không?",
+      p: "Năm 2009, các nhà nghiên cứu ở Stanford thấy rằng người thường dùng nhiều phương tiện cùng lúc làm bài test chuyển đổi nhiệm vụ kém hơn. Những nghiên cứu sau đó không rõ ràng như vậy. Một bài tổng quan năm 2017 về toàn bộ dữ liệu đã công bố chỉ tìm thấy mối liên hệ yếu với việc dễ bị xao nhãng. Vì thế còn quá sớm để nói rằng màn hình phá hủy sự chú ý.",
+    },
+    less: {
+      h2: "Đổi việc ít hơn, mất ít hơn",
+      steps: [
+        ["Gom những việc giống nhau", "Trả lời mọi tin nhắn trong một lần thay vì mười lần mỗi ngày."],
+        ["Làm xong một bước nhỏ", "Dừng ở chỗ rõ ràng, đừng dừng giữa câu."],
+        ["Để lại ghi chú cho mình", "Một dòng về bước tiếp theo giúp bạn quay lại dễ hơn."],
+        ["Tắt thông báo", "Mỗi thông báo là một lời mời đổi việc."],
+      ],
+    },
+    faq: [
+      ["Kết quả nào là tốt?", "Chênh lệch giữa hai thời gian càng nhỏ càng tốt. Bản ngắn này không có chuẩn cố định, nên hãy so với các kết quả trước của bạn."],
+      ["Nếu chi phí chuyển đổi của tôi là số âm thì sao?", "Trong bài test ngắn, điều đó có thể xảy ra ngẫu nhiên. Hãy làm thêm hai hoặc ba lần."],
+      ["Ví dụ về đổi việc là gì?", "Bạn đang viết báo cáo, có tin nhắn đến, bạn trả lời rồi quay lại báo cáo. Đó là hai lần chuyển đổi."],
+      ["Có thể luyện đa nhiệm không?", "Trong bài test này thì có: luyện tập giúp bạn trả lời nhanh hơn. Có ít bằng chứng cho thấy điều đó áp dụng được vào công việc, nên đổi việc ít hơn vẫn có ích hơn."],
+    ],
+  },
+};

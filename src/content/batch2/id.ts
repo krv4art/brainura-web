@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const ID: Batch2 = {
+  read: {
+    slug: "berapa-lama-membaca-100-halaman",
+    name: "Berapa lama membaca 100 halaman",
+    blurb: "Kalkulator sesuai kecepatan Anda dan tabel dari 10 sampai 500 halaman.",
+    title: "Berapa Lama Membaca 100 Halaman? Kalkulator",
+    description: "Kebanyakan orang membaca 100 halaman dalam dua sampai tiga jam. Ukur waktu satu halaman buku Anda, lalu lihat hasilnya untuk 10 sampai 500 halaman.",
+    h1: "Berapa lama membaca 100 halaman?",
+    lead: "Kebanyakan orang membaca 100 halaman novel dalam **dua sampai tiga jam**, yaitu satu atau dua menit per halaman. Buku pelajaran bisa memakan lima jam atau lebih. Ukur waktu satu halaman buku Anda di bawah ini untuk tahu waktu Anda sendiri.",
+    calc: { pages: "Jumlah halaman", perPage: "Waktu per halaman", measure: "Ukur satu halaman", stop: "Berhenti", total: "Waktu yang dibutuhkan" },
+    takeaways: [
+      "Novel ringan dibaca dengan tempo **1–1,5 menit per halaman**, jadi 100 halaman butuh sekitar dua jam.",
+      "Teks ilmiah atau buku pelajaran perlu dua sampai tiga kali lebih lama.",
+      "Paling tepat mengukur dengan buku sendiri: ukuran huruf dan format mengubah waktu lebih dari yang dikira.",
+    ],
+    table: {
+      h2: "Waktu membaca 10, 50, 100, 300, dan 500 halaman",
+      p: "Cari tempo Anda di baris atas. Satu menit per halaman berarti membaca cepat prosa ringan, dua menit tempo santai, dan tiga menit biasa saat belajar.",
+      pages: "Halaman",
+      perPage: "Waktu membaca menurut tempo per halaman",
+      note: "Hanya waktu membaca, tanpa jeda.",
+    },
+    own: {
+      h2: "Cara mengetahui kecepatan membaca Anda",
+      steps: [
+        ["Buka buku yang sedang Anda baca", "Format, huruf, dan topik paling banyak mengubah hasilnya."],
+        ["Ukur satu halaman penuh", "Tekan tombol di kalkulator, baca seperti biasa, lalu tekan “Berhenti”. Halaman bergambar dan akhir bab yang setengah kosong tidak dihitung."],
+        ["Ulangi dengan dua halaman lagi", "Pakai nilai tengahnya. Satu halaman saja bisa kebetulan sangat mudah atau sulit."],
+      ],
+      tip: "Bacalah untuk memahami, bukan melawan jam. Kalau Anda tidak bisa merangkum halaman itu dalam satu kalimat, waktunya tidak dihitung.",
+    },
+    slow: {
+      h2: "Mengapa sebagian halaman lebih lama dibaca",
+      items: [
+        "**Topik asing.** Istilah baru membuat Anda berhenti dan kembali ke belakang.",
+        "**Halaman padat.** Dengan huruf kecil, jumlah katanya bisa dua kali lipat.",
+        "**Tujuan.** Membaca untuk ujian memang lebih lambat daripada untuk hiburan.",
+        "**Gangguan.** Setiap kali melirik ponsel, beberapa baris harus dibaca ulang.",
+      ],
+    },
+    day: {
+      h2: "Bisakah membaca 100 halaman sehari?",
+      p: "Bisa, kalau ada dua sampai tiga jam luang. Dibagi-bagi lebih ringan daripada sekaligus:",
+      items: [
+        "25 halaman pagi, 25 siang, dan 50 malam;",
+        "dengan 100 halaman sehari, novel 300 halaman selesai dalam tiga hari;",
+        "20 menit sehari saja sudah menghasilkan 10–15 halaman, artinya buku 300 halaman selesai dalam tiga sampai empat minggu.",
+      ],
+    },
+    faq: [
+      ["Bisakah 100 halaman dibaca dalam satu jam?", "Itu berarti 36 detik per halaman, hampir dua kali lebih cepat dari biasanya. Teks yang mudah dan sudah dikenal bisa dibaca sekilas seperti itu, tetapi pemahaman menurun. Ini terlihat dalam penelitian tentang membaca cepat."],
+      ["Berapa lama membaca 300 halaman?", "Lima jam dengan satu menit per halaman dan sepuluh jam dengan dua menit. Untuk novel biasa, siapkan enam sampai delapan jam."],
+      ["Berapa halaman bisa dibaca dalam 30 menit?", "Biasanya 15–30 halaman novel atau sekitar 10 halaman buku pelajaran."],
+      ["Apakah 100 halaman sehari itu banyak?", "Itu tempo yang berat: dua sampai tiga jam membaca setiap hari. Sebagai kebiasaan, 10–20 halaman sehari jauh lebih mudah dipertahankan."],
+    ],
+  },
+  react: {
+    slug: "waktu-reaksi-menurut-usia",
+    name: "Waktu reaksi menurut usia",
+    blurb: "Rata-rata waktu reaksi usia 18 sampai 65 tahun dalam satu tabel, lengkap dengan tes.",
+    title: "Rata-rata Waktu Reaksi Menurut Usia: Tabel dan Tes",
+    description: "Rata-rata waktu reaksi menurut usia: dari 218 ms pada usia 18–24 sampai 239 ms pada usia 59–65. Tabel, tes online, dan alasan hasil di rumah lebih tinggi.",
+    h1: "Rata-rata waktu reaksi menurut usia",
+    lead: "Dalam penelitian terhadap 1469 orang, rata-rata waktu reaksi adalah **218 ms pada usia 18–24 dan 239 ms pada usia 59–65**. Selisihnya hanya setengah milidetik per tahun. Coba tesnya, lalu cari usia Anda di tabel.",
+    takeaways: [
+      "Kelompok termuda dan tertua hanya terpaut **21 ms**, jauh lebih kecil dari dugaan kebanyakan orang.",
+      "Tes online menunjukkan angka lebih tinggi daripada laboratorium karena layar, mouse, dan browser menambah jeda sendiri.",
+      "Dua orang seusia sering lebih berbeda daripada dua kelompok usia yang berdekatan.",
+    ],
+    table: {
+      h2: "Tabel waktu reaksi menurut usia",
+      p: "Tugasnya sederhana: tekan tombol begitu sasaran muncul di layar. Tabel ini berisi rata-rata setiap kelompok.",
+      age: "Usia",
+      time: "Rata-rata waktu reaksi",
+      note: "Woods dkk., 2015: 1469 orang, peralatan laboratorium. Di dalam satu kelompok, selisih 20–28 ms ke atas atau ke bawah itu biasa.",
+    },
+    why: {
+      h2: "Mengapa hasil online Anda lebih tinggi",
+      p: "Di laboratorium, jeda alat diukur dan ditekan sekecil mungkin. Di rumah, monitor menampilkan gambar sedikit terlambat, dan mouse atau layar sentuh tidak langsung melaporkan tekanan. Karena itu 250–350 ms di browser adalah hasil yang biasa, bukan pertanda buruk.",
+      tip: "Bandingkan dengan hasil Anda sendiri sebelumnya di perangkat yang sama, bukan dengan tabel sampai ke milidetik.",
+    },
+    slows: {
+      h2: "Apa yang sebenarnya melambat seiring usia",
+      p: "Para peneliti membagi reaksi menjadi dua bagian: menyadari sinyal dan menggerakkan jari. Hasilnya mengejutkan.",
+      items: [
+        "**Menyadari sinyal** memakan sekitar 131 ms dan tidak berubah seiring usia.",
+        "**Gerakannya sendiri** menjadi lebih lambat dan menjelaskan sebagian besar selisihnya.",
+        "**Memilih** di antara beberapa jawaban melambat sepanjang usia dewasa, sedangkan reaksi sederhana hampir tidak berubah sampai sekitar usia 50. Ini ditunjukkan survei terhadap 7130 orang dewasa di Inggris Raya.",
+      ],
+    },
+    fair: {
+      h2: "Cara mengukur waktu reaksi dengan benar",
+      steps: [
+        ["Pakai perangkat yang sama", "Ponsel dan komputer memberi angka berbeda untuk orang yang sama."],
+        ["Lakukan pemanasan", "Jangan hitung putaran pertama."],
+        ["Lihat rata-ratanya", "Satu klik yang beruntung tidak berarti banyak. Ulangi tes pada hari yang berbeda."],
+      ],
+    },
+    faq: [
+      ["Apakah 250 ms termasuk lambat?", "Tidak. Untuk tes online itu hasil yang bagus: sebagian waktunya berasal dari layar dan mouse."],
+      ["Pada usia berapa reaksi paling cepat?", "Dalam penelitian ini yang tercepat adalah kelompok termuda, 18–24 tahun: 218 ms. Kelompok berikutnya hanya tertinggal 3 ms."],
+      ["Berapa waktu reaksi pada usia 70 tahun?", "Tabel ini berakhir di usia 65, jadi kami tidak memberi angka pasti. Survei lain menunjukkan bahwa setelah 50 tahun reaksi melambat lebih nyata dan perbedaan antarorang makin besar."],
+      ["Bisakah waktu reaksi diperbaiki?", "Dalam tes yang Anda latih, Anda akan makin cepat. Tidur cukup dan lebih sedikit gangguan juga membantu. Belum terbukti bahwa latihan ini mempercepat hal-hal lain."],
+    ],
+  },
+  digit: {
+    slug: "tes-mengingat-angka",
+    name: "Tes mengingat angka",
+    blurb: "Berapa angka yang bisa Anda ingat, urut dan terbalik?",
+    title: "Tes Mengingat Angka Online: Urut dan Terbalik",
+    description: "Tes mengingat angka gratis (digit span): ulangi deret angka secara urut dan terbalik. Lihat rata-rata menurut usia dan hasil yang tergolong bagus.",
+    h1: "Tes mengingat angka: urut dan terbalik",
+    lead: "Angka muncul satu per satu, Anda mengulang deretnya, dan setiap kali deret itu makin panjang. Kebanyakan orang dewasa mengingat **5–7 angka secara urut** dan **3–5 angka terbalik**. Pilih mode dan ketahui rentang memori Anda.",
+    takeaways: [
+      "**Urut** menunjukkan seberapa banyak yang bisa Anda simpan selama beberapa detik.",
+      "**Terbalik** biasanya lebih pendek satu atau dua angka karena deretnya juga harus dibalik.",
+      "Tidur, kebisingan, dan aturan tes mengubah hasil. Nilailah setelah beberapa kali mencoba.",
+    ],
+    how: {
+      h2: "Cara mengikuti tes mengingat angka",
+      steps: [
+        ["Pilih urutan", "Mulai dari yang urut karena lebih mudah."],
+        ["Lihat dulu, lalu ketik", "Jangan mencatat dan jangan mengucapkan angkanya keras-keras."],
+        ["Lanjutkan sampai dua kali salah berturut-turut", "Hasil Anda adalah deret terpanjang yang diulang dengan benar."],
+      ],
+    },
+    norm: {
+      h2: "Berapa angka yang diingat orang rata-rata menurut usia",
+      p: "Tabel ini menunjukkan deret terpanjang yang rata-rata diulang orang dewasa dalam satu penelitian.",
+      age: "Usia",
+      forward: "Urut",
+      backward: "Terbalik",
+      note: "Zimmermann dkk., 2015: 84 orang dewasa di Brasil dengan pendidikan minimal 9 tahun. Sampelnya kecil, jadi anggap sebagai patokan. Aturan tiap tes berbeda, maka hasilnya juga berbeda.",
+    },
+    diff: {
+      h2: "Apa bedanya urut dan terbalik",
+      forward: ["Urut: menyimpan", "Anda menyimpan angka sesuai urutan yang dilihat. Ini memori jangka pendek."],
+      backward: ["Terbalik: menyimpan dan menyusun ulang", "Anda menahan deret itu sambil membaliknya. Ini memori kerja, sama seperti saat berhitung di kepala."],
+    },
+    longer: {
+      h2: "Cara mengingat lebih banyak angka",
+      items: [
+        "**Kelompokkan.** 4 7 1 9 lebih mudah sebagai 47 dan 19.",
+        "**Cari maknanya.** Tahun, nomor rumah, harga.",
+        "**Ulangi dengan irama**, dalam hati, sampai tiba saatnya menjawab.",
+      ],
+      p: "Dalam sebuah percobaan terkenal, seorang mahasiswa naik dari 7 menjadi 79 angka setelah berlatih lebih dari 230 jam. Ia belajar mengubah angka menjadi kelompok yang bermakna. Itu keterampilan dengan angka, bukan ingatan yang lebih baik untuk segala hal.",
+    },
+    faq: [
+      ["Hasil seperti apa yang bagus?", "Tujuh angka urut dan lima terbalik berada di atas rata-rata penelitian dalam tabel. Enam dan empat sangat wajar."],
+      ["Apakah kemampuan ini menurun seiring usia?", "Sedikit. Dalam penelitian terhadap 362 orang Italia berusia 20 sampai 90 tahun, hasil kelompok yang lebih tua lebih rendah. Di tabel di atas, selisih antarkelompok kecil."],
+      ["Mengapa terbalik lebih sulit?", "Anda melakukan dua hal sekaligus: menahan angka dan mengubah urutannya."],
+      ["Bisakah tes ini mendeteksi gangguan memori?", "Tidak. Tes ini untuk mengenal diri dan berlatih. Jika Anda khawatir dengan ingatan Anda, bicaralah dengan dokter."],
+    ],
+  },
+  swap: {
+    slug: "tes-multitasking",
+    name: "Tes multitasking",
+    blurb: "Ukur berapa milidetik yang hilang setiap kali Anda berganti tugas.",
+    title: "Tes Multitasking: Berapa Harga Berganti Tugas?",
+    description: "Tes multitasking gratis: dalam satu menit terlihat berapa waktu yang hilang setiap berganti tugas dan mengapa multitasking hanya terasa cepat.",
+    h1: "Tes multitasking: berapa harga berganti tugas bagi Anda?",
+    lead: "Setiap pergantian tugas memakan waktu, bahkan ketika kedua tugasnya sangat sederhana. **Tes satu menit** ini mengukur biaya pergantian Anda sendiri dalam milidetik.",
+    tool: {
+      intro: "Tanda di atas gambar memberi tahu apa yang harus dilihat: 🎨 berarti warna, ●■ berarti bentuk. Tombol kiri: biru atau lingkaran. Tombol kanan: oranye atau persegi.",
+      start: "Mulai",
+      again: "Lagi",
+      repeat: "Tugas sama",
+      switch: "Setelah berganti",
+      cost: "Biaya pergantian Anda",
+      errors: "Kesalahan",
+    },
+    takeaways: [
+      "**Biaya pergantian** adalah selisih antara jawaban setelah tugas berganti dan jawaban saat tugasnya tetap sama.",
+      "Hampir semua orang memilikinya. Persiapan mengecilkannya, tetapi tidak menghilangkannya.",
+      "Yang kita sebut multitasking umumnya hanyalah lompat cepat bolak-balik, dan setiap lompatan ada harganya.",
+    ],
+    measures: {
+      h2: "Apa yang diukur tes multitasking",
+      p: "Ada dua aturan: memilah menurut warna atau menurut bentuk. Kadang aturannya berulang, kadang berubah tanpa peringatan. Tes ini membandingkan kecepatan Anda dalam kedua keadaan itu.",
+      items: [
+        "**Tugas sama:** aturannya sudah ada di kepala, jadi Anda menjawab lebih cepat.",
+        "**Setelah berganti:** aturan lama harus dilepas dan aturan baru diingat.",
+        "**Kesalahan** juga dihitung: jumlahnya bertambah tepat setelah pergantian.",
+      ],
+    },
+    multi: {
+      h2: "Mengapa multitasking memperlambat Anda",
+      p: "Para psikolog sudah puluhan tahun menelitinya dengan tugas yang sama sederhananya. Jawaban tepat setelah pergantian lebih lambat dan kurang akurat. Meski pergantian itu sudah diketahui dan ada waktu bersiap, sebagian kerugiannya tetap ada.",
+      myth: "Ada orang yang benar-benar bisa mengerjakan dua hal sulit sekaligus.",
+      fact: "Berjalan sambil berbicara bisa dilakukan karena berjalan hampir tidak butuh perhatian. Dua tugas yang perlu dipikirkan, seperti menulis email dan menyimak rapat, dikerjakan bergantian.",
+    },
+    media: {
+      h2: "Apakah memakai beberapa layar sekaligus merusak perhatian?",
+      p: "Pada 2009, peneliti Stanford menemukan bahwa orang yang sering memakai beberapa media sekaligus mendapat hasil lebih buruk dalam tes pergantian tugas. Penelitian berikutnya tidak sejelas itu. Tinjauan tahun 2017 atas semua data yang terbit hanya menemukan hubungan lemah dengan mudahnya perhatian teralihkan. Jadi masih terlalu dini untuk mengatakan bahwa layar merusak perhatian.",
+    },
+    less: {
+      h2: "Lebih jarang berganti, lebih sedikit kehilangan",
+      steps: [
+        ["Kumpulkan hal serupa", "Balas semua pesan sekaligus, bukan sepuluh kali sehari."],
+        ["Selesaikan satu langkah kecil", "Berhentilah di titik yang jelas, bukan di tengah kalimat."],
+        ["Tinggalkan catatan", "Satu baris tentang langkah berikutnya memudahkan Anda kembali."],
+        ["Matikan notifikasi", "Setiap notifikasi mengajak Anda berganti tugas."],
+      ],
+    },
+    faq: [
+      ["Hasil seperti apa yang bagus?", "Makin kecil selisih kedua waktu, makin baik. Versi singkat ini tidak punya norma tetap, jadi bandingkan dengan hasil Anda sebelumnya."],
+      ["Bagaimana kalau biaya pergantian saya negatif?", "Dalam tes singkat, itu bisa terjadi karena kebetulan. Ulangi dua atau tiga kali lagi."],
+      ["Apa contoh berganti tugas?", "Anda menulis laporan, pesan masuk, Anda membalas, lalu kembali ke laporan. Itu dua kali pergantian."],
+      ["Bisakah multitasking dilatih?", "Dalam tes ini, ya: dengan latihan Anda menjawab lebih cepat. Bukti bahwa manfaatnya terbawa ke pekerjaan masih sedikit, jadi lebih jarang berganti tugas lebih membantu."],
+    ],
+  },
+};

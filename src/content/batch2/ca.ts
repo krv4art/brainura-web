@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const CA: Batch2 = {
+  read: {
+    slug: "quant-es-triga-a-llegir-100-pagines",
+    name: "Quant es triga a llegir 100 pàgines",
+    blurb: "Calculadora amb el teu ritme i una taula de 10 a 500 pàgines.",
+    title: "Quant es triga a llegir 100 pàgines? Calculadora",
+    description: "La majoria llegeix 100 pàgines en dues o tres hores. Cronometra una pàgina del teu llibre i la calculadora et dirà el temps, de 10 a 500 pàgines.",
+    h1: "Quant es triga a llegir 100 pàgines?",
+    lead: "La majoria de la gent llegeix 100 pàgines d'una novel·la en **dues o tres hores**, a un o dos minuts per pàgina. Un llibre de text pot demanar cinc hores o més. Cronometra aquí sota una pàgina del teu llibre i sabràs el teu temps.",
+    calc: { pages: "Pàgines", perPage: "Temps per pàgina", measure: "Cronometra una pàgina", stop: "Atura", total: "Necessitaràs" },
+    takeaways: [
+      "Una novel·la lleugera es llegeix a **1 o 1,5 minuts per pàgina**: 100 pàgines en unes dues hores.",
+      "Un text tècnic o d'estudi demana el doble o el triple.",
+      "El més exacte és mesurar amb el teu llibre: la lletra i el format canvien el temps més del que sembla.",
+    ],
+    table: {
+      h2: "Temps de lectura de 10, 50, 100, 300 i 500 pàgines",
+      p: "Busca el teu ritme a la fila de dalt. Un minut per pàgina és una lectura ràpida de prosa lleugera, dos és un ritme tranquil i tres és habitual quan s'estudia.",
+      pages: "Pàgines",
+      perPage: "Temps de lectura segons el ritme per pàgina",
+      note: "Només el temps de lectura, sense pauses.",
+    },
+    own: {
+      h2: "Com saber el teu ritme de lectura",
+      steps: [
+        ["Obre el llibre que estàs llegint", "El format, la lletra i el tema són el que més canvia el resultat."],
+        ["Cronometra una pàgina sencera", "Prem el botó de la calculadora, llegeix com sempre i prem «Atura». Les pàgines amb imatges i els finals de capítol no valen."],
+        ["Repeteix-ho amb dues pàgines més", "Queda't amb el valor del mig. Una sola pàgina pot ser massa fàcil o massa difícil."],
+      ],
+      tip: "Llegeix per entendre, no contra el rellotge. Si no pots resumir la pàgina en una frase, el temps no compta.",
+    },
+    slow: {
+      h2: "Per què algunes pàgines demanen més temps",
+      items: [
+        "**Tema desconegut.** Les paraules noves et fan parar i tornar enrere.",
+        "**Pàgina atapeïda.** Amb lletra petita hi pot haver el doble de paraules.",
+        "**Objectiu.** Per a un examen es llegeix més a poc a poc que per plaer, i està bé que sigui així.",
+        "**Interrupcions.** Cada cop que mires el mòbil, rellegeixes unes línies.",
+      ],
+    },
+    day: {
+      h2: "Es poden llegir 100 pàgines en un dia?",
+      p: "Sí, si tens dues o tres hores lliures. Per parts costa menys que d'una tirada:",
+      items: [
+        "25 pàgines al matí, 25 al migdia i 50 al vespre;",
+        "a 100 pàgines al dia, una novel·la de 300 s'acaba en tres dies;",
+        "amb només 20 minuts al dia llegiràs de 10 a 15 pàgines, és a dir, un llibre de 300 pàgines en tres o quatre setmanes.",
+      ],
+    },
+    faq: [
+      ["Es poden llegir 100 pàgines en una hora?", "Serien 36 segons per pàgina, gairebé el doble de ràpid que el normal. Un text fàcil i conegut es pot fullejar així, però s'entén menys: ho mostren els estudis sobre lectura ràpida."],
+      ["Quant es triga a llegir 300 pàgines?", "Cinc hores a un minut per pàgina i deu hores a dos minuts. Per a una novel·la normal, compta de sis a vuit hores."],
+      ["Quantes pàgines es llegeixen en 30 minuts?", "Normalment de 15 a 30 pàgines d'una novel·la, o unes 10 d'un llibre de text."],
+      ["Llegir 100 pàgines al dia és molt?", "És un ritme exigent: dues o tres hores de lectura cada dia. Com a hàbit, és molt més fàcil mantenir de 10 a 20 pàgines diàries."],
+    ],
+  },
+  react: {
+    slug: "temps-de-reaccio-per-edat",
+    name: "Temps de reacció per edat",
+    blurb: "El temps de reacció mitjà dels 18 als 65 anys en una taula, amb un test per comparar-te.",
+    title: "Temps de reacció mitjà per edat: taula i test",
+    description: "Temps de reacció mitjà per edat: de 218 ms als 18–24 anys a 239 ms als 59–65. Taula, test en línia i per què a casa sempre surt més alt.",
+    h1: "Temps de reacció mitjà per edat",
+    lead: "En un estudi amb 1469 persones, el temps de reacció mitjà va ser de **218 ms als 18–24 anys i de 239 ms als 59–65**. És només mig mil·lisegon per any. Fes el test i busca la teva edat a la taula.",
+    takeaways: [
+      "Entre el grup més jove i el més gran hi ha només **21 ms**, molt menys del que la majoria s'espera.",
+      "Els tests en línia donen xifres més altes que el laboratori: la pantalla, el ratolí i el navegador hi afegeixen el seu retard.",
+      "Dues persones de la mateixa edat sovint difereixen més que dos grups d'edat veïns.",
+    ],
+    table: {
+      h2: "Taula del temps de reacció per edat",
+      p: "La tasca era senzilla: prémer un botó tan bon punt aparegués una diana a la pantalla. La taula mostra la mitjana de cada grup.",
+      age: "Edat",
+      time: "Temps de reacció mitjà",
+      note: "Woods et al., 2015: 1469 persones, equip de laboratori. Dins de cada grup és habitual variar entre 20 i 28 ms amunt o avall.",
+    },
+    why: {
+      h2: "Per què el teu resultat en línia és més alt",
+      p: "Al laboratori es mesuren els retards dels aparells i es redueixen al mínim. A casa, el monitor dibuixa la imatge una mica tard, i el ratolí o la pantalla tàctil no avisen a l'instant. Per això entre 250 i 350 ms és un resultat normal al navegador, no un mal senyal.",
+      tip: "Compara't amb els teus resultats anteriors al mateix dispositiu, no amb la taula al mil·lisegon.",
+    },
+    slows: {
+      h2: "Què es torna més lent amb l'edat",
+      p: "Els investigadors van dividir la reacció en dues parts: notar el senyal i moure el dit. El resultat sorprèn.",
+      items: [
+        "**Notar el senyal** demanava uns 131 ms i no canviava amb l'edat.",
+        "**El moviment** sí que es feia més lent, i explica gairebé tota la diferència.",
+        "**Triar** entre diverses respostes es torna més lent durant tota la vida adulta, mentre que la reacció simple gairebé no canvia fins cap als 50. Ho va mostrar una enquesta de salut amb 7130 adults al Regne Unit.",
+      ],
+    },
+    fair: {
+      h2: "Com mesurar bé el teu temps de reacció",
+      steps: [
+        ["Fes servir sempre el mateix dispositiu", "El mòbil i l'ordinador donen xifres diferents per a la mateixa persona."],
+        ["Escalfa", "No comptis la primera ronda."],
+        ["Mira la mitjana", "Un clic amb sort diu poc. Repeteix el test diversos dies."],
+      ],
+    },
+    faq: [
+      ["250 ms és un mal temps de reacció?", "No. En un test en línia és un bon resultat: una part ve de la pantalla i del ratolí."],
+      ["A quina edat es reacciona més de pressa?", "En aquest estudi, el grup més jove, de 18 a 24 anys, va ser el més ràpid: 218 ms. El següent va quedar a només 3 ms."],
+      ["Quin és el temps de reacció als 70 anys?", "La taula s'acaba als 65, així que no donem una xifra exacta. Altres estudis mostren que a partir dels 50 la reacció s'alenteix de manera més clara i les persones difereixen més entre elles."],
+      ["Es pot millorar el temps de reacció?", "Amb pràctica aniràs més de pressa en el mateix test. També ajuden dormir bé i tenir menys distraccions. No està demostrat que aquest entrenament acceleri tota la resta."],
+    ],
+  },
+  digit: {
+    slug: "test-de-memoria-de-xifres",
+    name: "Test de memòria de xifres",
+    blurb: "Quantes xifres pots retenir, en ordre directe i invers?",
+    title: "Test de memòria de xifres en línia: directe i invers",
+    description: "Test gratuït de memòria de xifres (digit span): repeteix números en ordre directe i invers. Quantes se'n recorden de mitjana per edat i quin resultat és bo.",
+    h1: "Test de memòria de xifres: ordre directe i invers",
+    lead: "Les xifres surten d'una en una, tu repeteixes la sèrie i cada vegada és més llarga. La majoria d'adults reté **de 5 a 7 xifres en ordre directe** i **de 3 a 5 a la inversa**. Tria un mode i descobreix la teva amplitud de memòria.",
+    takeaways: [
+      "**L'ordre directe** mostra quant pots retenir durant uns segons.",
+      "**L'ordre invers** sol quedar una o dues xifres per sota, perquè també cal girar la sèrie.",
+      "El son, el soroll i les regles del test canvien el resultat. Jutja'l després de diversos intents.",
+    ],
+    how: {
+      h2: "Com es fa el test de xifres",
+      steps: [
+        ["Tria l'ordre", "Comença pel directe, que és més fàcil."],
+        ["Mira i després escriu", "No apuntis res ni diguis les xifres en veu alta."],
+        ["Continua fins a fallar dues vegades seguides", "El teu resultat és la sèrie més llarga que hagis repetit bé."],
+      ],
+    },
+    norm: {
+      h2: "Quantes xifres recorda una persona, per edat",
+      p: "La taula mostra la sèrie més llarga que van repetir, de mitjana, els adults d'un estudi.",
+      age: "Edat",
+      forward: "Ordre directe",
+      backward: "Ordre invers",
+      note: "Zimmermann et al., 2015: 84 adults del Brasil amb almenys 9 anys d'estudis. La mostra és petita, pren-la com a orientació. Cada test té les seves regles i per això les xifres varien.",
+    },
+    diff: {
+      h2: "Ordre directe i invers: en què es diferencien",
+      forward: ["Directe: retenir", "Guardes les xifres tal com les has vist. És la memòria a curt termini."],
+      backward: ["Invers: retenir i reordenar", "Mantens la sèrie i la gires alhora. És la memòria de treball, la mateixa que fas servir per calcular mentalment."],
+    },
+    longer: {
+      h2: "Com recordar més xifres",
+      items: [
+        "**Agrupa-les.** 4 7 1 9 és més fàcil com a 47 i 19.",
+        "**Busca-hi un sentit.** Un any, un número de portal, un preu.",
+        "**Repeteix-les amb ritme**, en silenci, fins que toqui respondre.",
+      ],
+      p: "En un experiment famós, un estudiant va passar de 7 a 79 xifres després de més de 230 hores de pràctica. Va aprendre a convertir les xifres en grups amb sentit. És una habilitat amb números, no una memòria millor per a tot.",
+    },
+    faq: [
+      ["Quin resultat és bo?", "Set xifres en ordre directe i cinc a la inversa superen la mitjana de l'estudi de la taula. Sis i quatre són del tot normals."],
+      ["Es recorden menys xifres amb l'edat?", "Una mica. En un estudi amb 362 italians de 20 a 90 anys, els més grans van tenir resultats més baixos. A la taula de dalt la diferència entre grups és petita."],
+      ["Per què costa més l'ordre invers?", "Perquè fas dues coses alhora: retens les xifres i en canvies l'ordre."],
+      ["Detecta problemes de memòria?", "No. Serveix per conèixer-te i practicar. Si et preocupa la teva memòria, parla amb el metge."],
+    ],
+  },
+  swap: {
+    slug: "test-de-multitasca",
+    name: "Test de multitasca",
+    blurb: "Mesura quants mil·lisegons perds cada vegada que canvies de tasca.",
+    title: "Test de multitasca: quant et costa canviar de tasca",
+    description: "Test de multitasca gratuït: en un minut veuràs quant de temps perds a cada canvi de tasca i per què fer diverses coses alhora només sembla ràpid.",
+    h1: "Test de multitasca: quant et costa canviar de tasca?",
+    lead: "Cada canvi de tasca costa temps, encara que totes dues siguin molt senzilles. Aquest **test d'un minut** mesura el teu cost de canvi en mil·lisegons.",
+    tool: {
+      intro: "El signe que hi ha sobre la figura et diu en què t'has de fixar: 🎨 és el color, ●■ és la forma. Botó esquerre: blau o cercle. Botó dret: taronja o quadrat.",
+      start: "Comença",
+      again: "Torna-hi",
+      repeat: "Mateixa tasca",
+      switch: "Després d'un canvi",
+      cost: "El teu cost de canvi",
+      errors: "Errors",
+    },
+    takeaways: [
+      "**El cost de canvi** és la diferència entre respondre després d'un canvi i respondre quan la tasca continua igual.",
+      "Gairebé tothom en té. Preparar-se el redueix, però no l'elimina.",
+      "El que anomenem multitasca sol ser saltar molt de pressa d'una cosa a l'altra, i cada salt es paga.",
+    ],
+    measures: {
+      h2: "Què mesura el test de multitasca",
+      p: "Hi ha dues regles: classificar per color o per forma. De vegades la regla es repeteix i de vegades canvia sense avisar. El test compara la teva velocitat en tots dos casos.",
+      items: [
+        "**Mateixa tasca:** ja tens la regla al cap i respons abans.",
+        "**Després d'un canvi:** cal deixar anar la regla antiga i recordar la nova.",
+        "**Els errors** també compten: just després d'un canvi n'hi ha més.",
+      ],
+    },
+    multi: {
+      h2: "Per què la multitasca et fa anar més lent",
+      p: "Els psicòlegs fa dècades que ho estudien amb tasques igual de senzilles. La resposta just després d'un canvi és més lenta i menys precisa. Encara que sàpigues que ve el canvi i tinguis temps de preparar-te, una part del cost continua allà.",
+      myth: "Hi ha gent que de debò fa dues coses difícils alhora.",
+      fact: "Caminar i parlar funciona perquè caminar gairebé no demana atenció. Dues tasques en què cal pensar, com escriure un correu i escoltar en una reunió, es van alternant.",
+    },
+    media: {
+      h2: "Fer servir diverses pantalles alhora fa mal a l'atenció?",
+      p: "El 2009, investigadors de Stanford van veure que qui fa servir sovint diversos mitjans alhora anava pitjor en un test de canvi de tasca. Els estudis posteriors van ser menys clars. Una revisió del 2017 de totes les dades publicades només va trobar una relació feble amb la distracció. Encara és aviat per dir que les pantalles destrueixen l'atenció.",
+    },
+    less: {
+      h2: "Com canviar menys i perdre menys",
+      steps: [
+        ["Agrupa el que s'assembla", "Contesta tots els missatges d'una vegada en lloc de deu cops al dia."],
+        ["Acaba un pas petit", "Para en un punt clar, no a mitja frase."],
+        ["Deixa't una nota", "Una línia amb el que ve després facilita la tornada."],
+        ["Silencia les notificacions", "Cada una és una invitació a canviar de tasca."],
+      ],
+    },
+    faq: [
+      ["Quin resultat és bo?", "Com més petita sigui la diferència entre els dos temps, millor. Aquesta versió curta no té una norma fixa: compara't amb els teus resultats anteriors."],
+      ["I si el meu cost de canvi és negatiu?", "En un test curt pot passar per atzar. Fes-lo dues o tres vegades més."],
+      ["Quin és un exemple de canvi de tasca?", "Escrius un informe, arriba un missatge, respons i tornes a l'informe. Són dos canvis."],
+      ["Es pot entrenar la multitasca?", "En aquest test, sí: amb pràctica respons més de pressa. Hi ha poques proves que això passi a la feina, així que ajuda més canviar menys de tasca."],
+    ],
+  },
+};

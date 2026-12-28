@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const GL: Batch2 = {
+  read: {
+    slug: "canto-se-tarda-en-ler-100-paxinas",
+    name: "Canto se tarda en ler 100 páxinas",
+    blurb: "Calculadora co teu propio ritmo e unha táboa de 10 a 500 páxinas.",
+    title: "Canto se tarda en ler 100 páxinas? Calculadora",
+    description: "A maioría le 100 páxinas en dúas ou tres horas. Cronometra unha páxina do teu libro e a calculadora darache o tempo, de 10 a 500 páxinas.",
+    h1: "Canto se tarda en ler 100 páxinas?",
+    lead: "A maioría da xente le 100 páxinas dunha novela en **dúas ou tres horas**, a un ou dous minutos por páxina. Un libro de texto pode levar cinco horas ou máis. Cronometra aquí abaixo unha páxina do teu libro e saberás o teu tempo.",
+    calc: { pages: "Páxinas", perPage: "Tempo por páxina", measure: "Cronometrar unha páxina", stop: "Parar", total: "Precisarás" },
+    takeaways: [
+      "Unha novela lixeira lese a **1 ou 1,5 minutos por páxina**: 100 páxinas nunhas dúas horas.",
+      "Un texto técnico ou de estudo leva o dobre ou o triplo.",
+      "O máis exacto é medir co teu libro: a letra e o formato cambian o tempo máis do que parece.",
+    ],
+    table: {
+      h2: "Tempo de lectura de 10, 50, 100, 300 e 500 páxinas",
+      p: "Busca o teu ritmo na fila de arriba. Un minuto por páxina é unha lectura rápida de prosa lixeira, dous é un ritmo tranquilo e tres é o habitual ao estudar.",
+      pages: "Páxinas",
+      perPage: "Tempo de lectura segundo o ritmo por páxina",
+      note: "Só o tempo de lectura, sen pausas.",
+    },
+    own: {
+      h2: "Como saber o teu ritmo de lectura",
+      steps: [
+        ["Abre o libro que estás a ler", "O formato, a letra e o tema son o que máis cambia o resultado."],
+        ["Cronometra unha páxina completa", "Preme o botón da calculadora, le coma sempre e preme «Parar». Non valen as páxinas con imaxes nin os finais de capítulo."],
+        ["Repite con dúas páxinas máis", "Queda co valor do medio. Unha soa páxina pode ser fácil ou difícil de máis."],
+      ],
+      tip: "Le para entender, non contra o reloxo. Se non podes resumir a páxina nunha frase, o tempo non conta.",
+    },
+    slow: {
+      h2: "Por que unhas páxinas levan máis tempo ca outras",
+      items: [
+        "**Tema descoñecido.** As palabras novas fanche parar e volver atrás.",
+        "**Páxina apertada.** Con letra pequena pode haber o dobre de palabras.",
+        "**Obxectivo.** Para un exame lese máis amodo que por pracer, e está ben que sexa así.",
+        "**Interrupcións.** Cada vez que miras o móbil, reles unhas liñas.",
+      ],
+    },
+    day: {
+      h2: "Pódense ler 100 páxinas nun día?",
+      p: "Si, se tes dúas ou tres horas libres. Por partes custa menos que dunha sentada:",
+      items: [
+        "25 páxinas pola mañá, 25 ao mediodía e 50 pola noite;",
+        "a 100 páxinas ao día, unha novela de 300 remata en tres días;",
+        "con só 20 minutos ao día lerás entre 10 e 15 páxinas, é dicir, un libro de 300 páxinas en tres ou catro semanas.",
+      ],
+    },
+    faq: [
+      ["Pódense ler 100 páxinas nunha hora?", "Serían 36 segundos por páxina, case o dobre de rápido do normal. Un texto fácil e coñecido pódese follear así, pero enténdese menos: amósano os estudos sobre lectura rápida."],
+      ["Canto se tarda en ler 300 páxinas?", "Cinco horas a un minuto por páxina e dez horas a dous minutos. Para unha novela normal, calcula entre seis e oito horas."],
+      ["Cantas páxinas se len en 30 minutos?", "Normalmente entre 15 e 30 páxinas dunha novela, ou unhas 10 dun libro de texto."],
+      ["Ler 100 páxinas ao día é moito?", "É un ritmo esixente: dúas ou tres horas de lectura cada día. Como hábito, é moito máis doado manter entre 10 e 20 páxinas diarias."],
+    ],
+  },
+  react: {
+    slug: "tempo-de-reaccion-por-idade",
+    name: "Tempo de reacción por idade",
+    blurb: "O tempo de reacción medio dos 18 aos 65 anos nunha táboa, cun test para compararte.",
+    title: "Tempo de reacción medio por idade: táboa e test",
+    description: "Tempo de reacción medio por idade: de 218 ms aos 18–24 anos a 239 ms aos 59–65. Táboa, test en liña e por que na casa sempre sae máis alto.",
+    h1: "Tempo de reacción medio por idade",
+    lead: "Nun estudo con 1469 persoas, o tempo de reacción medio foi de **218 ms aos 18–24 anos e de 239 ms aos 59–65**. É só medio milisegundo por ano. Fai o test e busca a túa idade na táboa.",
+    takeaways: [
+      "Entre o grupo máis novo e o maior hai só **21 ms**, moito menos do que a maioría pensa.",
+      "Os tests en liña dan cifras máis altas ca o laboratorio: a pantalla, o rato e o navegador engaden o seu propio atraso.",
+      "Dúas persoas da mesma idade adoitan diferir máis ca dous grupos de idade veciños.",
+    ],
+    table: {
+      h2: "Táboa do tempo de reacción por idade",
+      p: "A tarefa era sinxela: premer un botón en canto aparecese un branco na pantalla. A táboa amosa a media de cada grupo.",
+      age: "Idade",
+      time: "Tempo de reacción medio",
+      note: "Woods et al., 2015: 1469 persoas, equipo de laboratorio. Dentro de cada grupo o habitual é variar entre 20 e 28 ms arriba ou abaixo.",
+    },
+    why: {
+      h2: "Por que o teu resultado en liña é máis alto",
+      p: "No laboratorio mídense os atrasos do equipo e redúcense ao mínimo. Na casa, o monitor debuxa a imaxe un pouco tarde, e o rato ou a pantalla táctil non avisan no instante. Por iso entre 250 e 350 ms é un resultado normal no navegador, non un mal sinal.",
+      tip: "Compárate cos teus resultados anteriores no mesmo dispositivo, non coa táboa ao milisegundo.",
+    },
+    slows: {
+      h2: "Que se volve máis lento coa idade",
+      p: "Os investigadores dividiron a reacción en dúas partes: notar o sinal e mover o dedo. O resultado sorprende.",
+      items: [
+        "**Notar o sinal** levaba uns 131 ms e non cambiaba coa idade.",
+        "**O movemento** si se facía máis lento, e explica case toda a diferenza.",
+        "**Escoller** entre varias respostas vólvese máis lento durante toda a vida adulta, mentres que a reacción simple case non cambia ata preto dos 50. Amosouno unha enquisa de saúde con 7130 adultos no Reino Unido.",
+      ],
+    },
+    fair: {
+      h2: "Como medir ben o teu tempo de reacción",
+      steps: [
+        ["Usa sempre o mesmo dispositivo", "O móbil e o ordenador dan cifras distintas para a mesma persoa."],
+        ["Quenta", "Non contes a primeira rolda."],
+        ["Fíxate na media", "Un clic con sorte di pouco. Repite o test varios días."],
+      ],
+    },
+    faq: [
+      ["250 ms é un mal tempo de reacción?", "Non. Nun test en liña é un bo resultado: unha parte vén da pantalla e do rato."],
+      ["A que idade se reacciona máis rápido?", "Neste estudo, o grupo máis novo, de 18 a 24 anos, foi o máis rápido: 218 ms. O seguinte quedou a só 3 ms."],
+      ["Cal é o tempo de reacción aos 70 anos?", "A táboa remata aos 65, así que non damos unha cifra exacta. Outros estudos amosan que a partir dos 50 a reacción se volve máis lenta de forma máis clara e as persoas difiren máis entre si."],
+      ["Pódese mellorar o tempo de reacción?", "Con práctica irás máis rápido no propio test. Tamén axudan durmir ben e ter menos distraccións. Non está demostrado que ese adestramento acelere todo o demais."],
+    ],
+  },
+  digit: {
+    slug: "test-de-memoria-de-cifras",
+    name: "Test de memoria de cifras",
+    blurb: "Cantas cifras podes reter, en orde directa e inversa?",
+    title: "Test de memoria de cifras en liña: directa e inversa",
+    description: "Test gratuíto de memoria de cifras (digit span): repite números en orde directa e inversa. Cantas se lembran de media por idade e que resultado é bo.",
+    h1: "Test de memoria de cifras: orde directa e inversa",
+    lead: "As cifras aparecen dunha en unha, ti repites a serie e cada vez é máis longa. A maioría dos adultos retén **entre 5 e 7 cifras en orde directa** e **entre 3 e 5 ao revés**. Escolle un modo e descobre a túa amplitude de memoria.",
+    takeaways: [
+      "**A orde directa** amosa canto podes reter durante uns segundos.",
+      "**A orde inversa** adoita quedar unha ou dúas cifras por debaixo, porque ademais hai que darlle a volta á serie.",
+      "O sono, o ruído e as regras do test cambian o resultado. Xúlgao despois de varios intentos.",
+    ],
+    how: {
+      h2: "Como facer o test de cifras",
+      steps: [
+        ["Escolle a orde", "Comeza pola directa, que é máis fácil."],
+        ["Mira e despois escribe", "Non apuntes nada nin digas as cifras en voz alta."],
+        ["Segue ata fallar dúas veces seguidas", "O teu resultado é a serie máis longa que repetises ben."],
+      ],
+    },
+    norm: {
+      h2: "Cantas cifras lembra unha persoa, por idade",
+      p: "A táboa amosa a serie máis longa que repetiron, de media, os adultos dun estudo.",
+      age: "Idade",
+      forward: "Orde directa",
+      backward: "Orde inversa",
+      note: "Zimmermann et al., 2015: 84 adultos do Brasil con polo menos 9 anos de estudos. A mostra é pequena, tómaa como orientación. Cada test ten as súas regras e por iso as cifras varían.",
+    },
+    diff: {
+      h2: "Orde directa e inversa: en que se diferencian",
+      forward: ["Directa: reter", "Gardas as cifras tal como as viches. É a memoria a curto prazo."],
+      backward: ["Inversa: reter e reordenar", "Mantés a serie e dáslle a volta ao mesmo tempo. É a memoria de traballo, a mesma que usas ao calcular mentalmente."],
+    },
+    longer: {
+      h2: "Como lembrar máis cifras",
+      items: [
+        "**Agrúpaas.** 4 7 1 9 é máis fácil como 47 e 19.",
+        "**Búscalles un significado.** Un ano, un número de portal, un prezo.",
+        "**Repíteas con ritmo**, en silencio, ata que toque responder.",
+      ],
+      p: "Nun experimento famoso, un estudante pasou de 7 a 79 cifras tras máis de 230 horas de práctica. Aprendeu a converter as cifras en grupos con sentido. É unha habilidade con números, non unha memoria mellor para todo.",
+    },
+    faq: [
+      ["Que resultado é bo?", "Sete cifras en orde directa e cinco ao revés están por riba da media do estudo da táboa. Seis e catro son totalmente normais."],
+      ["Lémbranse menos cifras coa idade?", "Un pouco. Nun estudo con 362 italianos de 20 a 90 anos, os maiores tiveron resultados máis baixos. Na táboa de arriba a diferenza entre grupos é pequena."],
+      ["Por que custa máis a orde inversa?", "Porque fas dúas cousas á vez: reter as cifras e cambiar a súa orde."],
+      ["Detecta problemas de memoria?", "Non. Serve para coñecerte e practicar. Se che preocupa a túa memoria, fala co teu médico."],
+    ],
+  },
+  swap: {
+    slug: "test-de-multitarefa",
+    name: "Test de multitarefa",
+    blurb: "Mide cantos milisegundos perdes cada vez que cambias de tarefa.",
+    title: "Test de multitarefa: canto che custa cambiar de tarefa",
+    description: "Test de multitarefa gratuíto: nun minuto verás canto tempo perdes en cada cambio de tarefa e por que facer varias cousas á vez só parece rápido.",
+    h1: "Test de multitarefa: canto che custa cambiar de tarefa?",
+    lead: "Cada cambio de tarefa custa tempo, aínda que as dúas sexan moi sinxelas. Este **test dun minuto** mide o teu propio custo de cambio en milisegundos.",
+    tool: {
+      intro: "O signo que hai sobre a figura diche en que fixarte: 🎨 é a cor, ●■ é a forma. Botón esquerdo: azul ou círculo. Botón dereito: laranxa ou cadrado.",
+      start: "Comezar",
+      again: "Volver tentar",
+      repeat: "Mesma tarefa",
+      switch: "Tras un cambio",
+      cost: "O teu custo de cambio",
+      errors: "Erros",
+    },
+    takeaways: [
+      "**O custo de cambio** é a diferenza entre responder despois dun cambio e responder cando a tarefa segue igual.",
+      "Case todo o mundo o ten. Prepararse redúceo, pero non o elimina.",
+      "O que chamamos multitarefa adoita ser saltar moi rápido dunha cousa a outra, e cada salto págase.",
+    ],
+    measures: {
+      h2: "Que mide o test de multitarefa",
+      p: "Hai dúas regras: clasificar pola cor ou pola forma. Ás veces a regra repítese e ás veces cambia sen avisar. O test compara a túa velocidade nos dous casos.",
+      items: [
+        "**Mesma tarefa:** xa tes a regra na cabeza e respondes antes.",
+        "**Tras un cambio:** hai que soltar a regra anterior e lembrar a nova.",
+        "**Os erros** tamén contan: xusto despois dun cambio hai máis.",
+      ],
+    },
+    multi: {
+      h2: "Por que a multitarefa che fai ir máis lento",
+      p: "Os psicólogos levan décadas estudándoo con tarefas igual de sinxelas. A resposta xusto despois dun cambio é máis lenta e menos precisa. Aínda que saibas que vén o cambio e teñas tempo de prepararte, unha parte do custo segue aí.",
+      myth: "Hai persoas que de verdade fan dúas cousas difíciles á vez.",
+      fact: "Camiñar e falar funciona porque camiñar case non esixe atención. Dúas tarefas nas que hai que pensar, como escribir un correo e escoitar nunha reunión, vanse alternando.",
+    },
+    media: {
+      h2: "Usar varias pantallas á vez prexudica a atención?",
+      p: "En 2009, investigadores de Stanford viron que quen usa a miúdo varios medios á vez rendía peor nun test de cambio de tarefa. Os estudos posteriores foron menos claros. Unha revisión de 2017 de todos os datos publicados atopou só unha relación feble coa distracción. Aínda non se pode dicir que as pantallas destrúan a atención.",
+    },
+    less: {
+      h2: "Como cambiar menos e perder menos",
+      steps: [
+        ["Agrupa o parecido", "Contesta todas as mensaxes dunha vez en lugar de dez veces ao día."],
+        ["Remata un paso pequeno", "Para nun punto claro, non a metade dunha frase."],
+        ["Déixate unha nota", "Unha liña co que vén despois facilita a volta."],
+        ["Silencia as notificacións", "Cada unha é un convite a cambiar de tarefa."],
+      ],
+    },
+    faq: [
+      ["Que resultado é bo?", "Canto menor sexa a diferenza entre os dous tempos, mellor. Esta versión curta non ten unha norma fixa: compárate cos teus resultados anteriores."],
+      ["E se o meu custo de cambio é negativo?", "Nun test curto pode pasar por azar. Faino dúas ou tres veces máis."],
+      ["Cal é un exemplo de cambio de tarefa?", "Escribes un informe, chega unha mensaxe, respondes e volves ao informe. Son dous cambios."],
+      ["Pódese adestrar a multitarefa?", "Neste test, si: con práctica respondes máis rápido. Hai poucas probas de que iso pase ao traballo, así que axuda máis cambiar menos de tarefa."],
+    ],
+  },
+};

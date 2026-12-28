@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const MS: Batch2 = {
+  read: {
+    slug: "berapa-lama-membaca-100-muka-surat",
+    name: "Berapa lama membaca 100 muka surat",
+    blurb: "Kalkulator mengikut kelajuan anda dan jadual dari 10 hingga 500 muka surat.",
+    title: "Berapa Lama Membaca 100 Muka Surat? Kalkulator",
+    description: "Kebanyakan orang membaca 100 muka surat dalam dua hingga tiga jam. Ukur masa satu muka surat buku anda dan lihat hasilnya untuk 10 hingga 500 muka surat.",
+    h1: "Berapa lama membaca 100 muka surat?",
+    lead: "Kebanyakan orang membaca 100 muka surat novel dalam **dua hingga tiga jam**, iaitu satu atau dua minit bagi setiap muka surat. Buku teks boleh mengambil lima jam atau lebih. Ukur masa satu muka surat buku anda di bawah untuk mengetahui masa anda sendiri.",
+    calc: { pages: "Bilangan muka surat", perPage: "Masa setiap muka surat", measure: "Ukur satu muka surat", stop: "Berhenti", total: "Masa yang diperlukan" },
+    takeaways: [
+      "Novel ringan dibaca pada kadar **1–1.5 minit setiap muka surat**, jadi 100 muka surat mengambil kira-kira dua jam.",
+      "Teks ilmiah atau buku teks memerlukan masa dua hingga tiga kali ganda.",
+      "Cara paling tepat ialah mengukur dengan buku sendiri: saiz huruf dan format mengubah masa lebih daripada yang disangka.",
+    ],
+    table: {
+      h2: "Masa membaca 10, 50, 100, 300 dan 500 muka surat",
+      p: "Cari kadar anda di baris atas. Satu minit setiap muka surat ialah bacaan pantas prosa ringan, dua minit kadar santai, dan tiga minit biasa ketika belajar.",
+      pages: "Muka surat",
+      perPage: "Masa membaca mengikut kadar setiap muka surat",
+      note: "Masa membaca sahaja, tanpa rehat.",
+    },
+    own: {
+      h2: "Cara mengetahui kadar bacaan anda",
+      steps: [
+        ["Buka buku yang sedang anda baca", "Format, huruf dan topik paling banyak mengubah hasilnya."],
+        ["Ukur satu muka surat penuh", "Tekan butang pada kalkulator, baca seperti biasa, kemudian tekan “Berhenti”. Muka surat bergambar dan hujung bab yang separuh kosong tidak dikira."],
+        ["Ulang dengan dua muka surat lagi", "Ambil nilai tengah. Satu muka surat sahaja mungkin kebetulan terlalu mudah atau sukar."],
+      ],
+      tip: "Baca untuk memahami, bukan untuk melawan jam. Jika anda tidak dapat merumuskan muka surat itu dalam satu ayat, masanya tidak dikira.",
+    },
+    slow: {
+      h2: "Kenapa sesetengah muka surat lebih lama dibaca",
+      items: [
+        "**Topik yang asing.** Istilah baharu membuat anda berhenti dan berpatah balik.",
+        "**Muka surat yang padat.** Dengan huruf kecil, jumlah perkataannya boleh dua kali ganda.",
+        "**Tujuan.** Membaca untuk peperiksaan memang lebih perlahan daripada membaca untuk suka-suka.",
+        "**Gangguan.** Setiap kali menjeling telefon, beberapa baris perlu dibaca semula.",
+      ],
+    },
+    day: {
+      h2: "Bolehkah membaca 100 muka surat sehari?",
+      p: "Boleh, jika anda ada dua hingga tiga jam lapang. Membahagikannya lebih mudah daripada membaca sekali gus:",
+      items: [
+        "25 muka surat pada waktu pagi, 25 tengah hari dan 50 malam;",
+        "dengan 100 muka surat sehari, novel 300 muka surat habis dalam tiga hari;",
+        "20 minit sehari pun sudah memberi 10–15 muka surat, iaitu sebuah buku 300 muka surat dalam tiga hingga empat minggu.",
+      ],
+    },
+    faq: [
+      ["Bolehkah 100 muka surat dibaca dalam sejam?", "Itu bermakna 36 saat setiap muka surat, hampir dua kali lebih laju daripada biasa. Teks yang mudah dan sudah dikenali boleh dibaca sepintas lalu begitu, tetapi kefahaman menurun. Kajian tentang membaca pantas menunjukkannya."],
+      ["Berapa lama membaca 300 muka surat?", "Lima jam pada kadar satu minit setiap muka surat dan sepuluh jam pada kadar dua minit. Untuk novel biasa, sediakan enam hingga lapan jam."],
+      ["Berapa muka surat boleh dibaca dalam 30 minit?", "Biasanya 15–30 muka surat novel atau kira-kira 10 muka surat buku teks."],
+      ["Adakah 100 muka surat sehari itu banyak?", "Itu kadar yang mencabar: dua hingga tiga jam membaca setiap hari. Sebagai tabiat, 10–20 muka surat sehari jauh lebih mudah dikekalkan."],
+    ],
+  },
+  react: {
+    slug: "masa-tindak-balas-mengikut-umur",
+    name: "Masa tindak balas mengikut umur",
+    blurb: "Purata masa tindak balas dari umur 18 hingga 65 tahun dalam satu jadual, berserta ujian.",
+    title: "Purata Masa Tindak Balas Mengikut Umur: Jadual",
+    description: "Purata masa tindak balas mengikut umur: dari 218 ms pada umur 18–24 hingga 239 ms pada umur 59–65. Jadual, ujian dan sebab hasil di rumah lebih tinggi.",
+    h1: "Purata masa tindak balas mengikut umur",
+    lead: "Dalam kajian melibatkan 1469 orang, purata masa tindak balas ialah **218 ms pada umur 18–24 dan 239 ms pada umur 59–65**. Bezanya hanya separuh milisaat setahun. Cuba ujian ini, kemudian cari umur anda dalam jadual.",
+    takeaways: [
+      "Kumpulan termuda dan tertua hanya berbeza **21 ms**, jauh lebih kecil daripada jangkaan kebanyakan orang.",
+      "Ujian dalam talian memberi angka lebih tinggi daripada makmal kerana skrin, tetikus dan pelayar menambah kelewatan sendiri.",
+      "Dua orang yang sebaya sering lebih berbeza daripada dua kumpulan umur yang bersebelahan.",
+    ],
+    table: {
+      h2: "Jadual masa tindak balas mengikut umur",
+      p: "Tugasnya mudah: tekan butang sebaik sahaja sasaran muncul di skrin. Jadual ini menunjukkan purata setiap kumpulan.",
+      age: "Umur",
+      time: "Purata masa tindak balas",
+      note: "Woods dll., 2015: 1469 orang, peralatan makmal. Dalam satu kumpulan, beza 20–28 ms ke atas atau ke bawah adalah biasa.",
+    },
+    why: {
+      h2: "Kenapa hasil dalam talian anda lebih tinggi",
+      p: "Di makmal, kelewatan peralatan diukur dan dikecilkan seboleh mungkin. Di rumah, monitor memaparkan imej sedikit lewat, dan tetikus atau skrin sentuh tidak terus melaporkan tekanan. Sebab itu 250–350 ms dalam pelayar ialah hasil biasa, bukan petanda buruk.",
+      tip: "Bandingkan dengan hasil anda sendiri sebelum ini pada peranti yang sama, bukan dengan jadual hingga ke milisaat.",
+    },
+    slows: {
+      h2: "Apa yang sebenarnya menjadi perlahan dengan usia",
+      p: "Para penyelidik membahagikan tindak balas kepada dua: menyedari isyarat dan menggerakkan jari. Hasilnya mengejutkan.",
+      items: [
+        "**Menyedari isyarat** mengambil kira-kira 131 ms dan tidak berubah mengikut umur.",
+        "**Pergerakan itu sendiri** menjadi lebih perlahan dan menerangkan sebahagian besar perbezaannya.",
+        "**Memilih** antara beberapa jawapan menjadi perlahan sepanjang usia dewasa, manakala tindak balas mudah hampir tidak berubah sehingga sekitar umur 50. Tinjauan terhadap 7130 orang dewasa di United Kingdom menunjukkannya.",
+      ],
+    },
+    fair: {
+      h2: "Cara mengukur masa tindak balas dengan betul",
+      steps: [
+        ["Guna peranti yang sama", "Telefon dan komputer memberi angka berbeza bagi orang yang sama."],
+        ["Panaskan badan dahulu", "Jangan kira pusingan pertama."],
+        ["Lihat puratanya", "Satu klik bernasib baik tidak bermakna banyak. Ulang ujian pada hari yang berlainan."],
+      ],
+    },
+    faq: [
+      ["Adakah 250 ms perlahan?", "Tidak. Untuk ujian dalam talian, itu hasil yang baik: sebahagian masanya datang daripada skrin dan tetikus."],
+      ["Pada umur berapa tindak balas paling pantas?", "Dalam kajian ini, yang terpantas ialah kumpulan termuda, 18–24 tahun: 218 ms. Kumpulan seterusnya hanya ketinggalan 3 ms."],
+      ["Berapa masa tindak balas pada umur 70 tahun?", "Jadual ini tamat pada umur 65, jadi kami tidak memberi angka tepat. Tinjauan lain menunjukkan bahawa selepas 50 tahun tindak balas menjadi perlahan dengan lebih ketara dan perbezaan antara orang makin besar."],
+      ["Bolehkah masa tindak balas diperbaiki?", "Dalam ujian yang anda latih, anda akan menjadi lebih pantas. Tidur cukup dan kurang gangguan juga membantu. Belum terbukti bahawa latihan ini mempercepat perkara lain."],
+    ],
+  },
+  digit: {
+    slug: "ujian-mengingat-nombor",
+    name: "Ujian mengingat nombor",
+    blurb: "Berapa banyak nombor yang anda boleh ingat, ikut urutan dan terbalik?",
+    title: "Ujian Mengingat Nombor: Ikut Urutan dan Terbalik",
+    description: "Ujian mengingat nombor percuma (digit span): ulang deretan nombor ikut urutan dan terbalik. Lihat purata mengikut umur dan hasil yang dianggap baik.",
+    h1: "Ujian mengingat nombor: ikut urutan dan terbalik",
+    lead: "Nombor muncul satu demi satu, anda mengulang deretannya, dan setiap kali deretan itu makin panjang. Kebanyakan orang dewasa mengingat **5–7 nombor ikut urutan** dan **3–5 nombor terbalik**. Pilih mod dan ketahui jangkauan ingatan anda.",
+    takeaways: [
+      "**Ikut urutan** menunjukkan berapa banyak yang anda boleh simpan selama beberapa saat.",
+      "**Terbalik** biasanya kurang satu atau dua nombor kerana deretan itu juga perlu diterbalikkan.",
+      "Tidur, bunyi bising dan peraturan ujian mengubah hasil. Nilailah selepas beberapa percubaan.",
+    ],
+    how: {
+      h2: "Cara mengambil ujian mengingat nombor",
+      steps: [
+        ["Pilih urutan", "Mulakan dengan ikut urutan kerana lebih mudah."],
+        ["Lihat dahulu, kemudian taip", "Jangan menulis nota dan jangan menyebut nombor dengan kuat."],
+        ["Teruskan sehingga salah dua kali berturut-turut", "Hasil anda ialah deretan terpanjang yang diulang dengan betul."],
+      ],
+    },
+    norm: {
+      h2: "Berapa nombor yang diingat secara purata mengikut umur",
+      p: "Jadual ini menunjukkan deretan terpanjang yang diulang secara purata oleh orang dewasa dalam satu kajian.",
+      age: "Umur",
+      forward: "Ikut urutan",
+      backward: "Terbalik",
+      note: "Zimmermann dll., 2015: 84 orang dewasa di Brazil dengan sekurang-kurangnya 9 tahun pendidikan. Sampelnya kecil, jadi anggap sebagai panduan. Peraturan setiap ujian berbeza, maka hasilnya juga berbeza.",
+    },
+    diff: {
+      h2: "Apa bezanya ikut urutan dan terbalik",
+      forward: ["Ikut urutan: menyimpan", "Anda menyimpan nombor mengikut susunan yang dilihat. Inilah ingatan jangka pendek."],
+      backward: ["Terbalik: menyimpan dan menyusun semula", "Anda memegang deretan itu sambil menterbalikkannya. Inilah memori kerja, sama seperti ketika mencongak."],
+    },
+    longer: {
+      h2: "Cara mengingat lebih banyak nombor",
+      items: [
+        "**Kumpulkan.** 4 7 1 9 lebih mudah sebagai 47 dan 19.",
+        "**Cari maknanya.** Tahun, nombor rumah, harga.",
+        "**Ulang mengikut rentak**, dalam hati, sehingga tiba masa menjawab.",
+      ],
+      p: "Dalam satu eksperimen terkenal, seorang pelajar meningkat daripada 7 kepada 79 nombor selepas berlatih lebih daripada 230 jam. Dia belajar menukar nombor menjadi kumpulan yang bermakna. Itu kemahiran dengan nombor, bukan ingatan yang lebih baik untuk semua perkara.",
+    },
+    faq: [
+      ["Hasil bagaimana yang dianggap baik?", "Tujuh nombor ikut urutan dan lima terbalik melebihi purata kajian dalam jadual. Enam dan empat memang biasa."],
+      ["Adakah kemampuan ini merosot dengan usia?", "Sedikit. Dalam kajian ke atas 362 orang Itali berumur 20 hingga 90 tahun, hasil golongan yang lebih tua lebih rendah. Dalam jadual di atas, beza antara kumpulan adalah kecil."],
+      ["Kenapa terbalik lebih sukar?", "Anda membuat dua perkara serentak: memegang nombor dan mengubah susunannya."],
+      ["Bolehkah ujian ini mengesan masalah ingatan?", "Tidak. Ujian ini untuk mengenali diri dan berlatih. Jika anda risau tentang ingatan anda, berbincanglah dengan doktor."],
+    ],
+  },
+  swap: {
+    slug: "ujian-multitasking",
+    name: "Ujian multitasking",
+    blurb: "Ukur berapa milisaat yang hilang setiap kali anda bertukar tugas.",
+    title: "Ujian Multitasking: Berapa Kos Bertukar Tugas?",
+    description: "Ujian multitasking percuma: dalam satu minit anda nampak berapa banyak masa hilang setiap kali bertukar tugas dan kenapa multitasking hanya terasa pantas.",
+    h1: "Ujian multitasking: berapa kos bertukar tugas bagi anda?",
+    lead: "Setiap pertukaran tugas memakan masa, walaupun kedua-duanya sangat mudah. **Ujian satu minit** ini mengukur kos pertukaran anda sendiri dalam milisaat.",
+    tool: {
+      intro: "Tanda di atas rajah memberitahu apa yang perlu dilihat: 🎨 ialah warna, ●■ ialah bentuk. Butang kiri: biru atau bulatan. Butang kanan: jingga atau segi empat sama.",
+      start: "Mula",
+      again: "Cuba lagi",
+      repeat: "Tugas sama",
+      switch: "Selepas bertukar",
+      cost: "Kos pertukaran anda",
+      errors: "Kesilapan",
+    },
+    takeaways: [
+      "**Kos pertukaran** ialah beza antara jawapan selepas tugas bertukar dengan jawapan ketika tugas kekal sama.",
+      "Hampir semua orang mengalaminya. Persediaan mengecilkannya, tetapi tidak menghapuskannya.",
+      "Apa yang kita panggil multitasking kebanyakannya hanyalah lompatan pantas ke sana ke mari, dan setiap lompatan ada kosnya.",
+    ],
+    measures: {
+      h2: "Apa yang diukur oleh ujian multitasking",
+      p: "Ada dua peraturan: mengasingkan mengikut warna atau mengikut bentuk. Kadang-kadang peraturan itu berulang, kadang-kadang berubah tanpa amaran. Ujian ini membandingkan kelajuan anda dalam kedua-dua keadaan.",
+      items: [
+        "**Tugas sama:** peraturan sudah ada dalam kepala, jadi anda menjawab lebih cepat.",
+        "**Selepas bertukar:** peraturan lama perlu dilepaskan dan yang baharu diingat semula.",
+        "**Kesilapan** juga dikira: jumlahnya bertambah sejurus selepas pertukaran.",
+      ],
+    },
+    multi: {
+      h2: "Kenapa multitasking melambatkan anda",
+      p: "Ahli psikologi sudah berdekad-dekad mengkajinya dengan tugas yang sama mudah. Jawapan sejurus selepas pertukaran lebih perlahan dan kurang tepat. Walaupun pertukaran itu sudah diketahui dan ada masa untuk bersedia, sebahagian kerugian tetap ada.",
+      myth: "Ada orang yang benar-benar boleh membuat dua perkara sukar serentak.",
+      fact: "Berjalan sambil bercakap boleh dilakukan kerana berjalan hampir tidak memerlukan tumpuan. Dua tugas yang perlu difikirkan, seperti menulis e-mel dan mendengar mesyuarat, dibuat silih berganti.",
+    },
+    media: {
+      h2: "Adakah beberapa skrin serentak merosakkan tumpuan?",
+      p: "Pada 2009, penyelidik Stanford mendapati orang yang kerap menggunakan beberapa media serentak mendapat hasil lebih lemah dalam ujian pertukaran tugas. Kajian selepas itu tidak begitu jelas. Ulasan pada 2017 terhadap semua data yang diterbitkan hanya menemui hubungan lemah dengan mudah terganggu. Jadi masih terlalu awal untuk mengatakan skrin merosakkan tumpuan.",
+    },
+    less: {
+      h2: "Kurang bertukar, kurang rugi",
+      steps: [
+        ["Kumpulkan kerja yang serupa", "Balas semua mesej sekali gus, bukan sepuluh kali sehari."],
+        ["Siapkan satu langkah kecil", "Berhenti di tempat yang jelas, bukan di tengah ayat."],
+        ["Tinggalkan nota", "Satu baris tentang langkah seterusnya memudahkan anda kembali."],
+        ["Matikan pemberitahuan", "Setiap satu mengajak anda bertukar tugas."],
+      ],
+    },
+    faq: [
+      ["Hasil bagaimana yang dianggap baik?", "Makin kecil beza antara dua masa itu, makin baik. Versi pendek ini tiada norma tetap, jadi bandingkan dengan hasil anda sebelum ini."],
+      ["Bagaimana jika kos pertukaran saya negatif?", "Dalam ujian pendek, hal itu boleh berlaku secara kebetulan. Ulang dua atau tiga kali lagi."],
+      ["Apakah contoh bertukar tugas?", "Anda menulis laporan, mesej masuk, anda membalas, kemudian kembali kepada laporan. Itu dua pertukaran."],
+      ["Bolehkah multitasking dilatih?", "Dalam ujian ini, ya: dengan latihan anda menjawab lebih cepat. Bukti bahawa manfaatnya terbawa ke tempat kerja masih sedikit, jadi kurang bertukar tugas lebih membantu."],
+    ],
+  },
+};
