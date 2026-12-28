@@ -2420,7 +2420,42 @@ const AM: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL, si: SI };
+// isiZulu: в приложении языка нет — пункты меню приложения названы по-английски, как их увидит пользователь.
+const ZU: Support = {
+  meta: { title: "Usizo", description: "Usizo lwe-Brainura: sibhalele i-imeyili noma uthole impendulo emibuzweni. Ukukhansela okubhaliselwe, ukubuyisela okuthengiwe, imali nokusula idatha." },
+  h1: { before: "Silapha ", accent: "ukuze sikusize" },
+  lead: "Izimpendulo eziningi zingezansi. Uma ungayitholi eyakho, sibhalele i-imeyili: siphendula phakathi nosuku olulodwa lomsebenzi.",
+  email: { title: "Usizo nge-imeyili", body: "Sibhalele noma nini kuleli kheli elingezansi: sifunda yonke imiyalezo." },
+  faqTitle: "Imibuzo evame ukubuzwa",
+  items: [
+    {
+      q: "Ngikukhansela kanjani okubhaliselwe?",
+      a: "Okubhaliselwe kuphathwa ku-App Store (iOS) naku-Google Play (Android). Ku-iPhone: Settings → igama lakho → Subscriptions → Brainura → Cancel Subscription. Ku-Android: Google Play → isithonjana sephrofayela → Payments & subscriptions → Subscriptions → Brainura → Cancel. I-Premium iyaqhubeka isebenza kuze kuphele isikhathi osikhokhele.",
+    },
+    {
+      q: "Ngikhokhele i-Premium, kodwa ayisebenzi kuhlelo lokusebenza.",
+      a: `Vula isikrini se-Premium ku-Brainura bese uthepha u-“Restore Purchases” (buyisela okuthengiwe). Uma kungasizi, vala uhlelo lokusebenza ngokuphelele bese uluvula futhi. Namanje ayisebenzi? Bhalela ku-${SUPPORT_EMAIL} unamathisele irisidi: sizokuxazulula phakathi namahora angu-24.`,
+    },
+    {
+      q: "Ngingayidlulisa inqubekelaphambili yami phakathi kwe-iPhone ne-Android?",
+      a: "Okwamanje cha. I-Brainura ayinawo ama-akhawunti, ngakho inqubekelaphambili ihlala kudivayisi odlale kuyo. Okubhaliselwe kuthengwa nge-Apple noma nge-Google, ngakho okuthengwe kwenye inkundla akudluleli ngokuzenzakalela kwenye.",
+    },
+    {
+      q: "Kwenzekani ngedatha yami uma ngisusa uhlelo lokusebenza?",
+      a: `Ukususa uhlelo lokusebenza kususa konke okulondolozwe kudivayisi. Uma ufuna ukusula inqubekelaphambili ngaphandle kokususa uhlelo lokusebenza, vula u-Settings → “Danger Zone” → “Reset All Data”. Uma ufuna kusulwe nedatha evunyelaniswe neseva yethu, bhalela ku-${SUPPORT_EMAIL} ngesihloko esithi “Data Deletion Request”: siyoyisula phakathi nezinsuku ezingu-30. Njengoba i-Brainura ingenawo ama-akhawunti, sitshele isidlaliso osisebenzisa kuhlelo lokusebenza (uma usikhethile): kusisiza sithole idatha yakho.`,
+    },
+    {
+      q: "Ngiyithola kanjani imali yami emuva?",
+      a: "Ukubuyiselwa kwemali yokubhaliselwe kwenziwa yi-Apple ne-Google ngqo: reportaproblem.apple.com (iOS) noma play.google.com/store/account (Android). Ngokuvamile babuyisela imali yezikhathi ezingakasetshenziswa. Okuthengwe ku-App Store noma ku-Google Play asikwazi thina ukukubuyisela imali.",
+    },
+    {
+      q: "Ingabe i-Brainura ibafanele abantu abadala asebekhulile noma abane-dementia?",
+      a: "I-Brainura iwuhlelo lokuzijwayeza nokuzijabulisa, ayilona ithuluzi lezokwelapha. Ayenzelwanga ukuxilonga, ukwelapha noma ukuvimbela izinkinga zengqondo. Uma ukhathazekile ngenkumbulo noma ngendlela ocabanga ngayo, khuluma nodokotela wakho.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

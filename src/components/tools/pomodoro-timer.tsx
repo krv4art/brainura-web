@@ -1893,7 +1893,33 @@ const AM: Strings = {
   note: "በዚህ ትር ውስጥ ያለ ኢንተርኔት እና ያለ ምዝገባ ይሠራል። ቅንብሮቹ እና የዛሬው ቆጠራ በአሳሽዎ ውስጥ ብቻ ይቀመጣሉ።",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL, si: SI };
+const ZU: Strings = {
+  phase: { focus: "Ukugxila", short: "Ikhefu elifushane", long: "Ikhefu elide" },
+  tab: { focus: "Umsebenzi", short: "Ikhefu", long: "Ikhefu elide" },
+  start: "Qala",
+  pause: "Misa isikhashana",
+  resume: "Qhubeka",
+  reset: "Setha kabusha",
+  skip: "Yeqa",
+  settings: "Izilungiselelo",
+  done: "Kulungile",
+  focusMin: "Umsebenzi, imizuzu",
+  shortMin: "Ikhefu elifushane, imizuzu",
+  longMin: "Ikhefu elide, imizuzu",
+  longEvery: "Ikhefu elide — ngemva kwama-pomodoro amangaki",
+  sound: "Umsindo ekupheleni",
+  restore: "Buyisela 25 / 5 / 15",
+  today: (n) => `Ama-pomodoro anamuhla: ${n}`,
+  cycle: (i, n) => `I-pomodoro ${i} / ${n}`,
+  ended: {
+    focus: "I-pomodoro iphelile. Sekuyisikhathi sekhefu.",
+    short: "Ikhefu liphelile. Siqhubeke nge-pomodoro elandelayo?",
+    long: "Ikhefu elide liphelile. Qala umjikelezo omusha noma nini.",
+  },
+  note: "Isebenza kule thebhu ngisho nangaphandle kwe-inthanethi, akudingeki ubhalise. Izilungiselelo nenani lanamuhla kuhlala kusiphequluli sakho kuphela.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI };
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

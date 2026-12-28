@@ -8614,7 +8614,135 @@ const AM: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL, si: SI };
+// isiZulu (zu.brainura.app), 27.12.2026. Языка zu в приложении нет: «izilimi ezingu-41» — без зулу в перечне, и об этом честно
+// сказано в FAQ (убрать вопрос, когда zu появится в приложении). 28 игр, 13 бесплатных. Скриншоты английские.
+const ZU: Landing = {
+  meta: {
+    title: "Brainura — ukuqeqesha ubuchopho imizuzu engu-5 ngosuku",
+    description:
+      "Qeqesha ubuchopho bakho imizuzu engu-5 ngosuku: imidlalo emifushane engu-28 yenkumbulo, ukunaka, isivinini nokucabanga. Uhlelo lwansuku zonke, azikho izikhangiso.",
+  },
+  badge: "Imidlalo yobuchopho engu-28 · Azikho izikhangiso",
+  h1: { before: "Qeqesha ubuchopho bakho ", nowrap: "imizuzu engu-5", accent: " ngosuku", after: "." },
+  lead:
+    "I-Brainura iyiqoqo lemidlalo emifushane yobuchopho yenkumbulo, ukunaka, isivinini nokucabanga. Dlala wedwa noma uphonsele abangani inselelo, landela uhlelo lwansuku zonke ubone izinsuku zakho ezilandelanayo zikhula. Azikho izikhangiso.",
+  stores: {
+    playTop: "Ithole ku",
+    playName: "Google Play",
+    appleTop: "Yilande ku",
+    appleName: "App Store",
+    chromeTop: "Engeza ku-Chrome",
+    chromeName: "Isandiso se-Chrome",
+    note: "Ukufaka kumahhala · imidlalo engu-13 imahhala futhi izohlala imahhala",
+  },
+  areas: ["Inkumbulo", "Ukunaka", "Isivinini sokucabanga", "Ukucabanga ngokuhluzeka", "Ukuqonda imizwa"],
+  screenshots: {
+    title: "Ibukeka kanjani",
+    lead: "Bheka ngaphakathi kohlelo lokusebenza lwe-Android: umqeqesho wosuku, i-Arena, ikhathalogi yemidlalo nemiklomelo.",
+    shots: [
+      { src: "/screenshots/en/1_hero.jpg", caption: "Umqeqesho wakho wansuku zonke wemizuzu engu-5" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "Imidlalo engu-28, yekhono ngalinye" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "Qhudelana nabangani bukhoma" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "Thola i-XP, uvule impumelelo" },
+    ],
+  },
+  features: {
+    title: "Yini",
+    accent: "ngaphakathi",
+    lead:
+      "Imidlalo emifushane esekelwe emisebenzini eyaziwayo yesayensi yengqondo, ihlelwe ngekhono eliqeqeshayo: inkumbulo, ukunaka, isivinini sokucabanga, ukucabanga ngokuhluzeka nokuqonda imizwa.",
+    items: [
+      {
+        icon: "brain",
+        title: "Imidlalo yobuchopho engu-28",
+        body:
+          "Uvivinyo lwe-Stroop, amathebula e-Schulte, i-Mind Matrix, i-Sudoku, ama-anagram, “Qagela Umuzwa” neminye. Umdlalo ngamunye uqeqesha inkumbulo, ukunaka, isivinini, ukucabanga noma ukuqonda imizwa. Engu-13 imahhala futhi izohlala imahhala; eminye iyi-Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Uhlelo lwansuku zonke, imizuzu emihlanu",
+        body: "Izikhathi ezimfushane, uhlelo lwansuku zonke nezikhumbuzi ngesikhathi osikhethayo. Yakha uchungechunge lwezinsuku ngaphandle kokulahlekelwa ukuhlwa kwakho.",
+      },
+      {
+        icon: "users",
+        title: "Qhudelana nabangani",
+        body:
+          "Enseleleni yosuku ye-Arena wonke umuntu uxazulula ibhodi efanayo, kanti emqhudelwaneni obukhoma uncintisana nomngani ubuso nobuso. Kutholakala ku-Android.",
+      },
+      {
+        icon: "target",
+        title: "Ubunzima obuzivumelanisa nawe",
+        body:
+          "Imidlalo eminingi inamaleveli afinyelela kwangu-80. Uma wenza kahle ileveli iyakhuphuka, uma kunzima iyehla: kunzima ngokwanele ukuthi kube mnandi, kodwa akukudikibalisi.",
+      },
+      {
+        icon: "trophy",
+        title: "Izinsuku ezilandelanayo, i-XP nempumelelo",
+        body: "Impumelelo engaphezu kwengu-100, izinsuku ezilandelanayo namaphuzu e-XP kukubonisa ukuthi uzinikele kangakanani.",
+      },
+      {
+        icon: "shield",
+        title: "Azikho izikhangiso, izilimi ezingu-41",
+        body:
+          "Azikho izikhangiso phakathi kwemidlalo. Uhlelo lokusebenza lutholakala ngezilimi ezingu-41, kusukela esiNgisini naseSpanishini kuya esiFinnishini, esiHindini nasesiThayini.",
+      },
+    ],
+  },
+  faq: {
+    title: "Imibuzo evame ukubuzwa",
+    lead: "Izimpendulo ezimfushane. Uma kukhona okungacacile, bheka {support}.",
+    supportLink: "ikhasi losizo",
+    items: [
+      {
+        q: "Kuthatha isikhathi esingakanani?",
+        a: "Isikhathi esisodwa sokudlala sithatha cishe imizuzu emihlanu: khetha noma yimuphi umdlalo noma ulandele uhlelo lwansuku zonke. Dlala isikhathi eside uma uthanda.",
+      },
+      {
+        q: "Ingabe kusekelwe esayensini ngempela?",
+        a: "Imidlalo yakhelwe emisebenzini eyaziwayo yesayensi yengqondo: uvivinyo lwe-Stroop, amathebula e-Schulte, isikhathi sokusabela nokuqeqesha inkumbulo yokusebenza. I-Brainura iwuhlelo lokuzijwayeza nokuzijabulisa, ayilona ithuluzi lezokwelapha; asisho ukuthi ixilonga, yelapha noma ivimbela noma yisiphi isifo.",
+      },
+      {
+        q: "Ibiza malini?",
+        a: "Ukufaka kumahhala. Imidlalo engu-13 imahhala futhi izohlala imahhala. Eminye iyi-Premium, okubhaliselwe kwenyanga noma konyaka ku-Android. Amanani ahlukile ezweni ngalinye futhi aboniswa esitolo (isibonelo, e-US ngu-$5.99 ngenyanga noma u-$21.99 ngonyaka). Uhlelo lokusebenza lwe-iPhone lumahhala okwamanje.",
+      },
+      {
+        q: "Ngidinga i-akhawunti?",
+        a: "Cha. Akukho ukubhalisa: vula uhlelo lokusebenza udlale. Imidlalo eminingi isebenza ngaphandle kwe-inthanethi; i-Arena nezinye izici zidinga i-inthanethi.",
+      },
+      {
+        q: "Ingabe uhlelo lokusebenza lukhona ngesiZulu?",
+        a: "Okwamanje cha: luvuleka ngesiNgisi noma ngolunye ulimi olukhethile. Imidlalo eminingi isebenzisa izinombolo, imibala nezithombe, kanti kule webhusayithi uthola imithetho, amacebiso nezivivinyo ngesiZulu.",
+      },
+      {
+        q: "Inqubekelaphambili iyavumelaniswa phakathi kwe-iPhone ne-Android?",
+        a: "Okwamanje cha. I-Brainura ayinawo ama-akhawunti, ngakho inqubekelaphambili ihlala kudivayisi odlale kuyo. Okubhaliselwe kuthengwa nge-Apple noma nge-Google, ngakho akudluleli ngokuzenzakalela kwenye inkundla.",
+      },
+      {
+        q: "Yenzelwe bani?",
+        a: "Noma ubani ofuna umqeqesho omfushane wengqondo wansuku zonke. Ubunzima busukela kokulula buye kokunzima kakhulu: abaqalayo nabathandi bamaphazili bonke bathola ileveli yabo.",
+      },
+      {
+        q: "Siyini isandiso se-Chrome?",
+        a: "Isandiso samahhala esinemidlalo engu-6 sokuphumuza ubuchopho isikhashana ngenkathi usebenza. Sithole ku-Chrome Web Store ngenkinobho engenhla.",
+      },
+    ],
+  },
+  cta: {
+    title: "Qala isikhathi sakho sokuqala semizuzu emihlanu namuhla",
+    body: "Ukufaka kumahhala. Imidlalo engu-13 imahhala futhi izohlala imahhala.",
+    play: "Ithole ku-Google Play",
+    apple: "Yilande ku-App Store",
+    chrome: "Engeza isandiso se-Chrome",
+    help: "Udinga usizo? {link}.",
+    helpLink: "Sibhalele",
+  },
+  catalog: {
+    title: "Izivivinyo, imidlalo nezindatshana",
+    lead: "Zama ukuqeqesha ubuchopho khona kusiphequluli sakho ubone ukuthi kusebenza kanjani.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

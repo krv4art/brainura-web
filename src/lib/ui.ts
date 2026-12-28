@@ -4326,6 +4326,71 @@ const SW: Ui = {
   },
 };
 
+// isiZulu (zu.brainura.app), 27.12.2026. В приложении языка нет: оно откроется на английском (28 игр, 13 бесплатных).
+const ZU: Ui = {
+  nav: { home: "Ikhaya", features: "Izici", games: "Imidlalo", tests: "Izivivinyo", learn: "Izindatshana", support: "Usizo", download: "Landa", menu: "Imenyu" },
+  footer: {
+    brainGames: "Imidlalo yobuchopho",
+    brainTests: "Izivivinyo zobuchopho",
+    learn: "Izindatshana",
+    privacy: "Inqubomgomo yobumfihlo",
+    terms: "Imigomo yokusebenzisa",
+    support: "Usizo",
+    rights: "Wonke amalungelo agodliwe.",
+  },
+  faq: "Imibuzo evame ukubuzwa",
+  sources: "Imithombo",
+  tryNext: "Zama nalokhu",
+  store: { play: "Ithole ku-Google Play", appStore: "Yilande ku-App Store", chrome: "Engeza ku-Chrome", note: "Mahhala · azikho izikhangiso · akudingeki i-akhawunti" },
+  article: {
+    team: "Ithimba le-Brainura",
+    minRead: (n) => `Isikhathi sokufunda: ${n} min`,
+    toc: "Okukule ndatshana",
+    takeaways: "Ngamafuphi",
+    updated: "Kubuyekezwe",
+  },
+  blocks: { callout: { tip: "Icebiso", note: "Kuhle ukwazi", warning: "Qaphela" }, myth: "Inkolelo", fact: "Okushiwo ucwaningo" },
+  hub: {
+    homeTitle: "Imidlalo yobuchopho nezivivinyo zobuchopho",
+    homeLead: "Izivivinyo zamahhala ku-inthanethi, imidlalo emifushane yobuchopho nezindatshana ezicacile ngenkumbulo, ukunaka nokufunda.",
+    testsTitle: "Izivivinyo zobuchopho zamahhala",
+    testsLead: "Izivivinyo ezimfushane zenkumbulo, isivinini sokusabela, i-Stroop nethebula le-Schulte. Akudingeki ubhalise, irekhodi lakho lihlala kudivayisi yakho.",
+    gamesTitle: "Imidlalo yobuchopho yabantu abadala",
+    gamesLead: "Imidlalo emifushane yenkumbulo, ukunaka, isivinini nokucabanga ku-Brainura. Eminye ungayidlala khona lapha; uthola nemithetho namacebiso.",
+    learnTitle: "Izindatshana",
+    learnLead: "Izindatshana ezicacile ezisekelwe ocwaningweni: ukuthuthukisa inkumbulo, ukufunda ngokushesha, umphumela we-Dunning-Kruger nendlela ye-Pomodoro.",
+    takeTest: "Yenza uvivinyo",
+    read: "Funda",
+    about: "Okwengeziwe",
+  },
+  game: {
+    free: "Mahhala kuhlelo lokusebenza",
+    premium: "Umdlalo we-Premium",
+    howToPlay: (n) => `Udlalwa kanjani: ${n}`,
+    playIn: (n) => `Dlala kuhlelo lokusebenza lwe-Brainura: ${n}`,
+    playInBody: "Omunye wemidlalo emifushane engu-28 enamaleveli azivumelanisa nawe. Imizuzu emihlanu ngosuku, azikho izikhangiso, akudingeki i-akhawunti.",
+    playHere: (n) => `${n}: dlala khona lapha`,
+  },
+  skills: { Memory: "Inkumbulo", Attention: "Ukunaka", Speed: "Isivinini", Logic: "Ukucabanga", Language: "Ulimi", Emotions: "Imizwa" },
+  download: {
+    title: "Imizuzu emihlanu ngosuku yobuchopho bakho",
+    body: "Uhlelo lokusebenza lwe-Brainura lunemidlalo emifushane engu-28 yenkumbulo, ukunaka, isivinini nokucabanga — azikho izikhangiso nezithembiso ezinkulu.",
+  },
+  promo: {
+    title: "Eminye imidlalo yobuchopho kuhlelo lokusebenza",
+    body: "I-Brainura inemidlalo emifushane engu-28 yenkumbulo, ukunaka, isivinini nokucabanga, uhlelo lwansuku zonke namaleveli azivumelanisa nawe. Imidlalo engu-13 imahhala.",
+  },
+  notFound: { title: "Ikhasi alitholakali", body: "Leli khasi alikho noma lihanjisiwe.", home: "Buyela ekhaya" },
+  consent: {
+    text: "Sisebenzisa amakhukhi e-Google Analytics ukuze sibone ukuthi imaphi amakhasi awusizo. Asiwasebenziseli izikhangiso.",
+    accept: "Yamukela",
+    decline: "Yenqaba",
+    more: "Inqubomgomo yobumfihlo",
+    settings: "Izilungiselelo zamakhukhi",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
+
 const AF: Ui = {
   nav: { home: "Tuis", features: "Kenmerke", games: "Speletjies", tests: "Toetse", learn: "Artikels", support: "Hulp", download: "Laai af", menu: "Kieslys" },
   footer: {
@@ -4685,6 +4750,7 @@ export const UI: Record<Locale, Ui> = {
   mn: MN,
   si: SI,
   am: AM,
+  zu: ZU,
   sr: SR,
   sl: SL,
   lt: LT,

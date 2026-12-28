@@ -2714,7 +2714,44 @@ const AM: Strings = {
     `እያንዳንዱ ትክክለኛ መልስ አንድ ${m === "grid" ? "ሳጥን" : "አሃዝ"} ይጨምራል። ለእያንዳንዱ ርዝመት ሁለት ሙከራ አለዎት፤ በተከታታይ ሁለት ጊዜ ከተሳሳቱ ፈተናው ያበቃል። ከፍተኛ ውጤትዎ በዚህ መሣሪያ ላይ ብቻ ይቀመጣል።`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL, si: SI };
+const ZU: Strings = {
+  modes: { digits: "Izinombolo", backwards: "Ngokuhlehla", grid: "Izikwele zegridi" },
+  modeGroup: "Uhlobo lokuhlolwa",
+  best: "Irekhodi:",
+  length: "Ubude",
+  lastTry: " · umzamo wokugcina",
+  unit: (m, n) => (m === "grid" ? `izikwele ezingu-${n}` : `izinombolo ezingu-${n}`),
+  unitWord: (m) => (m === "grid" ? "izikwele" : "izinombolo"),
+  cell: (n) => `Isikwele ${n}`,
+  typeInOrder: "Thayipha izinombolo ngokulandelana kwazo",
+  typeReverse: "Thayipha izinombolo ngokuhlehla",
+  check: "Hlola",
+  tapInOrder: (d, t) => `Thepha izikwele ngokulandelana okufanayo (${d}/${t})`,
+  intro: {
+    grid: "Izikwele zikhanya ngasinye ngasinye. Bese uzithepha ngokulandelana okufanayo.",
+    backwards: "Izinombolo zivela ngayinye ngayinye. Bese uzithayipha ngokuhlehla: uma ubone 4 7 1, thayipha 174.",
+    digits: "Izinombolo zivela ngayinye ngayinye. Bese uzithayipha ngokulandelana okufanayo.",
+  },
+  start: "Qala",
+  correct: "Kulungile!",
+  notQuite: "Bekuseduze",
+  next: (w) => `Okulandelayo: ${w}.`,
+  sequenceWas: "Bekulandelana kanje:",
+  cellsOrder: " (izikwele zibalwa kusukela kwesokunxele kuya kwesokudla, kusukela phezulu kuya phansi)",
+  oneMore: (w) => `. Usenomunye umzamo kulobu bude (${w}).`,
+  cont: "Qhubeka",
+  yourSpan: "Umthamo wenkumbulo yakho",
+  tryAgain: "Zama futhi",
+  typical: {
+    digits: "Abantu abadala abaningi bakhumbula izinombolo ezingu-6–8 ngokulandelana.",
+    backwards: "Ngokuhlehla kunzima kakhudlwana: abantu abadala abaningi bafika ezinombolweni ezingu-4–6.",
+    grid: "Emisebenzini yokulandelana enjengale, abantu abadala abaningi baphinda izikwele ezingu-5–7.",
+  },
+  note: (m) =>
+    `Impendulo ngayinye elungile yengeza ${m === "grid" ? "isikwele esisodwa" : "inombolo eyodwa"}. Unemizamo emibili kubude ngabunye; ngemva kwamaphutha amabili alandelanayo ukuhlolwa kuyaphela. Umphumela wakho omuhle kakhulu ulondolozwa kule divayisi.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

@@ -2541,7 +2541,42 @@ const AM: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL, si: SI };
+const ZU: Strings = {
+  title: "Zihlole: qala uqagele amaphuzu akho",
+  intro: "Imibuzo eyishumi emifushane yokucabanga nolwazi olujwayelekile. Ngaphambi kokuqala, qagela ukuthi uzophendula emingaki kahle. Ekugcineni uzobona umehluko phakathi kwalokho okuqagelile namaphuzu akho.",
+  start: "Qala",
+  estimateQ: "Ucabanga ukuthi uzophendula imibuzo emingaki kwengu-10 kahle?",
+  estimateHint: "Khetha inombolo. Akukho ukuqagela okungalungile.",
+  progress: (i, n) => `Umbuzo ${i} / ${n}`,
+  resultTitle: "Okuqagelile namaphuzu akho",
+  guessed: "Okuqagelile",
+  scored: "Amaphuzu akho",
+  verdict: {
+    over: (d) => `Uzibeke phezulu kunamaphuzu akho. Umehluko: ${d}.`,
+    under: (d) => `Uzibeke phansi kunamaphuzu akho. Umehluko: ${d}.`,
+    close: "Okuqagelile kwehluke kumaphuzu akho ngempendulo eyodwa noma ngaphansi. Lokho ukuzihlola okunembile.",
+  },
+  why: "Uvivinyo olulodwa lusho okuncane ngawe: lo mphumela uchaza isilinganiso sabantu abaningi, futhi imibuzo eyishumi iyisilinganiso esingaqondile. Okuwusizo wumkhuba wokuqhathanisa umuzwa wokuzethemba nomphumela wangempela.",
+  review: "Izimpendulo",
+  yourAnswer: "impendulo yakho",
+  correct: "kulungile",
+  again: "Zama futhi",
+  privacy: "Izimpendulo zakho azithunyelwa ndawo futhi azilondolozwa.",
+  questions: [
+    { q: "Incwadi yokubhalela nepeni kubiza u-R110 kukonke. Incwadi yokubhalela ibiza ngaphezu kwepeni ngo-R100. Ipeni libiza malini?", options: ["R10", "R5", "R1", "R15"], answer: 1 },
+    { q: "Amaphrinta angu-5 aphrinta amakhasi angu-5 ngemizuzu engu-5. Amaphrinta angu-100 angaphrinta amakhasi angu-100 ngesikhathi esingakanani?", options: ["Imizuzu engu-100", "Imizuzu engu-20", "Imizuzu engu-5", "Umzuzu owodwa"], answer: 2 },
+    { q: "Ulwelwe lwasemanzini echibini luphindeka kabili usuku ngalunye. Ngosuku lwama-48 lumboza ichibi lonke. Beluyimboze nini ingxenye yechibi?", options: ["Ngosuku lwama-24", "Ngosuku lwama-47", "Ngosuku lwama-36", "Ngosuku lwama-46"], answer: 1 },
+    { q: "Iyiphi iplanethi eseduze kakhulu neLanga?", options: ["I-Venus", "I-Mars", "I-Mercury", "Umhlaba"], answer: 2 },
+    { q: "“Wonke ama-rose ayizimbali. Ezinye izimbali zibuna ngokushesha. Ngakho amanye ama-rose abuna ngokushesha.” Ingabe lesi siphetho silandela kulokho okushiwo?", options: ["Yebo, kuyiqiniso nakanjani", "Cha, asilandeli", "Ehlobo kuphela", "Yebo, uma emaningi ama-rose"], answer: 1 },
+    { q: "Iyiphi inombolo elandelayo: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "Umama kaNomsa unezingane ezine: uNtwasahlobo, uHlobo noKwindla. Ubani igama lengane yesine?", options: ["uBusika", "uNomsa", "uNkathi", "Akwaziwa"], answer: 1 },
+    { q: "Iwashi likhombisa u-3:15. Mangaki ama-degree phakathi kosiba lwehora nolwemizuzu?", options: ["0°", "7.5°", "15°", "30°"], answer: 1 },
+    { q: "Uhlamvu lwemali olungenaqili luwe kahlanu kulandelana luveze ikhanda. Lingakanani ithuba lokuthi luphinde luveze ikhanda uma luphonswa futhi?", options: ["Ngaphansi kuka-50%", "U-50% ncamashi", "Ngaphezu kuka-50%", "Cishe u-3%"], answer: 1 },
+    { q: "Unyaka wokukhanya (light-year) ukala ini?", options: ["isikhathi", "ibanga", "isivinini", "ukukhanya"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI };
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 
