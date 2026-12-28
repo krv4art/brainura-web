@@ -4322,6 +4322,71 @@ const AF: Ui = {
     privacyHref: "https://brainura.app/privacy",
   },
 };
+// Galego (gl.brainura.app), 27.12.2026. Ton da app: «ti»; botóns en infinitivo (Comezar, Xogar, Volver tentar), coma na app.
+// 28 xogos na app, 13 gratuítos. Comiñas «…», coma decimal, sen «¿ ¡».
+const GL: Ui = {
+  nav: { home: "Inicio", features: "Funcións", games: "Xogos", tests: "Tests", learn: "Artigos", support: "Axuda", download: "Descargar", menu: "Menú" },
+  footer: {
+    brainGames: "Xogos mentais",
+    brainTests: "Tests cognitivos",
+    learn: "Artigos",
+    privacy: "Política de privacidade",
+    terms: "Condicións de uso",
+    support: "Axuda",
+    rights: "Todos os dereitos reservados.",
+  },
+  faq: "Preguntas frecuentes",
+  sources: "Fontes",
+  tryNext: "Proba tamén",
+  store: { play: "Dispoñible en Google Play", appStore: "Descargar na App Store", chrome: "Engadir a Chrome", note: "De balde · sen anuncios · sen conta" },
+  article: {
+    team: "Equipo de Brainura",
+    minRead: (n) => `${n} min de lectura`,
+    toc: "Neste artigo",
+    takeaways: "En resumo",
+    updated: "Actualizado",
+  },
+  blocks: { callout: { tip: "Consello", note: "Convén saber", warning: "Ollo" }, myth: "Mito", fact: "Que di a investigación" },
+  hub: {
+    homeTitle: "Xogos mentais e tests cognitivos en galego",
+    homeLead: "Tests gratuítos en liña, xogos curtos para a mente e artigos claros sobre memoria, atención e lectura, todo en galego.",
+    testsTitle: "Tests cognitivos gratuítos en liña",
+    testsLead: "Probas breves baseadas en tarefas clásicas da psicoloxía cognitiva: memoria, tempo de reacción, test de Stroop e táboa de Schulte. Sen rexistro.",
+    gamesTitle: "Xogos mentais e de memoria para adultos",
+    gamesLead: "Xogos diarios e curtos para a memoria, a atención, a velocidade e a lóxica na aplicación Brainura. Algúns pódense xogar aquí, coas regras.",
+    learnTitle: "Artigos",
+    learnLead: "Artigos claros sobre memoria, atención e lectura, cada afirmación con estudos: lectura rápida, memoria de traballo, efecto Dunning-Kruger e máis.",
+    takeTest: "Facer o test",
+    read: "Ler",
+    about: "Máis información",
+  },
+  game: {
+    free: "De balde na aplicación",
+    premium: "Xogo Premium",
+    howToPlay: (n) => `Como se xoga a «${n}»`,
+    playIn: (n) => `Xoga a «${n}» na aplicación Brainura`,
+    playInBody: "Un dos 28 xogos curtos con niveis que se adaptan a ti. Cinco minutos ao día, sen anuncios e sen conta.",
+    playHere: (n) => `«${n}»: xoga aquí mesmo en liña`,
+  },
+  skills: { Memory: "Memoria", Attention: "Atención", Speed: "Velocidade", Logic: "Lóxica", Language: "Linguaxe", Emotions: "Emocións" },
+  download: {
+    title: "Cinco minutos ao día para o teu cerebro",
+    body: "Brainura son 28 xogos curtos para a memoria, a atención, a velocidade e a lóxica, sen anuncios e sen grandes promesas.",
+  },
+  promo: {
+    title: "Máis xogos para a mente na aplicación",
+    body: "Brainura ten 28 xogos curtos para a memoria, a atención, a velocidade e a lóxica, un plan diario e niveis que se adaptan a ti. 13 xogos son gratuítos.",
+  },
+  notFound: { title: "Non se atopou a páxina", body: "Esta páxina non existe ou cambiou de sitio.", home: "Volver ao inicio" },
+  consent: {
+    text: "Usamos cookies de Google Analytics para ver que páxinas son útiles. Non as usamos para publicidade.",
+    accept: "Aceptar",
+    decline: "Rexeitar",
+    more: "Política de privacidade",
+    settings: "Configuración das cookies",
+    privacyHref: "https://brainura.app/privacy",
+  },
+};
 
 const MK: Ui = {
   nav: { home: "Почетна", features: "Можности", games: "Игри", tests: "Тестови", learn: "Статии", support: "Поддршка", download: "Преземи", menu: "Мени" },
@@ -4519,4 +4584,5 @@ export const UI: Record<Locale, Ui> = {
   af: AF,
   eu: EU,
   qa: EN,
+  gl: GL,
 };

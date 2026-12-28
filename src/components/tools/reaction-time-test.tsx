@@ -1010,6 +1010,20 @@ const AF: Strings = {
   deviceNote: "Jou toestel voeg sy eie vertraging by. Vergelyk jou tye dus op dieselfde toestel, nie met ander mense s'n nie.",
   ms: "ms",
 };
+const GL: Strings = {
+  idle: ["Test de reflexos", "Fai clic ou toca aquí (ou preme a barra espazadora) para comezar. Agarda polo verde e fai clic o máis rápido que poidas."],
+  wait: "Agarda polo verde …",
+  go: "AGORA!",
+  early: ["Demasiado cedo!", "Fixeches clic antes do verde. Fai clic para repetir esta rolda."],
+  shown: (a, t) => `Intento ${a}/${t}. Fai clic para continuar.`,
+  doneTitle: (avg) => `Media: ${avg} ms`,
+  doneSub: "Fai clic para volver tentalo.",
+  bestAvg: "A túa mellor media:",
+  fastest: "O máis rápido:",
+  slowest: "o máis lento:",
+  deviceNote: "O teu dispositivo engade o seu propio atraso. Por iso compara os teus tempos no mesmo dispositivo, non cos resultados doutras persoas.",
+  ms: "ms",
+};
 
 const MN: Strings = {
   idle: ["Хариу үйлдлийн тест", "Эхлэхийн тулд энд дарна уу (эсвэл зай авах товч). Ногоон өнгийг хүлээгээд, аль болох хурдан дараарай."],
@@ -1041,7 +1055,7 @@ const EU: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU };
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL };
 
 export function ReactionTimeTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

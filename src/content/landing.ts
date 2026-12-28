@@ -7860,6 +7860,134 @@ const AF: Landing = {
     lead: "Probeer breinoefening sommer in jou blaaier en kyk hoe dit werk.",
   },
 };
+// Galego (27.12.2026): 28 xogos na app, 13 gratuítos. Nomes dos xogos de exercise_names/gl.dart.
+// Скриншоты пока английские (как у af): галисийский набор стора снят 27.12 на ПК владельца (`_v2-testset/gp/gl/`),
+// положить в public/screenshots/gl/ и поменять пути.
+const GL: Landing = {
+  meta: {
+    title: "Brainura – adestramento cerebral de 5 minutos ao día",
+    description:
+      "Adestra o cerebro cinco minutos ao día: 28 xogos curtos para a memoria, a atención, a velocidade mental e a lóxica. En galego, con plan diario e sen anuncios.",
+  },
+  badge: "28 xogos para a mente · En galego · Sen anuncios",
+  h1: { before: "Adestra o cerebro ", nowrap: "5 minutos", accent: " ao día", after: "." },
+  lead:
+    "Brainura é unha colección de xogos curtos para adestrar a memoria, a atención, a velocidade e a lóxica. Xoga pola túa conta ou reta as amizades, segue o plan diario e mira como medra a túa racha. Sen anuncios.",
+  stores: {
+    playTop: "Dispoñible en",
+    playName: "Google Play",
+    appleTop: "Descargar na",
+    appleName: "App Store",
+    chromeTop: "Engadir a Chrome",
+    chromeName: "Extensión de Chrome",
+    note: "Instalación gratuíta · 13 xogos gratuítos para sempre",
+  },
+  areas: ["Memoria", "Atención", "Velocidade mental", "Lóxica", "Intelixencia emocional"],
+  screenshots: {
+    title: "Como é",
+    lead: "Unha ollada á aplicación de Android: adestramento diario, Area, catálogo de xogos e recompensas.",
+    shots: [
+      { src: "/screenshots/en/1_hero.jpg", caption: "O teu adestramento diario de cinco minutos" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "28 xogos, un para cada habilidade" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "Duelos en directo coas amizades" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "Gaña XP e desbloquea logros" },
+    ],
+  },
+  features: {
+    title: "Que hai",
+    accent: "na aplicación",
+    lead:
+      "Xogos curtos baseados en tarefas clásicas da psicoloxía cognitiva, agrupados segundo a habilidade que adestran: memoria, atención, velocidade mental, lóxica e intelixencia emocional.",
+    items: [
+      {
+        icon: "brain",
+        title: "28 xogos para a mente",
+        body:
+          "Test de Stroop, Táboas de Schulte, Matriz de memoria, sudoku, anagramas, Adiviña a emoción e moitos máis. Cada xogo adestra a memoria, a atención, a velocidade, a lóxica ou a intelixencia emocional. 13 xogos son gratuítos para sempre, o resto está en Premium.",
+      },
+      {
+        icon: "timer",
+        title: "Plan diario de cinco minutos",
+        body: "Sesións curtas, un plan para cada día e un recordatorio á hora que escollas. Alonga a racha sen sacrificar a noite.",
+      },
+      {
+        icon: "users",
+        title: "Duelos coas amizades",
+        body:
+          "No reto diario da Area todo o mundo resolve a mesma tarefa; nos duelos en directo xogas directamente contra outra persoa. Dispoñible nos dispositivos Android.",
+      },
+      {
+        icon: "target",
+        title: "Dificultade que se adapta",
+        body:
+          "A maioría dos xogos teñen ata 80 niveis. Se che vai ben, o nivel sobe; se non, baixa: difícil dabondo para non aburrir, e sen quedar sen saída.",
+      },
+      {
+        icon: "trophy",
+        title: "Rachas, XP e logros",
+        body: "Máis de 100 logros, rachas diarias e puntos de experiencia fan visible a túa constancia.",
+      },
+      {
+        icon: "shield",
+        title: "Sen anuncios e en galego",
+        body:
+          "Non hai anuncios entre xogos. A aplicación está dispoñible en máis de 40 idiomas, co galego entre eles: do inglés e do portugués ao finés, ao hindi e ao tailandés.",
+      },
+    ],
+  },
+  faq: {
+    title: "Preguntas frecuentes",
+    lead: "Respostas breves. Se falta algo, consulta a {support}.",
+    supportLink: "páxina de axuda",
+    items: [
+      {
+        q: "Canto tempo fai falta?",
+        a: "Unha sesión dura uns cinco minutos: escolle calquera xogo ou segue o plan diario. Se queres máis, continúa xogando.",
+      },
+      {
+        q: "A aplicación está en galego?",
+        a: "Si. Os menús, as instrucións, os anagramas, as asociacións de palabras e os textos de lectura están en galego. Se o teu móbil non está en galego, escolle o idioma na configuración da aplicación.",
+      },
+      {
+        q: "Baséase realmente na ciencia?",
+        a: "Os xogos baséanse en tarefas clásicas da psicoloxía cognitiva: o test de Stroop, a táboa de Schulte, exercicios de tempo de reacción e de memoria de traballo. Brainura é unha aplicación de adestramento e entretemento, non un dispositivo médico, e non afirmamos que diagnostique, trate ou protexa de ningunha enfermidade.",
+      },
+      {
+        q: "Canto custa a aplicación?",
+        a: "A instalación é gratuíta. 13 xogos son gratuítos para sempre. O resto está en Premium, unha subscrición que se pode comprar en Android por meses ou por anos. O prezo depende do país e móstrase na tenda (por exemplo, nos EUA 5,99 USD ao mes ou 21,99 USD ao ano). A aplicación de iPhone agora mesmo é gratuíta.",
+      },
+      {
+        q: "Fai falta unha conta?",
+        a: "Non. Sen rexistro: abre a aplicación e comeza. A maioría dos xogos funcionan sen internet; a Area e algunhas outras funcións necesítano.",
+      },
+      {
+        q: "O progreso sincronízase entre iPhone e Android?",
+        a: "Aínda non. Brainura non ten contas, así que o progreso queda no dispositivo onde o acumulaches. A subscrición cómprase a través de Apple ou de Google, polo que unha compra nunha plataforma non pasa automaticamente á outra.",
+      },
+      {
+        q: "Para quen é a aplicación?",
+        a: "Para calquera persoa que busque un adestramento mental diario e breve. A dificultade vai de doada a moi difícil: tanto quen empeza como quen leva anos con quebracabezas atopará o seu nivel.",
+      },
+      {
+        q: "Que é a extensión de Chrome?",
+        a: "Unha extensión gratuíta con 6 xogos para unha pausa mental breve no medio da xornada. Instálaa desde a Chrome Web Store co botón de arriba.",
+      },
+    ],
+  },
+  cta: {
+    title: "Comeza hoxe o teu primeiro adestramento de cinco minutos",
+    body: "Instalación gratuíta. 13 xogos gratuítos para sempre.",
+    play: "Dispoñible en Google Play",
+    apple: "Descargar na App Store",
+    chrome: "Engadir a extensión de Chrome",
+    help: "Necesitas axuda? {link}.",
+    helpLink: "Escríbenos",
+  },
+  catalog: {
+    title: "Tests, xogos e artigos",
+    lead: "Proba o adestramento mental directamente no navegador e mira como funciona.",
+  },
+};
 
 // mk: 20.12.2026 — набор приложения на македонском: 23 игры (игры чтения скрыты до текстов), 12 бесплатны навсегда.
 // Скриншоты пока английские (македонских снимков стора ещё нет — `capture_web.py --lang mk`).
@@ -8232,7 +8360,7 @@ const EU: Landing = {
   },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU };
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

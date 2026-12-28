@@ -2529,6 +2529,42 @@ const AF: Strings = {
   note: (m) =>
     `Elke regte antwoord voeg ${m === "grid" ? "een blokkie" : "een syfer"} by. Jy kry twee pogings per lengte; twee foute na mekaar beëindig die toets. Jou beste span word net op hierdie toestel gestoor.`,
 };
+const GL: Strings = {
+  modes: { digits: "Cifras", backwards: "Cifras ao revés", grid: "Secuencia de celas" },
+  modeGroup: "Tipo de test",
+  best: "Marca:",
+  length: "Lonxitude",
+  lastTry: " · último intento",
+  unit: (m, n) => `${n} ${m === "grid" ? (n === 1 ? "cela" : "celas") : (n === 1 ? "cifra" : "cifras")}`,
+  unitWord: (m) => (m === "grid" ? "celas" : "cifras"),
+  cell: (n) => `Cela ${n}`,
+  typeInOrder: "Escribe as cifras na mesma orde",
+  typeReverse: "Escribe as cifras en orde inversa",
+  check: "Comprobar",
+  tapInOrder: (d, t) => `Toca as celas na mesma orde (${d}/${t})`,
+  intro: {
+    grid: "As celas ilumínanse unha tras outra. Despois, tócaas na mesma orde.",
+    backwards: "As cifras aparecen unha tras outra. Despois, escríbeas ao revés: para 4 7 1, escribe 174.",
+    digits: "As cifras aparecen unha tras outra. Despois, escríbeas na mesma orde.",
+  },
+  start: "Comezar",
+  correct: "Correcto!",
+  notQuite: "Case",
+  next: (w) => `A seguinte: ${w}.`,
+  sequenceWas: "A secuencia era",
+  cellsOrder: " (celas numeradas de esquerda a dereita, de arriba abaixo)",
+  oneMore: (w) => `. Un intento máis: ${w}.`,
+  cont: "Continuar",
+  yourSpan: "A túa amplitude de memoria",
+  tryAgain: "Volver tentar",
+  typical: {
+    digits: "A maioría dos adultos lembran 6–8 cifras en orde.",
+    backwards: "Ao revés é máis difícil: a maioría dos adultos lembran 4–6.",
+    grid: "En tarefas de secuencia coma esta, a maioría dos adultos repiten 5–7 celas.",
+  },
+  note: (m) =>
+    `Cada resposta correcta engade ${m === "grid" ? "unha cela máis" : "unha cifra máis"}. Cada lonxitude ten dous intentos; despois de dous erros seguidos, o test remata. O mellor resultado gárdase neste dispositivo.`,
+};
 
 const MN: Strings = {
   modes: { digits: "Тоо", backwards: "Тоо урвуугаар", grid: "Нүдний дараалал" },
@@ -2604,7 +2640,7 @@ const EU: Strings = {
     `Erantzun zuzen bakoitzak ${m === "grid" ? "gelaxka bat" : "zifra bat"} gehitzen du. Luzera bakoitzeko bi saiakera dituzu; jarraian bi akats eginez gero, testa amaitzen da. Zure emaitzarik onena gailu honetan bakarrik gordetzen da.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU };
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];
