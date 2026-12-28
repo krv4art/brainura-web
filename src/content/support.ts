@@ -2386,7 +2386,41 @@ const SI: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL, si: SI };
+const AM: Support = {
+  meta: { title: "እርዳታ", description: "የBrainura እርዳታ፦ ይጻፉልን ወይም መልሱን ከተደጋጋሚ ጥያቄዎች ያግኙ። የደንበኝነት ምዝገባን መሰረዝ፣ ግዢን መመለስ፣ ገንዘብ ማስመለስ እና መረጃን ማጥፋት።" },
+  h1: { before: "ለመርዳት ", accent: "ዝግጁ ነን" },
+  lead: "አብዛኞቹን መልሶች ከታች ያገኛሉ። የእርስዎ ጥያቄ ከሌለ ይጻፉልን፤ በአንድ የሥራ ቀን ውስጥ እንመልሳለን።",
+  email: { title: "እርዳታ በኢሜይል", body: "ሲመችዎ ከታች ባለው አድራሻ ይጻፉልን፤ እያንዳንዱን መልእክት እናነባለን።" },
+  faqTitle: "ተደጋግመው የሚጠየቁ ጥያቄዎች",
+  items: [
+    {
+      q: "የደንበኝነት ምዝገባዬን እንዴት እሰርዛለሁ?",
+      a: "የደንበኝነት ምዝገባዎች የሚተዳደሩት በApp Store (iOS) እና በGoogle Play (Android) ነው። በiPhone ላይ፦ የስልኩ ቅንብሮች → ስምዎ → Subscriptions → Brainura → Cancel Subscription። በAndroid ላይ፦ Google Play → የመገለጫ ምልክት → Payments & subscriptions → Subscriptions → Brainura → Cancel subscription። Premium የተከፈለበት ጊዜ እስኪያበቃ ድረስ ይሠራል።",
+    },
+    {
+      q: "Premium ገዝቻለሁ፣ ግን በመተግበሪያው ውስጥ አይሠራም።",
+      a: `በBrainura ውስጥ የPremium ገጹን ይክፈቱ እና «Restore purchases» የሚለውን ይንኩ። ካልሠራ መተግበሪያውን ሙሉ በሙሉ ዘግተው እንደገና ይክፈቱት። አሁንም ካልሠራ ደረሰኙን አያይዘው ወደ ${SUPPORT_EMAIL} ይጻፉ፤ በ24 ሰዓት ውስጥ እንፈታዋለን።`,
+    },
+    {
+      q: "ውጤቴን ከiPhone ወደ Android ማዛወር እችላለሁ?",
+      a: "ለጊዜው አይቻልም። Brainura የተጠቃሚ መለያ ስለሌለው ውጤትዎ በተጫወቱበት መሣሪያ ላይ ይቀመጣል። የደንበኝነት ምዝገባዎች የሚገዙት በApple ወይም በGoogle በኩል ስለሆነ በአንዱ የተገዛው በራሱ ወደ ሌላው አይተላለፍም።",
+    },
+    {
+      q: "መተግበሪያውን ካጠፋሁ መረጃዬ ምን ይሆናል?",
+      a: `መተግበሪያውን ሲያጠፉ በመሣሪያው ላይ የተቀመጠው ሁሉ ይጠፋል። መተግበሪያውን ሳያጠፉ ውጤትዎን ከዜሮ ለመጀመር Settings → «Danger Zone» → «Reset Progress» የሚለውን ይክፈቱ። ከአገልጋያችን ጋር የተመሳሰለ መረጃም እንዲጠፋ ከፈለጉ «Data Deletion Request» በሚል ርዕስ ወደ ${SUPPORT_EMAIL} ይጻፉ፤ በ30 ቀናት ውስጥ እናጠፋዋለን። Brainura የተጠቃሚ መለያ ስለሌለው፣ በመተግበሪያው ውስጥ ቅጽል ስም መርጠው ከሆነ ይጥቀሱት፤ መረጃዎን ለማግኘት ይረዳናል።`,
+    },
+    {
+      q: "ገንዘቤን እንዴት ማስመለስ እችላለሁ?",
+      a: "ገንዘብ የማስመለስ ጥያቄዎችን የሚያስተናግዱት Apple እና Google ናቸው፦ reportaproblem.apple.com (iOS) ወይም play.google.com/store/account (Android)። ብዙውን ጊዜ ያልተጠቀሙበት ጊዜ ክፍያ ይመለሳል። በApp Store ወይም በGoogle Play የተፈጸመ ግዢን እኛ ራሳችን መመለስ አንችልም።",
+    },
+    {
+      q: "Brainura ለአረጋውያን ወይም የመርሳት ችግር ላለባቸው ሰዎች ይሆናል?",
+      a: "Brainura የልምምድ እና የመዝናኛ መተግበሪያ እንጂ የሕክምና መሣሪያ አይደለም። የአእምሮ ሕመሞችን ለመመርመር፣ ለማከም ወይም ለመፈወስ የታሰበ አይደለም። ስለ ማስታወስ ወይም ስለ አስተሳሰብዎ የሚያሳስብዎ ነገር ካለ ሐኪም ያማክሩ።",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL, si: SI };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

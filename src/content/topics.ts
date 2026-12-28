@@ -1918,6 +1918,44 @@ export const TOPICS: Record<Locale, Partial<Record<TopicKey, TopicText>>> = {
       description: "Laguntzen al du garun-entrenamenduak, garunaren % 10 bakarrik erabiltzen al dugu, ba al dago ikasteko estilorik? Uste zabalduak datuekin alderatuta.",
     },
   },
+  am: {
+    // 27.12.2026: рубрики по главным ключам статей и подсказкам («የማስታወስ ችሎታ», «ትኩረት», «ንባብ»). STATUS_am.md.
+    memory: {
+      slug: "mastawes",
+      name: "ማስታወስ",
+      h1: "ማስታወስ፦ እንዴት እንደሚሠራ እና እንዴት በተሻለ እንደምንጠቀምበት",
+      title: "ማስታወስ፦ ስለ ማስታወስ ችሎታ ጽሑፎች",
+      description: "የሥራ ትውስታ፣ የአጭር እና የረጅም ጊዜ ትውስታ፣ መርሳት እና የማስታወሻ ዘዴዎች፦ በቀላል ቋንቋ፣ እያንዳንዱ ሐሳብ በጥናት ተደግፎ።",
+    },
+    attention: {
+      slug: "tikuret",
+      name: "ትኩረት",
+      h1: "ትኩረት፦ በእርግጥ የሚረዳው ምንድን ነው?",
+      title: "ትኩረት፦ ትኩረትን ስለ መጨመር ጽሑፎች",
+      description: "ትኩረት እንዴት እንደሚሠራ፣ ብዙ ሥራን በአንድ ጊዜ መሥራት ለምን ጊዜ እንደሚያባክን እና በጥናት የተደገፉ የትኩረት ዘዴዎች።",
+    },
+    thinking: {
+      slug: "astesaseb",
+      name: "እንዴት እናስባለን",
+      h1: "እንዴት እናስባለን፦ የአስተሳሰብ ስህተቶች እና ውስጣዊ ግንዛቤ",
+      title: "እንዴት እናስባለን፦ የአስተሳሰብ ስህተቶች በቀላሉ",
+      description: "የአስተሳሰብ ስህተቶች፣ የአእምሮ አቋራጮች እና ውስጣዊ ግንዛቤ፦ ሳይኮሎጂ የሚያውቀው፣ እቤትዎ ሊሞክሯቸው ከሚችሉ ትንንሽ ሙከራዎች ጋር።",
+    },
+    reading: {
+      slug: "nibab",
+      name: "ንባብ እና ጥናት",
+      h1: "ንባብ እና ጥናት፦ ፍጥነት፣ መረዳት፣ ማስታወስ",
+      title: "ፈጣን ንባብ፣ መረዳት እና ጥናት",
+      description: "ፈጣን ንባብ ይሠራል? ዓይን በመስመር ላይ እንዴት ይንቀሳቀሳል? እንዴትስ በተሻለ እንማራለን? በንባብ ላይ የተደረጉ ጥናቶች የሚሉት።",
+    },
+    myths: {
+      slug: "ye-aemiro-afetarikoch",
+      name: "ስለ አእምሮ የተሳሳቱ እምነቶች",
+      h1: "ስለ አእምሮ የተሳሳቱ እምነቶች እና ጥናቶች የሚሉት",
+      title: "ስለ አእምሮ የተሳሳቱ እምነቶች እና እውነታው",
+      description: "የአእምሮ ጨዋታዎች ይረዳሉ? የምንጠቀመው የአእምሯችንን 10% ብቻ ነው? የመማር ስልቶች አሉ? የታወቁ አባባሎች ከመረጃ ጋር ሲነጻጸሩ።",
+    },
+  },
   af: {
     // 20.12.2026: rubrieke volgens die artikels se hoofsleutelwoorde (werkgeheue, Dunning-Kruger-effek, Pomodoro-tegniek, spoedlees). KP-frekwensies kom nog.
     memory: {

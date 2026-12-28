@@ -929,7 +929,19 @@ const SI: Strings = {
   board: "අංක පුවරුව. කැට ගෙනයාමට ඊතල යතුරු භාවිත කරන්න.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL, si: SI };
+const AM: Strings = {
+  score: "ነጥብ",
+  best: "ክብረ ወሰን",
+  start: "ይጀምሩ",
+  newGame: "አዲስ ጨዋታ",
+  over: (s) => `ሌላ እንቅስቃሴ የለም · ${s} ነጥብ – እንደገና ይጫወቱ`,
+  won: "2048 ደርሰዋል!",
+  keepGoing: "ይቀጥሉ",
+  hint: "ሁሉንም ሰቆች በቀስት ቁልፎች ወይም ጣትዎን በማንሸራተት ያንቀሳቅሱ። ተመሳሳይ ቁጥር ያላቸው ሁለት ሰቆች ወደ አንድ ይዋሃዳሉ። ጥቂት እንቅስቃሴዎችን አስቀድመው ያስቡ፦ ትልቁን ሰቅ በአንድ ጥግ ያቆዩ እና ወደዚያው ይገንቡ።",
+  board: "የቁጥር ሰቆች ሰሌዳ። ሰቆቹን በቀስት ቁልፎች ያንቀሳቅሱ።",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL, si: SI };
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",
