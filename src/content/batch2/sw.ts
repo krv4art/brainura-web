@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const SW: Batch2 = {
+  read: {
+    slug: "kusoma-kurasa-100-huchukua-muda-gani",
+    name: "Kusoma kurasa 100 huchukua muda gani",
+    blurb: "Kikokotoo cha kasi yako mwenyewe na jedwali la kurasa 10 hadi 500.",
+    title: "Kusoma Kurasa 100 Huchukua Muda Gani? Kikokotoo",
+    description: "Watu wengi husoma kurasa 100 kwa saa mbili hadi tatu. Pima muda wa ukurasa mmoja wa kitabu chako na ujue muda wa kurasa 10 hadi 500.",
+    h1: "Kusoma kurasa 100 huchukua muda gani?",
+    lead: "Watu wengi husoma kurasa 100 za riwaya kwa **saa mbili hadi tatu**, yaani dakika moja hadi mbili kwa ukurasa. Kitabu cha masomo kinaweza kuchukua saa tano au zaidi. Pima hapa chini muda wa ukurasa mmoja wa kitabu chako ujue muda wako mwenyewe.",
+    calc: { pages: "Idadi ya kurasa", perPage: "Muda kwa ukurasa", measure: "Pima ukurasa mmoja", stop: "Simamisha", total: "Utahitaji" },
+    takeaways: [
+      "Riwaya nyepesi husomwa kwa **dakika 1 hadi 1.5 kwa ukurasa**, hivyo kurasa 100 huchukua kama saa mbili.",
+      "Maandishi ya kitaalamu au kitabu cha masomo huhitaji muda mara mbili hadi tatu.",
+      "Njia sahihi zaidi ni kupima kwa kitabu chako: ukubwa wa herufi na wa ukurasa hubadilisha muda kuliko unavyodhani.",
+    ],
+    table: {
+      h2: "Muda wa kusoma kurasa 10, 50, 100, 300 na 500",
+      p: "Tafuta kasi yako kwenye safu ya juu. Dakika moja kwa ukurasa ni kusoma haraka hadithi nyepesi, dakika mbili ni kasi ya utulivu, na dakika tatu ni kawaida wakati wa kujisomea.",
+      pages: "Kurasa",
+      perPage: "Muda wa kusoma kulingana na kasi kwa ukurasa",
+      note: "Ni muda wa kusoma tu, bila mapumziko.",
+    },
+    own: {
+      h2: "Jinsi ya kujua kasi yako ya kusoma",
+      steps: [
+        ["Fungua kitabu unachosoma sasa", "Ukubwa wa ukurasa, herufi na mada ndivyo hubadilisha matokeo zaidi."],
+        ["Pima ukurasa mmoja kamili", "Bonyeza kitufe cha kikokotoo, soma kama kawaida, kisha bonyeza “Simamisha”. Usihesabu kurasa zenye picha wala mwisho wa sura ulio nusu tupu."],
+        ["Rudia kwa kurasa nyingine mbili", "Chukua matokeo ya katikati. Ukurasa mmoja pekee unaweza kuwa rahisi sana au mgumu sana."],
+      ],
+      tip: "Soma ili uelewe, si kushindana na saa. Ukishindwa kueleza ukurasa kwa sentensi moja, muda huo hauhesabiki.",
+    },
+    slow: {
+      h2: "Kwa nini kurasa nyingine huchukua muda zaidi",
+      items: [
+        "**Mada ngeni.** Maneno mapya hukufanya usimame na kurudi nyuma.",
+        "**Ukurasa uliojaa.** Herufi zikiwa ndogo, maneno yanaweza kuwa mara mbili.",
+        "**Lengo.** Kusoma kwa ajili ya mtihani ni polepole kuliko kusoma kwa burudani, na ndivyo inavyopaswa kuwa.",
+        "**Kukatizwa.** Kila ukitazama simu, unalazimika kusoma tena mistari kadhaa.",
+      ],
+    },
+    day: {
+      h2: "Je, unaweza kusoma kurasa 100 kwa siku?",
+      p: "Ndiyo, ukiwa na saa mbili hadi tatu za nafasi. Kugawanya ni rahisi kuliko kusoma kwa mkupuo mmoja:",
+      items: [
+        "kurasa 25 asubuhi, 25 mchana na 50 jioni;",
+        "kwa kurasa 100 kwa siku, riwaya ya kurasa 300 huisha kwa siku tatu;",
+        "hata dakika 20 kwa siku hukupa kurasa 10 hadi 15, yaani kitabu cha kurasa 300 kwa wiki tatu hadi nne.",
+      ],
+    },
+    faq: [
+      ["Je, kurasa 100 zinaweza kusomwa kwa saa moja?", "Hiyo ni sekunde 36 kwa ukurasa, karibu mara mbili ya kasi ya kawaida. Maandishi rahisi unayoyafahamu yanaweza kupitiwa hivyo, lakini uelewa hupungua. Tafiti za kusoma kwa haraka zinaonyesha hivyo."],
+      ["Kusoma kurasa 300 huchukua muda gani?", "Saa tano kwa dakika moja kwa ukurasa, na saa kumi kwa dakika mbili. Kwa riwaya ya kawaida, tenga saa sita hadi nane."],
+      ["Ni kurasa ngapi husomwa kwa dakika 30?", "Kwa kawaida kurasa 15 hadi 30 za riwaya au kama kurasa 10 za kitabu cha masomo."],
+      ["Je, kurasa 100 kwa siku ni nyingi?", "Ni kasi nzito: saa mbili hadi tatu za kusoma kila siku. Kama mazoea, kurasa 10 hadi 20 kwa siku ni rahisi zaidi kuendeleza."],
+    ],
+  },
+  react: {
+    slug: "kasi-ya-mwitikio-kwa-umri",
+    name: "Kasi ya mwitikio kwa umri",
+    blurb: "Wastani wa kasi ya mwitikio kuanzia miaka 18 hadi 65 katika jedwali moja, pamoja na jaribio.",
+    title: "Wastani wa Kasi ya Mwitikio kwa Umri: Jedwali",
+    description: "Wastani wa muda wa mwitikio kwa umri: 218 ms katika miaka 18–24 na 239 ms katika miaka 59–65. Jedwali, jaribio na sababu ya matokeo ya nyumbani kuwa makubwa.",
+    h1: "Wastani wa kasi ya mwitikio kwa umri",
+    lead: "Katika utafiti wa watu 1469, wastani wa muda wa mwitikio ulikuwa **218 ms katika miaka 18–24 na 239 ms katika miaka 59–65**. Hiyo ni nusu milisekunde tu kwa mwaka. Fanya jaribio, kisha tafuta umri wako kwenye jedwali.",
+    takeaways: [
+      "Kati ya kundi la vijana zaidi na la wazee zaidi kuna tofauti ya **21 ms** tu, ndogo sana kuliko watu wengi wanavyotarajia.",
+      "Majaribio ya mtandaoni huonyesha namba kubwa kuliko maabara, kwa sababu skrini, kipanya na kivinjari huongeza ucheleweshaji wao.",
+      "Watu wawili wa umri mmoja mara nyingi hutofautiana zaidi kuliko makundi mawili ya umri yaliyo jirani.",
+    ],
+    table: {
+      h2: "Jedwali la kasi ya mwitikio kwa umri",
+      p: "Kazi ilikuwa rahisi: kubonyeza kitufe mara tu shabaha inapoonekana kwenye skrini. Jedwali linaonyesha wastani wa kila kundi.",
+      age: "Umri",
+      time: "Wastani wa muda wa mwitikio",
+      note: "Woods na wenzake, 2015: watu 1469, vifaa vya maabara. Ndani ya kundi moja, tofauti ya 20–28 ms juu au chini ni ya kawaida.",
+    },
+    why: {
+      h2: "Kwa nini matokeo yako ya mtandaoni ni makubwa",
+      p: "Maabarani, ucheleweshaji wa vifaa hupimwa na kupunguzwa iwezekanavyo. Nyumbani, skrini huchora picha kwa kuchelewa kidogo, na kipanya au skrini ya kugusa haitoi taarifa ya mbonyezo papo hapo. Ndiyo maana 250–350 ms kwenye kivinjari ni matokeo ya kawaida, si ishara mbaya.",
+      tip: "Jilinganishe na matokeo yako ya awali kwenye kifaa kilekile, si na jedwali hadi milisekunde.",
+    },
+    slows: {
+      h2: "Ni nini hasa hupungua kasi kadiri umri unavyosonga",
+      p: "Watafiti waligawa mwitikio sehemu mbili: kugundua ishara na kusogeza kidole. Matokeo yalishangaza.",
+      items: [
+        "**Kugundua ishara** kulichukua kama 131 ms na hakukubadilika kwa umri.",
+        "**Kusogea kwenyewe** kulipungua kasi, na hapo ndipo tofauti nyingi hutoka.",
+        "**Kuchagua** kati ya majibu kadhaa hupungua kasi katika utu uzima wote, ilhali mwitikio rahisi hubaki karibu vilevile hadi miaka 50 hivi. Hili lilionyeshwa na uchunguzi wa watu wazima 7130 nchini Uingereza.",
+      ],
+    },
+    fair: {
+      h2: "Jinsi ya kupima kasi ya mwitikio kwa usahihi",
+      steps: [
+        ["Tumia kifaa kilekile", "Simu na kompyuta hutoa namba tofauti kwa mtu yuleyule."],
+        ["Fanya mazoezi kidogo kwanza", "Usihesabu raundi ya kwanza."],
+        ["Angalia wastani", "Mbonyezo mmoja wa bahati hausemi mengi. Rudia jaribio siku tofauti."],
+      ],
+    },
+    faq: [
+      ["Je, 250 ms ni matokeo mabaya?", "Hapana. Kwa jaribio la mtandaoni ni matokeo mazuri: sehemu ya muda hutokana na skrini na kipanya."],
+      ["Mwitikio huwa wa kasi zaidi katika umri gani?", "Katika utafiti huu, kundi la vijana zaidi, miaka 18–24, lilikuwa la kasi zaidi: 218 ms. Kundi lililofuata lilibaki nyuma kwa 3 ms tu."],
+      ["Kasi ya mwitikio katika miaka 70 ni ipi?", "Jedwali linaishia miaka 65, kwa hiyo hatutoi namba kamili. Chunguzi nyingine zinaonyesha kuwa baada ya miaka 50 mwitikio hupungua kasi kwa wazi zaidi na watu hutofautiana zaidi."],
+      ["Je, kasi ya mwitikio inaweza kuboreshwa?", "Utakuwa na kasi zaidi katika jaribio unalofanyia mazoezi. Usingizi mzuri na kupunguza vikatizo pia husaidia. Haijathibitishwa kwamba mazoezi haya huharakisha mambo mengine yote."],
+    ],
+  },
+  digit: {
+    slug: "jaribio-la-kukumbuka-namba",
+    name: "Jaribio la kukumbuka namba",
+    blurb: "Unaweza kukumbuka tarakimu ngapi, kwa mpangilio na kinyume?",
+    title: "Jaribio la Kukumbuka Namba: Mpangilio na Kinyume",
+    description: "Jaribio la bure la kukumbuka namba (digit span): rudia tarakimu kwa mpangilio na kinyume. Tazama wastani kwa umri na matokeo yanayohesabiwa kuwa mazuri.",
+    h1: "Jaribio la kukumbuka namba: mpangilio na kinyume",
+    lead: "Tarakimu huonekana moja moja, unarudia msururu, na kila mara unazidi kuwa mrefu. Watu wazima wengi hukumbuka **tarakimu 5–7 kwa mpangilio** na **3–5 kwa kinyume**. Chagua namna ya kujaribu na ujue uwezo wa kumbukumbu yako.",
+    takeaways: [
+      "**Kwa mpangilio** huonyesha ni kiasi gani unaweza kushikilia kwa sekunde chache.",
+      "**Kwa kinyume** kwa kawaida hupungua tarakimu moja au mbili, kwa sababu lazima pia ugeuze msururu.",
+      "Usingizi, kelele na kanuni za jaribio hubadilisha matokeo. Amua baada ya kujaribu mara kadhaa.",
+    ],
+    how: {
+      h2: "Jinsi ya kufanya jaribio la namba",
+      steps: [
+        ["Chagua mpangilio", "Anza na mpangilio wa kawaida, ni rahisi zaidi."],
+        ["Tazama kwanza, kisha andika", "Usiandike popote na usitamke tarakimu kwa sauti."],
+        ["Endelea hadi makosa mawili mfululizo", "Matokeo yako ni msururu mrefu zaidi uliourudia bila kosa."],
+      ],
+    },
+    norm: {
+      h2: "Mtu hukumbuka tarakimu ngapi kwa wastani, kwa umri",
+      p: "Jedwali linaonyesha msururu mrefu zaidi ambao watu wazima katika utafiti mmoja waliurudia kwa wastani.",
+      age: "Umri",
+      forward: "Kwa mpangilio",
+      backward: "Kwa kinyume",
+      note: "Zimmermann na wenzake, 2015: watu wazima 84 nchini Brazili wenye elimu ya angalau miaka 9. Sampuli ni ndogo, kwa hiyo ichukulie kama mwongozo. Kila jaribio lina kanuni zake, ndiyo maana matokeo hutofautiana.",
+    },
+    diff: {
+      h2: "Tofauti kati ya mpangilio na kinyume",
+      forward: ["Mpangilio: kushikilia", "Unahifadhi tarakimu kama ulivyoziona. Hii ni kumbukumbu ya muda mfupi."],
+      backward: ["Kinyume: kushikilia na kupanga upya", "Unashikilia msururu huku ukiugeuza. Hii ni kumbukumbu ya kufanyia kazi, ileile unayotumia kufanya hesabu kichwani."],
+    },
+    longer: {
+      h2: "Jinsi ya kukumbuka tarakimu zaidi",
+      items: [
+        "**Ziweke katika makundi.** 4 7 1 9 ni rahisi zaidi kama 47 na 19.",
+        "**Tafuta maana.** Mwaka, namba ya nyumba, bei.",
+        "**Rudia kwa mdundo**, moyoni, hadi wakati wa kujibu.",
+      ],
+      p: "Katika jaribio maarufu, mwanafunzi mmoja alitoka tarakimu 7 hadi 79 baada ya mazoezi ya zaidi ya saa 230. Alijifunza kugeuza tarakimu kuwa makundi yenye maana. Huo ni ujuzi wa namba, si kumbukumbu bora kwa kila kitu.",
+    },
+    faq: [
+      ["Matokeo mazuri ni yapi?", "Tarakimu saba kwa mpangilio na tano kwa kinyume ni juu ya wastani wa utafiti ulio kwenye jedwali. Sita na nne ni kawaida kabisa."],
+      ["Je, uwezo huu hupungua kwa umri?", "Kidogo. Katika utafiti wa Waitaliano 362 wenye miaka 20 hadi 90, wenye umri mkubwa walipata matokeo ya chini. Kwenye jedwali hapo juu tofauti kati ya makundi ni ndogo."],
+      ["Kwa nini kinyume ni kigumu zaidi?", "Unafanya mambo mawili kwa pamoja: kushikilia tarakimu na kubadilisha mpangilio wake."],
+      ["Je, jaribio hili hugundua matatizo ya kumbukumbu?", "Hapana. Ni la kujifahamu na kufanya mazoezi. Ukiwa na wasiwasi kuhusu kumbukumbu yako, zungumza na daktari."],
+    ],
+  },
+  swap: {
+    slug: "jaribio-la-kufanya-mambo-mengi",
+    name: "Jaribio la kufanya mambo mengi",
+    blurb: "Pima milisekunde unazopoteza kila unapobadilisha kazi.",
+    title: "Jaribio la Kufanya Mambo Mengi kwa Wakati Mmoja",
+    description: "Jaribio la bure la multitasking: kwa dakika moja ona muda unaopoteza kila unapobadilisha kazi, na kwa nini kufanya mambo mengi huonekana tu kuwa haraka.",
+    h1: "Jaribio la multitasking: kubadilisha kazi kunakugharimu nini?",
+    lead: "Kila unapohama kutoka kazi moja hadi nyingine unapoteza muda, hata kama zote mbili ni rahisi sana. **Jaribio hili la dakika moja** hupima gharama yako ya kubadilisha kazi kwa milisekunde.",
+    tool: {
+      intro: "Alama iliyo juu ya umbo inakuambia cha kutazama: 🎨 ni rangi, ●■ ni umbo. Kitufe cha kushoto: bluu au duara. Kitufe cha kulia: rangi ya chungwa au mraba.",
+      start: "Anza",
+      again: "Jaribu tena",
+      repeat: "Kazi ileile",
+      switch: "Baada ya kubadilisha",
+      cost: "Gharama yako ya kubadilisha",
+      errors: "Makosa",
+    },
+    takeaways: [
+      "**Gharama ya kubadilisha** ni tofauti kati ya majibu baada ya kazi kubadilika na majibu wakati kazi ni ileile.",
+      "Karibu kila mtu anayo. Kujiandaa huipunguza, lakini hakuiondoi.",
+      "Tunachokiita multitasking mara nyingi ni kuruka haraka huku na huko, na kila kuruka kuna gharama.",
+    ],
+    measures: {
+      h2: "Jaribio hili linapima nini",
+      p: "Kuna kanuni mbili: kupanga kwa rangi au kwa umbo. Wakati mwingine kanuni hurudiwa, wakati mwingine hubadilika bila onyo. Jaribio hulinganisha kasi yako katika hali hizo mbili.",
+      items: [
+        "**Kazi ileile:** kanuni tayari iko kichwani, hivyo unajibu haraka zaidi.",
+        "**Baada ya kubadilisha:** lazima uache kanuni ya zamani na ukumbuke mpya.",
+        "**Makosa** nayo ni muhimu: huongezeka mara tu baada ya kubadilisha.",
+      ],
+    },
+    multi: {
+      h2: "Kwa nini multitasking hukupunguzia kasi",
+      p: "Wanasaikolojia wamechunguza hili kwa miongo mingi kwa kazi rahisi kama hizi. Jibu la mara tu baada ya kubadilisha huwa la polepole na lisilo sahihi sana. Hata ukijua mapema na kupata muda wa kujiandaa, sehemu ya hasara hubaki.",
+      myth: "Baadhi ya watu kweli wanaweza kufanya mambo mawili magumu kwa wakati mmoja.",
+      fact: "Unaweza kutembea huku ukiongea kwa sababu kutembea hakuhitaji umakini mwingi. Kazi mbili zinazohitaji kufikiri, kama kuandika barua pepe na kusikiliza mkutano, hufanywa kwa zamu.",
+    },
+    media: {
+      h2: "Je, skrini nyingi kwa wakati mmoja huharibu umakini?",
+      p: "Mwaka 2009 watafiti wa Stanford waliona kwamba watu wanaotumia vyombo vingi vya habari kwa pamoja mara kwa mara walifanya vibaya zaidi katika jaribio la kubadilisha kazi. Tafiti za baadaye hazikuwa wazi hivyo. Mapitio ya mwaka 2017 ya data zote zilizochapishwa yalikuta uhusiano dhaifu tu na kukengeuka. Kwa hiyo bado ni mapema kusema kwamba skrini huharibu umakini.",
+    },
+    less: {
+      h2: "Badilisha mara chache, poteza kidogo",
+      steps: [
+        ["Kusanya kazi zinazofanana", "Jibu ujumbe wote kwa mara moja badala ya mara kumi kwa siku."],
+        ["Maliza hatua ndogo", "Simama mahali panapoeleweka, si katikati ya sentensi."],
+        ["Jiachie maandishi", "Mstari mmoja kuhusu hatua inayofuata hurahisisha kurudi."],
+        ["Zima arifa", "Kila arifa ni mwaliko wa kubadilisha kazi."],
+      ],
+    },
+    faq: [
+      ["Matokeo mazuri ni yapi?", "Tofauti kati ya nyakati mbili ikiwa ndogo, ndivyo bora. Toleo hili fupi halina kiwango maalum, kwa hiyo linganisha na matokeo yako ya awali."],
+      ["Vipi gharama yangu ikiwa hasi?", "Katika jaribio fupi inaweza kutokea kwa bahati. Rudia mara mbili au tatu zaidi."],
+      ["Mfano wa kubadilisha kazi ni upi?", "Unaandika ripoti, ujumbe unaingia, unajibu, kisha unarudi kwenye ripoti. Hayo ni mabadiliko mawili."],
+      ["Je, multitasking inaweza kufanyiwa mazoezi?", "Katika jaribio hili, ndiyo: kwa mazoezi unajibu haraka zaidi. Kuna ushahidi mdogo kwamba hilo huhamia kazini, kwa hiyo kubadilisha mara chache husaidia zaidi."],
+    ],
+  },
+};

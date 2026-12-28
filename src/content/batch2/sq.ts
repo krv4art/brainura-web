@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const SQ: Batch2 = {
+  read: {
+    slug: "sa-kohe-duhet-per-te-lexuar-100-faqe",
+    name: "Sa kohë duhet për të lexuar 100 faqe",
+    blurb: "Llogaritës për ritmin tuaj dhe tabelë nga 10 deri në 500 faqe.",
+    title: "Sa kohë duhet për të lexuar 100 faqe? Llogaritës",
+    description: "Shumica e njerëzve lexojnë 100 faqe për dy deri në tri orë. Matni kohën e një faqeje të librit tuaj dhe mësoni sa duhet për 10 deri në 500 faqe.",
+    h1: "Sa kohë duhet për të lexuar 100 faqe?",
+    lead: "Shumica e njerëzve lexojnë 100 faqe romani për **dy deri në tri orë**, pra një a dy minuta për faqe. Një tekst shkollor mund të kërkojë pesë orë ose më shumë. Matni më poshtë një faqe të librit tuaj dhe mësoni kohën tuaj.",
+    calc: { pages: "Numri i faqeve", perPage: "Koha për faqe", measure: "Matni një faqe", stop: "Ndalo", total: "Do t'ju duhen" },
+    takeaways: [
+      "Një roman i lehtë lexohet me ritmin **1 deri në 1,5 minuta për faqe**, kështu që 100 faqe duan rreth dy orë.",
+      "Një tekst shkencor ose shkollor kërkon dy a tri herë më shumë kohë.",
+      "Më e sakta është të matni me librin tuaj: shkronjat dhe formati e ndryshojnë kohën më shumë sesa duket.",
+    ],
+    table: {
+      h2: "Koha e leximit për 10, 50, 100, 300 dhe 500 faqe",
+      p: "Gjeni ritmin tuaj në rreshtin e sipërm. Një minutë për faqe është lexim i shpejtë i një teksti të lehtë, dy minuta janë ritëm i qetë, kurse tri minuta janë të zakonshme kur mësoni.",
+      pages: "Faqe",
+      perPage: "Koha e leximit sipas ritmit për faqe",
+      note: "Vetëm koha e leximit, pa pushime.",
+    },
+    own: {
+      h2: "Si ta gjeni ritmin tuaj të leximit",
+      steps: [
+        ["Merrni librin që po lexoni tani", "Formati, shkronjat dhe tema ndikojnë më shumë te rezultati."],
+        ["Matni një faqe të plotë", "Shtypni butonin te llogaritësi, lexoni si zakonisht dhe shtypni «Ndalo». Faqet me figura dhe fundet gjysmë bosh të kapitujve nuk vlejnë."],
+        ["Përsëriteni me dy faqe të tjera", "Merrni vlerën e mesit. Një faqe e vetme mund të jetë tepër e lehtë ose tepër e vështirë."],
+      ],
+      tip: "Lexoni për të kuptuar, jo kundër orës. Nëse nuk e përmblidhni dot faqen me një fjali, matja nuk vlen.",
+    },
+    slow: {
+      h2: "Pse disa faqe duan më shumë kohë",
+      items: [
+        "**Temë e panjohur.** Termat e rinj ju detyrojnë të ndaleni dhe të ktheheni pas.",
+        "**Faqe e dendur.** Me shkronja të vogla mund të ketë dy herë më shumë fjalë.",
+        "**Qëllimi.** Për provim lexohet më ngadalë sesa për qejf, dhe kështu duhet të jetë.",
+        "**Ndërprerjet.** Pas çdo shikimi te telefoni rilexoni disa rreshta.",
+      ],
+    },
+    day: {
+      h2: "A mund të lexohen 100 faqe në ditë?",
+      p: "Po, nëse keni dy deri në tri orë të lira. Me pjesë është më lehtë sesa përnjëherë:",
+      items: [
+        "25 faqe në mëngjes, 25 në drekë dhe 50 në mbrëmje;",
+        "me 100 faqe në ditë, një roman me 300 faqe mbaron për tri ditë;",
+        "edhe 20 minuta në ditë japin 10–15 faqe, pra një libër me 300 faqe për tri a katër javë.",
+      ],
+    },
+    faq: [
+      ["A mund të lexohen 100 faqe për një orë?", "Kjo do të thotë 36 sekonda për faqe, gati dy herë më shpejt se zakonisht. Një tekst i lehtë e i njohur mund të shfletohet kështu, por kuptimi bie. Këtë e tregojnë studimet për leximin e shpejtë."],
+      ["Sa kohë duhet për 300 faqe?", "Pesë orë me një minutë për faqe dhe dhjetë orë me dy minuta. Për një roman të zakonshëm llogaritni gjashtë deri në tetë orë."],
+      ["Sa faqe lexohen për 30 minuta?", "Zakonisht 15–30 faqe romani ose rreth 10 faqe teksti shkollor."],
+      ["A janë shumë 100 faqe në ditë?", "Është ritëm i vështirë: dy deri në tri orë lexim çdo ditë. Si zakon, 10–20 faqe në ditë mbahen shumë më lehtë."],
+    ],
+  },
+  react: {
+    slug: "koha-e-reagimit-sipas-moshes",
+    name: "Koha e reagimit sipas moshës",
+    blurb: "Koha mesatare e reagimit nga 18 deri në 65 vjeç në një tabelë, me një test për krahasim.",
+    title: "Koha mesatare e reagimit sipas moshës: tabelë, test",
+    description: "Koha mesatare e reagimit sipas moshës: nga 218 ms në 18–24 vjeç te 239 ms në 59–65 vjeç. Tabelë, test në internet dhe pse në shtëpi del më e lartë.",
+    h1: "Koha mesatare e reagimit sipas moshës",
+    lead: "Në një studim me 1469 veta, koha mesatare e reagimit ishte **218 ms në moshën 18–24 dhe 239 ms në moshën 59–65**. Kjo është vetëm gjysmë milisekonde në vit. Bëni testin dhe gjeni moshën tuaj në tabelë.",
+    takeaways: [
+      "Mes grupit më të ri dhe atij më të moshuar ka vetëm **21 ms**, shumë më pak se ç'pret shumica.",
+      "Testet në internet japin numra më të mëdhenj se laboratori, sepse ekrani, mausi dhe shfletuesi shtojnë vonesën e tyre.",
+      "Dy bashkëmoshatarë shpesh ndryshojnë më shumë se dy grupmosha fqinje.",
+    ],
+    table: {
+      h2: "Tabela e kohës së reagimit sipas moshës",
+      p: "Detyra ishte e thjeshtë: të shtypej një buton sapo në ekran shfaqej një shenjë. Tabela jep mesataren e çdo grupi.",
+      age: "Mosha",
+      time: "Koha mesatare e reagimit",
+      note: "Woods etj., 2015: 1469 veta, pajisje laboratori. Brenda një grupi është e zakonshme një shmangie prej 20–28 ms lart ose poshtë.",
+    },
+    why: {
+      h2: "Pse rezultati juaj në internet është më i lartë",
+      p: "Në laborator vonesa e pajisjeve matet dhe mbahet sa më e vogël. Në shtëpi monitori e vizaton figurën pak më vonë, kurse mausi ose ekrani me prekje nuk e njoftojnë shtypjen menjëherë. Prandaj 250–350 ms në shfletues janë rezultat i zakonshëm dhe jo shenjë e keqe.",
+      tip: "Krahasohuni me rezultatet tuaja të mëparshme në të njëjtën pajisje, jo me tabelën deri në milisekondë.",
+    },
+    slows: {
+      h2: "Çfarë ngadalësohet vërtet me moshën",
+      p: "Studiuesit e ndanë reagimin në dy pjesë: vërejtja e sinjalit dhe lëvizja e gishtit. Rezultati është i papritur.",
+      items: [
+        "**Vërejtja e sinjalit** zgjaste rreth 131 ms dhe nuk ndryshonte me moshën.",
+        "**Vetë lëvizja** bëhej më e ngadaltë dhe shpjegon pjesën më të madhe të ndryshimit.",
+        "**Zgjedhja** mes disa përgjigjeve ngadalësohet gjatë gjithë jetës së rritur, kurse reagimi i thjeshtë mbetet gati i njëjtë deri rreth moshës 50 vjeç. Këtë e tregoi një anketim me 7130 të rritur në Mbretërinë e Bashkuar.",
+      ],
+    },
+    fair: {
+      h2: "Si ta matni drejt kohën e reagimit",
+      steps: [
+        ["Përdorni të njëjtën pajisje", "Telefoni dhe kompjuteri japin numra të ndryshëm për të njëjtin njeri."],
+        ["Bëni pak nxemje", "Mos e llogaritni raundin e parë."],
+        ["Shikoni mesataren", "Një klikim me fat nuk thotë shumë. Përsëriteni testin në ditë të ndryshme."],
+      ],
+    },
+    faq: [
+      ["A janë 250 ms rezultat i dobët?", "Jo. Për një test në internet është rezultat i mirë: një pjesë e kohës vjen nga ekrani dhe mausi."],
+      ["Në ç'moshë reagojmë më shpejt?", "Në këtë studim më i shpejti ishte grupi më i ri, 18–24 vjeç: 218 ms. Grupi tjetër mbeti vetëm 3 ms pas."],
+      ["Sa është koha e reagimit në moshën 70 vjeç?", "Tabela mbaron te mosha 65 vjeç, prandaj nuk japim numër të saktë. Anketime të tjera tregojnë se pas moshës 50 vjeç reagimi ngadalësohet më dukshëm dhe njerëzit ndryshojnë më shumë mes tyre."],
+      ["A përmirësohet koha e reagimit?", "Te testi që ushtroni do të bëheni më të shpejtë. Ndihmojnë edhe gjumi i mirë dhe më pak shpërqendrime. Nuk është vërtetuar se ky ushtrim shpejton gjithçka tjetër."],
+    ],
+  },
+  digit: {
+    slug: "test-kujtese-me-shifra",
+    name: "Test kujtese me shifra",
+    blurb: "Sa shifra mbani mend, drejt dhe mbrapsht?",
+    title: "Test kujtese me shifra: drejt dhe mbrapsht",
+    description: "Test falas i kujtesës me shifra (digit span): përsëritni shifrat drejt dhe mbrapsht. Shihni mesataren sipas moshës dhe cili rezultat quhet i mirë.",
+    h1: "Test kujtese me shifra: drejt dhe mbrapsht",
+    lead: "Shifrat shfaqen një nga një, ju e përsëritni vargun dhe çdo herë ai zgjatet. Shumica e të rriturve mbajnë mend **5–7 shifra drejt** dhe **3–5 mbrapsht**. Zgjidhni mënyrën dhe mësoni kapacitetin e kujtesës suaj.",
+    takeaways: [
+      "**Drejt** tregon sa mund të mbani për disa sekonda.",
+      "**Mbrapsht** zakonisht del një a dy shifra më pak, sepse vargu duhet edhe të kthehet.",
+      "Gjumi, zhurma dhe rregullat e testit e ndryshojnë rezultatin. Gjykoni pas disa përpjekjeve.",
+    ],
+    how: {
+      h2: "Si bëhet testi me shifra",
+      steps: [
+        ["Zgjidhni radhën", "Filloni drejt, është më e lehtë."],
+        ["Shikoni në fillim, pastaj shkruani", "Mos shënoni asgjë dhe mos i thoni shifrat me zë."],
+        ["Vazhdoni deri në dy gabime radhazi", "Rezultati juaj është vargu më i gjatë i përsëritur pa gabim."],
+      ],
+    },
+    norm: {
+      h2: "Sa shifra mban mend njeriu mesatarisht, sipas moshës",
+      p: "Tabela tregon vargun më të gjatë që të rriturit e një studimi përsëritën mesatarisht.",
+      age: "Mosha",
+      forward: "Drejt",
+      backward: "Mbrapsht",
+      note: "Zimmermann etj., 2015: 84 të rritur në Brazil me të paktën 9 vjet shkollë. Grupi është i vogël, merreni si orientim. Çdo test ka rregullat e veta, prandaj rezultatet ndryshojnë.",
+    },
+    diff: {
+      h2: "Drejt dhe mbrapsht: ku ndryshojnë",
+      forward: ["Drejt: të mbash", "I ruani shifrat në radhën që i patë. Kjo është kujtesa afatshkurtër."],
+      backward: ["Mbrapsht: të mbash dhe të rirenditësh", "E mbani vargun dhe njëkohësisht e ktheni. Kjo është kujtesa e punës, e njëjta që përdorni kur llogaritni me mend."],
+    },
+    longer: {
+      h2: "Si të mbani mend më shumë shifra",
+      items: [
+        "**Gruponi.** 4 7 1 9 është më e lehtë si 47 dhe 19.",
+        "**Kërkoni një kuptim.** Një vit, një numër shtëpie, një çmim.",
+        "**Përsëritni me ritëm**, me vete, derisa të vijë koha e përgjigjes.",
+      ],
+      p: "Në një eksperiment të njohur, një student arriti nga 7 në 79 shifra pas më shumë se 230 orësh ushtrimi. Ai kishte mësuar t'i kthente shifrat në grupe me kuptim. Kjo është shkathtësi me numra, jo kujtesë më e mirë për gjithçka.",
+    },
+    faq: [
+      ["Cili rezultat është i mirë?", "Shtatë shifra drejt dhe pesë mbrapsht janë mbi mesataren e studimit në tabelë. Gjashtë dhe katër janë krejt normale."],
+      ["A dobësohet kujtesa për shifra me moshën?", "Pak. Në një studim me 362 italianë nga 20 deri në 90 vjeç, më të moshuarit kishin rezultate më të ulëta. Në tabelën më lart ndryshimi mes grupeve është i vogël."],
+      ["Pse mbrapsht është më e vështirë?", "Bëni dy gjëra njëherësh: i mbani shifrat dhe u ndryshoni radhën."],
+      ["A zbulon testi probleme të kujtesës?", "Jo. Shërben për të njohur veten dhe për t'u ushtruar. Nëse ju shqetëson kujtesa, flisni me një mjek."],
+    ],
+  },
+  swap: {
+    slug: "test-multitasking",
+    name: "Test multitasking",
+    blurb: "Matni sa milisekonda humbni sa herë ndërroni punë.",
+    title: "Test multitasking: sa kushton ndërrimi i punës?",
+    description: "Test falas multitasking: për një minutë shihni sa kohë humbni sa herë ndërroni punë dhe pse të bësh disa gjëra njëherësh vetëm duket shpejt.",
+    h1: "Test multitasking: sa ju kushton ndërrimi i punës?",
+    lead: "Çdo ndërrim pune kushton kohë, edhe kur të dyja janë shumë të thjeshta. Ky **test një minutësh** mat koston tuaj të ndërrimit në milisekonda.",
+    tool: {
+      intro: "Shenja mbi figurën ju tregon çfarë të shikoni: 🎨 është ngjyra, ●■ është forma. Butoni majtas: blu ose rreth. Butoni djathtas: portokalli ose katror.",
+      start: "Fillo",
+      again: "Provo përsëri",
+      repeat: "E njëjta punë",
+      switch: "Pas ndërrimit",
+      cost: "Kostoja juaj e ndërrimit",
+      errors: "Gabime",
+    },
+    takeaways: [
+      "**Kostoja e ndërrimit** është ndryshimi mes përgjigjeve pas ndërrimit të punës dhe atyre kur puna mbetet e njëjtë.",
+      "E ka gati kushdo. Përgatitja e zvogëlon, por nuk e zhduk.",
+      "Ajo që quajmë multitasking është kryesisht kërcim i shpejtë sa andej-këtej, dhe çdo kërcim kushton.",
+    ],
+    measures: {
+      h2: "Çfarë mat testi multitasking",
+      p: "Ka dy rregulla: të ndani sipas ngjyrës ose sipas formës. Herë rregulli përsëritet, herë ndryshon pa paralajmërim. Testi krahason shpejtësinë tuaj në të dy rastet.",
+      items: [
+        "**E njëjta punë:** rregulli është tashmë në mendje dhe përgjigjeni më shpejt.",
+        "**Pas ndërrimit:** duhet ta lini rregullin e vjetër dhe të kujtoni të riun.",
+        "**Gabimet** kanë rëndësi gjithashtu: menjëherë pas ndërrimit shtohen.",
+      ],
+    },
+    multi: {
+      h2: "Pse multitasking ju ngadalëson",
+      p: "Psikologët e studiojnë këtë prej dekadash me detyra po aq të thjeshta. Përgjigjja menjëherë pas ndërrimit është më e ngadaltë dhe më pak e saktë. Edhe kur e dini që më parë dhe keni kohë të përgatiteni, një pjesë e humbjes mbetet.",
+      myth: "Disa njerëz munden vërtet të bëjnë dy gjëra të vështira njëkohësisht.",
+      fact: "Mund të ecim e të flasim, sepse ecja gati nuk kërkon vëmendje. Dy punë ku duhet menduar, si të shkruash një email dhe të dëgjosh në një mbledhje, bëhen me radhë.",
+    },
+    media: {
+      h2: "A e dëmtojnë vëmendjen disa ekrane njëherësh?",
+      p: "Në vitin 2009 studiues të Stanfordit panë se ata që përdorin shpesh disa media njëherësh dolën më dobët në një test të ndërrimit të detyrave. Studimet e mëvonshme nuk ishin aq të qarta. Një përmbledhje e vitit 2017 e të gjitha të dhënave të botuara gjeti vetëm një lidhje të dobët me shpërqendrimin. Pra është herët të thuhet se ekranet e shkatërrojnë vëmendjen.",
+    },
+    less: {
+      h2: "Si të ndërroni më rrallë dhe të humbni më pak",
+      steps: [
+        ["Mblidhni punët e ngjashme", "Përgjigjjuni të gjitha mesazheve njëherësh, jo dhjetë herë në ditë."],
+        ["Mbaroni një hap të vogël", "Ndaluni në një vend të qartë, jo në mes të fjalisë."],
+        ["Lini një shënim për veten", "Një rresht për hapin tjetër e lehtëson kthimin."],
+        ["Fikni njoftimet", "Secili prej tyre ju fton të ndërroni punë."],
+      ],
+    },
+    faq: [
+      ["Cili rezultat është i mirë?", "Sa më i vogël ndryshimi mes dy kohëve, aq më mirë. Ky version i shkurtër nuk ka normë të caktuar, prandaj krahasohuni me rezultatet tuaja të mëparshme."],
+      ["Po nëse kostoja e ndërrimit del negative?", "Në një test të shkurtër mund të ndodhë rastësisht. Bëjeni edhe dy a tri herë."],
+      ["Cili është një shembull i ndërrimit të punës?", "Shkruani një raport, vjen një mesazh, përgjigjeni dhe ktheheni te raporti. Këto janë dy ndërrime."],
+      ["A ushtrohet multitasking?", "Në këtë test po: me ushtrim përgjigjeni më shpejt. Ka pak prova se kjo kalon te puna, prandaj ndihmon më shumë të ndërroni më rrallë."],
+    ],
+  },
+};

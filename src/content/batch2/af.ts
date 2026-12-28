@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const AF: Batch2 = {
+  read: {
+    slug: "hoe-lank-neem-100-bladsye",
+    name: "Hoe lank neem 100 bladsye",
+    blurb: "'n Sakrekenaar vir jou eie pas en 'n tabel van 10 tot 500 bladsye.",
+    title: "Hoe lank neem dit om 100 bladsye te lees? Bereken",
+    description: "Die meeste mense lees 100 bladsye in twee tot drie uur. Neem die tyd vir een bladsy van jou eie boek en kry die leestyd vir 10 tot 500 bladsye.",
+    h1: "Hoe lank neem dit om 100 bladsye te lees?",
+    lead: "Die meeste mense lees 100 bladsye van 'n roman in **twee tot drie uur**, dus een tot twee minute per bladsy. 'n Handboek kan vyf uur of langer neem. Neem hieronder die tyd vir een bladsy van jou eie boek en jy weet hoe lank jy nodig het.",
+    calc: { pages: "Bladsye", perPage: "Tyd per bladsy", measure: "Neem een bladsy se tyd", stop: "Stop", total: "Jy het nodig" },
+    takeaways: [
+      "'n Ligte roman lees teen **1 tot 1,5 minute per bladsy**, so 100 bladsye neem omtrent twee uur.",
+      "Vaktekste en handboeke neem twee tot drie keer so lank.",
+      "Dit is die akkuraatste om met jou eie boek te meet: lettertipe en formaat maak meer saak as wat jy dink.",
+    ],
+    table: {
+      h2: "Leestyd vir 10, 50, 100, 300 en 500 bladsye",
+      p: "Soek jou pas in die boonste ry. Een minuut per bladsy is vinnige lees van ligte prosa, twee minute is rustig en drie minute is gewoon wanneer jy studeer.",
+      pages: "Bladsye",
+      perPage: "Leestyd volgens pas per bladsy",
+      note: "Net die leestyd, sonder pouses.",
+    },
+    own: {
+      h2: "Hoe jy jou eie leespas uitvind",
+      steps: [
+        ["Vat die boek wat jy nou lees", "Formaat, lettertipe en onderwerp verander die uitslag die meeste."],
+        ["Neem die tyd vir een vol bladsy", "Druk die knoppie in die sakrekenaar, lees soos gewoonlik en druk “Stop”. Bladsye met prente en halfleë hoofstukeindes tel nie."],
+        ["Herhaal met nog twee bladsye", "Vat die middelste waarde. Een enkele bladsy kan toevallig baie maklik of moeilik wees."],
+      ],
+      tip: "Lees om te verstaan, nie teen die horlosie nie. As jy nie die bladsy in een sin kan opsom nie, tel die tyd nie.",
+    },
+    slow: {
+      h2: "Hoekom sommige bladsye langer neem",
+      items: [
+        "**Onbekende onderwerp.** Nuwe terme laat jou stop en teruggaan.",
+        "**Digte bladsy.** Met klein letters kan daar twee keer soveel woorde wees.",
+        "**Doel.** 'n Mens lees stadiger vir 'n eksamen as vir plesier, en so hoort dit.",
+        "**Onderbrekings.** Ná elke kyk na jou foon lees jy 'n paar reëls oor.",
+      ],
+    },
+    day: {
+      h2: "Kan jy 100 bladsye per dag lees?",
+      p: "Ja, as jy twee tot drie vry ure het. In dele is dit makliker as in een sitting:",
+      items: [
+        "25 bladsye in die oggend, 25 met middagete en 50 in die aand;",
+        "teen 100 bladsye per dag is 'n roman van 300 bladsye ná drie dae klaar;",
+        "selfs 20 minute per dag gee 10 tot 15 bladsye, dus 'n boek van 300 bladsye in drie tot vier weke.",
+      ],
+    },
+    faq: [
+      ["Kan 'n mens 100 bladsye in 'n uur lees?", "Dit is 36 sekondes per bladsy, amper twee keer so vinnig as gewoonlik. Jy kan 'n maklike, bekende teks so vluglees, maar jy verstaan minder. Navorsing oor spoedlees wys dit."],
+      ["Hoe lank neem 300 bladsye?", "Vyf uur teen een minuut per bladsy en tien uur teen twee minute. Reken ses tot agt uur vir 'n gewone roman."],
+      ["Hoeveel bladsye lees jy in 30 minute?", "Gewoonlik 15 tot 30 bladsye van 'n roman of omtrent 10 van 'n handboek."],
+      ["Is 100 bladsye per dag baie?", "Dit is 'n strawwe pas: elke dag twee tot drie uur se lees. As gewoonte is 10 tot 20 bladsye per dag baie makliker om vol te hou."],
+    ],
+  },
+  react: {
+    slug: "reaksietyd-volgens-ouderdom",
+    name: "Reaksietyd volgens ouderdom",
+    blurb: "Die gemiddelde reaksietyd van 18 tot 65 in een tabel, met 'n toets om jouself te vergelyk.",
+    title: "Gemiddelde reaksietyd volgens ouderdom: tabel",
+    description: "Gemiddelde reaksietyd volgens ouderdom: van 218 ms op 18–24 tot 239 ms op 59–65. Met 'n tabel, aanlyn toets en hoekom jou uitslag tuis hoër is.",
+    h1: "Gemiddelde reaksietyd volgens ouderdom",
+    lead: "In 'n studie met 1469 mense was die gemiddelde reaksietyd **218 ms op 18–24 en 239 ms op 59–65**. Dit is net 'n halwe millisekonde per jaar. Doen die toets en soek jou ouderdom in die tabel.",
+    takeaways: [
+      "Daar is net **21 ms** tussen die jongste en die oudste groep, baie minder as wat die meeste mense verwag.",
+      "Aanlyn toetse wys hoër syfers as 'n laboratorium, want skerm, muis en blaaier voeg hul eie vertraging by.",
+      "Twee mense van dieselfde ouderdom verskil dikwels meer as twee ouderdomsgroepe langs mekaar.",
+    ],
+    table: {
+      h2: "Tabel: reaksietyd volgens ouderdom",
+      p: "Die taak was eenvoudig: druk 'n knoppie sodra 'n teiken op die skerm verskyn. Die tabel wys die gemiddelde van elke groep.",
+      age: "Ouderdom",
+      time: "Gemiddelde reaksietyd",
+      note: "Woods et al., 2015: 1469 mense, laboratoriumtoerusting. Binne 'n groep is 'n verskil van 20 tot 28 ms na bo of onder gewoon.",
+    },
+    why: {
+      h2: "Hoekom jou aanlyn uitslag hoër is",
+      p: "In die laboratorium word die toerusting se vertraging gemeet en so klein moontlik gehou. Tuis teken die skerm die beeld effens laat, en 'n muis of raakskerm meld nie dadelik dat jy gedruk het nie. Daarom is 250 tot 350 ms in 'n blaaier 'n gewone uitslag en nie 'n slegte teken nie.",
+      tip: "Vergelyk jouself met jou eie vorige uitslae op dieselfde toestel, nie tot op die millisekonde met die tabel nie.",
+    },
+    slows: {
+      h2: "Wat werklik stadiger word met ouderdom",
+      p: "Die navorsers het die reaksie in twee dele verdeel: om die sein raak te sien en om die vinger te beweeg. Die uitslag is verrassend.",
+      items: [
+        "**Om die sein raak te sien** het omtrent 131 ms geneem en nie met ouderdom verander nie.",
+        "**Die beweging self** het stadiger geword en verklaar die grootste deel van die verskil.",
+        "**Om te kies** tussen verskeie antwoorde word dwarsdeur die volwasse lewe stadiger, terwyl die eenvoudige reaksie tot omtrent 50 amper dieselfde bly. 'n Opname onder 7130 volwassenes in die Verenigde Koninkryk het dit gewys.",
+      ],
+    },
+    fair: {
+      h2: "Hoe om jou reaksietyd regverdig te meet",
+      steps: [
+        ["Gebruik dieselfde toestel", "'n Foon en 'n rekenaar gee verskillende syfers vir dieselfde mens."],
+        ["Kom eers op dreef", "Moenie die eerste rondte tel nie."],
+        ["Kyk na die gemiddelde", "Een gelukskoot sê min. Doen die toets op verskillende dae."],
+      ],
+    },
+    faq: [
+      ["Is 250 ms 'n swak reaksietyd?", "Nee. Vir 'n aanlyn toets is dit 'n goeie uitslag: 'n deel van die tyd kom van die skerm en die muis."],
+      ["Op watter ouderdom reageer 'n mens die vinnigste?", "In hierdie studie was die jongste groep, 18–24, die vinnigste met 218 ms. Die volgende groep was net 3 ms agter."],
+      ["Wat is die reaksietyd op 70?", "Die tabel eindig by 65, so ons gee nie 'n presiese syfer nie. Ander opnames wys dat reaksies ná 50 duideliker stadiger word en dat mense dan meer van mekaar verskil."],
+      ["Kan jy jou reaksietyd verbeter?", "Jy word vinniger in 'n toets wat jy oefen. Goeie slaap en minder steurnisse help ook. Dit is nie bewys dat die oefening al die ander dinge vinniger maak nie."],
+    ],
+  },
+  digit: {
+    slug: "syfergeheue-toets",
+    name: "Syfergeheue-toets",
+    blurb: "Hoeveel syfers kan jy onthou, vorentoe en agteruit?",
+    title: "Syfergeheue-toets aanlyn: vorentoe en agteruit",
+    description: "Gratis syfergeheue-toets (digit span): herhaal syfers vorentoe en agteruit. Sien die gemiddelde volgens ouderdom en wat 'n goeie uitslag is.",
+    h1: "Syfergeheue-toets: vorentoe en agteruit",
+    lead: "Die syfers verskyn een vir een, jy herhaal die ry, en elke keer word dit langer. Die meeste volwassenes onthou **5 tot 7 syfers vorentoe** en **3 tot 5 agteruit**. Kies 'n modus en vind uit hoe ver jou geheue strek.",
+    takeaways: [
+      "**Vorentoe** wys hoeveel jy 'n paar sekondes lank kan vashou.",
+      "**Agteruit** is gewoonlik een of twee syfers korter, omdat jy die ry ook moet omdraai.",
+      "Slaap, geraas en die toets se reëls verander die uitslag. Oordeel eers ná 'n paar probeerslae.",
+    ],
+    how: {
+      h2: "Hoe die syfergeheue-toets werk",
+      steps: [
+        ["Kies die volgorde", "Begin vorentoe, dit is makliker."],
+        ["Kyk eers, tik dan", "Moenie iets neerskryf of die syfers hardop sê nie."],
+        ["Hou aan tot twee foute ná mekaar", "Jou uitslag is die langste ry wat jy foutloos herhaal het."],
+      ],
+    },
+    norm: {
+      h2: "Hoeveel syfers onthou 'n mens gemiddeld, volgens ouderdom",
+      p: "Die tabel wys die langste ry wat volwassenes in een studie gemiddeld herhaal het.",
+      age: "Ouderdom",
+      forward: "Vorentoe",
+      backward: "Agteruit",
+      note: "Zimmermann et al., 2015: 84 volwassenes in Brasilië met minstens 9 jaar onderwys. Die groep is klein, so sien dit as 'n riglyn. Elke toets het sy eie reëls, daarom verskil die uitslae.",
+    },
+    diff: {
+      h2: "Vorentoe en agteruit: die verskil",
+      forward: ["Vorentoe: vashou", "Jy hou die syfers in die volgorde waarin jy dit gesien het. Dit is jou korttermyngeheue."],
+      backward: ["Agteruit: vashou en herrangskik", "Jy hou die ry vas en draai dit terselfdertyd om. Dit is jou werkgeheue, dieselfde as by hoofrekene."],
+    },
+    longer: {
+      h2: "Hoe om meer syfers te onthou",
+      items: [
+        "**Maak groepies.** 4 7 1 9 is makliker as 47 en 19.",
+        "**Soek 'n betekenis.** 'n Jaartal, 'n huisnommer, 'n prys.",
+        "**Herhaal in 'n ritme**, in jou kop, totdat jy moet antwoord.",
+      ],
+      p: "In 'n bekende eksperiment het 'n student ná meer as 230 uur se oefening van 7 tot 79 syfers gevorder. Hy het geleer om syfers in betekenisvolle groepe te verander. Dit is 'n vaardigheid met syfers en nie 'n beter geheue vir alles nie.",
+    },
+    faq: [
+      ["Wat is 'n goeie uitslag?", "Sewe syfers vorentoe en vyf agteruit is bo die gemiddelde van die studie in die tabel. Ses en vier is heeltemal normaal."],
+      ["Word syfergeheue swakker met ouderdom?", "'n Bietjie. In 'n studie met 362 Italianers van 20 tot 90 het die ouer mense laer uitslae gehad. In die tabel hierbo is die verskil tussen die groepe klein."],
+      ["Hoekom is agteruit moeiliker?", "Jy doen twee dinge gelyk: jy hou die syfers vas en verander hul volgorde."],
+      ["Kan die toets geheueprobleme opspoor?", "Nee. Dit is om jouself te leer ken en te oefen. As jy oor jou geheue bekommerd is, praat met 'n dokter."],
+    ],
+  },
+  swap: {
+    slug: "multitaak-toets",
+    name: "Multitaak-toets",
+    blurb: "Meet hoeveel millisekondes jy verloor elke keer as jy van taak wissel.",
+    title: "Multitaak-toets: wat kos dit om van taak te wissel?",
+    description: "Gratis multitaak-toets: sien in een minuut hoeveel tyd jy verloor elke keer as jy van taak wissel, en hoekom multitaak net vinnig voel.",
+    h1: "Multitaak-toets: wat kos dit jou om van taak te wissel?",
+    lead: "Elke wisseling kos tyd, selfs wanneer albei take baie eenvoudig is. Hierdie **toets van een minuut** meet jou eie wisselkoste in millisekondes.",
+    tool: {
+      intro: "Die teken bo die figuur sê waarna jy moet kyk: 🎨 is kleur, ●■ is vorm. Linkerknoppie: blou of sirkel. Regterknoppie: oranje of vierkant.",
+      start: "Begin",
+      again: "Probeer weer",
+      repeat: "Dieselfde taak",
+      switch: "Ná 'n wisseling",
+      cost: "Jou wisselkoste",
+      errors: "Foute",
+    },
+    takeaways: [
+      "**Wisselkoste** is die verskil tussen antwoorde ná 'n wisseling en antwoorde wanneer die taak dieselfde bly.",
+      "Amper almal het dit. Voorbereiding maak dit kleiner, maar laat dit nie verdwyn nie.",
+      "Wat ons multitaak noem, is meestal vinnig heen en weer spring, en elke sprong kos iets.",
+    ],
+    measures: {
+      h2: "Wat die multitaak-toets meet",
+      p: "Daar is twee reëls: sorteer volgens kleur of volgens vorm. Soms bly die reël dieselfde, soms verander dit sonder waarskuwing. Die toets vergelyk hoe vinnig jy in die twee gevalle is.",
+      items: [
+        "**Dieselfde taak:** die reël is reeds in jou kop en jy antwoord vinniger.",
+        "**Ná 'n wisseling:** jy moet die ou reël los en die nuwe een oproep.",
+        "**Foute** tel ook: reg ná 'n wisseling is daar meer.",
+      ],
+    },
+    multi: {
+      h2: "Hoekom multitaak jou stadiger maak",
+      p: "Sielkundiges bestudeer dit al dekades lank met net sulke eenvoudige take. Die antwoord reg ná 'n wisseling is stadiger en minder akkuraat. Selfs as jy vooraf weet dat dit kom en tyd het om voor te berei, bly 'n deel van die verlies oor.",
+      myth: "Sommige mense kan regtig twee moeilike dinge gelyk doen.",
+      fact: "Jy kan loop en praat omdat loop amper geen aandag vra nie. Twee take waarby jy moet dink, soos om 'n e-pos te skryf en na 'n vergadering te luister, wissel mekaar af.",
+    },
+    media: {
+      h2: "Is verskeie skerms gelyk sleg vir jou aandag?",
+      p: "In 2009 het navorsers van Stanford gesien dat mense wat dikwels verskeie media gelyk gebruik, swakker vaar in 'n toets waar hulle van taak moet wissel. Latere studies was minder duidelik. 'n Oorsig van al die gepubliseerde data uit 2017 het net 'n swak verband met afleibaarheid gevind. Dit is dus te vroeg om te sê dat skerms jou aandag verwoes.",
+    },
+    less: {
+      h2: "Wissel minder, verloor minder",
+      steps: [
+        ["Groepeer wat eenders is", "Beantwoord al jou boodskappe op een slag eerder as tien keer per dag."],
+        ["Maak 'n klein stappie klaar", "Stop op 'n duidelike plek, nie in die middel van 'n sin nie."],
+        ["Los vir jouself 'n nota", "Een reël oor wat volgende kom, maak dit makliker om terug te keer."],
+        ["Skakel kennisgewings af", "Elkeen is 'n uitnodiging om van taak te wissel."],
+      ],
+    },
+    faq: [
+      ["Wat is 'n goeie uitslag?", "Hoe kleiner die verskil tussen die twee tye, hoe beter. Daar is geen vaste norm vir hierdie kort weergawe nie, so vergelyk met jou eie vorige uitslae."],
+      ["Wat as my wisselkoste negatief is?", "In 'n kort toets kan dit toevallig gebeur. Doen dit nog twee of drie keer."],
+      ["Wat is 'n voorbeeld van taakwisseling?", "Jy skryf 'n verslag, daar kom 'n boodskap, jy antwoord en gaan terug na die verslag. Dit is twee wisselings."],
+      ["Kan 'n mens multitaak oefen?", "In hierdie toets, ja: met oefening antwoord jy vinniger. Daar is min bewyse dat dit na jou werk oordra, so dit help meer om minder te wissel."],
+    ],
+  },
+};

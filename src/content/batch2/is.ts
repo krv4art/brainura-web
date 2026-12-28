@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const IS: Batch2 = {
+  read: {
+    slug: "hvad-tekur-langan-tima-ad-lesa-100-sidur",
+    name: "Hvað tekur langan tíma að lesa 100 síður",
+    blurb: "Reiknivél fyrir þinn eigin hraða og tafla frá 10 upp í 500 síður.",
+    title: "Hvað tekur langan tíma að lesa 100 síður? Reiknivél",
+    description: "Flestir lesa 100 síður á tveimur til þremur tímum. Taktu tímann á einni síðu í þinni bók og sjáðu lestrartímann fyrir 10 til 500 síður.",
+    h1: "Hvað tekur langan tíma að lesa 100 síður?",
+    lead: "Flestir lesa 100 síður í skáldsögu á **tveimur til þremur tímum**, eða eina til tvær mínútur á síðu. Kennslubók getur tekið fimm tíma eða meira. Taktu tímann á einni síðu í þinni bók hér fyrir neðan og finndu þinn eigin tíma.",
+    calc: { pages: "Fjöldi síðna", perPage: "Tími á síðu", measure: "Taka tíma á einni síðu", stop: "Stopp", total: "Þú þarft" },
+    takeaways: [
+      "Létt skáldsaga er lesin á **1 til 1,5 mínútum á síðu**, svo 100 síður taka um tvo tíma.",
+      "Fræðitextar og kennslubækur taka tvisvar til þrisvar sinnum lengri tíma.",
+      "Nákvæmast er að mæla með eigin bók: letur og brot breyta tímanum meira en margur heldur.",
+    ],
+    table: {
+      h2: "Lestrartími fyrir 10, 50, 100, 300 og 500 síður",
+      p: "Finndu hraðann þinn í efstu línunni. Ein mínúta á síðu er hraður lestur á léttum texta, tvær mínútur eru rólegur hraði og þrjár eru algengar við nám.",
+      pages: "Síður",
+      perPage: "Lestrartími eftir hraða á síðu",
+      note: "Aðeins lestrartíminn, án hléa.",
+    },
+    own: {
+      h2: "Svona finnur þú þinn eigin lestrarhraða",
+      steps: [
+        ["Taktu bókina sem þú ert að lesa núna", "Brot, letur og efni hafa mest áhrif á tímann."],
+        ["Taktu tímann á einni heilli síðu", "Ýttu á hnappinn í reiknivélinni, lestu eins og venjulega og ýttu á „Stopp“. Síður með myndum og hálftómir kaflaendar teljast ekki með."],
+        ["Endurtaktu með tveimur síðum í viðbót", "Notaðu miðgildið. Ein síða getur verið óvenju létt eða þung."],
+      ],
+      tip: "Lestu til að skilja, ekki í kapphlaupi við klukkuna. Ef þú getur ekki dregið síðuna saman í eina setningu telst tíminn ekki með.",
+    },
+    slow: {
+      h2: "Hvers vegna sumar síður taka lengri tíma",
+      items: [
+        "**Ókunnugt efni.** Ný hugtök láta þig stoppa og fara til baka.",
+        "**Þéttur texti.** Á síðu með smáu letri geta verið tvöfalt fleiri orð.",
+        "**Tilgangur.** Fyrir próf er lesið hægar en til gamans, og þannig á það að vera.",
+        "**Truflun.** Eftir hvert augnatillit á símann lestu nokkrar línur aftur.",
+      ],
+    },
+    day: {
+      h2: "Er hægt að lesa 100 síður á dag?",
+      p: "Já, ef þú hefur tvo til þrjá lausa tíma. Það er auðveldara í hlutum en í einum rykk:",
+      items: [
+        "25 síður að morgni, 25 í hádeginu og 50 að kvöldi;",
+        "með 100 síðum á dag klárast 300 síðna skáldsaga á þremur dögum;",
+        "jafnvel 20 mínútur á dag gefa 10 til 15 síður, sem er 300 síðna bók á þremur til fjórum vikum.",
+      ],
+    },
+    faq: [
+      ["Er hægt að lesa 100 síður á klukkutíma?", "Það gera 36 sekúndur á síðu, næstum tvöfalt hraðar en venjulega. Léttan og kunnuglegan texta má renna yfir á þeim hraða, en skilningurinn minnkar. Það sýna rannsóknir á hraðlestri."],
+      ["Hvað tekur langan tíma að lesa 300 síður?", "Fimm tíma með einni mínútu á síðu og tíu tíma með tveimur. Gerðu ráð fyrir sex til átta tímum fyrir venjulega skáldsögu."],
+      ["Hvað nást margar síður á 30 mínútum?", "Oftast 15 til 30 síður í skáldsögu eða um 10 síður í kennslubók."],
+      ["Eru 100 síður á dag mikið?", "Það er krefjandi hraði: tveggja til þriggja tíma lestur á hverjum degi. Sem venja er miklu auðveldara að halda sig við 10 til 20 síður á dag."],
+    ],
+  },
+  react: {
+    slug: "vidbragdstimi-eftir-aldri",
+    name: "Viðbragðstími eftir aldri",
+    blurb: "Meðalviðbragðstími frá 18 til 65 ára í einni töflu, með prófi til samanburðar.",
+    title: "Meðalviðbragðstími eftir aldri: tafla og próf",
+    description: "Meðalviðbragðstími eftir aldri: frá 218 ms við 18–24 ára aldur upp í 239 ms við 59–65 ára. Tafla, próf á netinu og hvers vegna talan er hærri heima.",
+    h1: "Meðalviðbragðstími eftir aldri",
+    lead: "Í rannsókn með 1469 þátttakendum var meðalviðbragðstíminn **218 ms við 18–24 ára aldur og 239 ms við 59–65 ára**. Það er aðeins hálf millisekúnda á ári. Taktu prófið og finndu aldurinn þinn í töflunni.",
+    takeaways: [
+      "Aðeins **21 ms** skilja að yngsta og elsta hópinn, miklu minna en flestir búast við.",
+      "Próf á netinu sýna hærri tölur en rannsóknarstofa, því skjár, mús og vafri bæta við eigin töf.",
+      "Tveir jafnaldrar eru oft ólíkari en tveir aldurshópar hlið við hlið.",
+    ],
+    table: {
+      h2: "Tafla: viðbragðstími eftir aldri",
+      p: "Verkefnið var einfalt: ýta á hnapp um leið og skotmark birtist á skjánum. Taflan sýnir meðaltal hvers hóps.",
+      age: "Aldur",
+      time: "Meðalviðbragðstími",
+      note: "Woods o.fl., 2015: 1469 manns, tæki á rannsóknarstofu. Innan hóps er algengt að vera 20 til 28 ms yfir eða undir.",
+    },
+    why: {
+      h2: "Hvers vegna niðurstaðan þín er hærri á netinu",
+      p: "Á rannsóknarstofu er töf tækjanna mæld og henni haldið í lágmarki. Heima teiknar skjárinn myndina aðeins of seint og músin eða snertiskjárinn tilkynna ekki smellinn strax. Þess vegna eru 250 til 350 ms í vafra venjuleg niðurstaða en ekki slæmt merki.",
+      tip: "Berðu þig saman við eigin fyrri niðurstöður á sama tæki, ekki við töfluna upp á millisekúndu.",
+    },
+    slows: {
+      h2: "Hvað hægist í raun með aldrinum",
+      p: "Vísindamennirnir skiptu viðbragðinu í tvennt: að taka eftir merkinu og að hreyfa fingurinn. Niðurstaðan kom á óvart.",
+      items: [
+        "**Að taka eftir merkinu** tók um 131 ms og breyttist ekki með aldri.",
+        "**Hreyfingin sjálf** varð hægari og skýrir mestan hluta munarins.",
+        "**Að velja** milli nokkurra svara hægist alla fullorðinsævina, en einfalda viðbragðið helst nær óbreytt til um fimmtugs, 50 ára. Það sýndi könnun meðal 7130 fullorðinna í Bretlandi.",
+      ],
+    },
+    fair: {
+      h2: "Svona mælir þú viðbragðstímann rétt",
+      steps: [
+        ["Notaðu alltaf sama tækið", "Sími og tölva gefa ólíkar tölur fyrir sömu manneskju."],
+        ["Hitaðu upp", "Ekki telja fyrstu umferðina með."],
+        ["Horfðu á meðaltalið", "Einn heppinn smellur segir lítið. Taktu prófið á ólíkum dögum."],
+      ],
+    },
+    faq: [
+      ["Eru 250 ms slæmur viðbragðstími?", "Nei. Í prófi á netinu er það góð niðurstaða: hluti tímans kemur frá skjánum og músinni."],
+      ["Á hvaða aldri er viðbragðið hraðast?", "Í þessari rannsókn var yngsti hópurinn, 18–24 ára, hraðastur með 218 ms. Næsti hópur var aðeins 3 ms á eftir."],
+      ["Hver er viðbragðstíminn við sjötugt?", "Taflan endar við 65 ára aldur og því gefum við ekki nákvæma tölu fyrir 70 ára. Aðrar kannanir sýna að eftir fimmtugt hægist viðbragðið greinilegar og munurinn milli fólks eykst."],
+      ["Er hægt að bæta viðbragðstímann?", "Þú verður hraðari í prófi sem þú æfir. Góður svefn og minni truflun hjálpa líka. Ekki hefur verið sýnt fram á að æfingin geri allt annað hraðara."],
+    ],
+  },
+  digit: {
+    slug: "talnaminnisprof",
+    name: "Talnaminnispróf",
+    blurb: "Hvað getur þú munað marga tölustafi, áfram og afturábak?",
+    title: "Talnaminnispróf á netinu: áfram og afturábak",
+    description: "Ókeypis talnaminnispróf (digit span): endurtaktu tölustafi áfram og afturábak. Sjáðu meðaltal eftir aldri og hvað telst góð niðurstaða.",
+    h1: "Talnaminnispróf: áfram og afturábak",
+    lead: "Tölustafirnir birtast einn í einu, þú endurtekur röðina og hún lengist í hvert sinn. Flestir fullorðnir muna **5 til 7 tölustafi áfram** og **3 til 5 afturábak**. Veldu aðferð og finndu minnisspönnina þína.",
+    takeaways: [
+      "**Áfram** sýnir hve miklu þú getur haldið í nokkrar sekúndur.",
+      "**Afturábak** er yfirleitt einum eða tveimur tölustöfum styttra, því þú þarft líka að snúa röðinni við.",
+      "Svefn, hávaði og reglur prófsins breyta niðurstöðunni. Dæmdu eftir nokkrar tilraunir.",
+    ],
+    how: {
+      h2: "Svona tekur þú talnaminnisprófið",
+      steps: [
+        ["Veldu röð", "Byrjaðu áfram, það er auðveldara."],
+        ["Horfðu fyrst, skrifaðu svo", "Ekki skrifa neitt hjá þér og ekki segja tölustafina upphátt."],
+        ["Haltu áfram þar til þú gerir tvær villur í röð", "Niðurstaðan þín er lengsta röðin sem þú endurtókst villulaust."],
+      ],
+    },
+    norm: {
+      h2: "Hvað man fólk marga tölustafi að meðaltali, eftir aldri",
+      p: "Taflan sýnir lengstu röðina sem fullorðnir í einni rannsókn endurtóku að meðaltali.",
+      age: "Aldur",
+      forward: "Áfram",
+      backward: "Afturábak",
+      note: "Zimmermann o.fl., 2015: 84 fullorðnir í Brasilíu með minnst 9 ára skólagöngu. Hópurinn er lítill, svo taktu þetta sem viðmið. Hvert próf hefur sínar reglur og því eru niðurstöður ólíkar.",
+    },
+    diff: {
+      h2: "Áfram og afturábak: hver er munurinn",
+      forward: ["Áfram: að halda", "Þú geymir tölustafina í þeirri röð sem þú sást þá. Það er skammtímaminnið."],
+      backward: ["Afturábak: að halda og endurraða", "Þú heldur röðinni í huganum og snýrð henni við um leið. Það er vinnsluminnið, það sama og þú notar í hugarreikningi."],
+    },
+    longer: {
+      h2: "Svona manstu fleiri tölustafi",
+      items: [
+        "**Búðu til hópa.** 4 7 1 9 er auðveldara sem 47 og 19.",
+        "**Finndu merkingu.** Ártal, húsnúmer, verð.",
+        "**Endurtaktu í takti**, í hljóði, þar til kemur að því að svara.",
+      ],
+      p: "Í þekktri tilraun fór nemandi úr 7 í 79 tölustafi eftir meira en 230 klukkustunda æfingu. Hann hafði lært að breyta tölustöfum í hópa með merkingu. Það er færni með tölur en ekki betra minni fyrir allt.",
+    },
+    faq: [
+      ["Hvað er góð niðurstaða?", "Sjö tölustafir áfram og fimm afturábak eru yfir meðaltali rannsóknarinnar í töflunni. Sex og fjórir eru fullkomlega eðlileg niðurstaða."],
+      ["Versnar talnaminnið með aldrinum?", "Aðeins. Í rannsókn á 362 Ítölum á aldrinum 20 til 90 ára voru niðurstöður eldra fólks lægri. Í töflunni hér að ofan er munurinn milli hópa lítill."],
+      ["Hvers vegna er erfiðara afturábak?", "Þú gerir tvennt í einu: heldur tölustöfunum og breytir röðinni."],
+      ["Finnur prófið minnisvandamál?", "Nei. Það er til að kynnast sjálfum sér og æfa sig. Ef þú hefur áhyggjur af minninu skaltu tala við lækni."],
+    ],
+  },
+  swap: {
+    slug: "fjolverkaprof",
+    name: "Fjölverkapróf",
+    blurb: "Mældu hvað þú tapar mörgum millisekúndum í hvert sinn sem þú skiptir um verkefni.",
+    title: "Fjölverkapróf: hvað kostar að skipta um verkefni?",
+    description: "Ókeypis fjölverkapróf: á einni mínútu sérðu hve mikinn tíma þú missir í hvert sinn sem þú skiptir um verkefni og hvers vegna fjölverkavinnsla virðist bara hröð.",
+    h1: "Fjölverkapróf: hvað kostar það þig að skipta um verkefni?",
+    lead: "Hver skipting kostar tíma, jafnvel þegar bæði verkefnin eru mjög einföld. Þetta **einnar mínútu próf** mælir þinn eigin skiptikostnað í millisekúndum.",
+    tool: {
+      intro: "Merkið fyrir ofan formið segir þér hvað þú átt að horfa á: 🎨 er litur, ●■ er lögun. Vinstri hnappur: blátt eða hringur. Hægri hnappur: appelsínugult eða ferningur.",
+      start: "Byrja",
+      again: "Reyna aftur",
+      repeat: "Sama verkefni",
+      switch: "Eftir skiptingu",
+      cost: "Skiptikostnaðurinn þinn",
+      errors: "Villur",
+    },
+    takeaways: [
+      "**Skiptikostnaður** er munurinn á svörum eftir skiptingu og svörum þegar verkefnið er óbreytt.",
+      "Næstum allir hafa hann. Undirbúningur minnkar hann en eyðir honum ekki.",
+      "Það sem við köllum fjölverkavinnslu er að mestu hröð stökk fram og til baka, og hvert stökk kostar.",
+    ],
+    measures: {
+      h2: "Hvað fjölverkaprófið mælir",
+      p: "Reglurnar eru tvær: að flokka eftir lit eða eftir lögun. Stundum er reglan sú sama, stundum breytist hún fyrirvaralaust. Prófið ber saman hraðann þinn í þessum tveimur tilvikum.",
+      items: [
+        "**Sama verkefni:** reglan er þegar í huganum og þú svarar hraðar.",
+        "**Eftir skiptingu:** þú þarft að sleppa gömlu reglunni og rifja upp þá nýju.",
+        "**Villur** skipta líka máli: þeim fjölgar rétt eftir skiptingu.",
+      ],
+    },
+    multi: {
+      h2: "Hvers vegna fjölverkavinnsla hægir á þér",
+      p: "Sálfræðingar hafa rannsakað þetta áratugum saman með jafn einföldum verkefnum. Svarið rétt eftir skiptingu er hægara og ónákvæmara. Jafnvel þótt þú vitir af skiptingunni fyrirfram og hafir tíma til að búa þig undir hana situr hluti tapsins eftir.",
+      myth: "Sumir geta í alvöru gert tvo erfiða hluti í einu.",
+      fact: "Það er hægt að ganga og tala því ganga krefst nær engrar athygli. Tvö verkefni sem krefjast hugsunar, eins og að skrifa tölvupóst og hlusta á fundi, skiptast á.",
+    },
+    media: {
+      h2: "Skaða margir skjáir í einu athyglina?",
+      p: "Árið 2009 sáu vísindamenn við Stanford að fólk sem notar oft marga miðla í einu stóð sig verr í prófi þar sem skipt er um verkefni. Síðari rannsóknir hafa ekki verið jafn skýrar. Yfirlit frá 2017 yfir öll birt gögn fann aðeins veik tengsl við truflun. Það er því of snemmt að segja að skjáir eyðileggi athyglina.",
+    },
+    less: {
+      h2: "Skiptu sjaldnar og tapaðu minna",
+      steps: [
+        ["Safnaðu saman því sem er líkt", "Svaraðu öllum skilaboðum í einu í stað þess að gera það tíu sinnum á dag."],
+        ["Kláraðu lítið skref", "Stoppaðu á skýrum stað, ekki í miðri setningu."],
+        ["Skildu eftir miða handa þér", "Ein lína um næsta skref auðveldar þér að koma til baka."],
+        ["Slökktu á tilkynningum", "Hver þeirra er boð um að skipta um verkefni."],
+      ],
+    },
+    faq: [
+      ["Hvað er góð niðurstaða?", "Því minni munur á tímunum tveimur, því betra. Þessi stutta útgáfa hefur ekkert fast viðmið, svo berðu þig saman við eigin fyrri niðurstöður."],
+      ["Hvað ef skiptikostnaðurinn er neikvæður?", "Í stuttu prófi getur það gerst fyrir tilviljun. Taktu það tvisvar eða þrisvar í viðbót."],
+      ["Hvað er dæmi um að skipta um verkefni?", "Þú skrifar skýrslu, færð skilaboð, svarar og ferð aftur í skýrsluna. Það eru tvær skiptingar."],
+      ["Er hægt að æfa fjölverkavinnslu?", "Í þessu prófi, já: með æfingu svarar þú hraðar. Lítið bendir til þess að það nýtist í vinnunni, svo það hjálpar meira að skipta sjaldnar."],
+    ],
+  },
+};
