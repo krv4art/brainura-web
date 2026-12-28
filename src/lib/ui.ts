@@ -1904,7 +1904,7 @@ const AM: Ui = {
   faq: "ተደጋግመው የሚጠየቁ ጥያቄዎች",
   sources: "ምንጮች",
   tryNext: "ቀጥሎ ይሞክሩ",
-  store: { play: "ከGoogle Play ያግኙ", appStore: "ከApp Store ያውርዱ", chrome: "ወደ Chrome ያክሉ", note: "በነፃ ይጫናል · ያለ ማስታወቂያ · ያለ ምዝገባ · መተግበሪያው ለጊዜው በእንግሊዝኛ ነው" },
+  store: { play: "ከGoogle Play ያግኙ", appStore: "ከApp Store ያውርዱ", chrome: "ወደ Chrome ያክሉ", note: "በነፃ ይጫናል · ያለ ማስታወቂያ · ያለ ምዝገባ" },
   article: {
     team: "የBrainura ቡድን",
     minRead: (n) => `የ${n} ደቂቃ ንባብ`,

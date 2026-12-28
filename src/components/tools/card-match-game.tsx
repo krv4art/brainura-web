@@ -1253,9 +1253,9 @@ const AM: Strings = {
   hint: "በአንድ ጊዜ ሁለት ካርዶችን ይገልብጡ። ተመሳሳይ ሥዕሎች ክፍት ሆነው ይቆያሉ፣ ሌሎቹ ተመልሰው ይገለበጣሉ። እያንዳንዱ ሥዕል የት እንደነበረ ያስታውሱ፤ ሁሉንም ጥንዶች በትንሽ ሙከራ ያግኙ።",
   card: "ካርድ",
   sec: "ሰከንድ",
-  name: "የካርድ ጥንዶች",
+  name: "ጥንድ ፍለጋ",
   stat: (m, s) => `${m} ሙከራ · ${s} ሰከንድ`,
-  share: (m, s) => `የካርድ ጥንዶች፦ ሁሉንም ጥንዶች በ${m} ሙከራ እና በ${s} ሰከንድ አገኘሁ። 🧠 ከዚህ የተሻለ ይችላሉ?`,
+  share: (m, s) => `ጥንድ ፍለጋ፦ ሁሉንም ጥንዶች በ${m} ሙከራ እና በ${s} ሰከንድ አገኘሁ። 🧠 ከዚህ የተሻለ ይችላሉ?`,
   challenge: "ከዚህ የተሻለ ይችላሉ?",
 };
 
@@ -1270,9 +1270,9 @@ const ZU: Strings = {
   hint: "Vula amakhadi amabili ngesikhathi. Izithombe ezifanayo zihlala zivuliwe, ezinye ziyavaleka futhi. Khumbula ukuthi isithombe ngasinye besikuphi, uqede ibhodi ngemizamo embalwa ngangokunokwenzeka.",
   card: "Ikhadi",
   sec: "s",
-  name: "Fanisa Amakhadi",
+  name: "Amakhadi Afanayo",
   stat: (m, s) => `Imizamo: ${m} · ${s} s`,
-  share: (m, s) => `“Fanisa Amakhadi”: ngithole wonke amapheya. Imizamo: ${m}, imizuzwana: ${s} 🧠 Ungangishaya?`,
+  share: (m, s) => `“Amakhadi Afanayo”: ngithole wonke amapheya. Imizamo: ${m}, imizuzwana: ${s} 🧠 Ungangishaya?`,
   challenge: "Ungangishaya?",
 };
 

@@ -2381,7 +2381,7 @@ const SI: Support = {
     },
     {
       q: "යෙදුම සිංහලෙන් තිබේද?",
-      a: "තවම නැත. වෙබ් අඩවිය සිංහලෙන් තිබුණත්, යෙදුමේ අතුරුමුහුණත දැනට සිංහලෙන් නැති අතර සිංහල දුරකථනයක එය ඉංග්‍රීසියෙන් විවෘත වේ. සංඛ්‍යා, කාඩ්පත් සහ හැඩ මත පදනම් වූ ක්‍රීඩාවලට භාෂා දැනුමක් අවශ්‍ය නොවන තරම්ය.",
+      a: "ඔව්, Android හි: සිංහල දුරකථනයක යෙදුම සිංහලෙන් විවෘත වේ. iPhone හි යෙදුම දැනට ඉංග්‍රීසියෙනි.",
     },
   ],
 };
@@ -2490,7 +2490,7 @@ const LO: Support = {
   ],
 };
 
-// rm: 27.12.2026. L'app n'ha anc nagina interfatscha rumantscha: ils nums dals menus stattan perquai per tudestg (telefonins en Svizra).
+// rm: ретороманский в приложении с Android 1.4.19 (28.12.2026). Пункты меню телефона — по-немецки (телефоны в Швейцарии).
 const RM: Support = {
   meta: { title: "Agid", description: "Agid per Brainura: scriva a nus u chatta la resposta en las dumondas frequentas. Disdir l'abunament, restaurar cumpras, restituziuns e stizzar datas." },
   h1: { before: "Nus ta gidain ", accent: "gugent" },
@@ -2508,7 +2508,7 @@ const RM: Support = {
     },
     {
       q: "Datti l'app era per rumantsch?",
-      a: "Anc betg. Questa pagina d'internet è per rumantsch, l'app sezza datti en passa 40 autras linguas, tranter auter per tudestg, talian e franzos. La lingua pos ti midar en las preferenzas da l'app.",
+      a: "Gea, sin Android: tscherna «Rumantsch» en las preferenzas da l'app. Sin iPhone n'è il rumantsch anc betg disponibel.",
     },
     {
       q: "Poss jau transferir mes progress tranter iPhone ed Android?",

@@ -750,7 +750,7 @@ export const AM_ARTICLES_2: Article[] = [
     sources: [CIRILLO, ARIGA_2011, BIWER_2023],
     related: [
       { href: "/ye-aemiro-fetena/schulte-table", title: "የSchulte ሰንጠረዥ", body: "ዓይንዎን ከመሃል ሳያነሡ ቁጥሮቹን በቅደም ተከተል ያግኙ።" },
-      { href: "/ye-aemiro-chewata/bourdon-test", title: "የBourdon ፈተና", body: "ዒላማዎችን ያግኙ እና ይቁጠሩ፦ የታወቀ የዘላቂ ትኩረት ልምምድ።" },
+      { href: "/ye-aemiro-chewata/bourdon-test", title: "የቡርዶን ሙከራ", body: "ዒላማዎችን ያግኙ እና ይቁጠሩ፦ የታወቀ የዘላቂ ትኩረት ልምምድ።" },
       { href: "/tsihufoch/working-memory", title: "የሥራ ትውስታ", body: "በሥራዎች መካከል መቀያየር ለምን ትኩረትን እንደሚበላ።" },
     ],
     published: "2026-12-27",

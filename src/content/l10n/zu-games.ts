@@ -1,6 +1,6 @@
 // Страницы игр на isiZulu (27.12.2026, набор как у af: без «зеркального чтения» — текстов на зулу нет).
 // Ядра — docs/growth/seo/pages/games/<key>.zu.md (репо приложения). Механика как на английских страницах.
-// 🔒 В приложении языка zu нет: рядом с зулусским названием игры даём английское — так она подписана в приложении.
+// Имена игр — как в приложении (exercise_names/zu.dart, Android с 1.4.19); на iOS языка zu ещё нет.
 // Обращение «wena»; деление «÷»; число после существительного с согласователем (imidlalo engu-28, amaleveli angu-…).
 
 import type { Block } from "@/components/seo/blocks";
@@ -43,7 +43,7 @@ export const ZU_GAMES: LocalizedGame[] = [
   {
     key: "anagrams",
     slug: "ama-anagram",
-    name: "Ama-anagram",
+    name: "Hlela Izinhlamvu",
     blurb: "Yakha amagama ngezinhlamvu ezixubekile ngaphambi kokuba isikhathi siphele.",
     page: {
       title: "Ama-anagram: yakha amagama ngezinhlamvu",
@@ -123,8 +123,8 @@ export const ZU_GAMES: LocalizedGame[] = [
         { q: "Iyini i-anagram?", a: "Yigama elakhiwe ngokuhlela kabusha izinhlamvu zelinye igama, uhlamvu ngalunye lusetshenziswa kanye. Isibonelo “imali” no-“ilima”: izinhlamvu ezifanayo, amagama amabili ahlukene." },
         { q: "Ingabe sikhona isikhathi esinqunyiwe?", a: "Yebo. Igama ngalinye linesikhathi salo: cishe umzuzu emalevelini alula, nangaphansi kwemizuzwana engu-20 kwaphezulu." },
         { q: "Ngingadlala manje?", a: "Yebo. Kuleli khasi kunomdlalo wemizuzwana engu-60 ngamagama esiZulu: yakha amagama amaningi ngangokunokwenzeka." },
-        { q: "Umdlalo ukhona ngesiZulu nakuhlelo lokusebenza?", a: "Okwamanje cha: ku-Brainura umdlalo “Anagrams” usebenzisa amagama esiNgisi noma ezinye izilimi ezikhona kuhlelo lokusebenza. Amagama esiZulu udlala ngawo kuleli khasi." },
-        { q: "Umahhala?", a: "Yebo, u-“Anagrams” ungomunye wemidlalo yamahhala ye-Brainura, ngaphandle kwezikhangiso." },
+        { q: "Umdlalo ukhona ngesiZulu nakuhlelo lokusebenza?", a: "Yebo, ku-Android: umdlalo “Hlela Izinhlamvu” ku-Brainura usebenzisa amagama esiZulu. Ku-iPhone okwamanje usebenzisa amagama esiNgisi." },
+        { q: "Umahhala?", a: "Yebo, u-“Hlela Izinhlamvu” ungomunye wemidlalo yamahhala ye-Brainura, ngaphandle kwezikhangiso." },
       ],
       sources: [SIMONS_2016],
       updated: U,
@@ -135,16 +135,16 @@ export const ZU_GAMES: LocalizedGame[] = [
   {
     key: "card-match",
     slug: "umdlalo-wenkumbulo",
-    name: "Fanisa Amakhadi",
+    name: "Amakhadi Afanayo",
     blurb: "Vula amakhadi amabili ngesikhathi uthole wonke amapheya afanayo.",
     page: {
       title: "Umdlalo wenkumbulo: thola amakhadi afanayo (memory game)",
       description:
         "Umdlalo wenkumbulo wabantu abadala (memory game): khumbula amakhadi, vula amabili ngesikhathi uthole amapheya. Dlala mahhala khona lapha, ufunde namacebiso.",
-      h1: "Umdlalo wenkumbulo wabantu abadala: Fanisa Amakhadi",
+      h1: "Umdlalo wenkumbulo wabantu abadala: Amakhadi Afanayo",
       cluster: "umdlalo wenkumbulo · memory game · fanisa amakhadi",
       lead:
-        "Umdlalo wenkumbulo owaziwa yiwo wonke umuntu: ubona amakhadi evuliwe imizuzwana embalwa, bese uvula amabili ngesikhathi ufune wonke amapheya ngamaphutha ambalwa. Ungadlala khona manje kuleli khasi; ku-Brainura umdlalo ubizwa ngo-“Card Match”.",
+        "Umdlalo wenkumbulo owaziwa yiwo wonke umuntu: ubona amakhadi evuliwe imizuzwana embalwa, bese uvula amabili ngesikhathi ufune wonke amapheya ngamaphutha ambalwa. Ungadlala khona manje kuleli khasi; ku-Brainura umdlalo ubizwa ngo-“Amakhadi Afanayo”.",
       howToPlay: [
         { title: "Khumbula", text: "Ekuqaleni wonke amakhadi avuliwe isikhashana. Khumbula amaningi ngangokunokwenzeka." },
         { title: "Vula amabili", text: "Amakhadi ayavalwa. Thepha amabili ukuze uwavule." },
@@ -231,7 +231,7 @@ export const ZU_GAMES: LocalizedGame[] = [
         { q: "Udlalwa kanjani umdlalo wenkumbulo?", a: "Wonke amakhadi avaliwe. Ngomzamo ngamunye uvula amabili: uma efana uthatha ipheya; uma engafani uyawavala ukhumbule ukuthi abekuphi. Umdlalo uphela uma onke amapheya etholakele." },
         { q: "Ubafanele abantu abadala?", a: "Yebo: kuyindlela elula nemnandi yokuvivinya inkumbulo yakho yokubona, futhi amabhodi amakhulu ayinselelo nakubadlali abanolwazi. Lindela ukuthuthuka emdlalweni uqobo; ucwaningo aluqinisekisi izithembiso zenkumbulo engcono empilweni yansuku zonke." },
         { q: "Mangaki amakhadi?", a: "Ku-Brainura umdlalo uqala ngamakhadi angu-16 (amapheya angu-8), emalevelini aphezulu kuba ngu-64 (amapheya angu-32)." },
-        { q: "Umahhala?", a: "Yebo. Ungomunye wemidlalo engu-13 yamahhala ye-Brainura, ngaphandle kwezikhangiso. Kuleli khasi nakhona udlala mahhala." },
+        { q: "Umahhala?", a: "Yebo. Ungomunye wemidlalo engu-12 yamahhala ye-Brainura, ngaphandle kwezikhangiso. Kuleli khasi nakhona udlala mahhala." },
         { q: "Iliphi isu elihle kakhulu?", a: "Khumbula kahle izindawo ezimbalwa ngenkathi amakhadi evuliwe, vula amakhadi amasha ngaphambi kokuqagela, uthathe ipheya olaziyo ngokushesha. Emabhodini amakhulu isu lihlula inhlanhla." },
       ],
       sources: [SIMONS_2016],
@@ -274,7 +274,7 @@ export const ZU_GAMES: LocalizedGame[] = [
             },
             {
               t: "p",
-              text: "Ku-Brainura umdlalo ubizwa ngo-“Merge Numbers” futhi awunawo amaleveli: iphazili iyafana njalo, ubunzima busebhodini uqobo. **Akunasikhathi esinqunyiwe nomkhawulo wemnyakazo**, ngakho lona ngumdlalo ozolile. Uklomelisa ocabanga imnyakazo embalwa ngaphambili, hhayi oshesha ngezandla.",
+              text: "Ku-Brainura umdlalo ubizwa ngo-“Hlanganisa Izinombolo” futhi awunawo amaleveli: iphazili iyafana njalo, ubunzima busebhodini uqobo. **Akunasikhathi esinqunyiwe nomkhawulo wemnyakazo**, ngakho lona ngumdlalo ozolile. Uklomelisa ocabanga imnyakazo embalwa ngaphambili, hhayi oshesha ngezandla.",
             },
             shot("Merge Numbers", "поле 4×4 с плитками, крупная плитка в углу"),
           ],
@@ -328,7 +328,7 @@ export const ZU_GAMES: LocalizedGame[] = [
         },
       ],
       faq: [
-        { q: "Umdlalo “Merge Numbers” uyafana no-2048?", a: "Imithetho iyafana: hambisa, hlanganisa izinombolo ezifanayo, ungavumeli ibhodi ligcwale. Ku-Brainura uthola izinkanyezi ngamathayela angu-256, 512 no-1024, hhayi ngelingu-2048 kuphela." },
+        { q: "Umdlalo “Hlanganisa Izinombolo” uyafana no-2048?", a: "Imithetho iyafana: hambisa, hlanganisa izinombolo ezifanayo, ungavumeli ibhodi ligcwale. Ku-Brainura uthola izinkanyezi ngamathayela angu-256, 512 no-1024, hhayi ngelingu-2048 kuphela." },
         { q: "Ingabe sikhona isikhathi esinqunyiwe?", a: "Cha. Akunasikhathi nomkhawulo wemnyakazo: ungacabanga ngokuthula ngomnyakazo ngamunye." },
         { q: "Lithini irekhodi le-2048?", a: "Ithayela elingu-2048 lingumgomo odumile nje: ngesu elihle lekhona ibhodi lifika ezinombolweni eziphakeme kakhulu, abadlali abanolwazi bafika ku-4096 naku-8192. Ku-Brainura kubalwa irekhodi lakho." },
         { q: "Ungawina kanjani?", a: "Gcina ithayela elikhulu ekhoneni, yakha umugqa owehlayo ngakulolo hlangothi, ugweme imnyakazo ekhipha ithayela elikhulu ekhoneni." },
@@ -400,7 +400,7 @@ export const ZU_GAMES: LocalizedGame[] = [
               items: [
                 { value: "0", label: "izikhangiso, nhlobo" },
                 { value: "1", label: "isixazululo ngephazili, sitholakala ngokucabanga" },
-                { value: "Mahhala", label: "omunye wemidlalo engu-13 yamahhala" },
+                { value: "Mahhala", label: "omunye wemidlalo engu-12 yamahhala" },
               ],
             },
             shot("Sudoku", "поле 9×9 с заметками в нескольких клетках и панель цифр под ним"),
@@ -425,7 +425,7 @@ export const ZU_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Ithini imithetho ye-sudoku?", a: "Igridi engu-9×9 ihlukaniswe ngamabhokisi ayisishiyagalolunye angu-3×3. Emugqeni ngamunye, kukholomu ngayinye nasebhokisini ngalinye, inombolo ngayinye kusuka ku-1 kuya ku-9 kufanele ivele kanye nje." },
         { q: "Ngiyixazulula kanjani ngokushesha?", a: "Qala ugcwalise izikwele ezinenketho eyodwa, bese ubheka inombolo ngenombolo ukuthi ikuphi lapho ingena endaweni eyodwa. Amanothi akonga ukuthi ukhumbule izinketho, inkinobho yokuhlehlisa isusa ukwesaba amaphutha." },
-        { q: "Ikhona i-sudoku engenazikhangiso?", a: "I-Brainura ayinazo izikhangiso. I-Sudoku imahhala, njengeminye imidlalo engu-12; i-Premium ivula yonke eminye kwengu-28." },
+        { q: "Ikhona i-sudoku engenazikhangiso?", a: "I-Brainura ayinazo izikhangiso. I-Sudoku imahhala, njengeminye imidlalo engu-11; i-Premium ivula yonke eminye kwengu-24." },
         { q: "Iyini i-sudoku enama-diagonal?", a: "Uhlobo lapho, ngaphezu kwemigqa, amakholomu namabhokisi, nama-diagonal amabili amakhulu enenombolo ngayinye 1–9 kanye nje." },
         { q: "Iphazili ngayinye inesixazululo?", a: "Yebo, ngayinye inesixazululo esisodwa ncamashi, futhi usithola ngokucabanga." },
       ],
@@ -446,7 +446,7 @@ export const ZU_GAMES: LocalizedGame[] = [
       h1: "Imidlalo yamagama: Amaqembu Amagama",
       cluster: "imidlalo yamagama · word games · amaqembu amagama",
       lead:
-        "Igama ngalinye elisebhodini lingelelinye iqembu elifihliwe, umsebenzi wakho ukuwathola wonke. Kunogibe: amanye amagama abukeka engena emaqenjini amabili ngesikhathi esisodwa. Ku-Brainura umdlalo ubizwa ngo-“Word Groups”.",
+        "Igama ngalinye elisebhodini lingelelinye iqembu elifihliwe, umsebenzi wakho ukuwathola wonke. Kunogibe: amanye amagama abukeka engena emaqenjini amabili ngesikhathi esisodwa. Ku-Brainura umdlalo ubizwa ngo-“Amaqembu Amagama”.",
       howToPlay: [
         { title: "Buka ibhodi", text: "Igama ngalinye lingelelinye iqembu elifihliwe." },
         { title: "Khetha iqembu", text: "Thepha amagama eqembu. Iqembu liyavaleka uma ukhetha igama lokugcina." },
@@ -514,7 +514,7 @@ export const ZU_GAMES: LocalizedGame[] = [
           blocks: [
             {
               t: "p",
-              text: "Amagama omdlalo akahunyushwa. Ulimi ngalunye olukuhlelo lokusebenza lunamagama nezigaba ezihlanganiselwe lona, ngoba izingibe ezinhle zisebenza olimini olulodwa kuphela: ukudlala ngamagama akuvamile ukusinda ekuhunyushweni. IsiZulu asikabi khona kuhlelo lokusebenza, ngakho okwamanje udlala ngesiNgisi noma ngolunye ulimi olukhethile.",
+              text: "Amagama omdlalo akahunyushwa. Ulimi ngalunye olukuhlelo lokusebenza lunamagama nezigaba ezihlanganiselwe lona, ngoba izingibe ezinhle zisebenza olimini olulodwa kuphela: ukudlala ngamagama akuvamile ukusinda ekuhunyushweni. Ku-Android isiZulu naso sinamagama aso.",
             },
           ],
         },
@@ -522,8 +522,8 @@ export const ZU_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Uyini umdlalo wamaqembu amagama?", a: "Umdlalo lapho amagama ahlanganiswa yincazelo: isigaba, isihloko noma isici abanaso bonke. Uhlukanisa amagama asebhodini abe ngamaqembu okuyiwo awo." },
         { q: "Kungani igama lingena emaqenjini amabili?", a: "Kwenziwa ngamabomu. Amagama abukeka engowezigaba ezimbili awumthombo omkhulu wobunzima. Kodwa yindlela eyodwa kuphela yokuhlukanisa ebeka igama ngalinye eqenjini elifanele." },
-        { q: "Ukhona ngesiZulu?", a: "Okwamanje cha. Kuhlelo lokusebenza udlala ngesiNgisi noma ngolunye lwezilimi ezikhona. Uma ufuna umdlalo wamagama esiZulu manje, zama ama-anagram kule webhusayithi." },
-        { q: "Umahhala?", a: "Yebo, u-“Word Groups” umahhala ku-Brainura futhi azikho izikhangiso." },
+        { q: "Ukhona ngesiZulu?", a: "Yebo, ku-Android. Ku-iPhone okwamanje udlala ngesiNgisi noma ngolunye lwezilimi ezikhona. Ama-anagram esiZulu ungawadlala nakule webhusayithi." },
+        { q: "Umahhala?", a: "Yebo, u-“Amaqembu Amagama” umahhala ku-Brainura futhi azikho izikhangiso." },
       ],
       updated: U,
     },
@@ -533,16 +533,16 @@ export const ZU_GAMES: LocalizedGame[] = [
   {
     key: "math-cross",
     slug: "imidlalo-yezibalo",
-    name: "Iphazili Yezibalo",
+    name: "Isiphambano Sezibalo",
     blurb: "Beka izinombolo ukuze zonke izibalo zilunge, emigqeni nasemakholomini.",
     page: {
       title: "Imidlalo yezibalo: iphazili yezinombolo nemithetho",
       description:
         "Imidlalo yezibalo yabantu abadala: beka izinombolo ephazilini ukuze zonke izibalo zilunge. Imithetho, isibonelo, ukulandelana kwezibalo namacebiso.",
-      h1: "Imidlalo yezibalo: Iphazili Yezibalo",
+      h1: "Imidlalo yezibalo: Isiphambano Sezibalo",
       cluster: "imidlalo yezibalo · math puzzle · iphazili yezinombolo",
       lead:
-        "Phakathi kwemidlalo yezibalo lena ifana nephazili yamagama, kodwa inezinombolo: umugqa ngamunye nekholomu ngayinye kuyisibalo, izinombolo ezisohlwini kufanele zingene ezikweleni ezingenalutho ukuze zonke izibalo zilunge. Inombolo ngayinye uyisebenzisa kanye nje. Ku-Brainura igama lomdlalo ngu-“Math Cross”.",
+        "Phakathi kwemidlalo yezibalo lena ifana nephazili yamagama, kodwa inezinombolo: umugqa ngamunye nekholomu ngayinye kuyisibalo, izinombolo ezisohlwini kufanele zingene ezikweleni ezingenalutho ukuze zonke izibalo zilunge. Inombolo ngayinye uyisebenzisa kanye nje. Ku-Brainura igama lomdlalo ngu-“Isiphambano Sezibalo”.",
       howToPlay: [
         { title: "Buka igridi", text: "Umugqa ngamunye nekholomu ngayinye kuyisibalo." },
         { title: "Beka inombolo", text: "Thepha inombolo ohlwini, bese uthepha isikwele esingenalutho." },
@@ -630,7 +630,7 @@ export const ZU_GAMES: LocalizedGame[] = [
         { q: "Iyini iphazili yezinombolo enjengalena?", a: "Igridi lapho imigqa namakholomu kwakha izibalo esikhundleni samagama. Izinombolo ezishodayo uzibeka ukuze isibalo ngasinye silunge." },
         { q: "Ngiqala kuphi?", a: "Ezibalweni ezishoda inombolo eyodwa kuphela, bese uqhathanisa nohlu: inombolo ngayinye isetshenziswa kanye. Lapho izibalo ezimbili zinqamulana khona kukusiza ususe izinketho ezingalungile." },
         { q: "Kungani u-3 + 4 × 2 engu-14 lapha?", a: "Izibalo zegridi zibalwa kusuka kwesokunxele kuya kwesokudla kuphela: kuqala u-3 + 4 = 7, bese u-7 × 2 = 14." },
-        { q: "Umahhala?", a: "Lona umdlalo we-Premium, uyingxenye yokubhaliselwe kwe-Premium. Umdlalo wezibalo wamahhala ngu-“Quick Math”." },
+        { q: "Umahhala?", a: "Lona umdlalo we-Premium, uyingxenye yokubhaliselwe kwe-Premium. Umdlalo wezibalo wamahhala ngu-“Izibalo Ezisheshayo”." },
       ],
       updated: U,
     },
@@ -649,7 +649,7 @@ export const ZU_GAMES: LocalizedGame[] = [
       h1: "Izibalo zekhanda zabantu abadala",
       cluster: "izibalo zekhanda · mental maths · ukubala ekhanda",
       lead:
-        "Kusebenza kanje: uthola isibalo, izimpendulo ezimbalwa ozokhetha kuzo nesikhathi esihambayo. Khetha impendulo efanele ngokushesha: isivinini sengeza amaphuzu. Izibalo zekhanda uzijwayeza kanjalo emdlalweni “Quick Math” ku-Brainura.",
+        "Kusebenza kanje: uthola isibalo, izimpendulo ezimbalwa ozokhetha kuzo nesikhathi esihambayo. Khetha impendulo efanele ngokushesha: isivinini sengeza amaphuzu. Izibalo zekhanda uzijwayeza kanjalo emdlalweni “Izibalo Ezisheshayo” ku-Brainura.",
       howToPlay: [
         { title: "Funda", text: "Isibalo sivela phezulu esikrinini." },
         { title: "Khetha impendulo", text: "Thepha impendulo efanele kwezinikeziwe." },
@@ -724,7 +724,7 @@ export const ZU_GAMES: LocalizedGame[] = [
         },
       ],
       faq: [
-        { q: "Hlobo luni lokuzijwayeza izibalo zekhanda olufanele abantu abadala?", a: "Olulandela ikhono lakho futhi lwengeze isikhathi esincane esicindezelayo. U-“Quick Math” ku-Brainura wenza kokubili, kanti u-“Math Cross” wengeza iphazili lapho inombolo ngayinye kufanele ilunge ezibalweni ezimbili." },
+        { q: "Hlobo luni lokuzijwayeza izibalo zekhanda olufanele abantu abadala?", a: "Olulandela ikhono lakho futhi lwengeze isikhathi esincane esicindezelayo. U-“Izibalo Ezisheshayo” ku-Brainura wenza kokubili, kanti u-“Isiphambano Sezibalo” wengeza iphazili lapho inombolo ngayinye kufanele ilunge ezibalweni ezimbili." },
         { q: "Yiziphi izibalo ezikhona?", a: "Kuqala ukuhlanganisa, bese kuba ukususa (kusukela kuleveli 11), ukuphindaphinda (31) nokuhlukanisa (41)." },
         { q: "Ngifunda kanjani ukubala ngokushesha ekhanda?", a: "Zijwayeze kancane nsuku zonke usebenzise amaqhinga ambalwa: sondeza bese ulungisa, hlukanisa izinombolo, wazi izikwele kuze kube ku-15. Gxila ekunembeni kuqala, isivinini siyeza kamuva." },
         { q: "Umahhala?", a: "Yebo, ungomunye wemidlalo yamahhala ye-Brainura, ngaphandle kwezikhangiso." },
