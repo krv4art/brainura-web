@@ -2,7 +2,7 @@
 // Правка дизайна здесь меняет главную сразу на brainura.app и на всех языковых поддоменах.
 
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/link";
 import {
   BrainCircuit,
   Timer,

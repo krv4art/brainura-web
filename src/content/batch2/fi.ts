@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const FI: Batch2 = {
+  read: {
+    slug: "kuinka-kauan-100-sivun-lukeminen-kestaa",
+    name: "Kuinka kauan 100 sivun lukeminen kestää",
+    blurb: "Laskuri omalle tahdillesi ja taulukko 10 sivusta 500 sivuun.",
+    title: "Kuinka kauan 100 sivun lukeminen kestää? Laskuri",
+    description: "Useimmat lukevat 100 sivua kahdessa tai kolmessa tunnissa. Ota aikaa yhdestä oman kirjasi sivusta, niin laskuri kertoo lukuajan 10–500 sivulle.",
+    h1: "Kuinka kauan 100 sivun lukeminen kestää?",
+    lead: "Useimmat lukevat romaanista 100 sivua **kahdessa tai kolmessa tunnissa**, eli yhteen sivuun kuluu minuutti tai kaksi. Oppikirjaan voi mennä viisi tuntia tai enemmän. Ota alla aikaa yhdestä oman kirjasi sivusta, niin saat oman lukusi.",
+    calc: { pages: "Sivuja", perPage: "Aika sivua kohti", measure: "Ota aikaa yhdestä sivusta", stop: "Seis", total: "Tarvitset aikaa" },
+    takeaways: [
+      "Kevyt romaani etenee **1–1,5 minuuttia sivulta**, joten 100 sivua vie noin kaksi tuntia.",
+      "Ammattikirjallisuus ja oppikirjat vievät kaksi tai kolme kertaa enemmän aikaa.",
+      "Tarkimman tuloksen saat omasta kirjastasi: fontti ja sivukoko vaikuttavat enemmän kuin luulisi.",
+    ],
+    table: {
+      h2: "Lukuaika: 10, 50, 100, 300 ja 500 sivua",
+      p: "Etsi oma tahtisi ylimmältä riviltä. Minuutti sivulta on kevyen proosan nopeaa lukemista, kaksi minuuttia rauhallista ja kolme tavallista opiskellessa.",
+      pages: "Sivuja",
+      perPage: "Lukuaika eri tahdilla sivua kohti",
+      note: "Pelkkä lukuaika ilman taukoja.",
+    },
+    own: {
+      h2: "Näin selvität oman lukutahtisi",
+      steps: [
+        ["Ota kirja, jota luet nyt", "Sivukoko, fontti ja aihe vaikuttavat tulokseen eniten."],
+        ["Ota aikaa yhdestä kokonaisesta sivusta", "Paina laskurin painiketta, lue tavalliseen tapaan ja paina ”Seis”. Kuvasivut ja lukujen vajaat loput eivät kelpaa."],
+        ["Toista kahdella muulla sivulla", "Käytä keskimmäistä aikaa. Yksittäinen sivu voi olla poikkeuksellisen helppo tai vaikea."],
+      ],
+      tip: "Lue ymmärtääksesi, älä kelloa vastaan. Jos et pysty tiivistämään sivua yhteen lauseeseen, aikaa ei lasketa.",
+    },
+    slow: {
+      h2: "Miksi jotkin sivut vievät enemmän aikaa",
+      items: [
+        "**Vieras aihe.** Uudet käsitteet pysäyttävät ja palauttavat taaksepäin.",
+        "**Tiivis taitto.** Pienellä painetulla sivulla voi olla kaksinkertainen määrä sanoja.",
+        "**Tavoite.** Tenttiin luetaan hitaammin kuin huvikseen, ja niin kuuluukin.",
+        "**Keskeytykset.** Jokaisen puhelimen vilkaisun jälkeen luet muutaman rivin uudelleen.",
+      ],
+    },
+    day: {
+      h2: "Voiko päivässä lukea 100 sivua?",
+      p: "Voi, jos vapaata aikaa on kaksi tai kolme tuntia. Osissa se on helpompaa kuin yhdellä istumalla:",
+      items: [
+        "25 sivua aamulla, 25 lounaalla ja 50 illalla;",
+        "100 sivun päivätahdilla 300-sivuinen romaani loppuu kolmessa päivässä;",
+        "jo 20 minuutissa päivässä ehtii 10–15 sivua eli 300-sivuisen kirjan kolmessa tai neljässä viikossa.",
+      ],
+    },
+    faq: [
+      ["Voiko 100 sivua lukea tunnissa?", "Se tekee 36 sekuntia sivulta, lähes kaksi kertaa tavallista nopeammin. Helpon ja tutun tekstin voi silmäillä näin, mutta ymmärtäminen heikkenee. Tämän osoittaa pikalukemisen tutkimus."],
+      ["Kuinka kauan 300 sivun lukeminen kestää?", "Viisi tuntia, jos sivuun menee minuutti, ja kymmenen tuntia, jos menee kaksi. Varaa tavalliselle romaanille 6–8 tuntia."],
+      ["Montako sivua ehtii lukea 30 minuutissa?", "Yleensä 15–30 sivua romaania tai noin 10 sivua oppikirjaa."],
+      ["Onko 100 sivua päivässä paljon?", "Tahti on vaativa: kaksi tai kolme tuntia lukemista joka päivä. Tapana 10–20 sivua päivässä on paljon helpompi pitää yllä."],
+    ],
+  },
+  react: {
+    slug: "reaktioaika-ian-mukaan",
+    name: "Reaktioaika iän mukaan",
+    blurb: "Keskimääräinen reaktioaika 18–65-vuotiailla yhdessä taulukossa ja testi vertailua varten.",
+    title: "Keskimääräinen reaktioaika iän mukaan: taulukko",
+    description: "Keskimääräinen reaktioaika iän mukaan: 18–24-vuotiailla 218 ms ja 59–65-vuotiailla 239 ms. Taulukko, testi ja syy siihen, miksi tulos on kotona suurempi.",
+    h1: "Keskimääräinen reaktioaika iän mukaan",
+    lead: "1469 ihmisen tutkimuksessa keskimääräinen reaktioaika oli **18–24-vuotiailla 218 ms ja 59–65-vuotiailla 239 ms**. Se tekee vain puoli millisekuntia vuodessa. Tee testi ja etsi ikäsi taulukosta.",
+    takeaways: [
+      "Nuorimman ja vanhimman ryhmän välillä on vain **21 ms**, paljon vähemmän kuin useimmat arvaavat.",
+      "Verkkotesti näyttää suurempia lukuja kuin laboratorio, koska näyttö, hiiri ja selain lisäävät omaa viivettään.",
+      "Kaksi samanikäistä eroavat toisistaan usein enemmän kuin kaksi vierekkäistä ikäryhmää.",
+    ],
+    table: {
+      h2: "Taulukko: reaktioaika iän mukaan",
+      p: "Tehtävä oli yksinkertainen: paina nappia heti, kun maalitaulu ilmestyy näytölle. Taulukossa on ryhmien keskiarvot.",
+      age: "Ikä",
+      time: "Keskimääräinen reaktioaika",
+      note: "Woods ym., 2015: 1469 ihmistä, laboratoriolaitteet. Ryhmän sisällä 20–28 ms:n heitto suuntaan tai toiseen on tavallista.",
+    },
+    why: {
+      h2: "Miksi verkkotestin tulos on suurempi",
+      p: "Laboratoriossa laitteiden viive mitataan ja pidetään mahdollisimman pienenä. Kotona näyttö piirtää kuvan hieman myöhässä, eikä hiiri tai kosketusnäyttö ilmoita painalluksesta heti. Siksi 250–350 ms selaimessa on tavallinen tulos eikä huono merkki.",
+      tip: "Vertaa itseäsi omiin aiempiin tuloksiisi samalla laitteella, älä taulukkoon millisekunnin tarkkuudella.",
+    },
+    slows: {
+      h2: "Mikä iän myötä oikeasti hidastuu",
+      p: "Tutkijat jakoivat reaktion kahteen osaan: merkin huomaamiseen ja sormen liikkeeseen. Tulos on yllättävä.",
+      items: [
+        "**Merkin huomaaminen** vei noin 131 ms eikä muuttunut iän mukana.",
+        "**Itse liike** hidastui, ja se selittää suurimman osan erosta.",
+        "**Valinta** useasta vastauksesta hidastuu koko aikuisiän ajan, kun taas yksinkertainen reaktio pysyy lähes ennallaan noin 50 ikävuoteen asti. Tämän osoitti 7130 aikuisen tutkimus Britanniassa.",
+      ],
+    },
+    fair: {
+      h2: "Näin mittaat reaktioaikasi reilusti",
+      steps: [
+        ["Käytä samaa laitetta", "Puhelin ja tietokone antavat samalle ihmiselle eri luvut."],
+        ["Lämmittele", "Älä laske ensimmäistä kierrosta mukaan."],
+        ["Katso keskiarvoa", "Yksi onnekas painallus ei kerro paljon. Tee testi eri päivinä."],
+      ],
+    },
+    faq: [
+      ["Onko 250 ms huono reaktioaika?", "Ei. Verkkotestissä se on hyvä tulos: osa ajasta tulee näytöstä ja hiirestä."],
+      ["Minkä ikäisenä reagoi nopeimmin?", "Tässä tutkimuksessa nopein oli nuorin ryhmä, 18–24-vuotiaat: 218 ms. Seuraava ryhmä jäi vain 3 ms."],
+      ["Mikä on 70-vuotiaan reaktioaika?", "Taulukko päättyy 65 vuoteen, joten emme anna tarkkaa lukua. Muiden tutkimusten mukaan reaktiot hidastuvat 50 ikävuoden jälkeen selvemmin ja ihmisten väliset erot kasvavat."],
+      ["Voiko reaktioaikaa parantaa?", "Harjoittelemassasi testissä nopeudut. Myös hyvä uni ja häiriöiden vähentäminen auttavat. Ei ole osoitettu, että harjoittelu nopeuttaisi kaikkea muuta."],
+    ],
+  },
+  digit: {
+    slug: "numeromuistitesti",
+    name: "Numeromuistitesti",
+    blurb: "Montako numeroa pysyy mielessäsi etuperin ja takaperin?",
+    title: "Numeromuistitesti netissä: etuperin ja takaperin",
+    description: "Ilmainen numeromuistitesti (numerosarjat, digit span): toista numerot etuperin ja takaperin. Katso keskiarvot iän mukaan ja mikä on hyvä tulos.",
+    h1: "Numeromuistitesti: etuperin ja takaperin",
+    lead: "Numerot ilmestyvät yksi kerrallaan, sinä toistat sarjan, ja se pitenee joka kerralla. Useimmat aikuiset muistavat **5–7 numeroa etuperin** ja **3–5 takaperin**. Valitse tila ja selvitä muistijänteesi.",
+    takeaways: [
+      "**Etuperin** näkyy, kuinka paljon pystyt pitämään mielessä muutaman sekunnin.",
+      "**Takaperin** tulos on yleensä numeron tai kaksi lyhyempi, koska sarja pitää myös kääntää.",
+      "Uni, melu ja testin säännöt vaikuttavat tulokseen. Arvioi vasta usean yrityksen jälkeen.",
+    ],
+    how: {
+      h2: "Näin teet numeromuistitestin",
+      steps: [
+        ["Valitse järjestys", "Aloita etuperin, se on helpompaa."],
+        ["Katso ensin, kirjoita sitten", "Älä tee muistiinpanoja äläkä sano numeroita ääneen."],
+        ["Jatka kahteen peräkkäiseen virheeseen", "Tuloksesi on pisin oikein toistettu sarja."],
+      ],
+    },
+    norm: {
+      h2: "Montako numeroa ihminen muistaa keskimäärin, iän mukaan",
+      p: "Taulukko näyttää, kuinka pitkän sarjan aikuiset yhdessä tutkimuksessa keskimäärin toistivat.",
+      age: "Ikä",
+      forward: "Etuperin",
+      backward: "Takaperin",
+      note: "Zimmermann ym., 2015: 84 brasilialaista aikuista, vähintään 9 vuotta koulua. Otos on pieni, joten luvut ovat suuntaa antavia. Testien säännöt vaihtelevat, siksi tuloksetkin.",
+    },
+    diff: {
+      h2: "Etuperin ja takaperin: mikä on ero",
+      forward: ["Etuperin: pidä mielessä", "Säilytät numerot siinä järjestyksessä, jossa näit ne. Tämä on lyhytkestoista muistia."],
+      backward: ["Takaperin: pidä mielessä ja järjestä", "Pidät sarjan mielessä ja käännät sen samalla. Tämä on työmuistia, samaa jota tarvitset päässälaskussa."],
+    },
+    longer: {
+      h2: "Näin muistat enemmän numeroita",
+      items: [
+        "**Ryhmittele.** 4 7 1 9 on helpompi muodossa 47 ja 19.",
+        "**Etsi merkitys.** Vuosiluku, talon numero, hinta.",
+        "**Toista rytmissä**, mielessäsi, kunnes on aika vastata.",
+      ],
+      p: "Kuuluisassa kokeessa opiskelija eteni 7 numerosta 79 numeroon harjoiteltuaan yli 230 tuntia. Hän oppi muuttamaan numerot merkityksellisiksi ryhmiksi. Se on numeroihin liittyvä taito eikä kaikin puolin parempi muisti.",
+    },
+    faq: [
+      ["Mikä on hyvä tulos?", "Seitsemän numeroa etuperin ja viisi takaperin ylittää taulukon tutkimuksen keskiarvon. Kuusi ja neljä ovat aivan tavallisia."],
+      ["Heikkeneekö numeromuisti iän myötä?", "Hieman. 362 italialaisen tutkimuksessa, jossa oli 20–90-vuotiaita, vanhempien tulokset olivat matalampia. Yllä olevassa taulukossa ryhmien ero on pieni."],
+      ["Miksi takaperin on vaikeampaa?", "Teet kaksi asiaa yhtä aikaa: pidät numerot mielessä ja muutat niiden järjestystä."],
+      ["Paljastaako testi muistiongelmia?", "Ei. Se on uteliaisuutta ja harjoittelua varten. Jos muistisi huolettaa sinua, puhu lääkärin kanssa."],
+    ],
+  },
+  swap: {
+    slug: "multitasking-testi",
+    name: "Multitasking-testi",
+    blurb: "Mittaa, montako millisekuntia menetät joka kerta, kun vaihdat tehtävää.",
+    title: "Multitasking-testi: mitä tehtävän vaihto maksaa?",
+    description: "Ilmainen multitasking-testi: näet minuutissa, paljonko aikaa menetät jokaisessa tehtävän vaihdossa ja miksi monen asian tekeminen vain tuntuu nopealta.",
+    h1: "Multitasking-testi: mitä tehtävän vaihto maksaa sinulle?",
+    lead: "Jokainen vaihto vie aikaa, vaikka molemmat tehtävät olisivat hyvin yksinkertaisia. Tämä **minuutin testi** mittaa oman vaihtokustannuksesi millisekunteina.",
+    tool: {
+      intro: "Kuvion yläpuolella oleva merkki kertoo, mitä katsoa: 🎨 on väri, ●■ on muoto. Vasen painike: sininen tai ympyrä. Oikea painike: oranssi tai neliö.",
+      start: "Aloita",
+      again: "Uudelleen",
+      repeat: "Sama tehtävä",
+      switch: "Vaihdon jälkeen",
+      cost: "Vaihtokustannuksesi",
+      errors: "Virheet",
+    },
+    takeaways: [
+      "**Vaihtokustannus** on ero vaihdon jälkeisten ja samana pysyneen tehtävän vastausten välillä.",
+      "Se on lähes kaikilla. Valmistautuminen pienentää sitä mutta ei poista sitä.",
+      "Se, mitä kutsumme multitaskingiksi, on enimmäkseen nopeaa hyppimistä, ja jokainen hyppy maksaa.",
+    ],
+    measures: {
+      h2: "Mitä multitasking-testi mittaa",
+      p: "Sääntöjä on kaksi: lajittele värin tai muodon mukaan. Joskus sääntö pysyy samana, joskus se vaihtuu varoittamatta. Testi vertaa nopeuttasi näissä kahdessa tilanteessa.",
+      items: [
+        "**Sama tehtävä:** sääntö on jo mielessä, ja vastaat nopeammin.",
+        "**Vaihdon jälkeen:** vanhasta säännöstä on päästettävä irti ja uusi palautettava mieleen.",
+        "**Virheetkin** lasketaan: niitä tulee enemmän heti vaihdon jälkeen.",
+      ],
+    },
+    multi: {
+      h2: "Miksi multitasking hidastaa",
+      p: "Psykologit ovat tutkineet tätä vuosikymmeniä yhtä yksinkertaisilla tehtävillä. Heti vaihdon jälkeen vastaus on hitaampi ja epätarkempi. Vaikka vaihdosta tietäisi etukäteen ja ehtisi valmistautua, osa menetyksestä jää.",
+      myth: "Jotkut pystyvät oikeasti tekemään kahta vaativaa asiaa yhtä aikaa.",
+      fact: "Käveleminen ja puhuminen onnistuvat yhdessä, koska käveleminen vaatii vain vähän huomiota. Kaksi ajattelua vaativaa tehtävää, kuten sähköpostin kirjoittaminen ja palaverin kuunteleminen, vuorottelevat.",
+    },
+    media: {
+      h2: "Heikentääkö monen ruudun käyttö tarkkaavaisuutta?",
+      p: "Vuonna 2009 Stanfordin tutkijat huomasivat, että usein monta mediaa yhtä aikaa käyttävät pärjäsivät huonommin tehtävän vaihdon testissä. Myöhemmät tutkimukset eivät ole olleet yhtä selviä. Vuoden 2017 katsaus kaikkeen julkaistuun aineistoon löysi vain heikon yhteyden häiriintymiseen. On siis liian aikaista sanoa, että ruudut tuhoavat tarkkaavaisuuden.",
+    },
+    less: {
+      h2: "Vaihda harvemmin, menetä vähemmän",
+      steps: [
+        ["Kokoa samanlaiset asiat yhteen", "Vastaa kaikkiin viesteihin kerralla äläkä kymmenen kertaa päivässä."],
+        ["Tee pieni vaihe loppuun", "Lopeta selvään kohtaan, älä kesken lauseen."],
+        ["Jätä itsellesi muistilappu", "Yksi rivi seuraavasta vaiheesta helpottaa paluuta."],
+        ["Mykistä ilmoitukset", "Jokainen niistä houkuttelee vaihtamaan tehtävää."],
+      ],
+    },
+    faq: [
+      ["Mikä on hyvä tulos?", "Mitä pienempi ero kahden ajan välillä on, sitä parempi. Tälle lyhyelle versiolle ei ole kiinteää normia, joten vertaa omiin aiempiin tuloksiisi."],
+      ["Entä jos vaihtokustannus on negatiivinen?", "Lyhyessä testissä niin voi käydä sattumalta. Tee se vielä pari kolme kertaa."],
+      ["Mikä on esimerkki tehtävän vaihdosta?", "Kirjoitat raporttia, saat viestin, vastaat ja palaat raporttiin. Siinä on kaksi vaihtoa."],
+      ["Voiko multitaskingia harjoitella?", "Tässä testissä kyllä: harjoittelu nopeuttaa vastauksia. Siitä, että hyöty siirtyisi työhön, on vain vähän näyttöä, joten vaihtaminen harvemmin auttaa enemmän."],
+    ],
+  },
+};

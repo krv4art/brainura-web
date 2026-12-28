@@ -11,7 +11,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import Link from "next/link";
+import Link from "@/components/link";
 import type { ReactNode } from "react";
 import { AlertTriangle, CheckCircle2, ImageIcon, Lightbulb, Info, XCircle, ArrowRight } from "lucide-react";
 import type { Locale } from "@/lib/i18n";

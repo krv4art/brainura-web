@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const DE: Batch2 = {
+  read: {
+    slug: "wie-lange-braucht-man-fuer-100-seiten",
+    name: "Wie lange braucht man für 100 Seiten?",
+    blurb: "Rechner für Ihr eigenes Tempo und eine Tabelle von 10 bis 500 Seiten.",
+    title: "Wie lange braucht man für 100 Seiten? Mit Rechner",
+    description: "Für 100 Seiten brauchen die meisten zwei bis drei Stunden. Stoppen Sie eine Seite Ihres Buchs, und der Rechner zeigt Ihre Lesezeit für 10 bis 500 Seiten.",
+    h1: "Wie lange braucht man, um 100 Seiten zu lesen?",
+    lead: "Für 100 Seiten eines Romans brauchen die meisten **zwei bis drei Stunden**, also ein bis zwei Minuten pro Seite. Ein Lehrbuch kann fünf Stunden und mehr kosten. Stoppen Sie unten eine Seite Ihres Buchs, und Sie kennen Ihre eigene Zeit.",
+    calc: { pages: "Seiten", perPage: "Zeit pro Seite", measure: "Eine Seite stoppen", stop: "Stopp", total: "Sie brauchen" },
+    takeaways: [
+      "Leichte Romane liest man in **1 bis 1,5 Minuten pro Seite**. 100 Seiten dauern dann etwa zwei Stunden.",
+      "Fachtexte und Lehrbücher brauchen zwei- bis dreimal so lange.",
+      "Am genauesten rechnen Sie mit dem eigenen Buch: Schriftgröße und Format machen mehr aus, als man denkt.",
+    ],
+    table: {
+      h2: "Lesezeit für 10, 50, 100, 300 und 500 Seiten",
+      p: "Suchen Sie Ihr Tempo in der oberen Zeile. Eine Minute pro Seite ist zügiges Lesen leichter Romane, zwei Minuten sind entspannt, drei sind beim Lernen üblich.",
+      pages: "Seiten",
+      perPage: "Lesezeit je nach Tempo pro Seite",
+      note: "Reine Lesezeit ohne Pausen.",
+    },
+    own: {
+      h2: "So finden Sie Ihr eigenes Lesetempo",
+      steps: [
+        ["Nehmen Sie das Buch, das Sie gerade lesen", "Format, Schrift und Thema beeinflussen das Ergebnis am stärksten."],
+        ["Stoppen Sie eine volle Seite", "Knopf im Rechner drücken, normal lesen, auf „Stopp“ drücken. Seiten mit Bildern oder halb leere Kapitelenden zählen nicht."],
+        ["Wiederholen Sie es mit zwei weiteren Seiten", "Nehmen Sie den mittleren Wert. Eine einzelne Seite kann besonders leicht oder schwer sein."],
+      ],
+      tip: "Lesen Sie, um zu verstehen, nicht gegen die Uhr. Können Sie die Seite nicht in einem Satz wiedergeben, gilt die Zeit nicht.",
+    },
+    slow: {
+      h2: "Warum manche Seiten länger dauern",
+      items: [
+        "**Fremdes Thema.** Neue Begriffe zwingen zum Anhalten und Zurückgehen.",
+        "**Enger Satz.** Eine Seite in kleiner Schrift kann doppelt so viele Wörter haben.",
+        "**Zweck.** Für eine Prüfung liest man langsamer als zum Vergnügen, und das ist richtig so.",
+        "**Unterbrechungen.** Nach jedem Blick aufs Handy liest man ein paar Zeilen noch einmal.",
+      ],
+    },
+    day: {
+      h2: "Kann man 100 Seiten am Tag lesen?",
+      p: "Ja, wenn Sie zwei bis drei freie Stunden haben. In Etappen geht es leichter als am Stück:",
+      items: [
+        "25 Seiten am Morgen, 25 am Mittag und 50 am Abend;",
+        "bei 100 Seiten am Tag ist ein Roman mit 300 Seiten in drei Tagen gelesen;",
+        "schon 20 Minuten täglich ergeben 10 bis 15 Seiten, also ein Buch mit 300 Seiten in drei bis vier Wochen.",
+      ],
+    },
+    faq: [
+      ["Kann man 100 Seiten in einer Stunde lesen?", "Das wären 36 Sekunden pro Seite, fast doppelt so schnell wie üblich. Einen leichten, vertrauten Text kann man so überfliegen, aber das Verständnis sinkt. Das zeigen Studien zum Schnelllesen."],
+      ["Wie lange braucht man für 300 Seiten?", "Fünf Stunden bei einer Minute pro Seite, zehn Stunden bei zwei Minuten. Für einen durchschnittlichen Roman sollten Sie sechs bis acht Stunden einplanen."],
+      ["Wie viele Seiten schafft man in 30 Minuten?", "Meist 15 bis 30 Seiten eines Romans oder rund 10 Seiten eines Lehrbuchs."],
+      ["Sind 100 Seiten am Tag viel?", "Es ist ein anspruchsvolles Pensum: zwei bis drei Stunden Lesen, jeden Tag. Als Gewohnheit halten sich 10 bis 20 Seiten täglich viel leichter."],
+    ],
+  },
+  react: {
+    slug: "reaktionszeit-nach-alter",
+    name: "Reaktionszeit nach Alter",
+    blurb: "Durchschnittliche Reaktionszeit von 18 bis 65 in einer Tabelle, dazu ein Test zum Vergleichen.",
+    title: "Reaktionszeit nach Alter: Tabelle und Online-Test",
+    description: "Durchschnittliche Reaktionszeit nach Alter: von 218 ms mit 18–24 bis 239 ms mit 59–65 Jahren. Mit Tabelle, Test und Erklärung, warum Online-Werte höher sind.",
+    h1: "Durchschnittliche Reaktionszeit nach Alter",
+    lead: "In einer Studie mit 1469 Personen lag die mittlere Reaktionszeit bei **218 ms im Alter von 18–24 und bei 239 ms mit 59–65 Jahren**. Das ist nur etwa eine halbe Millisekunde pro Jahr. Machen Sie den Test und suchen Sie Ihr Alter in der Tabelle.",
+    takeaways: [
+      "Zwischen der jüngsten und der ältesten Gruppe liegen nur **21 ms**, viel weniger, als die meisten erwarten.",
+      "Online-Tests zeigen höhere Werte als das Labor, weil Bildschirm, Maus und Browser eigene Verzögerungen haben.",
+      "Zwei Gleichaltrige unterscheiden sich oft stärker als zwei benachbarte Altersgruppen.",
+    ],
+    table: {
+      h2: "Tabelle: Reaktionszeit nach Alter",
+      p: "Die Aufgabe war einfach: einen Knopf drücken, sobald ein Ziel auf dem Bildschirm erscheint. Die Tabelle zeigt die Mittelwerte der Gruppen.",
+      age: "Alter",
+      time: "Mittlere Reaktionszeit",
+      note: "Woods et al., 2015: 1469 Personen, Laborgeräte. Übliche Streuung innerhalb einer Gruppe: 20 bis 28 ms nach oben und unten.",
+    },
+    why: {
+      h2: "Warum Ihr Online-Ergebnis höher ist",
+      p: "Im Labor werden Verzögerungen gemessen und klein gehalten. Zu Hause zeichnet der Monitor das Bild etwas später, und Maus oder Touchscreen melden den Druck nicht sofort. Deshalb sind 250 bis 350 ms im Browser ein normales Ergebnis und kein Grund zur Sorge.",
+      tip: "Vergleichen Sie sich mit Ihren früheren Werten auf demselben Gerät, nicht auf die Millisekunde mit der Tabelle.",
+    },
+    slows: {
+      h2: "Was mit dem Alter wirklich langsamer wird",
+      p: "Die Forscher haben die Reaktion in zwei Teile zerlegt: das Signal bemerken und den Finger bewegen. Das Ergebnis überrascht.",
+      items: [
+        "**Das Signal bemerken** dauerte rund 131 ms und änderte sich mit dem Alter nicht.",
+        "**Die Bewegung selbst** wurde langsamer. Sie erklärt den größten Teil des Unterschieds.",
+        "**Die Auswahl** zwischen mehreren Antworten wird im ganzen Erwachsenenleben langsamer, die einfache Reaktion bleibt dagegen bis etwa 50 fast gleich. Das zeigt eine Erhebung mit 7130 Erwachsenen in Großbritannien.",
+      ],
+    },
+    fair: {
+      h2: "So messen Sie Ihre Reaktionszeit fair",
+      steps: [
+        ["Immer dasselbe Gerät", "Handy und Computer liefern bei derselben Person verschiedene Werte."],
+        ["Aufwärmen", "Zählen Sie den ersten Durchgang nicht mit."],
+        ["Auf den Durchschnitt achten", "Ein einzelner Glückstreffer sagt wenig. Testen Sie mehrmals an verschiedenen Tagen."],
+      ],
+    },
+    faq: [
+      ["Sind 250 ms eine schlechte Reaktionszeit?", "Nein. Für einen Online-Test ist das ein gutes Ergebnis: Ein Teil der Zeit geht auf Bildschirm und Maus zurück."],
+      ["In welchem Alter ist die Reaktion am schnellsten?", "In dieser Studie war die jüngste Gruppe mit 18–24 Jahren am schnellsten: 218 ms. Die nächste Gruppe lag nur 3 ms dahinter."],
+      ["Wie ist die Reaktionszeit mit 70?", "Die Tabelle endet bei 65, daher nennen wir keine genaue Zahl. Andere Erhebungen zeigen, dass Reaktionen nach 50 deutlicher langsamer werden und die Menschen sich stärker voneinander unterscheiden."],
+      ["Kann man die Reaktionszeit verbessern?", "In einem Test, den Sie üben, werden Sie schneller. Guter Schlaf und weniger Ablenkung helfen ebenfalls. Dass das Training alles andere beschleunigt, ist nicht belegt."],
+    ],
+  },
+  digit: {
+    slug: "zahlenspanne-test",
+    name: "Zahlenspanne-Test",
+    blurb: "Wie viele Ziffern können Sie sich merken, vorwärts und rückwärts?",
+    title: "Zahlenspanne-Test online: vorwärts und rückwärts",
+    description: "Kostenloser Zahlenspanne-Test (Digit Span): Zahlen nachsprechen vorwärts und rückwärts, mit Durchschnittswerten nach Alter. So viele Ziffern sind normal.",
+    h1: "Zahlenspanne-Test: Zahlen merken vorwärts und rückwärts",
+    lead: "Die Ziffern erscheinen einzeln, Sie wiederholen die Reihe, und jedes Mal wird sie länger. Die meisten Erwachsenen schaffen **5 bis 7 Ziffern vorwärts** und **3 bis 5 rückwärts**. Wählen Sie einen Modus und finden Sie Ihre Merkspanne.",
+    takeaways: [
+      "**Vorwärts** zeigt, wie viel Sie einige Sekunden lang behalten.",
+      "**Rückwärts** sind es meist ein bis zwei Ziffern weniger, weil Sie die Reihe zusätzlich umdrehen.",
+      "Schlaf, Lärm und die Regeln des Tests verändern das Ergebnis. Urteilen Sie erst nach mehreren Versuchen.",
+    ],
+    how: {
+      h2: "So funktioniert der Zahlenspanne-Test",
+      steps: [
+        ["Vorwärts oder rückwärts wählen", "Beginnen Sie vorwärts, das ist leichter."],
+        ["Erst ansehen, dann eingeben", "Schreiben Sie nichts auf und sprechen Sie die Ziffern nicht laut aus."],
+        ["Bis zu zwei Fehlern in Folge", "Ihre Zahlenspanne ist die längste richtig wiederholte Reihe."],
+      ],
+    },
+    norm: {
+      h2: "Wie viele Ziffern sind normal? Werte nach Alter",
+      p: "Die Tabelle zeigt, welche längste Reihe Erwachsene in einer Studie durchschnittlich wiederholten.",
+      age: "Alter",
+      forward: "Vorwärts",
+      backward: "Rückwärts",
+      note: "Zimmermann et al., 2015: 84 Erwachsene in Brasilien mit mindestens 9 Schuljahren. Die Stichprobe ist klein, also nur ein Anhaltspunkt. Jeder Test hat eigene Regeln, deshalb weichen die Werte ab.",
+    },
+    diff: {
+      h2: "Zahlenspanne vorwärts und rückwärts: der Unterschied",
+      forward: ["Vorwärts: behalten", "Sie halten die Ziffern in der gesehenen Reihenfolge fest. Das leistet das Kurzzeitgedächtnis."],
+      backward: ["Rückwärts: behalten und umstellen", "Sie halten die Reihe fest und drehen sie gleichzeitig um. Das ist Arbeitsgedächtnis, wie beim Kopfrechnen."],
+    },
+    longer: {
+      h2: "Wie Sie sich mehr Ziffern merken",
+      items: [
+        "**Gruppieren.** 4 7 1 9 merkt man sich leichter als 47 und 19.",
+        "**Bedeutung suchen.** Ein Jahr, eine Hausnummer, ein Preis.",
+        "**Im Rhythmus wiederholen**, still, bis Sie antworten dürfen.",
+      ],
+      p: "In einem bekannten Experiment steigerte sich ein Student von 7 auf 79 Ziffern, nach mehr als 230 Stunden Übung. Er hatte gelernt, Ziffern in sinnvolle Gruppen zu verwandeln. Das ist eine Fertigkeit im Umgang mit Ziffern und kein allgemein besseres Gedächtnis.",
+    },
+    faq: [
+      ["Was ist ein gutes Ergebnis?", "Sieben Ziffern vorwärts und fünf rückwärts liegen über dem Durchschnitt der Studie in der Tabelle. Sechs und vier sind völlig normal."],
+      ["Nimmt die Zahlenspanne mit dem Alter ab?", "Ein wenig. In einer Studie mit 362 Italienern zwischen 20 und 90 Jahren hatten Ältere niedrigere Werte. In der Tabelle oben ist der Unterschied zwischen den Gruppen klein."],
+      ["Warum ist rückwärts schwerer?", "Sie tun zwei Dinge gleichzeitig: die Ziffern behalten und ihre Reihenfolge ändern."],
+      ["Erkennt der Test Gedächtnisprobleme?", "Nein. Er dient der Neugier und der Übung. Wenn Ihr Gedächtnis Ihnen Sorgen macht, sprechen Sie mit Ihrem Arzt."],
+    ],
+  },
+  swap: {
+    slug: "multitasking-test",
+    name: "Multitasking-Test",
+    blurb: "Messen Sie, wie viele Millisekunden Sie jeder Aufgabenwechsel kostet.",
+    title: "Multitasking-Test: Was kostet Sie ein Aufgabenwechsel?",
+    description: "Kostenloser Multitasking-Test: Eine Minute zeigt, wie viel Zeit Sie bei jedem Aufgabenwechsel verlieren und warum Multitasking nur schnell wirkt.",
+    h1: "Multitasking-Test: Was kostet Sie ein Aufgabenwechsel?",
+    lead: "Jeder Aufgabenwechsel kostet Zeit, selbst wenn beide Aufgaben ganz einfach sind. Dieser **Test von einer Minute** misst Ihre persönlichen Wechselkosten in Millisekunden.",
+    tool: {
+      intro: "Das Zeichen über der Figur sagt, worauf Sie achten: 🎨 heißt Farbe, ●■ heißt Form. Linke Taste: Blau oder Kreis. Rechte Taste: Orange oder Quadrat.",
+      start: "Start",
+      again: "Noch einmal",
+      repeat: "Gleiche Aufgabe",
+      switch: "Nach einem Wechsel",
+      cost: "Ihre Wechselkosten",
+      errors: "Fehler",
+    },
+    takeaways: [
+      "**Wechselkosten** sind der Unterschied zwischen Antworten nach einem Wechsel und Antworten bei gleicher Aufgabe.",
+      "Fast jeder hat sie. Vorbereitung macht sie kleiner, aber nicht null.",
+      "Was wir Multitasking nennen, ist meist schnelles Hin- und Herwechseln, und jeder Wechsel kostet.",
+    ],
+    measures: {
+      h2: "Was der Multitasking-Test misst",
+      p: "Es gibt zwei Regeln: nach Farbe oder nach Form sortieren. Mal bleibt die Regel gleich, mal wechselt sie ohne Vorwarnung. Der Test vergleicht Ihr Tempo in beiden Fällen.",
+      items: [
+        "**Gleiche Aufgabe:** Die Regel ist noch im Kopf, Sie antworten schneller.",
+        "**Nach einem Wechsel:** Sie müssen die alte Regel loslassen und die neue abrufen.",
+        "**Fehler** zählen auch: Direkt nach einem Wechsel passieren mehr davon.",
+      ],
+    },
+    multi: {
+      h2: "Warum Multitasking langsamer macht",
+      p: "Psychologen untersuchen das seit Jahrzehnten mit ebenso einfachen Aufgaben. Die Antwort direkt nach einem Wechsel ist langsamer und ungenauer. Selbst wer den Wechsel kennt und sich vorbereiten kann, behält einen Teil des Verlusts.",
+      myth: "Manche Menschen können wirklich zwei anspruchsvolle Dinge gleichzeitig tun.",
+      fact: "Gehen und Reden klappt zusammen, weil Gehen kaum Aufmerksamkeit braucht. Zwei Aufgaben, die Denken verlangen, etwa eine E-Mail schreiben und im Meeting zuhören, wechseln sich ab.",
+    },
+    media: {
+      h2: "Schadet ständiges Medien-Multitasking der Aufmerksamkeit?",
+      p: "2009 fanden Forscher der Universität Stanford: Wer oft mehrere Medien zugleich nutzt, schneidet in einem Wechseltest schlechter ab. Spätere Studien waren weniger eindeutig. Eine Übersicht von 2017 über alle veröffentlichten Daten fand nur einen schwachen Zusammenhang mit Ablenkbarkeit. Dass Bildschirme die Aufmerksamkeit zerstören, lässt sich also nicht sagen.",
+    },
+    less: {
+      h2: "Weniger wechseln, weniger verlieren",
+      steps: [
+        ["Ähnliches bündeln", "Beantworten Sie alle Nachrichten in einem Rutsch statt zehnmal am Tag."],
+        ["Einen kleinen Schritt abschließen", "Hören Sie an einer klaren Stelle auf, nicht mitten im Satz."],
+        ["Eine Notiz hinterlassen", "Eine Zeile zum nächsten Schritt erleichtert die Rückkehr."],
+        ["Benachrichtigungen ausschalten", "Jede davon ist eine Einladung zum Wechseln."],
+      ],
+    },
+    faq: [
+      ["Was ist ein gutes Ergebnis?", "Je kleiner der Unterschied zwischen beiden Zeiten, desto besser. Für diese Kurzversion gibt es keine feste Norm. Vergleichen Sie mit Ihren früheren Ergebnissen."],
+      ["Was bedeuten negative Wechselkosten?", "Das kommt in einem kurzen Test zufällig vor. Machen Sie ihn noch zwei- oder dreimal."],
+      ["Was ist ein Beispiel für einen Aufgabenwechsel?", "Sie schreiben einen Bericht, eine Nachricht kommt, Sie antworten und kehren zum Bericht zurück. Das sind zwei Wechsel."],
+      ["Kann man Multitasking trainieren?", "In diesem Test ja: Mit Übung antworten Sie schneller. Dass sich das auf die Arbeit überträgt, ist kaum belegt. Seltener zu wechseln hilft mehr."],
+    ],
+  },
+};

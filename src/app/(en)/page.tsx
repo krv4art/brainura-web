@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { LandingView } from "@/components/landing";
+import { HomeBlog } from "@/components/seo/home-blog";
 import { LANDING } from "@/content/landing";
 import { homeVersions } from "@/content/registry";
 import { alternatesFor } from "@/lib/i18n";
@@ -14,5 +15,10 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
-  return <LandingView lang="en" />;
+  return (
+    <>
+      <LandingView lang="en" />
+      <HomeBlog lang="en" />
+    </>
+  );
 }

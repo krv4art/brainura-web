@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const ET: Batch2 = {
+  read: {
+    slug: "kui-kaua-votab-100-lk-lugemine",
+    name: "Kui kaua võtab 100 lk lugemine",
+    blurb: "Kalkulaator sinu tempo järgi ja tabel 10 leheküljest 500 leheküljeni.",
+    title: "Kui kaua võtab 100 lehekülje lugemine? Kalkulaator",
+    description: "Enamik inimesi loeb 100 lehekülge kahe-kolme tunniga. Mõõda ühe oma raamatu lehekülje aega ja kalkulaator arvutab aja 10–500 lehekülje jaoks.",
+    h1: "Kui kaua võtab 100 lehekülje lugemine?",
+    lead: "Enamik inimesi loeb romaanist 100 lehekülge **kahe-kolme tunniga**, seega kulub leheküljele minut või kaks. Õpik võib võtta viis tundi või rohkem. Mõõda allpool ühe oma raamatu lehekülje aega ja saad teada oma tulemuse.",
+    calc: { pages: "Lehekülgi", perPage: "Aeg lehekülje kohta", measure: "Mõõda ühte lehekülge", stop: "Stopp", total: "Sul kulub" },
+    takeaways: [
+      "Kerget romaani loetakse tempoga **1–1,5 minutit lehekülje kohta**, nii et 100 lehekülge võtab umbes kaks tundi.",
+      "Erialane tekst või õpik nõuab kaks-kolm korda rohkem aega.",
+      "Kõige täpsem on mõõta oma raamatuga: kiri ja formaat muudavad aega rohkem, kui arvata võiks.",
+    ],
+    table: {
+      h2: "10, 50, 100, 300 ja 500 lehekülje lugemisaeg",
+      p: "Otsi ülemisest reast oma tempo. Minut lehekülje kohta on kerge proosa kiire lugemine, kaks minutit rahulik tempo ja kolm on õppimisel tavaline.",
+      pages: "Lehekülgi",
+      perPage: "Lugemisaeg eri tempo juures lehekülje kohta",
+      note: "Ainult lugemisaeg, ilma pausideta.",
+    },
+    own: {
+      h2: "Kuidas leida oma lugemistempo",
+      steps: [
+        ["Võta raamat, mida praegu loed", "Formaat, kiri ja teema mõjutavad tulemust kõige rohkem."],
+        ["Mõõda ühe terve lehekülje aega", "Vajuta kalkulaatori nuppu, loe nagu tavaliselt ja vajuta „Stopp“. Piltidega leheküljed ja pooltühjad peatükilõpud ei lähe arvesse."],
+        ["Korda veel kahe leheküljega", "Võta keskmine väärtus. Üks lehekülg võib olla ebatavaliselt kerge või raske."],
+      ],
+      tip: "Loe mõtte pärast, mitte kella vastu. Kui sa ei suuda lehekülge ühe lausega kokku võtta, siis see aeg ei loe.",
+    },
+    slow: {
+      h2: "Miks mõni lehekülg võtab kauem",
+      items: [
+        "**Võõras teema.** Uued mõisted sunnivad peatuma ja tagasi minema.",
+        "**Tihe küljendus.** Peene kirjaga leheküljel võib olla kaks korda rohkem sõnu.",
+        "**Eesmärk.** Eksamiks loetakse aeglasemalt kui lõbu pärast ja nii peabki olema.",
+        "**Segamine.** Pärast iga pilku telefonile loed paar rida uuesti.",
+      ],
+    },
+    day: {
+      h2: "Kas 100 lehekülge päevas on võimalik?",
+      p: "Jah, kui sul on kaks-kolm vaba tundi. Osade kaupa on lihtsam kui ühe korraga:",
+      items: [
+        "25 lehekülge hommikul, 25 lõuna ajal ja 50 õhtul;",
+        "100 leheküljega päevas saab 300-leheküljeline romaan läbi kolme päevaga;",
+        "juba 20 minutit päevas annab 10–15 lehekülge ehk 300-leheküljelise raamatu kolme-nelja nädalaga.",
+      ],
+    },
+    faq: [
+      ["Kas 100 lehekülge saab lugeda tunniga?", "See teeb 36 sekundit lehekülje kohta, peaaegu kaks korda kiiremini kui tavaliselt. Kerge ja tuttava teksti saab nii üle vaadata, kuid arusaamine kannatab. Seda näitavad kiirlugemise uuringud."],
+      ["Kui kaua võtab 300 lehekülje lugemine?", "Viis tundi, kui leheküljele kulub minut, ja kümme tundi, kui kaks minutit. Tavalise romaani jaoks arvesta kuue kuni kaheksa tunniga."],
+      ["Mitu lehekülge jõuab lugeda 30 minutiga?", "Tavaliselt 15–30 lehekülge romaani või umbes 10 lehekülge õpikut."],
+      ["Kas 100 lehekülge päevas on palju?", "See on nõudlik tempo: iga päev kaks-kolm tundi lugemist. Harjumusena on 10–20 lehekülge päevas palju lihtsam hoida."],
+    ],
+  },
+  react: {
+    slug: "reaktsiooniaeg-vanuse-jargi",
+    name: "Reaktsiooniaeg vanuse järgi",
+    blurb: "Keskmine reaktsiooniaeg vanuses 18–65 ühes tabelis koos testiga võrdluseks.",
+    title: "Keskmine reaktsiooniaeg vanuse järgi: tabel ja test",
+    description: "Keskmine reaktsiooniaeg vanuse järgi: 218 ms vanuses 18–24 ja 239 ms vanuses 59–65. Tabel, test ja selgitus, miks kodus tuleb tulemus suurem.",
+    h1: "Keskmine reaktsiooniaeg vanuse järgi",
+    lead: "1469 inimesega uuringus oli keskmine reaktsiooniaeg **vanuses 18–24 218 ms ja vanuses 59–65 239 ms**. See on vaid pool millisekundit aastas. Tee test ja otsi tabelist oma vanus.",
+    takeaways: [
+      "Noorima ja vanima rühma vahe on ainult **21 ms**, palju väiksem, kui enamik arvab.",
+      "Veebitestid näitavad suuremaid numbreid kui labor, sest ekraan, hiir ja brauser lisavad oma viivituse.",
+      "Kaks üheealist erinevad teineteisest sageli rohkem kui kaks kõrvuti vanuserühma.",
+    ],
+    table: {
+      h2: "Tabel: reaktsiooniaeg vanuse järgi",
+      p: "Ülesanne oli lihtne: vajutada nuppu kohe, kui ekraanile ilmub märklaud. Tabelis on rühmade keskmised.",
+      age: "Vanus",
+      time: "Keskmine reaktsiooniaeg",
+      note: "Woods jt, 2015: 1469 inimest, laboriseadmed. Rühma sees on tavaline 20–28 ms kõikumine kummaski suunas.",
+    },
+    why: {
+      h2: "Miks on sinu tulemus veebis suurem",
+      p: "Laboris mõõdetakse seadmete viivitust ja hoitakse see võimalikult väike. Kodus joonistab ekraan pildi veidi hiljem ning hiir või puuteekraan ei teata vajutusest kohe. Seepärast on 250–350 ms brauseris tavaline tulemus, mitte halb märk.",
+      tip: "Võrdle ennast oma varasemate tulemustega samal seadmel, mitte tabeliga millisekundi täpsusega.",
+    },
+    slows: {
+      h2: "Mis vanusega tegelikult aeglustub",
+      p: "Teadlased jagasid reaktsiooni kaheks: märguande märkamine ja sõrme liigutamine. Tulemus on üllatav.",
+      items: [
+        "**Märguande märkamine** võttis umbes 131 ms ega muutunud vanusega.",
+        "**Liigutus ise** muutus aeglasemaks ja seletab suurema osa vahest.",
+        "**Valimine** mitme vastuse vahel aeglustub kogu täiskasvanuea, lihtne reaktsioon püsib aga umbes 50. eluaastani peaaegu sama. Seda näitas 7130 täiskasvanu uuring Ühendkuningriigis.",
+      ],
+    },
+    fair: {
+      h2: "Kuidas reaktsiooniaega ausalt mõõta",
+      steps: [
+        ["Kasuta sama seadet", "Telefon ja arvuti annavad samale inimesele erinevad numbrid."],
+        ["Tee soojendust", "Ära arvesta esimest ringi."],
+        ["Vaata keskmist", "Üks õnnelik vajutus ei ütle palju. Korda testi eri päevadel."],
+      ],
+    },
+    faq: [
+      ["Kas 250 ms on halb reaktsiooniaeg?", "Ei. Veebitesti kohta on see hea tulemus: osa ajast tuleb ekraanist ja hiirest."],
+      ["Mis vanuses on reaktsioon kõige kiirem?", "Selles uuringus oli kiireim noorim rühm, 18–24-aastased: 218 ms. Järgmine rühm jäi maha vaid 3 ms."],
+      ["Milline on 70-aastase reaktsiooniaeg?", "Tabel lõpeb 65. eluaastaga, seega täpset arvu me ei anna. Teised uuringud näitavad, et pärast 50. eluaastat aeglustub reaktsioon märgatavamalt ja inimesed erinevad üksteisest rohkem."],
+      ["Kas reaktsiooniaega saab parandada?", "Testis, mida harjutad, muutud kiiremaks. Aitavad ka hea uni ja vähem segajaid. Pole tõestatud, et selline harjutamine kiirendaks kõike muud."],
+    ],
+  },
+  digit: {
+    slug: "numbrimalu-test",
+    name: "Numbrimälu test",
+    blurb: "Mitu numbrit püsib sul peas, õigetpidi ja tagurpidi?",
+    title: "Numbrimälu test veebis: õigetpidi ja tagurpidi",
+    description: "Tasuta numbrimälu test (digit span): korda numbreid õigetpidi ja tagurpidi. Vaata keskmisi vanuse järgi ja seda, milline tulemus on hea.",
+    h1: "Numbrimälu test: õigetpidi ja tagurpidi",
+    lead: "Numbrid ilmuvad ükshaaval, sina kordad rida ja iga kord läheb see pikemaks. Enamik täiskasvanuid peab meeles **5–7 numbrit õigetpidi** ja **3–5 tagurpidi**. Vali režiim ja saa teada oma mälumaht.",
+    takeaways: [
+      "**Õigetpidi** näitab, kui palju suudad mõne sekundi meeles hoida.",
+      "**Tagurpidi** on tulemus tavaliselt numbri või kahe võrra lühem, sest rida tuleb ka ümber pöörata.",
+      "Uni, müra ja testi reeglid muudavad tulemust. Hinda alles mitme katse järel.",
+    ],
+    how: {
+      h2: "Kuidas numbrimälu testi teha",
+      steps: [
+        ["Vali järjekord", "Alusta õigetpidi, see on lihtsam."],
+        ["Kõigepealt vaata, siis sisesta", "Ära kirjuta midagi üles ega ütle numbreid valjusti."],
+        ["Jätka kahe järjestikuse veani", "Sinu tulemus on pikim õigesti korratud rida."],
+      ],
+    },
+    norm: {
+      h2: "Mitu numbrit jääb inimesele keskmiselt meelde, vanuse järgi",
+      p: "Tabel näitab pikimat rida, mida ühe uuringu täiskasvanud keskmiselt kordasid.",
+      age: "Vanus",
+      forward: "Õigetpidi",
+      backward: "Tagurpidi",
+      note: "Zimmermann jt, 2015: 84 täiskasvanut Brasiilias, vähemalt 9 aastat haridust. Valim on väike, võta seda kui pidepunkti. Testide reeglid erinevad, seepärast erinevad ka tulemused.",
+    },
+    diff: {
+      h2: "Õigetpidi ja tagurpidi: milles on vahe",
+      forward: ["Õigetpidi: hoia meeles", "Säilitad numbrid selles järjekorras, nagu neid nägid. See on lühimälu."],
+      backward: ["Tagurpidi: hoia meeles ja järjesta ümber", "Hoiad rida meeles ja pöörad selle samal ajal ümber. See on töömälu, sama mida vajad peastarvutamisel."],
+    },
+    longer: {
+      h2: "Kuidas jätta meelde rohkem numbreid",
+      items: [
+        "**Rühmita.** 4 7 1 9 on lihtsam kujul 47 ja 19.",
+        "**Otsi tähendust.** Aastaarv, majanumber, hind.",
+        "**Korda rütmis**, omaette, kuni on aeg vastata.",
+      ],
+      p: "Kuulsas katses jõudis üks üliõpilane pärast enam kui 230 tundi harjutamist 7 numbrilt 79 numbrini. Ta õppis muutma numbreid tähenduslikeks rühmadeks. See on oskus numbritega, mitte parem mälu kõige jaoks.",
+    },
+    faq: [
+      ["Milline tulemus on hea?", "Seitse numbrit õigetpidi ja viis tagurpidi on üle tabelis oleva uuringu keskmise. Kuus ja neli on täiesti tavalised."],
+      ["Kas numbrimälu halveneb vanusega?", "Veidi. Uuringus 362 itaallasega vanuses 20–90 olid vanemate tulemused madalamad. Ülal olevas tabelis on rühmade vahe väike."],
+      ["Miks on tagurpidi raskem?", "Teed kaht asja korraga: hoiad numbreid meeles ja muudad nende järjekorda."],
+      ["Kas test avastab mäluprobleeme?", "Ei. See on mõeldud enda tundmaõppimiseks ja harjutamiseks. Kui su mälu teeb sulle muret, räägi arstiga."],
+    ],
+  },
+  swap: {
+    slug: "multitaskingu-test",
+    name: "Multitaskingu test",
+    blurb: "Mõõda, mitu millisekundit kaotad igal ülesande vahetamisel.",
+    title: "Multitaskingu test: mida ülesande vahetamine maksab?",
+    description: "Tasuta multitaskingu test: näed minutiga, kui palju aega kaotad igal ülesande vahetamisel ja miks mitme asja korraga tegemine ainult tundub kiire.",
+    h1: "Multitaskingu test: mida ülesande vahetamine sulle maksab?",
+    lead: "Iga vahetus võtab aega, isegi kui mõlemad ülesanded on väga lihtsad. See **ühe minuti test** mõõdab sinu vahetuse hinda millisekundites.",
+    tool: {
+      intro: "Kujundi kohal olev märk ütleb, mida vaadata: 🎨 on värv, ●■ on kuju. Vasak nupp: sinine või ring. Parem nupp: oranž või ruut.",
+      start: "Alusta",
+      again: "Uuesti",
+      repeat: "Sama ülesanne",
+      switch: "Pärast vahetust",
+      cost: "Sinu vahetuse hind",
+      errors: "Vead",
+    },
+    takeaways: [
+      "**Vahetuse hind** on vahe nende vastuste vahel, mis tulevad pärast ülesande vahetamist, ja nende vahel, kui ülesanne jääb samaks.",
+      "See on peaaegu kõigil. Ettevalmistus vähendab seda, aga ei kaota.",
+      "See, mida nimetame multitaskinguks, on enamasti kiire edasi-tagasi hüppamine ja iga hüpe maksab.",
+    ],
+    measures: {
+      h2: "Mida multitaskingu test mõõdab",
+      p: "Reegleid on kaks: sorteeri värvi või kuju järgi. Mõnikord reegel kordub, mõnikord muutub see hoiatamata. Test võrdleb su kiirust neis kahes olukorras.",
+      items: [
+        "**Sama ülesanne:** reegel on juba peas ja vastad kiiremini.",
+        "**Pärast vahetust:** vana reegel tuleb kõrvale jätta ja uus meelde tuletada.",
+        "**Vead** loevad ka: kohe pärast vahetust on neid rohkem.",
+      ],
+    },
+    multi: {
+      h2: "Miks multitasking sind aeglustab",
+      p: "Psühholoogid on seda uurinud aastakümneid sama lihtsate ülesannetega. Vastus kohe pärast vahetust on aeglasem ja vähem täpne. Isegi kui vahetusest ette teada ja jõuad valmistuda, jääb osa kaost alles.",
+      myth: "Mõned inimesed suudavad tõesti teha kaht rasket asja korraga.",
+      fact: "Kõndida ja rääkida saab korraga, sest kõndimine ei nõua peaaegu üldse tähelepanu. Kaks ülesannet, kus tuleb mõelda, näiteks kirja kirjutamine ja koosolekul kuulamine, käivad vaheldumisi.",
+    },
+    media: {
+      h2: "Kas mitu ekraani korraga kahjustab tähelepanu?",
+      p: "2009. aastal nägid Stanfordi teadlased, et inimesed, kes kasutavad sageli mitut meediat korraga, said ülesande vahetamise testis kehvema tulemuse. Hilisemad uuringud pole olnud nii selged. 2017. aasta ülevaade kõigist avaldatud andmetest leidis vaid nõrga seose hajevil olekuga. Seega on vara öelda, et ekraanid hävitavad tähelepanu.",
+    },
+    less: {
+      h2: "Kuidas harvem vahetada ja vähem kaotada",
+      steps: [
+        ["Koonda sarnased asjad", "Vasta kõigile sõnumitele korraga, mitte kümme korda päevas."],
+        ["Vii väike samm lõpuni", "Peatu selges kohas, mitte keset lauset."],
+        ["Jäta endale märge", "Üks rida järgmise sammu kohta teeb naasmise lihtsamaks."],
+        ["Lülita teavitused välja", "Iga teavitus kutsub sind ülesannet vahetama."],
+      ],
+    },
+    faq: [
+      ["Milline tulemus on hea?", "Mida väiksem on kahe aja vahe, seda parem. Selle lühikese versiooni jaoks pole kindlat normi, seega võrdle oma varasemate tulemustega."],
+      ["Mis siis, kui vahetuse hind on negatiivne?", "Lühikeses testis võib see juhuslikult juhtuda. Tee seda veel kaks-kolm korda."],
+      ["Mis on ülesande vahetamise näide?", "Kirjutad aruannet, tuleb sõnum, vastad ja pöördud aruande juurde tagasi. Need on kaks vahetust."],
+      ["Kas multitaskingut saab harjutada?", "Selles testis küll: harjutades vastad kiiremini. On vähe tõendeid, et see kandub üle töösse, nii et rohkem aitab harvem vahetamine."],
+    ],
+  },
+};

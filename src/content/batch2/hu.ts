@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const HU: Batch2 = {
+  read: {
+    slug: "mennyi-ido-elolvasni-100-oldalt",
+    name: "Mennyi idő 100 oldal",
+    blurb: "Kalkulátor a saját tempójához és táblázat 10-től 500 oldalig.",
+    title: "Mennyi idő elolvasni 100 oldalt? Kalkulátor",
+    description: "100 oldalt a legtöbben két-három óra alatt olvasnak el. Mérjen le egy oldalt a saját könyvéből, és a kalkulátor kiszámolja az időt 10–500 oldalra.",
+    h1: "Mennyi idő elolvasni 100 oldalt?",
+    lead: "Egy regény 100 oldalát a legtöbben **két-három óra** alatt olvassák el, vagyis egy oldalra egy-két perc jut. Egy tankönyvnél ez öt óra vagy több is lehet. Mérjen le alább egy oldalt a saját könyvéből, és megtudja a saját idejét.",
+    calc: { pages: "Oldalak száma", perPage: "Idő oldalanként", measure: "Egy oldal lemérése", stop: "Állj", total: "Ennyi idő kell" },
+    takeaways: [
+      "Egy könnyű regény **oldalanként 1–1,5 perc**, így 100 oldal nagyjából két óra.",
+      "Szakszöveghez vagy tankönyvhöz kétszer-háromszor ennyi idő kell.",
+      "A legpontosabb a saját könyvén mérni: a betűméret és a formátum többet számít, mint gondolnánk.",
+    ],
+    table: {
+      h2: "10, 50, 100, 300 és 500 oldal olvasási ideje",
+      p: "Keresse meg a tempóját a felső sorban. Az oldalankénti egy perc könnyű próza gyors olvasása, a két perc nyugodt tempó, a három perc tanulásnál megszokott.",
+      pages: "Oldal",
+      perPage: "Olvasási idő az oldalankénti tempó szerint",
+      note: "Tiszta olvasási idő, szünetek nélkül.",
+    },
+    own: {
+      h2: "Hogyan mérje le a saját olvasási tempóját?",
+      steps: [
+        ["Vegye elő a könyvet, amelyet éppen olvas", "A formátum, a betűtípus és a téma változtat a legtöbbet az eredményen."],
+        ["Mérjen le egy teljes oldalt", "Nyomja meg a gombot a kalkulátorban, olvasson a megszokott módon, majd nyomja meg az „Állj” gombot. A képes oldalak és a félig üres fejezetvégek nem számítanak."],
+        ["Ismételje meg még két oldallal", "A középső értéket vegye. Egyetlen oldal lehet szokatlanul könnyű vagy nehéz."],
+      ],
+      tip: "A megértésért olvasson, ne az óra ellen. Ha egy mondatban nem tudja összefoglalni az oldalt, a mérés nem érvényes.",
+    },
+    slow: {
+      h2: "Miért tart tovább egyik oldal, mint a másik?",
+      items: [
+        "**Ismeretlen téma.** Az új fogalmaknál megállunk és visszalapozunk.",
+        "**Sűrű szedés.** Egy apró betűs oldalon kétszer annyi szó is lehet.",
+        "**Cél.** Vizsgára lassabban olvasunk, mint kedvtelésből, és ez így van rendjén.",
+        "**Megszakítás.** Minden telefonra pillantás után újraolvasunk pár sort.",
+      ],
+    },
+    day: {
+      h2: "El lehet olvasni napi 100 oldalt?",
+      p: "Igen, ha van két-három szabad órája. Részletekben könnyebb, mint egy ültő helyben:",
+      items: [
+        "25 oldal reggel, 25 délben és 50 este;",
+        "napi 100 oldallal egy 300 oldalas regény három nap alatt elfogy;",
+        "már napi 20 perc is 10–15 oldal, vagyis egy 300 oldalas könyv három-négy hét alatt.",
+      ],
+    },
+    faq: [
+      ["El lehet olvasni 100 oldalt egy óra alatt?", "Ez oldalanként 36 másodperc, csaknem kétszer gyorsabb a szokásosnál. Egy könnyű, ismerős szöveget így át lehet futni, de a megértés romlik. Ezt mutatják a gyorsolvasásról szóló kutatások."],
+      ["Mennyi idő elolvasni 300 oldalt?", "Oldalanként egy perccel öt óra, két perccel tíz óra. Egy átlagos regényre hat-nyolc órát számoljon."],
+      ["Hány oldalt lehet elolvasni 30 perc alatt?", "Regényből általában 15–30 oldalt, tankönyvből körülbelül 10-et."],
+      ["Sok a napi 100 oldal?", "Megerőltető tempó: minden nap két-három óra olvasás. Szokásnak napi 10–20 oldalt sokkal könnyebb tartani."],
+    ],
+  },
+  react: {
+    slug: "reakcioido-eletkor-szerint",
+    name: "Reakcióidő életkor szerint",
+    blurb: "Az átlagos reakcióidő 18 és 65 év között egy táblázatban, összehasonlító teszttel.",
+    title: "Átlagos reakcióidő életkor szerint: táblázat és teszt",
+    description: "Átlagos reakcióidő életkor szerint: 18–24 évesen 218 ms, 59–65 évesen 239 ms. Táblázat, online teszt, és hogy otthon miért jön ki több.",
+    h1: "Átlagos reakcióidő életkor szerint",
+    lead: "Egy 1469 fős vizsgálatban az átlagos reakcióidő **18–24 évesen 218 ms, 59–65 évesen 239 ms** volt. Ez évente csupán fél ezredmásodperc. Végezze el a tesztet, és keresse meg az életkorát a táblázatban.",
+    takeaways: [
+      "A legfiatalabb és a legidősebb csoport között csak **21 ms** a különbség, jóval kevesebb, mint amire a legtöbben számítanak.",
+      "Az online teszt nagyobb számot ad, mint a labor, mert a képernyő, az egér és a böngésző is hozzáteszi a maga késését.",
+      "Két azonos korú ember gyakran jobban eltér egymástól, mint két szomszédos korcsoport.",
+    ],
+    table: {
+      h2: "Táblázat: reakcióidő életkor szerint",
+      p: "A feladat egyszerű volt: gombot nyomni, amint a képernyőn megjelenik egy céltábla. A táblázatban a csoportok átlaga látható.",
+      age: "Életkor",
+      time: "Átlagos reakcióidő",
+      note: "Woods és mtsai, 2015: 1469 fő, laboratóriumi eszközök. Egy csoporton belül 20–28 ms eltérés fölfelé vagy lefelé megszokott.",
+    },
+    why: {
+      h2: "Miért magasabb az online eredmény?",
+      p: "A laborban megmérik az eszközök késését, és a lehető legkisebbre szorítják. Otthon a monitor kissé később rajzolja ki a képet, az egér vagy az érintőképernyő pedig nem azonnal jelzi a gombnyomást. Ezért a böngészőben 250–350 ms teljesen megszokott, és nem rossz jel.",
+      tip: "A saját korábbi eredményeihez hasonlítsa magát ugyanazon az eszközön, ne ezredmásodpercre a táblázathoz.",
+    },
+    slows: {
+      h2: "Mi lassul valójában az életkorral?",
+      p: "A kutatók két részre bontották a reakciót: a jel észrevételére és az ujj mozdítására. Az eredmény meglepő.",
+      items: [
+        "**A jel észrevétele** nagyjából 131 ms volt, és az életkorral nem változott.",
+        "**Maga a mozdulat** lassult, és ez magyarázza a különbség nagy részét.",
+        "**A választás** több lehetőség közül az egész felnőttkorban lassul, az egyszerű reakció viszont körülbelül 50 éves korig alig változik. Ezt egy 7130 felnőtt részvételével készült brit felmérés mutatta ki.",
+      ],
+    },
+    fair: {
+      h2: "Hogyan mérje meg helyesen a reakcióidejét?",
+      steps: [
+        ["Mindig ugyanazt az eszközt használja", "A telefon és a számítógép ugyanannál az embernél is más számot ad."],
+        ["Melegítsen be", "Az első kört ne számítsa bele."],
+        ["Az átlagot nézze", "Egyetlen szerencsés kattintás keveset mond. Ismételje meg a tesztet más napokon is."],
+      ],
+    },
+    faq: [
+      ["Rossz reakcióidő a 250 ms?", "Nem. Online teszten ez jó eredmény: az idő egy része a képernyőből és az egérből adódik."],
+      ["Hány évesen a leggyorsabb a reakció?", "Ebben a vizsgálatban a legfiatalabb, 18–24 éves csoport volt a leggyorsabb: 218 ms. A következő csak 3 ms-mal maradt el."],
+      ["Mennyi a reakcióidő 70 évesen?", "A táblázat 65 évnél véget ér, ezért pontos számot nem adunk. Más felmérések szerint 50 fölött a reakció érezhetőbben lassul, és az emberek jobban eltérnek egymástól."],
+      ["Lehet javítani a reakcióidőn?", "A gyakorolt tesztben gyorsabb lesz. A jó alvás és a kevesebb zavaró tényező is segít. Nem bizonyított, hogy az ilyen gyakorlás minden mást is felgyorsít."],
+    ],
+  },
+  digit: {
+    slug: "szammemoria-teszt",
+    name: "Számmemória-teszt",
+    blurb: "Hány számjegyet tud fejben tartani előre és visszafelé?",
+    title: "Számmemória-teszt online: előre és visszafelé",
+    description: "Ingyenes számmemória-teszt (számterjedelem, digit span): ismételje a számjegyeket előre és visszafelé. Átlag életkor szerint, és hogy mi számít jónak.",
+    h1: "Számmemória-teszt: előre és visszafelé",
+    lead: "A számjegyek egyenként jelennek meg, Ön megismétli a sort, és az minden alkalommal hosszabb lesz. A legtöbb felnőtt **előre 5–7**, **visszafelé 3–5 számjegyet** tud megjegyezni. Válasszon módot, és tudja meg az emlékezeti terjedelmét.",
+    takeaways: [
+      "**Előre** az derül ki, mennyit tud néhány másodpercig megtartani.",
+      "**Visszafelé** általában egy-két számjeggyel kevesebb, mert a sort meg is kell fordítani.",
+      "Az alvás, a zaj és a teszt szabályai is befolyásolják az eredményt. Több próbálkozás alapján ítéljen.",
+    ],
+    how: {
+      h2: "Hogyan zajlik a számmemória-teszt?",
+      steps: [
+        ["Válasszon sorrendet", "Kezdje előre, az könnyebb."],
+        ["Előbb nézze, aztán írja", "Ne jegyzeteljen, és ne mondja ki hangosan a számokat."],
+        ["Folytassa két egymás utáni hibáig", "Az eredménye a leghosszabb hibátlanul megismételt sor."],
+      ],
+    },
+    norm: {
+      h2: "Hány számjegyet jegyez meg egy ember átlagosan, életkor szerint?",
+      p: "A táblázat azt mutatja, milyen hosszú volt a leghosszabb sor, amelyet egy vizsgálatban a felnőttek átlagosan megismételtek.",
+      age: "Életkor",
+      forward: "Előre",
+      backward: "Visszafelé",
+      note: "Zimmermann és mtsai, 2015: 84 brazil felnőtt, legalább 9 év iskolával. A minta kicsi, ezért csak támpont. Minden tesztnek más a szabálya, így az eredmények is eltérnek.",
+    },
+    diff: {
+      h2: "Előre és visszafelé: mi a különbség?",
+      forward: ["Előre: megtartani", "A számjegyeket a látott sorrendben őrzi. Ez a rövid távú memória."],
+      backward: ["Visszafelé: megtartani és átrendezni", "Fejben tartja a sort, és közben megfordítja. Ez a munkamemória, ugyanaz, amellyel fejben számol."],
+    },
+    longer: {
+      h2: "Hogyan jegyezhet meg több számjegyet?",
+      items: [
+        "**Csoportosítson.** A 4 7 1 9 könnyebb így: 47 és 19.",
+        "**Keressen jelentést.** Egy évszám, egy házszám, egy ár.",
+        "**Ismételje ritmusban**, magában, amíg válaszolnia nem kell.",
+      ],
+      p: "Egy híres kísérletben egy diák több mint 230 óra gyakorlás után 7 számjegyről 79-ig jutott. Megtanulta értelmes csoportokká alakítani a számokat. Ez a számokhoz kötődő készség, nem pedig általában jobb memória.",
+    },
+    faq: [
+      ["Mi számít jó eredménynek?", "Az előre hét és a visszafelé öt számjegy a táblázatban szereplő vizsgálat átlaga fölött van. A hat és a négy teljesen megszokott."],
+      ["Romlik a számmemória az életkorral?", "Kissé. Egy 362, 20 és 90 év közötti olasszal végzett vizsgálatban az idősebbek eredménye alacsonyabb volt. A fenti táblázatban kicsi a különbség a csoportok között."],
+      ["Miért nehezebb visszafelé?", "Két dolgot csinál egyszerre: megtartja a számjegyeket, és megváltoztatja a sorrendjüket."],
+      ["Kimutatja a teszt a memóriazavart?", "Nem. Önismeretre és gyakorlásra való. Ha aggódik a memóriája miatt, beszéljen orvossal."],
+    ],
+  },
+  swap: {
+    slug: "multitasking-teszt",
+    name: "Multitasking teszt",
+    blurb: "Mérje meg, hány ezredmásodpercet veszít minden feladatváltáskor.",
+    title: "Multitasking teszt: mennyibe kerül a feladatváltás?",
+    description: "Ingyenes multitasking teszt: egy perc alatt kiderül, mennyi időt veszít minden feladatváltáskor, és miért csak látszólag gyors a multitasking.",
+    h1: "Multitasking teszt: mennyibe kerül Önnek a feladatváltás?",
+    lead: "Minden feladatváltás időbe kerül, még akkor is, ha mindkét feladat egészen egyszerű. Ez az **egyperces teszt** ezredmásodpercben méri meg az Ön váltási költségét.",
+    tool: {
+      intro: "Az alakzat fölötti jel mutatja, mire figyeljen: 🎨 a szín, ●■ a forma. Bal gomb: kék vagy kör. Jobb gomb: narancssárga vagy négyzet.",
+      start: "Indítás",
+      again: "Még egyszer",
+      repeat: "Ugyanaz a feladat",
+      switch: "Váltás után",
+      cost: "Az Ön váltási költsége",
+      errors: "Hibák",
+    },
+    takeaways: [
+      "**A váltási költség** a váltás utáni és a változatlan feladatnál adott válaszok ideje közötti különbség.",
+      "Szinte mindenkinél megvan. A felkészülés csökkenti, de nem tünteti el.",
+      "Amit multitaskingnak hívunk, az többnyire gyors ide-oda ugrálás, és minden ugrásnak ára van.",
+    ],
+    measures: {
+      h2: "Mit mér a multitasking teszt?",
+      p: "Két szabály van: szín vagy forma szerint kell válogatni. A szabály néha ismétlődik, néha figyelmeztetés nélkül megváltozik. A teszt a két helyzetben mért sebességét hasonlítja össze.",
+      items: [
+        "**Ugyanaz a feladat:** a szabály már a fejében van, gyorsabban válaszol.",
+        "**Váltás után:** el kell engedni a régi szabályt, és elő kell venni az újat.",
+        "**A hibák** is számítanak: közvetlenül váltás után több van belőlük.",
+      ],
+    },
+    multi: {
+      h2: "Miért lassít a multitasking?",
+      p: "A pszichológusok évtizedek óta vizsgálják ezt ugyanilyen egyszerű feladatokkal. A közvetlenül váltás után adott válasz lassabb és pontatlanabb. A veszteség egy része akkor is megmarad, ha előre tudunk a váltásról, és van időnk felkészülni.",
+      myth: "Vannak, akik tényleg képesek két nehéz dolgot egyszerre csinálni.",
+      fact: "Sétálni és beszélgetni lehet egyszerre, mert a járás alig igényel figyelmet. Két gondolkodást igénylő feladat, például egy e-mail írása és egy értekezlet követése, felváltva zajlik.",
+    },
+    media: {
+      h2: "Árt a figyelemnek, ha egyszerre több képernyőt használunk?",
+      p: "2009-ben a Stanford kutatói azt találták, hogy akik gyakran használnak egyszerre több médiumot, rosszabbul teljesítettek egy feladatváltó teszten. A későbbi vizsgálatok már nem voltak ilyen egyértelműek. Egy 2017-es összegzés az összes közzétett adat alapján csak gyenge kapcsolatot talált az elterelhetőséggel. Korai tehát azt állítani, hogy a képernyők tönkreteszik a figyelmet.",
+    },
+    less: {
+      h2: "Hogyan váltson ritkábban, és veszítsen kevesebbet?",
+      steps: [
+        ["Vonja össze a hasonló dolgokat", "Válaszoljon minden üzenetre egyszerre, ne naponta tízszer."],
+        ["Fejezzen be egy kis lépést", "Egyértelmű ponton álljon meg, ne a mondat közepén."],
+        ["Hagyjon magának jegyzetet", "Egyetlen sor a következő lépésről megkönnyíti a visszatérést."],
+        ["Némítsa el az értesítéseket", "Mindegyik feladatváltásra hívja."],
+      ],
+    },
+    faq: [
+      ["Mi számít jó eredménynek?", "Minél kisebb a két idő közötti különbség, annál jobb. Ehhez a rövid változathoz nincs rögzített norma, ezért a saját korábbi eredményeihez hasonlítson."],
+      ["Mi van, ha a váltási költség negatív?", "Rövid tesztben ez véletlenül is előfordulhat. Végezze el még kétszer-háromszor."],
+      ["Mi a példa a feladatváltásra?", "Jelentést ír, üzenet érkezik, válaszol rá, majd visszatér a jelentéshez. Ez két váltás."],
+      ["Fejleszthető a multitasking?", "Ebben a tesztben igen: gyakorlással gyorsabban válaszol. Kevés bizonyíték van rá, hogy ez a munkában is érvényesül, ezért többet segít, ha ritkábban vált."],
+    ],
+  },
+};

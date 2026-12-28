@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const PL: Batch2 = {
+  read: {
+    slug: "ile-czasu-zajmuje-przeczytanie-100-stron",
+    name: "Ile czyta się 100 stron",
+    blurb: "Kalkulator dla twojego tempa i tabela od 10 do 500 stron.",
+    title: "Ile czasu zajmuje przeczytanie 100 stron? Kalkulator",
+    description: "Przeczytanie 100 stron zajmuje zwykle dwie do trzech godzin. Zmierz jedną stronę swojej książki, a kalkulator poda czas dla 10–500 stron.",
+    h1: "Ile czasu zajmuje przeczytanie 100 stron?",
+    lead: "Większość osób czyta 100 stron powieści w **dwie do trzech godzin**, czyli minutę lub dwie na stronę. Podręcznik może zająć pięć godzin i więcej. Zmierz poniżej jedną stronę swojej książki i poznaj własny czas.",
+    calc: { pages: "Liczba stron", perPage: "Czas na stronę", measure: "Zmierz jedną stronę", stop: "Stop", total: "Potrzebujesz" },
+    takeaways: [
+      "Lekką powieść czyta się w tempie **1–1,5 minuty na stronę**, więc 100 stron zajmuje około dwóch godzin.",
+      "Tekst naukowy lub podręcznik wymaga dwa, trzy razy więcej czasu.",
+      "Najdokładniej policzysz na własnej książce: czcionka i format zmieniają czas bardziej, niż się wydaje.",
+    ],
+    table: {
+      h2: "Czas czytania 10, 50, 100, 300 i 500 stron",
+      p: "Znajdź swoje tempo w górnym wierszu. Minuta na stronę to szybkie czytanie lekkiej prozy, dwie minuty to tempo spokojne, trzy są typowe przy nauce.",
+      pages: "Strony",
+      perPage: "Czas czytania zależnie od tempa na stronę",
+      note: "Sam czas czytania, bez przerw.",
+    },
+    own: {
+      h2: "Jak sprawdzić własne tempo czytania",
+      steps: [
+        ["Otwórz książkę, którą teraz czytasz", "Format, czcionka i temat najmocniej wpływają na wynik."],
+        ["Zmierz jedną pełną stronę", "Naciśnij przycisk w kalkulatorze, czytaj jak zwykle, naciśnij „Stop”. Strony z ilustracjami i końcówki rozdziałów się nie liczą."],
+        ["Powtórz na dwóch kolejnych stronach", "Weź wynik środkowy. Pojedyncza strona bywa wyjątkowo łatwa albo trudna."],
+      ],
+      tip: "Czytaj dla sensu, nie na wyścigi. Jeśli nie umiesz streścić strony jednym zdaniem, pomiar się nie liczy.",
+    },
+    slow: {
+      h2: "Dlaczego niektóre strony czyta się dłużej",
+      items: [
+        "**Nieznany temat.** Nowe pojęcia każą się zatrzymać i wrócić.",
+        "**Gęsty skład.** Strona drobnym drukiem może mieć dwa razy więcej słów.",
+        "**Cel.** Do egzaminu czyta się wolniej niż dla przyjemności i tak ma być.",
+        "**Rozpraszanie.** Po każdym zerknięciu w telefon czyta się kilka linijek od nowa.",
+      ],
+    },
+    day: {
+      h2: "Czy da się przeczytać 100 stron dziennie?",
+      p: "Tak, jeśli masz dwie, trzy wolne godziny. W częściach jest łatwiej niż za jednym razem:",
+      items: [
+        "25 stron rano, 25 w południe i 50 wieczorem;",
+        "przy 100 stronach dziennie powieść na 300 stron kończy się po trzech dniach;",
+        "nawet 20 minut dziennie daje 10–15 stron, czyli książkę na 300 stron w trzy, cztery tygodnie.",
+      ],
+    },
+    faq: [
+      ["Czy można przeczytać 100 stron w godzinę?", "To 36 sekund na stronę, prawie dwa razy szybciej niż zwykle. Lekki i znany tekst da się tak przejrzeć, ale rozumienie spada. Pokazują to badania nad szybkim czytaniem."],
+      ["Ile zajmuje przeczytanie 300 stron?", "Pięć godzin przy minucie na stronę i dziesięć przy dwóch minutach. Na przeciętną powieść zaplanuj sześć do ośmiu godzin."],
+      ["Ile stron można przeczytać w 30 minut?", "Zwykle 15–30 stron powieści albo około 10 stron podręcznika."],
+      ["Czy 100 stron dziennie to dużo?", "To wymagające tempo: dwie, trzy godziny czytania każdego dnia. Jako nawyk dużo łatwiej utrzymać 10–20 stron dziennie."],
+    ],
+  },
+  react: {
+    slug: "czas-reakcji-a-wiek",
+    name: "Czas reakcji a wiek",
+    blurb: "Średni czas reakcji od 18 do 65 lat w jednej tabeli i test, żeby się porównać.",
+    title: "Średni czas reakcji człowieka a wiek: tabela i test",
+    description: "Średni czas reakcji według wieku: od 218 ms w grupie 18–24 lata do 239 ms w grupie 59–65 lat. Tabela, test online i dlaczego w domu wynik jest wyższy.",
+    h1: "Średni czas reakcji człowieka a wiek",
+    lead: "W badaniu 1469 osób średni czas reakcji wynosił **218 ms w wieku 18–24 lat i 239 ms w wieku 59–65 lat**. To zaledwie pół milisekundy na rok. Zrób test i znajdź swój wiek w tabeli.",
+    takeaways: [
+      "Najmłodszą i najstarszą grupę dzieli tylko **21 ms**, znacznie mniej, niż większość się spodziewa.",
+      "Testy online pokazują więcej niż laboratorium, bo ekran, mysz i przeglądarka dokładają własne opóźnienie.",
+      "Dwie osoby w tym samym wieku często różnią się bardziej niż dwie sąsiednie grupy wiekowe.",
+    ],
+    table: {
+      h2: "Tabela: czas reakcji według wieku",
+      p: "Zadanie było proste: nacisnąć przycisk, gdy tylko na ekranie pojawi się cel. W tabeli są średnie dla grup.",
+      age: "Wiek",
+      time: "Średni czas reakcji",
+      note: "Woods i in., 2015: 1469 osób, sprzęt laboratoryjny. Typowy rozrzut w grupie to 20–28 ms w obie strony.",
+    },
+    why: {
+      h2: "Dlaczego wynik online jest wyższy",
+      p: "W laboratorium opóźnienia sprzętu są zmierzone i ograniczone do minimum. W domu monitor rysuje obraz z poślizgiem, a mysz lub ekran dotykowy nie od razu zgłaszają naciśnięcie. Dlatego 250–350 ms w przeglądarce to zwykły wynik, a nie zły znak.",
+      tip: "Porównuj się z własnymi wcześniejszymi wynikami na tym samym urządzeniu, a nie z tabelą co do milisekundy.",
+    },
+    slows: {
+      h2: "Co naprawdę zwalnia z wiekiem",
+      p: "Badacze podzielili reakcję na dwie części: zauważenie sygnału i ruch palca. Wynik zaskakuje.",
+      items: [
+        "**Zauważenie sygnału** zajmowało około 131 ms i nie zmieniało się z wiekiem.",
+        "**Sam ruch** stawał się wolniejszy i to on odpowiada za większość różnicy.",
+        "**Wybór** spośród kilku odpowiedzi zwalnia przez całe dorosłe życie, a prosta reakcja prawie się nie zmienia mniej więcej do pięćdziesiątki. Wykazało to badanie 7130 dorosłych w Wielkiej Brytanii.",
+      ],
+    },
+    fair: {
+      h2: "Jak rzetelnie zmierzyć czas reakcji",
+      steps: [
+        ["Używaj tego samego urządzenia", "Telefon i komputer dają różne liczby u tej samej osoby."],
+        ["Rozgrzej się", "Nie licz pierwszej serii."],
+        ["Patrz na średnią", "Jedno szczęśliwe kliknięcie niewiele mówi. Powtórz test w różne dni."],
+      ],
+    },
+    faq: [
+      ["Czy 250 ms to słaby czas reakcji?", "Nie. W teście online to dobry wynik: część czasu zabierają ekran i mysz."],
+      ["W jakim wieku reakcja jest najszybsza?", "W tym badaniu najszybsza była najmłodsza grupa, 18–24 lata: 218 ms. Następna była wolniejsza tylko o 3 ms."],
+      ["Jaki jest czas reakcji w wieku 70 lat?", "Tabela kończy się na 65 latach, więc nie podajemy dokładnej liczby. Inne badania pokazują, że po pięćdziesiątce reakcje zwalniają wyraźniej, a ludzie bardziej różnią się między sobą."],
+      ["Czy można poprawić czas reakcji?", "W samym teście z praktyką będziesz szybciej reagować. Pomagają też sen i mniej rozpraszaczy. Nie ma dowodów, że taki trening przyspiesza wszystko inne."],
+    ],
+  },
+  digit: {
+    slug: "test-zapamietywania-cyfr",
+    name: "Test zapamiętywania cyfr",
+    blurb: "Ile cyfr utrzymasz w głowie, wprost i wspak?",
+    title: "Test zapamiętywania cyfr online: wprost i wspak",
+    description: "Darmowy test zapamiętywania cyfr (digit span): powtarzaj cyfry wprost i wspak. Ile cyfr pamięta przeciętny człowiek w różnym wieku i jaki wynik jest dobry.",
+    h1: "Test zapamiętywania cyfr: wprost i wspak",
+    lead: "Cyfry pojawiają się po jednej, powtarzasz ciąg, a za każdym razem jest on dłuższy. Większość dorosłych pamięta **5–7 cyfr wprost** i **3–5 wspak**. Wybierz tryb i poznaj swój zakres pamięci.",
+    takeaways: [
+      "**Cyfry wprost** pokazują, ile utrzymasz w głowie przez kilka sekund.",
+      "**Cyfry wspak** to zwykle o jedną, dwie mniej, bo ciąg trzeba jeszcze odwrócić.",
+      "Sen, hałas i zasady testu zmieniają wynik. Oceniaj po kilku próbach.",
+    ],
+    how: {
+      h2: "Jak zrobić test na cyfry",
+      steps: [
+        ["Wybierz kolejność", "Zacznij wprost, tak jest łatwiej."],
+        ["Najpierw patrz, potem wpisuj", "Niczego nie notuj i nie wymawiaj cyfr na głos."],
+        ["Graj do dwóch błędów z rzędu", "Twój wynik to najdłuższy ciąg powtórzony bezbłędnie."],
+      ],
+    },
+    norm: {
+      h2: "Ile cyfr pamięta przeciętny człowiek, według wieku",
+      p: "Tabela pokazuje najdłuższy ciąg, jaki dorośli powtarzali średnio w jednym z badań.",
+      age: "Wiek",
+      forward: "Wprost",
+      backward: "Wspak",
+      note: "Zimmermann i in., 2015: 84 dorosłych z Brazylii, co najmniej 9 lat nauki. Próba jest mała, więc to tylko punkt odniesienia. Testy mają różne zasady, dlatego wyniki się różnią.",
+    },
+    diff: {
+      h2: "Cyfry wprost i wspak: czym się różnią",
+      forward: ["Wprost: utrzymać", "Przechowujesz cyfry w kolejności, w jakiej je widzisz. To pamięć krótkotrwała."],
+      backward: ["Wspak: utrzymać i przestawić", "Trzymasz ciąg i jednocześnie go odwracasz. To pamięć robocza, ta sama, której używasz, licząc w głowie."],
+    },
+    longer: {
+      h2: "Jak zapamiętać więcej cyfr",
+      items: [
+        "**Grupuj.** 4 7 1 9 łatwiej zapamiętać jako 47 i 19.",
+        "**Szukaj znaczenia.** Rok, numer domu, cena.",
+        "**Powtarzaj w rytmie**, w myślach, aż przyjdzie pora na odpowiedź.",
+      ],
+      p: "W znanym eksperymencie student przeszedł od 7 do 79 cyfr po ponad 230 godzinach ćwiczeń. Nauczył się zamieniać cyfry w sensowne grupy. To umiejętność pracy z cyframi, a nie lepsza pamięć do wszystkiego.",
+    },
+    faq: [
+      ["Jaki wynik jest dobry?", "Siedem cyfr wprost i pięć wspak to więcej niż średnia w badaniu z tabeli. Sześć i cztery to zupełnie normalny wynik."],
+      ["Czy pamięć do cyfr słabnie z wiekiem?", "Trochę. W badaniu 362 Włochów w wieku od 20 do 90 lat starsi mieli niższe wyniki. W tabeli powyżej różnice między grupami są niewielkie."],
+      ["Dlaczego wspak jest trudniej?", "Robisz dwie rzeczy naraz: utrzymujesz cyfry i zmieniasz ich kolejność."],
+      ["Czy test wykryje problemy z pamięcią?", "Nie. Służy ciekawości i ćwiczeniu. Jeśli niepokoi cię twoja pamięć, porozmawiaj z lekarzem."],
+    ],
+  },
+  swap: {
+    slug: "test-przelaczania-uwagi",
+    name: "Test przełączania uwagi",
+    blurb: "Zmierz, ile milisekund tracisz przy każdej zmianie zadania.",
+    title: "Test przełączania uwagi: ile kosztuje wielozadaniowość",
+    description: "Darmowy test przełączania uwagi: w minutę zobaczysz, ile czasu tracisz przy każdej zmianie zadania i dlaczego wielozadaniowość tylko wydaje się szybka.",
+    h1: "Test przełączania uwagi: ile kosztuje cię wielozadaniowość?",
+    lead: "Każda zmiana zadania zabiera czas, nawet gdy oba zadania są bardzo proste. Ten **minutowy test** mierzy twój koszt przełączania w milisekundach.",
+    tool: {
+      intro: "Znak nad figurą mówi, na co patrzeć: 🎨 to kolor, ●■ to kształt. Lewy przycisk: niebieski lub koło. Prawy: pomarańczowy lub kwadrat.",
+      start: "Start",
+      again: "Jeszcze raz",
+      repeat: "To samo zadanie",
+      switch: "Po zmianie",
+      cost: "Koszt przełączania",
+      errors: "Błędy",
+    },
+    takeaways: [
+      "**Koszt przełączania** to różnica między odpowiedziami po zmianie zadania a odpowiedziami, gdy zadanie się nie zmienia.",
+      "Ma go prawie każdy. Przygotowanie go zmniejsza, ale nie usuwa.",
+      "To, co nazywamy wielozadaniowością, jest przeważnie szybkim przeskakiwaniem, a każdy przeskok kosztuje.",
+    ],
+    measures: {
+      h2: "Co mierzy test przełączania uwagi",
+      p: "Są dwie zasady: sortowanie według koloru albo kształtu. Czasem zasada się powtarza, czasem zmienia się bez uprzedzenia. Test porównuje twoją szybkość w obu sytuacjach.",
+      items: [
+        "**To samo zadanie:** zasadę masz już w głowie i odpowiadasz szybciej.",
+        "**Po zmianie:** trzeba porzucić starą zasadę i przywołać nową.",
+        "**Błędy** też się liczą: tuż po zmianie jest ich więcej.",
+      ],
+    },
+    multi: {
+      h2: "Dlaczego wielozadaniowość spowalnia",
+      p: "Psychologowie badają to od dziesięcioleci na równie prostych zadaniach. Odpowiedź tuż po zmianie jest wolniejsza i mniej dokładna. Nawet gdy wiemy o zmianie i mamy czas się przygotować, część straty zostaje.",
+      myth: "Niektórzy naprawdę potrafią robić dwie trudne rzeczy jednocześnie.",
+      fact: "Można iść i rozmawiać, bo chodzenie prawie nie wymaga uwagi. Dwa zadania, przy których trzeba myśleć, jak pisanie maila i słuchanie na spotkaniu, wykonuje się na zmianę.",
+    },
+    media: {
+      h2: "Czy korzystanie z kilku ekranów psuje uwagę?",
+      p: "W 2009 roku badacze ze Stanfordu zauważyli, że osoby często korzystające z kilku mediów naraz gorzej wypadały w teście zmiany zadań. Późniejsze badania nie były tak jednoznaczne. Przegląd wszystkich opublikowanych danych z 2017 roku wykazał tylko słaby związek z podatnością na rozproszenie. Za wcześnie więc mówić, że ekrany niszczą uwagę.",
+    },
+    less: {
+      h2: "Jak rzadziej się przełączać i mniej tracić",
+      steps: [
+        ["Łącz podobne sprawy", "Odpowiedz na wszystkie wiadomości za jednym razem, a nie dziesięć razy dziennie."],
+        ["Dokończ mały krok", "Przerwij w wyraźnym miejscu, nie w połowie zdania."],
+        ["Zostaw sobie notatkę", "Jedna linijka o tym, co dalej, ułatwia powrót."],
+        ["Wycisz powiadomienia", "Każde z nich zaprasza do zmiany zadania."],
+      ],
+    },
+    faq: [
+      ["Jaki wynik jest dobry?", "Im mniejsza różnica między dwoma czasami, tym lepiej. Dla tej krótkiej wersji nie ma stałej normy, więc porównuj się z własnymi wcześniejszymi wynikami."],
+      ["Co, jeśli koszt przełączania jest ujemny?", "W krótkim teście zdarza się to przypadkiem. Powtórz go jeszcze dwa, trzy razy."],
+      ["Jaki jest przykład przełączania uwagi?", "Piszesz raport, przychodzi wiadomość, odpowiadasz i wracasz do raportu. To dwa przełączenia."],
+      ["Czy można ćwiczyć przełączanie uwagi?", "W tym teście tak: z praktyką odpowiadasz szybciej. Mało jest dowodów, że przenosi się to na pracę, więc bardziej pomaga rzadsza zmiana zadań."],
+    ],
+  },
+};

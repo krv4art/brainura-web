@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const LV: Batch2 = {
+  read: {
+    slug: "cik-ilgi-jalasa-100-lappuses",
+    name: "Cik ilgi jālasa 100 lappuses",
+    blurb: "Kalkulators jūsu tempam un tabula no 10 līdz 500 lappusēm.",
+    title: "Cik ilgi jālasa 100 lappuses? Kalkulators un tabula",
+    description: "Lielākā daļa cilvēku 100 lappuses izlasa divās trijās stundās. Izmēriet vienu savas grāmatas lappusi, un kalkulators aprēķinās laiku 10–500 lappusēm.",
+    h1: "Cik ilgi jālasa 100 lappuses?",
+    lead: "Lielākā daļa cilvēku 100 romāna lappuses izlasa **divās trijās stundās**, tātad vienai lappusei vajag minūti vai divas. Mācību grāmata var prasīt piecas stundas un vairāk. Zemāk izmēriet vienu savas grāmatas lappusi un uzziniet savu laiku.",
+    calc: { pages: "Lappuses", perPage: "Laiks vienai lappusei", measure: "Izmērīt vienu lappusi", stop: "Stop", total: "Jums vajadzēs" },
+    takeaways: [
+      "Vieglu romānu lasa **1–1,5 minūtes lappusē**, tāpēc 100 lappuses aizņem apmēram divas stundas.",
+      "Zinātnisks teksts vai mācību grāmata prasa divreiz trīsreiz vairāk laika.",
+      "Visprecīzāk ir mērīt savā grāmatā: burti un formāts laiku maina vairāk, nekā šķiet.",
+    ],
+    table: {
+      h2: "Lasīšanas laiks 10, 50, 100, 300 un 500 lappusēm",
+      p: "Atrodiet savu tempu augšējā rindā. Minūte lappusē ir ātra vieglas prozas lasīšana, divas minūtes ir mierīgs temps, bet trīs ir ierastas mācoties.",
+      pages: "Lappuses",
+      perPage: "Lasīšanas laiks atkarībā no tempa lappusē",
+      note: "Tikai lasīšanas laiks, bez pārtraukumiem.",
+    },
+    own: {
+      h2: "Kā uzzināt savu lasīšanas tempu",
+      steps: [
+        ["Paņemiet grāmatu, kuru pašlaik lasāt", "Formāts, burti un temats rezultātu ietekmē visvairāk."],
+        ["Izmēriet vienu pilnu lappusi", "Nospiediet kalkulatora pogu, lasiet kā parasti un nospiediet „Stop”. Lappuses ar attēliem un pustukši nodaļu beigu posmi neder."],
+        ["Atkārtojiet ar vēl divām lappusēm", "Ņemiet vidējo no trim vērtībām. Viena lappuse var būt neparasti viegla vai grūta."],
+      ],
+      tip: "Lasiet jēgas dēļ, nevis pret pulksteni. Ja lappusi nevarat apkopot vienā teikumā, mērījums neskaitās.",
+    },
+    slow: {
+      h2: "Kāpēc dažas lappuses prasa vairāk laika",
+      items: [
+        "**Svešs temats.** Jauni jēdzieni liek apstāties un atgriezties.",
+        "**Blīvs salikums.** Lappusē ar sīkiem burtiem var būt divreiz vairāk vārdu.",
+        "**Mērķis.** Eksāmenam lasa lēnāk nekā sava prieka pēc, un tā tam jābūt.",
+        "**Traucēkļi.** Pēc katra skatiena telefonā dažas rindas lasāt no jauna.",
+      ],
+    },
+    day: {
+      h2: "Vai var izlasīt 100 lappuses dienā?",
+      p: "Jā, ja jums ir divas trīs brīvas stundas. Pa daļām ir vieglāk nekā vienā piegājienā:",
+      items: [
+        "25 lappuses no rīta, 25 pusdienlaikā un 50 vakarā;",
+        "ar 100 lappusēm dienā 300 lappušu romāns beidzas trijās dienās;",
+        "pat 20 minūtes dienā dod 10–15 lappuses, tātad 300 lappušu grāmatu trijās četrās nedēļās.",
+      ],
+    },
+    faq: [
+      ["Vai 100 lappuses var izlasīt stundā?", "Tās ir 36 sekundes lappusē, gandrīz divreiz ātrāk nekā parasti. Vieglu un pazīstamu tekstu tā var pārskatīt, bet izpratne mazinās. To rāda ātrlasīšanas pētījumi."],
+      ["Cik ilgi jālasa 300 lappuses?", "Piecas stundas, ja lappusei vajag minūti, un desmit stundas, ja divas. Vidējam romānam rēķiniet sešas līdz astoņas stundas."],
+      ["Cik lappušu var izlasīt 30 minūtēs?", "Parasti 15–30 romāna lappuses vai apmēram 10 mācību grāmatas lappuses."],
+      ["Vai 100 lappuses dienā ir daudz?", "Tas ir prasīgs temps: divas trīs stundas lasīšanas katru dienu. Kā ieradumu daudz vieglāk noturēt 10–20 lappuses dienā."],
+    ],
+  },
+  react: {
+    slug: "reakcijas-laiks-pec-vecuma",
+    name: "Reakcijas laiks pēc vecuma",
+    blurb: "Vidējais reakcijas laiks no 18 līdz 65 gadiem vienā tabulā un tests salīdzināšanai.",
+    title: "Vidējais reakcijas laiks pēc vecuma: tabula un tests",
+    description: "Vidējais reakcijas laiks pēc vecuma: no 218 ms 18–24 gados līdz 239 ms 59–65 gados. Tabula, tests un skaidrojums, kāpēc mājās rezultāts ir lielāks.",
+    h1: "Vidējais reakcijas laiks pēc vecuma",
+    lead: "Pētījumā ar 1469 cilvēkiem vidējais reakcijas laiks bija **218 ms 18–24 gadu vecumā un 239 ms 59–65 gadu vecumā**. Tā ir tikai pusmilisekunde gadā. Izpildiet testu un atrodiet savu vecumu tabulā.",
+    takeaways: [
+      "Starp jaunāko un vecāko grupu ir tikai **21 ms**, daudz mazāk, nekā lielākā daļa gaida.",
+      "Tiešsaistes testi rāda lielākus skaitļus nekā laboratorija, jo ekrāns, pele un pārlūks pieliek savu aizturi.",
+      "Divi vienaudži bieži atšķiras vairāk nekā divas blakus esošas vecuma grupas.",
+    ],
+    table: {
+      h2: "Tabula: reakcijas laiks pēc vecuma",
+      p: "Uzdevums bija vienkāršs: nospiest pogu, tiklīdz ekrānā parādās mērķis. Tabulā ir grupu vidējie rādītāji.",
+      age: "Vecums",
+      time: "Vidējais reakcijas laiks",
+      note: "Woods u. c., 2015: 1469 cilvēki, laboratorijas aprīkojums. Grupas iekšienē ierasta ir 20–28 ms novirze uz abām pusēm.",
+    },
+    why: {
+      h2: "Kāpēc jūsu tiešsaistes rezultāts ir lielāks",
+      p: "Laboratorijā ierīču aizturi izmēra un tur pēc iespējas mazu. Mājās monitors attēlu uzzīmē mazliet vēlāk, un pele vai skārienekrāns par piespiešanu nepaziņo uzreiz. Tāpēc 250–350 ms pārlūkā ir parasts rezultāts, nevis slikta zīme.",
+      tip: "Salīdziniet sevi ar saviem agrākajiem rezultātiem tajā pašā ierīcē, nevis ar tabulu līdz milisekundei.",
+    },
+    slows: {
+      h2: "Kas ar vecumu patiešām kļūst lēnāks",
+      p: "Pētnieki reakciju sadalīja divās daļās: pamanīt signālu un pakustināt pirkstu. Rezultāts pārsteidz.",
+      items: [
+        "**Pamanīt signālu** prasīja ap 131 ms, un ar vecumu tas nemainījās.",
+        "**Pati kustība** kļuva lēnāka, un tā izskaidro lielāko daļu atšķirības.",
+        "**Izvēle** starp vairākām atbildēm palēninās visu pieaugušā mūžu, bet vienkāršā reakcija līdz apmēram 50 gadiem paliek gandrīz nemainīga. To parādīja 7130 pieaugušo aptauja un mērījumi Apvienotajā Karalistē.",
+      ],
+    },
+    fair: {
+      h2: "Kā godīgi izmērīt reakcijas laiku",
+      steps: [
+        ["Lietojiet vienu un to pašu ierīci", "Telefons un dators vienam cilvēkam rāda dažādus skaitļus."],
+        ["Iesildieties", "Pirmo reizi neskaitiet."],
+        ["Skatieties uz vidējo", "Viens veiksmīgs piespiediens neko daudz nepasaka. Atkārtojiet testu dažādās dienās."],
+      ],
+    },
+    faq: [
+      ["Vai 250 ms ir slikts reakcijas laiks?", "Nē. Tiešsaistes testam tas ir labs rezultāts: daļu laika paņem ekrāns un pele."],
+      ["Kādā vecumā reakcija ir visātrākā?", "Šajā pētījumā ātrākā bija jaunākā grupa, 18–24 gadi: 218 ms. Nākamā atpalika tikai par 3 ms."],
+      ["Kāds ir reakcijas laiks 70 gados?", "Tabula beidzas pie 65 gadiem, tāpēc precīzu skaitli nenosaucam. Citi pētījumi rāda, ka pēc 50 gadiem reakcija palēninās jūtamāk un cilvēki savā starpā atšķiras vairāk."],
+      ["Vai reakcijas laiku var uzlabot?", "Testā, ko trenējat, kļūsiet ātrāki. Palīdz arī labs miegs un mazāk traucēkļu. Nav pierādīts, ka šāds treniņš paātrina visu pārējo."],
+    ],
+  },
+  digit: {
+    slug: "ciparu-atminas-tests",
+    name: "Ciparu atmiņas tests",
+    blurb: "Cik ciparu varat noturēt prātā, uz priekšu un atpakaļgaitā?",
+    title: "Ciparu atmiņas tests tiešsaistē: uz priekšu un atpakaļ",
+    description: "Bezmaksas ciparu atmiņas tests (digit span): atkārtojiet ciparus uz priekšu un atpakaļgaitā. Cik ciparu cilvēki atceras pēc vecuma un kāds rezultāts ir labs.",
+    h1: "Ciparu atmiņas tests: uz priekšu un atpakaļgaitā",
+    lead: "Cipari parādās pa vienam, jūs atkārtojat rindu, un katru reizi tā kļūst garāka. Lielākā daļa pieaugušo atceras **5–7 ciparus uz priekšu** un **3–5 atpakaļgaitā**. Izvēlieties veidu un uzziniet savu atmiņas apjomu.",
+    takeaways: [
+      "**Uz priekšu** redzams, cik daudz varat noturēt dažas sekundes.",
+      "**Atpakaļgaitā** parasti ir par ciparu vai diviem mazāk, jo rinda vēl jāapgriež.",
+      "Miegs, troksnis un testa noteikumi maina rezultātu. Vērtējiet pēc vairākiem mēģinājumiem.",
+    ],
+    how: {
+      h2: "Kā izpildīt ciparu atmiņas testu",
+      steps: [
+        ["Izvēlieties secību", "Sāciet uz priekšu, tā ir vieglāk."],
+        ["Vispirms skatieties, tad ievadiet", "Neko nepierakstiet un nesakiet ciparus skaļi."],
+        ["Turpiniet līdz divām kļūdām pēc kārtas", "Jūsu rezultāts ir garākā bez kļūdām atkārtotā rinda."],
+      ],
+    },
+    norm: {
+      h2: "Cik ciparu cilvēks vidēji atceras, pēc vecuma",
+      p: "Tabulā redzama garākā rinda, ko viena pētījuma pieaugušie vidēji atkārtoja.",
+      age: "Vecums",
+      forward: "Uz priekšu",
+      backward: "Atpakaļgaitā",
+      note: "Zimmermann u. c., 2015: 84 pieaugušie Brazīlijā ar vismaz 9 gadu izglītību. Izlase ir neliela, tāpēc uztveriet to kā orientieri. Katram testam ir savi noteikumi, tāpēc rezultāti atšķiras.",
+    },
+    diff: {
+      h2: "Uz priekšu un atpakaļgaitā: kāda ir atšķirība",
+      forward: ["Uz priekšu: noturēt", "Glabājat ciparus tādā secībā, kādā tos redzējāt. Tā ir īslaicīgā atmiņa."],
+      backward: ["Atpakaļgaitā: noturēt un pārkārtot", "Turat rindu prātā un vienlaikus to apgriežat. Tā ir darba atmiņa, tā pati, kas vajadzīga, rēķinot galvā."],
+    },
+    longer: {
+      h2: "Kā atcerēties vairāk ciparu",
+      items: [
+        "**Grupējiet.** 4 7 1 9 ir vieglāk kā 47 un 19.",
+        "**Meklējiet nozīmi.** Gadskaitlis, mājas numurs, cena.",
+        "**Atkārtojiet ritmā**, domās, līdz pienāk laiks atbildēt.",
+      ],
+      p: "Slavenā eksperimentā students pēc vairāk nekā 230 stundu vingrināšanās no 7 cipariem nonāca līdz 79. Viņš iemācījās ciparus pārvērst jēgpilnās grupās. Tā ir prasme darbā ar cipariem, nevis labāka atmiņa visam.",
+    },
+    faq: [
+      ["Kāds rezultāts ir labs?", "Septiņi cipari uz priekšu un pieci atpakaļgaitā pārsniedz tabulā minētā pētījuma vidējo. Seši un četri ir pavisam parasti."],
+      ["Vai ciparu atmiņa ar vecumu pavājinās?", "Mazliet. Pētījumā ar 362 itāļiem vecumā no 20 līdz 90 gadiem vecākajiem rezultāti bija zemāki. Augstāk esošajā tabulā atšķirība starp grupām ir neliela."],
+      ["Kāpēc atpakaļgaitā ir grūtāk?", "Jūs darāt divas lietas reizē: turat ciparus prātā un maināt to secību."],
+      ["Vai tests atklāj atmiņas traucējumus?", "Nē. Tas domāts sevis iepazīšanai un treniņam. Ja atmiņa jūs satrauc, runājiet ar ārstu."],
+    ],
+  },
+  swap: {
+    slug: "multitaskinga-tests",
+    name: "Daudzuzdevumu tests",
+    blurb: "Izmēriet, cik milisekunžu zaudējat ik reizi, kad maināt uzdevumu.",
+    title: "Daudzuzdevumu tests: cik maksā uzdevuma maiņa",
+    description: "Bezmaksas daudzuzdevumu tests: minūtes laikā redzēsiet, cik daudz laika zaudējat, mainot uzdevumu, un kāpēc vairāki darbi vienlaikus tikai šķiet ātri.",
+    h1: "Daudzuzdevumu tests: cik jums maksā uzdevuma maiņa?",
+    lead: "Katra uzdevuma maiņa prasa laiku, pat ja abi uzdevumi ir pavisam vienkārši. Šis **vienas minūtes tests** izmēra jūsu pārslēgšanās cenu milisekundēs.",
+    tool: {
+      intro: "Zīme virs figūras saka, kam pievērst uzmanību: 🎨 ir krāsa, ●■ ir forma. Kreisā poga: zils vai aplis. Labā poga: oranžs vai kvadrāts.",
+      start: "Sākt",
+      again: "Vēlreiz",
+      repeat: "Tas pats uzdevums",
+      switch: "Pēc maiņas",
+      cost: "Jūsu pārslēgšanās cena",
+      errors: "Kļūdas",
+    },
+    takeaways: [
+      "**Pārslēgšanās cena** ir starpība starp atbildēm pēc uzdevuma maiņas un atbildēm, kad uzdevums paliek tas pats.",
+      "Tā ir gandrīz katram. Sagatavošanās to samazina, bet nenovērš.",
+      "Tas, ko saucam par vairāku darbu darīšanu reizē, pārsvarā ir ātra lēkāšana, un katrs lēciens kaut ko maksā.",
+    ],
+    measures: {
+      h2: "Ko mēra daudzuzdevumu tests",
+      p: "Ir divi noteikumi: šķirot pēc krāsas vai pēc formas. Reizēm noteikums atkārtojas, reizēm bez brīdinājuma mainās. Tests salīdzina jūsu ātrumu abos gadījumos.",
+      items: [
+        "**Tas pats uzdevums:** noteikums jau ir prātā, un atbildat ātrāk.",
+        "**Pēc maiņas:** vecais noteikums jāatlaiž un jāatceras jaunais.",
+        "**Kļūdas** arī skaitās: uzreiz pēc maiņas to ir vairāk.",
+      ],
+    },
+    multi: {
+      h2: "Kāpēc vairāki darbi vienlaikus jūs palēnina",
+      p: "Psihologi to pēta jau gadu desmitiem ar tikpat vienkāršiem uzdevumiem. Atbilde uzreiz pēc maiņas ir lēnāka un neprecīzāka. Pat ja par maiņu zināt iepriekš un ir laiks sagatavoties, daļa zaudējuma paliek.",
+      myth: "Daži cilvēki tiešām spēj darīt divas grūtas lietas reizē.",
+      fact: "Iet un runāt var vienlaikus, jo iešanai gandrīz nevajag uzmanības. Divi uzdevumi, kuros jādomā, piemēram, rakstīt e-pastu un klausīties sapulcē, notiek pārmaiņus.",
+    },
+    media: {
+      h2: "Vai vairāki ekrāni vienlaikus kaitē uzmanībai?",
+      p: "2009. gadā Stenfordas pētnieki ievēroja, ka cilvēki, kuri bieži lieto vairākus medijus vienlaikus, sliktāk veica uzdevumu maiņas testu. Vēlākie pētījumi nav bijuši tik skaidri. 2017. gada pārskats par visiem publicētajiem datiem atrada tikai vāju saistību ar izklaidību. Tātad ir pāragri teikt, ka ekrāni iznīcina uzmanību.",
+    },
+    less: {
+      h2: "Kā retāk pārslēgties un mazāk zaudēt",
+      steps: [
+        ["Salieciet līdzīgos darbus kopā", "Uz visām ziņām atbildiet vienā reizē, nevis desmit reizes dienā."],
+        ["Pabeidziet mazu soli", "Apstājieties skaidrā vietā, nevis teikuma vidū."],
+        ["Atstājiet sev piezīmi", "Viena rinda par nākamo soli atvieglo atgriešanos."],
+        ["Izslēdziet paziņojumus", "Katrs no tiem aicina mainīt uzdevumu."],
+      ],
+    },
+    faq: [
+      ["Kāds rezultāts ir labs?", "Jo mazāka starpība starp abiem laikiem, jo labāk. Šai īsajai versijai nav stingras normas, tāpēc salīdziniet ar saviem agrākajiem rezultātiem."],
+      ["Ko darīt, ja pārslēgšanās cena ir negatīva?", "Īsā testā tā var gadīties nejauši. Izpildiet to vēl divas trīs reizes."],
+      ["Kāds ir uzdevuma maiņas piemērs?", "Rakstāt pārskatu, pienāk ziņa, atbildat un atgriežaties pie pārskata. Tās ir divas maiņas."],
+      ["Vai to var trenēt?", "Šajā testā jā: ar treniņu atbildat ātrāk. Maz pierādījumu, ka tas pāriet uz darbu, tāpēc vairāk palīdz retāka pārslēgšanās."],
+    ],
+  },
+};

@@ -11,6 +11,9 @@ import type { FaqItem, Source } from "@/components/seo/parts";
 import type { BlockSection } from "@/components/seo/blocks";
 import type { WidgetId } from "@/components/tools/widget-for";
 import { PORTAL_ARTICLES_1 } from "./articles-portal-1";
+import { BATCH2 } from "./batch2";
+import { buildBatch2 } from "./batch2/build";
+import { TESTS_EN } from "./tests";
 
 export interface Article {
   /** Ключ языковых версий (= английский слаг); у английской можно не указывать. */
@@ -668,6 +671,7 @@ export const ARTICLES_ALL: Article[] = [
     updated: "2026-11-12",
   },
   ...PORTAL_ARTICLES_1,
+  ...buildBatch2(BATCH2.en!, "en", TESTS_EN),
 ];
 
 export function articleBySlug(slug: string) {

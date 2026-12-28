@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalShell title="Privacy Policy" updated="November 27, 2026">
+    <LegalShell title="Privacy Policy" updated="December 28, 2026">
       <p>
         This Privacy Policy explains how Brainura (&quot;Brainura&quot;,
         &quot;we&quot;, &quot;us&quot;, &quot;our&quot;) collects, uses, shares,
@@ -183,7 +183,10 @@ export default function PrivacyPage() {
         We keep your data while you use the Service and for as long as
         needed to provide it. After deletion, anonymised aggregate
         statistics may be retained indefinitely for product improvement; they
-        cannot be linked back to you. Crash logs are deleted after 90 days.
+        cannot be linked back to you. We may publish anonymised aggregate
+        statistics, such as average exercise results by age group, that cannot
+        identify any person. We never publish figures for groups of fewer than
+        100 people. Crash logs are deleted after 90 days.
         Purchase records are retained for the period required by tax law
         (typically up to 7 years).
       </p>

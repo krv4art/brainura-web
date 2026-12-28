@@ -2,11 +2,12 @@
 // и языковых (src/app/[lang]/…). Маршрут только находит контент и вызывает view.
 
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/link";
 import { ArrowRight } from "lucide-react";
 import { ArticlePage, GamePage, ToolPage } from "./templates";
 import { BlockSections, Inline } from "./blocks";
 import { WidgetFor } from "@/components/tools/widget-for";
+import { homeCards } from "./home-blog";
 import { Breadcrumbs, DownloadBlock, JsonLd } from "./parts";
 import { breadcrumbLd } from "@/lib/schema";
 import { absoluteUrl, alternatesFor, sectionPath, type Locale } from "@/lib/i18n";
@@ -190,7 +191,7 @@ export function GameView({
               <h2 id="play-here" className="mb-3 text-xl font-bold text-[var(--color-text)]">
                 {ui.game.playHere(name)}
               </h2>
-              <GameFor slug={game.slug} lang={lang} />
+              <GameFor slug={game.slug} name={name} lang={lang} />
             </section>
           )}
         </>
@@ -277,12 +278,12 @@ export function hubMetadata(section: SectionKey, lang: Locale): Metadata {
   };
 }
 
-function Cards({ section, lang }: { section: SectionKey; lang: Locale }) {
+function Cards({ section, lang, skip }: { section: SectionKey; lang: Locale; skip?: Set<string> }) {
   const base = sectionPath(lang, section);
   const cta = HUB_TEXT(lang)[section].cta;
   return (
     <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-      {pagesOf(section, lang).map((p) => (
+      {pagesOf(section, lang).filter((p) => !skip?.has(p.key)).map((p) => (
         <Link
           key={p.key}
           href={`${base}/${p.slug}`}
@@ -343,13 +344,16 @@ export function LangCatalog({ lang, title, lead }: { lang: Locale; title: string
     <div className="mx-auto max-w-5xl px-4 pb-20 pt-4 sm:px-6">
       <h2 className="text-3xl font-extrabold tracking-tight text-[var(--color-text)] sm:text-4xl">{title}</h2>
       <p className="mt-3 max-w-2xl text-base leading-relaxed text-[var(--color-text-secondary)]">{lead}</p>
-      <LangSections lang={lang} />
+      <LangSections lang={lang} skipHomeBlog />
     </div>
   );
 }
 
-function LangSections({ lang }: { lang: Locale }) {
-  const sections = (["tests", "games", "learn"] as const).filter((s) => pagesOf(s, lang).length > 0);
+/** `skipHomeBlog` — над каталогом уже стоит блок статей (home-blog.tsx): его карточки не повторяем. */
+function LangSections({ lang, skipHomeBlog = false }: { lang: Locale; skipHomeBlog?: boolean }) {
+  const shown = new Set(skipHomeBlog ? homeCards(lang).map((c) => `${c.section}/${c.page.key}`) : []);
+  const skipOf = (s: SectionKey) => new Set(pagesOf(s, lang).filter((p) => shown.has(`${s}/${p.key}`)).map((p) => p.key));
+  const sections = (["tests", "games", "learn"] as const).filter((s) => pagesOf(s, lang).length > skipOf(s).size);
   return (
     <>
       {sections.map((s) => (
@@ -357,7 +361,7 @@ function LangSections({ lang }: { lang: Locale }) {
           <h2 className="text-2xl font-bold text-[var(--color-text)] sm:text-3xl">
             <Link href={sectionPath(lang, s)} className="hover:text-[var(--color-primary)]">{HUB_TEXT(lang)[s].title}</Link>
           </h2>
-          <Cards section={s} lang={lang} />
+          <Cards section={s} lang={lang} skip={skipOf(s)} />
         </section>
       ))}
     </>

@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const DA: Batch2 = {
+  read: {
+    slug: "hvor-lang-tid-tager-det-at-laese-100-sider",
+    name: "Hvor lang tid tager 100 sider",
+    blurb: "En beregner til dit eget tempo og en tabel fra 10 til 500 sider.",
+    title: "Hvor lang tid tager det at læse 100 sider? Beregner",
+    description: "De fleste læser 100 sider på to til tre timer. Tag tid på én side i din egen bog, så regner vi din læsetid ud, fra 10 til 500 sider.",
+    h1: "Hvor lang tid tager det at læse 100 sider?",
+    lead: "De fleste læser 100 sider i en roman på **to til tre timer**, altså et til to minutter pr. side. En fagbog kan tage fem timer eller mere. Tag tid på én side i din egen bog herunder, så får du dit eget svar.",
+    calc: { pages: "Sider", perPage: "Tid pr. side", measure: "Tag tid på én side", stop: "Stop", total: "Du skal bruge" },
+    takeaways: [
+      "En let roman læses på **1–1,5 minut pr. side**, så 100 sider tager omkring to timer.",
+      "Fagtekster og lærebøger tager to til tre gange så lang tid.",
+      "Det sikreste er at måle i din egen bog: skrift og format betyder mere, end man tror.",
+    ],
+    table: {
+      h2: "Læsetid for 10, 50, 100, 300 og 500 sider",
+      p: "Find dit tempo i øverste række. Et minut pr. side er hurtig læsning af let prosa, to er et roligt tempo, og tre er almindeligt, når man studerer.",
+      pages: "Sider",
+      perPage: "Læsetid ved forskelligt tempo pr. side",
+      note: "Kun læsetiden, uden pauser.",
+    },
+    own: {
+      h2: "Sådan finder du dit eget læsetempo",
+      steps: [
+        ["Tag den bog, du læser lige nu", "Format, skrift og emne er det, der påvirker tiden mest."],
+        ["Tag tid på én hel side", "Tryk på knappen i beregneren, læs som normalt, og tryk på ”Stop”. Sider med billeder og halvtomme kapitelslutninger tæller ikke."],
+        ["Gentag med to sider mere", "Brug den midterste tid. En enkelt side kan være usædvanligt let eller svær."],
+      ],
+      tip: "Læs for at forstå, ikke mod uret. Kan du ikke opsummere siden i én sætning, tæller tiden ikke.",
+    },
+    slow: {
+      h2: "Derfor tager nogle sider længere tid",
+      items: [
+        "**Ukendt emne.** Nye begreber får dig til at stoppe og gå tilbage.",
+        "**Tæt sats.** En side med lille skrift kan have dobbelt så mange ord.",
+        "**Formål.** Man læser langsommere til en eksamen end for fornøjelsens skyld, og sådan skal det være.",
+        "**Afbrydelser.** Efter hvert blik på telefonen læser du et par linjer om.",
+      ],
+    },
+    day: {
+      h2: "Kan man læse 100 sider om dagen?",
+      p: "Ja, hvis du har to til tre ledige timer. Det er lettere i bidder end på én gang:",
+      items: [
+        "25 sider om morgenen, 25 ved frokost og 50 om aftenen;",
+        "med 100 sider om dagen er en roman på 300 sider læst på tre dage;",
+        "bare 20 minutter om dagen giver 10–15 sider, altså en bog på 300 sider på tre til fire uger.",
+      ],
+    },
+    faq: [
+      ["Kan man læse 100 sider på en time?", "Det er 36 sekunder pr. side, næsten dobbelt så hurtigt som normalt. En let og velkendt tekst kan skimmes i det tempo, men forståelsen falder. Det viser forskning i hurtiglæsning."],
+      ["Hvor lang tid tager det at læse 300 sider?", "Fem timer med et minut pr. side og ti timer med to minutter. Regn med seks til otte timer til en almindelig roman."],
+      ["Hvor mange sider kan man læse på 30 minutter?", "Som regel 15–30 sider i en roman eller omkring 10 sider i en fagbog."],
+      ["Er 100 sider om dagen meget?", "Det er et krævende tempo: to til tre timers læsning hver dag. Som vane er 10–20 sider om dagen langt lettere at holde fast i."],
+    ],
+  },
+  react: {
+    slug: "reaktionstid-efter-alder",
+    name: "Reaktionstid efter alder",
+    blurb: "Gennemsnitlig reaktionstid fra 18 til 65 år i én tabel, med en test at sammenligne med.",
+    title: "Gennemsnitlig reaktionstid efter alder: tabel og test",
+    description: "Gennemsnitlig reaktionstid efter alder: fra 218 ms som 18–24-årig til 239 ms som 59–65-årig. Tabel, onlinetest og hvorfor tallet er højere derhjemme.",
+    h1: "Gennemsnitlig reaktionstid efter alder",
+    lead: "I en undersøgelse med 1469 personer var den gennemsnitlige reaktionstid **218 ms for 18–24-årige og 239 ms for 59–65-årige**. Det er kun et halvt millisekund om året. Tag testen, og find din alder i tabellen.",
+    takeaways: [
+      "Der er kun **21 ms** mellem den yngste og den ældste gruppe, langt mindre end de fleste tror.",
+      "Onlinetest giver højere tal end et laboratorium, fordi skærm, mus og browser lægger deres egen forsinkelse til.",
+      "To jævnaldrende er ofte mere forskellige end to nabogrupper i alder.",
+    ],
+    table: {
+      h2: "Tabel: reaktionstid efter alder",
+      p: "Opgaven var enkel: tryk på en knap, så snart en skydeskive viser sig på skærmen. Tabellen viser gruppernes gennemsnit.",
+      age: "Alder",
+      time: "Gennemsnitlig reaktionstid",
+      note: "Woods m.fl., 2015: 1469 personer, laboratorieudstyr. Inden for en gruppe er det normalt at ligge 20–28 ms over eller under.",
+    },
+    why: {
+      h2: "Derfor er dit resultat højere online",
+      p: "I laboratoriet måles udstyrets forsinkelse og holdes så lille som muligt. Derhjemme tegner skærmen billedet lidt for sent, og musen eller touchskærmen melder ikke trykket med det samme. Derfor er 250–350 ms i en browser et almindeligt resultat og ikke et dårligt tegn.",
+      tip: "Sammenlign dig med dine egne tidligere resultater på samme enhed, ikke med tabellen på millisekundet.",
+    },
+    slows: {
+      h2: "Det, der faktisk bliver langsommere med alderen",
+      p: "Forskerne delte reaktionen i to: at opdage signalet og at flytte fingeren. Resultatet er overraskende.",
+      items: [
+        "**At opdage signalet** tog omkring 131 ms og ændrede sig ikke med alderen.",
+        "**Selve bevægelsen** blev langsommere og forklarer det meste af forskellen.",
+        "**At vælge** mellem flere svar bliver langsommere gennem hele voksenlivet, mens den enkle reaktion er næsten uændret til omkring 50. Det viste en undersøgelse af 7130 voksne i Storbritannien.",
+      ],
+    },
+    fair: {
+      h2: "Sådan måler du din reaktionstid ordentligt",
+      steps: [
+        ["Brug den samme enhed", "Telefon og computer giver forskellige tal for den samme person."],
+        ["Varm op", "Tæl ikke den første runde med."],
+        ["Se på gennemsnittet", "Et enkelt heldigt klik siger ikke meget. Tag testen på forskellige dage."],
+      ],
+    },
+    faq: [
+      ["Er 250 ms en dårlig reaktionstid?", "Nej. I en onlinetest er det et godt resultat: en del af tiden skyldes skærm og mus."],
+      ["I hvilken alder reagerer man hurtigst?", "I denne undersøgelse var den yngste gruppe, 18–24 år, hurtigst med 218 ms. Den næste gruppe var kun 3 ms bagefter."],
+      ["Hvad er reaktionstiden for en 70-årig?", "Tabellen slutter ved 65, så vi giver ikke et præcist tal. Andre undersøgelser viser, at reaktionerne bliver mærkbart langsommere efter 50, og at folk er mere forskellige."],
+      ["Kan man forbedre sin reaktionstid?", "Du bliver hurtigere til en test, du øver dig på. God søvn og færre forstyrrelser hjælper også. Det er ikke påvist, at træningen gør alt andet hurtigere."],
+    ],
+  },
+  digit: {
+    slug: "talhukommelse-test",
+    name: "Test af talhukommelse",
+    blurb: "Hvor mange cifre kan du holde i hovedet, forlæns og baglæns?",
+    title: "Test din talhukommelse online: forlæns og baglæns",
+    description: "Gratis test af talhukommelse (digit span): gentag cifre forlæns og baglæns. Se gennemsnittet efter alder, og hvad der er et godt resultat.",
+    h1: "Test din talhukommelse: forlæns og baglæns",
+    lead: "Cifrene vises ét ad gangen, du gentager rækken, og den bliver længere hver gang. De fleste voksne klarer **5–7 cifre forlæns** og **3–5 baglæns**. Vælg en type, og find dit hukommelsesspænd.",
+    takeaways: [
+      "**Forlæns** viser, hvor meget du kan holde fast i nogle sekunder.",
+      "**Baglæns** er som regel et eller to cifre kortere, fordi du også skal vende rækken.",
+      "Søvn, støj og testens regler påvirker resultatet. Vurder det efter flere forsøg.",
+    ],
+    how: {
+      h2: "Sådan tager du testen",
+      steps: [
+        ["Vælg rækkefølge", "Begynd forlæns, det er lettest."],
+        ["Se først, skriv bagefter", "Skriv ikke noget ned, og sig ikke cifrene højt."],
+        ["Fortsæt til to fejl i træk", "Dit resultat er den længste række, du gentog rigtigt."],
+      ],
+    },
+    norm: {
+      h2: "Hvor mange cifre husker man i gennemsnit, efter alder",
+      p: "Tabellen viser den længste række, som voksne i en undersøgelse gentog i gennemsnit.",
+      age: "Alder",
+      forward: "Forlæns",
+      backward: "Baglæns",
+      note: "Zimmermann m.fl., 2015: 84 voksne i Brasilien med mindst 9 års uddannelse. Gruppen er lille, så brug det som en rettesnor. Test har forskellige regler, og derfor er tallene forskellige.",
+    },
+    diff: {
+      h2: "Forlæns og baglæns: forskellen",
+      forward: ["Forlæns: holde fast", "Du holder cifrene i den rækkefølge, du så dem. Det er korttidshukommelsen."],
+      backward: ["Baglæns: holde fast og bytte om", "Du holder rækken og vender den samtidig. Det er arbejdshukommelsen, den samme som ved hovedregning."],
+    },
+    longer: {
+      h2: "Sådan husker du flere cifre",
+      items: [
+        "**Saml dem i grupper.** 4 7 1 9 er lettere som 47 og 19.",
+        "**Find en mening.** Et årstal, et husnummer, en pris.",
+        "**Gentag i en rytme**, inde i hovedet, til du må svare.",
+      ],
+      p: "I et kendt forsøg gik en studerende fra 7 til 79 cifre efter mere end 230 timers øvelse. Han havde lært at lave cifre om til grupper, der gav mening. Det er en færdighed med cifre og ikke en bedre hukommelse for alt.",
+    },
+    faq: [
+      ["Hvad er et godt resultat?", "Syv cifre forlæns og fem baglæns er over gennemsnittet i undersøgelsen i tabellen. Seks og fire er helt normalt."],
+      ["Bliver talhukommelsen dårligere med alderen?", "Lidt. I en undersøgelse af 362 italienere mellem 20 og 90 år havde de ældre lavere resultater. I tabellen ovenfor er forskellen mellem grupperne lille."],
+      ["Hvorfor er baglæns sværere?", "Du gør to ting på én gang: holder cifrene fast og ændrer rækkefølgen."],
+      ["Kan testen afsløre problemer med hukommelsen?", "Nej. Den er til nysgerrighed og øvelse. Er du bekymret for din hukommelse, så tal med din læge."],
+    ],
+  },
+  swap: {
+    slug: "multitasking-test",
+    name: "Multitaskingtest",
+    blurb: "Mål, hvor mange millisekunder du mister, hver gang du skifter opgave.",
+    title: "Multitaskingtest: hvad koster det at skifte opgave?",
+    description: "Gratis multitaskingtest: på ét minut ser du, hvor meget tid du mister, hver gang du skifter opgave, og hvorfor multitasking kun føles hurtigt.",
+    h1: "Multitaskingtest: hvad koster det dig at skifte opgave?",
+    lead: "Hvert skift koster tid, også når begge opgaver er helt enkle. Denne **test på ét minut** måler din egen skifteomkostning i millisekunder.",
+    tool: {
+      intro: "Tegnet over figuren fortæller, hvad du skal se på: 🎨 er farve, ●■ er form. Venstre knap: blå eller cirkel. Højre knap: orange eller firkant.",
+      start: "Start",
+      again: "En gang til",
+      repeat: "Samme opgave",
+      switch: "Efter et skift",
+      cost: "Din skifteomkostning",
+      errors: "Fejl",
+    },
+    takeaways: [
+      "**Skifteomkostningen** er forskellen mellem svar efter et skift og svar, når opgaven er den samme.",
+      "Næsten alle har en. Forberedelse gør den mindre, men fjerner den ikke.",
+      "Det, vi kalder multitasking, er mest hurtige hop frem og tilbage, og hvert hop koster.",
+    ],
+    measures: {
+      h2: "Det måler multitaskingtesten",
+      p: "Der er to regler: sorter efter farve eller efter form. Nogle gange er reglen den samme, andre gange skifter den uden varsel. Testen sammenligner din fart i de to tilfælde.",
+      items: [
+        "**Samme opgave:** reglen er allerede i hovedet, og du svarer hurtigere.",
+        "**Efter et skift:** du skal slippe den gamle regel og hente den nye frem.",
+        "**Fejl** tæller også: der er flere af dem lige efter et skift.",
+      ],
+    },
+    multi: {
+      h2: "Derfor gør multitasking dig langsommere",
+      p: "Psykologer har undersøgt det i årtier med lige så enkle opgaver. Svaret lige efter et skift er langsommere og mindre præcist. Selv når man kender skiftet på forhånd og har tid til at forberede sig, er en del af tabet der stadig.",
+      myth: "Nogle mennesker kan virkelig gøre to krævende ting på én gang.",
+      fact: "Man kan gå og tale, fordi det næsten ikke kræver opmærksomhed at gå. To opgaver, hvor man skal tænke, som at skrive en mail og lytte til et møde, skiftes.",
+    },
+    media: {
+      h2: "Skader flere skærme på én gang opmærksomheden?",
+      p: "I 2009 så forskere fra Stanford, at folk, der ofte bruger flere medier samtidig, klarede sig dårligere i en skiftetest. Senere undersøgelser har været mindre klare. En gennemgang fra 2017 af alle offentliggjorte data fandt kun en svag sammenhæng med at blive distraheret. Det er altså for tidligt at sige, at skærme ødelægger opmærksomheden.",
+    },
+    less: {
+      h2: "Skift mindre, og mist mindre",
+      steps: [
+        ["Saml det, der ligner hinanden", "Svar på alle beskeder på én gang i stedet for ti gange om dagen."],
+        ["Gør et lille skridt færdigt", "Stop et tydeligt sted, ikke midt i en sætning."],
+        ["Efterlad en note til dig selv", "En linje om det næste skridt gør det lettere at vende tilbage."],
+        ["Slå notifikationer fra", "Hver eneste er en invitation til at skifte opgave."],
+      ],
+    },
+    faq: [
+      ["Hvad er et godt resultat?", "Jo mindre forskel mellem de to tider, jo bedre. Der er ingen fast norm for den korte version, så sammenlign med dine egne tidligere resultater."],
+      ["Hvad hvis min skifteomkostning er negativ?", "I en kort test kan det ske ved et tilfælde. Tag den to eller tre gange mere."],
+      ["Hvad er et eksempel på at skifte opgave?", "Du skriver en rapport, der kommer en besked, du svarer og vender tilbage til rapporten. Det er to skift."],
+      ["Kan man træne multitasking?", "I denne test, ja: med øvelse svarer du hurtigere. Der er få tegn på, at det smitter af på arbejdet, så det hjælper mere at skifte sjældnere."],
+    ],
+  },
+};

@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const RO: Batch2 = {
+  read: {
+    slug: "in-cat-timp-citesti-100-de-pagini",
+    name: "În cât timp se citesc 100 de pagini",
+    blurb: "Un calculator pentru ritmul dumneavoastră și un tabel de la 10 la 500 de pagini.",
+    title: "În cât timp se citesc 100 de pagini? Calculator",
+    description: "100 de pagini se citesc de obicei în două-trei ore. Cronometrați o pagină din cartea dumneavoastră și calculatorul arată timpul pentru 10–500 de pagini.",
+    h1: "În cât timp se citesc 100 de pagini?",
+    lead: "Cei mai mulți citesc 100 de pagini dintr-un roman în **două-trei ore**, adică un minut sau două pe pagină. Un manual poate lua cinci ore sau mai mult. Cronometrați mai jos o pagină din cartea dumneavoastră și aflați propriul timp.",
+    calc: { pages: "Pagini", perPage: "Timp pe pagină", measure: "Cronometrați o pagină", stop: "Stop", total: "Aveți nevoie de" },
+    takeaways: [
+      "Un roman ușor se citește în **1–1,5 minute pe pagină**, deci 100 de pagini iau cam două ore.",
+      "Un text de specialitate sau un manual ia de două-trei ori mai mult.",
+      "Cel mai exact e să măsurați pe propria carte: litera și formatul schimbă timpul mai mult decât pare.",
+    ],
+    table: {
+      h2: "Timpul de lectură pentru 10, 50, 100, 300 și 500 de pagini",
+      p: "Găsiți-vă ritmul pe rândul de sus. Un minut pe pagină înseamnă lectură rapidă a unei proze ușoare, două minute un ritm liniștit, iar trei sunt obișnuite la învățat.",
+      pages: "Pagini",
+      perPage: "Timpul de lectură după ritmul pe pagină",
+      note: "Doar timpul de lectură, fără pauze.",
+    },
+    own: {
+      h2: "Cum aflați propriul ritm de lectură",
+      steps: [
+        ["Deschideți cartea pe care o citiți acum", "Formatul, litera și subiectul schimbă rezultatul cel mai mult."],
+        ["Cronometrați o pagină întreagă", "Apăsați butonul din calculator, citiți ca de obicei și apăsați „Stop”. Paginile cu imagini și finalurile de capitol nu se pun."],
+        ["Repetați cu încă două pagini", "Păstrați valoarea din mijloc. O singură pagină poate fi neobișnuit de ușoară sau de grea."],
+      ],
+      tip: "Citiți ca să înțelegeți, nu contra cronometru. Dacă nu puteți rezuma pagina într-o frază, timpul nu contează.",
+    },
+    slow: {
+      h2: "De ce unele pagini durează mai mult",
+      items: [
+        "**Subiect nou.** Termenii necunoscuți vă opresc și vă trimit înapoi.",
+        "**Pagină densă.** Cu literă mică poate avea de două ori mai multe cuvinte.",
+        "**Scopul.** Pentru un examen se citește mai încet decât de plăcere, și așa e firesc.",
+        "**Întreruperile.** După fiecare privire spre telefon recitiți câteva rânduri.",
+      ],
+    },
+    day: {
+      h2: "Se pot citi 100 de pagini pe zi?",
+      p: "Da, dacă aveți două-trei ore libere. Pe bucăți e mai ușor decât dintr-odată:",
+      items: [
+        "25 de pagini dimineața, 25 la prânz și 50 seara;",
+        "cu 100 de pagini pe zi, un roman de 300 de pagini se termină în trei zile;",
+        "chiar și 20 de minute pe zi înseamnă 10–15 pagini, adică o carte de 300 de pagini în trei-patru săptămâni.",
+      ],
+    },
+    faq: [
+      ["Se pot citi 100 de pagini într-o oră?", "Ar însemna 36 de secunde pe pagină, aproape de două ori mai repede decât normal. Un text ușor și cunoscut poate fi răsfoit așa, dar înțelegerea scade. O arată cercetările despre citirea rapidă."],
+      ["În cât timp se citesc 300 de pagini?", "Cinci ore la un minut pe pagină și zece ore la două minute. Pentru un roman obișnuit, calculați șase până la opt ore."],
+      ["Câte pagini se citesc în 30 de minute?", "De obicei 15–30 de pagini de roman sau cam 10 pagini de manual."],
+      ["100 de pagini pe zi înseamnă mult?", "E un ritm solicitant: două-trei ore de citit în fiecare zi. Ca obicei, 10–20 de pagini pe zi se țin mult mai ușor."],
+    ],
+  },
+  react: {
+    slug: "timp-de-reactie-in-functie-de-varsta",
+    name: "Timpul de reacție în funcție de vârstă",
+    blurb: "Timpul mediu de reacție de la 18 la 65 de ani într-un tabel, cu un test pentru comparație.",
+    title: "Timpul mediu de reacție în funcție de vârstă: tabel",
+    description: "Timpul mediu de reacție în funcție de vârstă: de la 218 ms la 18–24 de ani la 239 ms la 59–65 de ani. Tabel, test online și de ce acasă iese mai mare.",
+    h1: "Timpul mediu de reacție în funcție de vârstă",
+    lead: "Într-un studiu cu 1469 de persoane, timpul mediu de reacție a fost de **218 ms la 18–24 de ani și de 239 ms la 59–65 de ani**. Înseamnă doar o jumătate de milisecundă pe an. Faceți testul și căutați-vă vârsta în tabel.",
+    takeaways: [
+      "Între cel mai tânăr și cel mai în vârstă grup sunt doar **21 ms**, mult mai puțin decât se așteaptă lumea.",
+      "Testele online dau valori mai mari decât laboratorul, fiindcă ecranul, mouse-ul și browserul adaugă propria întârziere.",
+      "Doi oameni de aceeași vârstă diferă adesea mai mult decât două grupe de vârstă vecine.",
+    ],
+    table: {
+      h2: "Tabel: timpul de reacție pe vârste",
+      p: "Sarcina era simplă: apăsați un buton imediat ce apare o țintă pe ecran. Tabelul arată media fiecărui grup.",
+      age: "Vârstă",
+      time: "Timp mediu de reacție",
+      note: "Woods și colab., 2015: 1469 de persoane, aparatură de laborator. În interiorul unui grup, o abatere de 20–28 ms în plus sau în minus e obișnuită.",
+    },
+    why: {
+      h2: "De ce rezultatul online e mai mare",
+      p: "În laborator, întârzierile aparaturii sunt măsurate și ținute la minimum. Acasă, monitorul desenează imaginea puțin mai târziu, iar mouse-ul sau ecranul tactil nu anunță apăsarea pe loc. De aceea 250–350 ms în browser e un rezultat obișnuit, nu un semn rău.",
+      tip: "Comparați-vă cu propriile rezultate mai vechi pe același dispozitiv, nu cu tabelul la milisecundă.",
+    },
+    slows: {
+      h2: "Ce încetinește de fapt odată cu vârsta",
+      p: "Cercetătorii au împărțit reacția în două: observarea semnalului și mișcarea degetului. Rezultatul e surprinzător.",
+      items: [
+        "**Observarea semnalului** dura cam 131 ms și nu se schimba cu vârsta.",
+        "**Mișcarea propriu-zisă** devenea mai lentă și explică cea mai mare parte a diferenței.",
+        "**Alegerea** între mai multe răspunsuri încetinește pe tot parcursul vieții adulte, în timp ce reacția simplă rămâne aproape la fel până pe la 50 de ani. A arătat-o un studiu pe 7130 de adulți din Marea Britanie.",
+      ],
+    },
+    fair: {
+      h2: "Cum măsurați corect timpul de reacție",
+      steps: [
+        ["Folosiți același dispozitiv", "Telefonul și calculatorul dau cifre diferite pentru aceeași persoană."],
+        ["Încălziți-vă", "Nu puneți la socoteală prima rundă."],
+        ["Uitați-vă la medie", "Un singur clic norocos nu spune mare lucru. Repetați testul în zile diferite."],
+      ],
+    },
+    faq: [
+      ["250 ms înseamnă un timp de reacție slab?", "Nu. Pentru un test online e un rezultat bun: o parte din timp vine de la ecran și mouse."],
+      ["La ce vârstă reacționăm cel mai repede?", "În acest studiu, cel mai rapid a fost grupul cel mai tânăr, 18–24 de ani: 218 ms. Următorul a fost cu doar 3 ms în urmă."],
+      ["Care e timpul de reacție la 70 de ani?", "Tabelul se oprește la 65 de ani, așa că nu dăm o cifră exactă. Alte cercetări arată că după 50 de ani reacțiile încetinesc mai vizibil, iar oamenii diferă mai mult între ei."],
+      ["Se poate îmbunătăți timpul de reacție?", "La testul pe care îl exersați veți fi mai rapid cu practica. Ajută și somnul bun, și mai puține distrageri. Nu s-a dovedit că un astfel de antrenament accelerează tot restul."],
+    ],
+  },
+  digit: {
+    slug: "test-de-memorie-cu-cifre",
+    name: "Test de memorie cu cifre",
+    blurb: "Câte cifre puteți ține minte, în ordine directă și inversă?",
+    title: "Test de memorie cu cifre online: direct și invers",
+    description: "Test gratuit de memorie cu cifre (digit span): repetați cifrele în ordine directă și inversă. Câte cifre ține minte un om, pe vârste, și ce rezultat e bun.",
+    h1: "Test de memorie cu cifre: ordine directă și inversă",
+    lead: "Cifrele apar una câte una, repetați șirul, iar el se lungește de fiecare dată. Cei mai mulți adulți țin minte **5–7 cifre în ordine directă** și **3–5 în ordine inversă**. Alegeți un mod și aflați-vă capacitatea memoriei.",
+    takeaways: [
+      "**Ordinea directă** arată cât puteți păstra câteva secunde.",
+      "**Ordinea inversă** e de obicei mai scurtă cu o cifră sau două, pentru că șirul trebuie și întors.",
+      "Somnul, zgomotul și regulile testului schimbă rezultatul. Judecați după mai multe încercări.",
+    ],
+    how: {
+      h2: "Cum se face testul cu cifre",
+      steps: [
+        ["Alegeți ordinea", "Începeți cu cea directă, e mai ușoară."],
+        ["Priviți, apoi scrieți", "Nu notați nimic și nu rostiți cifrele cu voce tare."],
+        ["Continuați până la două greșeli la rând", "Rezultatul este cel mai lung șir repetat fără greșeală."],
+      ],
+    },
+    norm: {
+      h2: "Câte cifre ține minte un om, în medie, pe vârste",
+      p: "Tabelul arată cel mai lung șir repetat în medie de adulți într-un studiu.",
+      age: "Vârstă",
+      forward: "Ordine directă",
+      backward: "Ordine inversă",
+      note: "Zimmermann și colab., 2015: 84 de adulți din Brazilia, cu cel puțin 9 ani de școală. Grupul e mic, luați-l ca reper. Fiecare test are regulile lui, de aceea cifrele diferă.",
+    },
+    diff: {
+      h2: "Ordine directă și inversă: care e diferența",
+      forward: ["Direct: păstrați", "Țineți cifrele în ordinea în care le-ați văzut. Aceasta e memoria de scurtă durată."],
+      backward: ["Invers: păstrați și rearanjați", "Țineți șirul și îl întoarceți în același timp. Aceasta e memoria de lucru, aceeași ca la calculul în minte."],
+    },
+    longer: {
+      h2: "Cum țineți minte mai multe cifre",
+      items: [
+        "**Grupați-le.** 4 7 1 9 e mai ușor ca 47 și 19.",
+        "**Căutați un sens.** Un an, un număr de casă, un preț.",
+        "**Repetați în ritm**, în gând, până când trebuie să răspundeți.",
+      ],
+      p: "Într-un experiment cunoscut, un student a ajuns de la 7 la 79 de cifre după peste 230 de ore de exersare. Învățase să transforme cifrele în grupuri cu sens. E o îndemânare legată de cifre, nu o memorie mai bună pentru orice.",
+    },
+    faq: [
+      ["Ce rezultat e bun?", "Șapte cifre în ordine directă și cinci în ordine inversă depășesc media studiului din tabel. Șase și patru sunt perfect normale."],
+      ["Scade memoria pentru cifre cu vârsta?", "Puțin. Într-un studiu cu 362 de italieni între 20 și 90 de ani, cei mai în vârstă au avut rezultate mai mici. În tabelul de mai sus diferența dintre grupuri e mică."],
+      ["De ce e mai grea ordinea inversă?", "Faceți două lucruri deodată: țineți cifrele și le schimbați ordinea."],
+      ["Testul arată probleme de memorie?", "Nu. E pentru autocunoaștere și exercițiu. Dacă memoria vă îngrijorează, vorbiți cu un medic."],
+    ],
+  },
+  swap: {
+    slug: "test-de-multitasking",
+    name: "Test de multitasking",
+    blurb: "Măsurați câte milisecunde pierdeți la fiecare schimbare de sarcină.",
+    title: "Test de multitasking: cât costă schimbarea sarcinii",
+    description: "Test de multitasking gratuit: într-un minut vedeți cât timp pierdeți la fiecare schimbare de sarcină și de ce multitaskingul doar pare rapid.",
+    h1: "Test de multitasking: cât vă costă schimbarea sarcinii?",
+    lead: "Orice schimbare de sarcină costă timp, chiar dacă ambele sarcini sunt foarte simple. Acest **test de un minut** măsoară propriul cost de comutare în milisecunde.",
+    tool: {
+      intro: "Semnul de deasupra figurii arată la ce să vă uitați: 🎨 e culoarea, ●■ e forma. Butonul din stânga: albastru sau cerc. Butonul din dreapta: portocaliu sau pătrat.",
+      start: "Start",
+      again: "Încă o dată",
+      repeat: "Aceeași sarcină",
+      switch: "După o schimbare",
+      cost: "Costul de comutare",
+      errors: "Greșeli",
+    },
+    takeaways: [
+      "**Costul de comutare** este diferența dintre răspunsurile de după o schimbare și cele date când sarcina rămâne aceeași.",
+      "Îl au aproape toți. Pregătirea îl micșorează, dar nu îl elimină.",
+      "Ceea ce numim multitasking e mai ales un du-te-vino rapid, iar fiecare trecere costă.",
+    ],
+    measures: {
+      h2: "Ce măsoară testul de multitasking",
+      p: "Sunt două reguli: sortați după culoare sau după formă. Uneori regula se repetă, alteori se schimbă fără avertisment. Testul compară viteza dumneavoastră în cele două situații.",
+      items: [
+        "**Aceeași sarcină:** regula e deja în minte și răspundeți mai repede.",
+        "**După o schimbare:** trebuie să lăsați regula veche și s-o aduceți în minte pe cea nouă.",
+        "**Greșelile** contează și ele: imediat după o schimbare sunt mai multe.",
+      ],
+    },
+    multi: {
+      h2: "De ce multitaskingul vă încetinește",
+      p: "Psihologii studiază asta de zeci de ani cu sarcini la fel de simple. Răspunsul de imediat după o schimbare e mai lent și mai puțin precis. Chiar dacă știți dinainte de schimbare și aveți timp să vă pregătiți, o parte din pierdere rămâne.",
+      myth: "Unii oameni chiar pot face două lucruri grele în același timp.",
+      fact: "Mersul și vorbitul merg împreună pentru că mersul cere puțină atenție. Două sarcini la care trebuie să gândiți, cum ar fi scrisul unui e-mail și ascultatul într-o ședință, se fac pe rând.",
+    },
+    media: {
+      h2: "Strică atenția folosirea mai multor ecrane?",
+      p: "În 2009, cercetători de la Stanford au observat că cei care folosesc des mai multe medii deodată se descurcau mai slab la un test de schimbare a sarcinii. Studiile ulterioare au fost mai puțin clare. O analiză din 2017 a tuturor datelor publicate a găsit doar o legătură slabă cu distragerea. E deci prea devreme să spunem că ecranele distrug atenția.",
+    },
+    less: {
+      h2: "Schimbați mai rar, pierdeți mai puțin",
+      steps: [
+        ["Strângeți lucrurile asemănătoare", "Răspundeți la toate mesajele o dată, nu de zece ori pe zi."],
+        ["Terminați un pas mic", "Opriți-vă într-un loc clar, nu la mijlocul unei fraze."],
+        ["Lăsați-vă o notiță", "Un rând despre ce urmează ușurează revenirea."],
+        ["Opriți notificările", "Fiecare e o invitație să schimbați sarcina."],
+      ],
+    },
+    faq: [
+      ["Ce rezultat e bun?", "Cu cât diferența dintre cei doi timpi e mai mică, cu atât mai bine. Pentru această versiune scurtă nu există o normă fixă, așa că comparați cu rezultatele dumneavoastră anterioare."],
+      ["Dacă îmi iese un cost negativ?", "Într-un test scurt se poate întâmpla din întâmplare. Mai faceți-l de două-trei ori."],
+      ["Care e un exemplu de schimbare a sarcinii?", "Scrieți un raport, vine un mesaj, răspundeți și vă întoarceți la raport. Sunt două schimbări."],
+      ["Se poate antrena multitaskingul?", "În acest test, da: cu exercițiu răspundeți mai repede. Sunt puține dovezi că asta se transferă la muncă, deci ajută mai mult să schimbați mai rar sarcina."],
+    ],
+  },
+};

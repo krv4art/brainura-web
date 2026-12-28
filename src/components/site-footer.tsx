@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/link";
 import { absoluteUrl, LOCALES, sectionPath, type Locale } from "@/lib/i18n";
 import { UI } from "@/lib/ui";
 import { builtLocales, supportHref } from "@/content/registry";

@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const LT: Batch2 = {
+  read: {
+    slug: "per-kiek-laiko-perskaitoma-100-puslapiu",
+    name: "Per kiek laiko perskaitoma 100 puslapių",
+    blurb: "Skaičiuoklė pagal jūsų tempą ir lentelė nuo 10 iki 500 puslapių.",
+    title: "Per kiek laiko perskaitoma 100 puslapių? Skaičiuoklė",
+    description: "Dauguma žmonių 100 puslapių perskaito per dvi tris valandas. Pamatuokite vieną savo knygos puslapį ir skaičiuoklė parodys laiką 10–500 puslapių.",
+    h1: "Per kiek laiko perskaitoma 100 puslapių?",
+    lead: "Dauguma žmonių 100 romano puslapių perskaito per **dvi tris valandas**, taigi vienam puslapiui tenka minutė ar dvi. Vadovėlis gali atimti penkias valandas ir daugiau. Žemiau pamatuokite vieną savo knygos puslapį ir sužinokite savo laiką.",
+    calc: { pages: "Puslapių", perPage: "Laikas puslapiui", measure: "Matuoti vieną puslapį", stop: "Stop", total: "Jums prireiks" },
+    takeaways: [
+      "Lengvas romanas skaitomas **1–1,5 minutės puslapiui** tempu, tad 100 puslapių trunka apie dvi valandas.",
+      "Mokslinis tekstas ar vadovėlis užima du tris kartus daugiau laiko.",
+      "Tiksliausia matuoti su savo knyga: šriftas ir formatas laiką keičia labiau, nei atrodo.",
+    ],
+    table: {
+      h2: "10, 50, 100, 300 ir 500 puslapių skaitymo laikas",
+      p: "Viršutinėje eilutėje raskite savo tempą. Minutė puslapiui – greitas lengvos prozos skaitymas, dvi minutės – ramus tempas, trys įprastos mokantis.",
+      pages: "Puslapiai",
+      perPage: "Skaitymo laikas pagal tempą puslapiui",
+      note: "Tik skaitymo laikas, be pertraukų.",
+    },
+    own: {
+      h2: "Kaip sužinoti savo skaitymo tempą",
+      steps: [
+        ["Atsiverskite knygą, kurią dabar skaitote", "Formatas, šriftas ir tema rezultatą keičia labiausiai."],
+        ["Pamatuokite vieną visą puslapį", "Paspauskite skaičiuoklės mygtuką, skaitykite kaip įprastai ir paspauskite „Stop“. Puslapiai su paveikslėliais ir pustuštės skyrių pabaigos netinka."],
+        ["Pakartokite su dar dviem puslapiais", "Imkite vidurinę reikšmę. Vienas puslapis gali būti neįprastai lengvas ar sunkus."],
+      ],
+      tip: "Skaitykite dėl prasmės, o ne lenktyniaudami su laikrodžiu. Jei puslapio negalite apibendrinti vienu sakiniu, matavimas negalioja.",
+    },
+    slow: {
+      h2: "Kodėl vieni puslapiai trunka ilgiau už kitus",
+      items: [
+        "**Nepažįstama tema.** Naujos sąvokos verčia sustoti ir grįžti atgal.",
+        "**Tankus tekstas.** Smulkiu šriftu puslapyje gali būti dvigubai daugiau žodžių.",
+        "**Tikslas.** Egzaminui skaitoma lėčiau nei malonumui, ir taip turi būti.",
+        "**Trukdžiai.** Po kiekvieno žvilgsnio į telefoną kelias eilutes skaitote iš naujo.",
+      ],
+    },
+    day: {
+      h2: "Ar įmanoma perskaityti 100 puslapių per dieną?",
+      p: "Taip, jei turite dvi tris laisvas valandas. Dalimis lengviau nei vienu prisėdimu:",
+      items: [
+        "25 puslapiai ryte, 25 per pietus ir 50 vakare;",
+        "skaitant po 100 puslapių per dieną, 300 puslapių romanas baigiasi per tris dienas;",
+        "net 20 minučių per dieną duoda 10–15 puslapių, taigi 300 puslapių knygą per tris keturias savaites.",
+      ],
+    },
+    faq: [
+      ["Ar galima 100 puslapių perskaityti per valandą?", "Tai 36 sekundės puslapiui, beveik dvigubai greičiau nei įprastai. Lengvą ir pažįstamą tekstą taip galima peržvelgti, bet supratimas prastėja. Tai rodo greitojo skaitymo tyrimai."],
+      ["Per kiek laiko perskaitoma 300 puslapių?", "Per penkias valandas, jei puslapiui tenka minutė, ir per dešimt, jei dvi minutės. Vidutiniam romanui skirkite šešias–aštuonias valandas."],
+      ["Kiek puslapių perskaitoma per 30 minučių?", "Dažniausiai 15–30 romano puslapių arba apie 10 vadovėlio puslapių."],
+      ["Ar 100 puslapių per dieną yra daug?", "Tai įtemptas tempas: dvi trys valandos skaitymo kasdien. Kaip įprotį daug lengviau išlaikyti 10–20 puslapių per dieną."],
+    ],
+  },
+  react: {
+    slug: "reakcijos-laikas-pagal-amziu",
+    name: "Reakcijos laikas pagal amžių",
+    blurb: "Vidutinis reakcijos laikas nuo 18 iki 65 metų vienoje lentelėje ir testas palyginimui.",
+    title: "Vidutinis reakcijos laikas pagal amžių: lentelė",
+    description: "Vidutinis reakcijos laikas pagal amžių: nuo 218 ms 18–24 metų iki 239 ms 59–65 metų grupėje. Lentelė, testas ir kodėl namuose rezultatas didesnis.",
+    h1: "Vidutinis reakcijos laikas pagal amžių",
+    lead: "Tyrime su 1469 žmonėmis vidutinis reakcijos laikas buvo **218 ms 18–24 metų ir 239 ms 59–65 metų grupėje**. Tai tik pusė milisekundės per metus. Atlikite testą ir raskite savo amžių lentelėje.",
+    takeaways: [
+      "Jauniausią ir vyriausią grupę skiria tik **21 ms**, daug mažiau, nei dauguma tikisi.",
+      "Internetiniai testai rodo didesnius skaičius nei laboratorija, nes ekranas, pelė ir naršyklė prideda savo delsą.",
+      "Du bendraamžiai dažnai skiriasi labiau nei dvi gretimos amžiaus grupės.",
+    ],
+    table: {
+      h2: "Lentelė: reakcijos laikas pagal amžių",
+      p: "Užduotis buvo paprasta: paspausti mygtuką, kai tik ekrane pasirodo taikinys. Lentelėje – grupių vidurkiai.",
+      age: "Amžius",
+      time: "Vidutinis reakcijos laikas",
+      note: "Woods ir kt., 2015: 1469 žmonės, laboratorinė įranga. Grupės viduje įprastas 20–28 ms nuokrypis į abi puses.",
+    },
+    why: {
+      h2: "Kodėl jūsų rezultatas internete didesnis",
+      p: "Laboratorijoje įrangos delsa išmatuojama ir laikoma kuo mažesnė. Namuose monitorius vaizdą nupiešia kiek vėliau, o pelė ar jutiklinis ekranas apie paspaudimą praneša ne iš karto. Todėl 250–350 ms naršyklėje yra įprastas rezultatas, o ne blogas ženklas.",
+      tip: "Lyginkite save su ankstesniais savo rezultatais tame pačiame įrenginyje, o ne su lentele milisekundės tikslumu.",
+    },
+    slows: {
+      h2: "Kas su amžiumi iš tiesų lėtėja",
+      p: "Tyrėjai reakciją padalijo į dvi dalis: pastebėti signalą ir pajudinti pirštą. Rezultatas stebina.",
+      items: [
+        "**Pastebėti signalą** užtruko apie 131 ms, ir su amžiumi tai nesikeitė.",
+        "**Pats judesys** lėtėjo ir paaiškina didžiąją skirtumo dalį.",
+        "**Pasirinkimas** iš kelių atsakymų lėtėja visą suaugusiojo gyvenimą, o paprasta reakcija maždaug iki 50 metų beveik nekinta. Tai parodė 7130 suaugusiųjų tyrimas Jungtinėje Karalystėje.",
+      ],
+    },
+    fair: {
+      h2: "Kaip sąžiningai išmatuoti reakcijos laiką",
+      steps: [
+        ["Naudokite tą patį įrenginį", "Telefonas ir kompiuteris tam pačiam žmogui rodo skirtingus skaičius."],
+        ["Apšilkite", "Pirmo bandymo neskaičiuokite."],
+        ["Žiūrėkite į vidurkį", "Vienas sėkmingas paspaudimas mažai ką pasako. Pakartokite testą skirtingomis dienomis."],
+      ],
+    },
+    faq: [
+      ["Ar 250 ms yra blogas reakcijos laikas?", "Ne. Internetiniam testui tai geras rezultatas: dalį laiko atima ekranas ir pelė."],
+      ["Kokio amžiaus reakcija greičiausia?", "Šiame tyrime greičiausia buvo jauniausia, 18–24 metų grupė: 218 ms. Kita atsiliko tik 3 ms."],
+      ["Koks reakcijos laikas sulaukus 70 metų?", "Lentelė baigiasi ties 65 metais, todėl tikslaus skaičiaus nepateikiame. Kiti tyrimai rodo, kad po 50 metų reakcija lėtėja pastebimiau, o žmonės labiau skiriasi vieni nuo kitų."],
+      ["Ar galima pagerinti reakcijos laiką?", "Teste, kurį treniruojate, tapsite greitesni. Padeda ir geras miegas bei mažiau trukdžių. Neįrodyta, kad tokia treniruotė pagreitina visa kita."],
+    ],
+  },
+  digit: {
+    slug: "skaiciu-atminties-testas",
+    name: "Skaičių atminties testas",
+    blurb: "Kiek skaitmenų išlaikote galvoje pirmyn ir atbulai?",
+    title: "Skaičių atminties testas internetu: pirmyn ir atbulai",
+    description: "Nemokamas skaičių atminties testas (digit span): kartokite skaitmenis pirmyn ir atbulai. Kiek jų vidutiniškai įsimenama pagal amžių ir koks rezultatas geras.",
+    h1: "Skaičių atminties testas: pirmyn ir atbulai",
+    lead: "Skaitmenys pasirodo po vieną, jūs pakartojate eilę, ir kaskart ji ilgesnė. Dauguma suaugusiųjų įsimena **5–7 skaitmenis pirmyn** ir **3–5 atbulai**. Pasirinkite režimą ir sužinokite savo atminties apimtį.",
+    takeaways: [
+      "**Pirmyn** matyti, kiek galite išlaikyti kelias sekundes.",
+      "**Atbulai** paprastai išeina vienu dviem skaitmenimis mažiau, nes eilę dar reikia apversti.",
+      "Miegas, triukšmas ir testo taisyklės keičia rezultatą. Spręskite iš kelių bandymų.",
+    ],
+    how: {
+      h2: "Kaip atlikti skaičių atminties testą",
+      steps: [
+        ["Pasirinkite tvarką", "Pradėkite pirmyn, taip lengviau."],
+        ["Pirma žiūrėkite, tada rašykite", "Nieko neužsirašykite ir netarkite skaitmenų garsiai."],
+        ["Tęskite iki dviejų klaidų iš eilės", "Jūsų rezultatas – ilgiausia be klaidų pakartota eilė."],
+      ],
+    },
+    norm: {
+      h2: "Kiek skaitmenų vidutiniškai įsimena žmogus pagal amžių",
+      p: "Lentelėje – ilgiausia eilė, kurią vieno tyrimo suaugusieji vidutiniškai pakartojo.",
+      age: "Amžius",
+      forward: "Pirmyn",
+      backward: "Atbulai",
+      note: "Zimmermann ir kt., 2015: 84 suaugusieji Brazilijoje, bent 9 metai mokslo. Imtis nedidelė, tad tai tik gairė. Kiekvienas testas turi savo taisykles, todėl rezultatai skiriasi.",
+    },
+    diff: {
+      h2: "Pirmyn ir atbulai: koks skirtumas",
+      forward: ["Pirmyn: išlaikyti", "Skaitmenis saugote tokia tvarka, kokia matėte. Tai trumpalaikė atmintis."],
+      backward: ["Atbulai: išlaikyti ir pertvarkyti", "Laikote eilę ir tuo pat metu ją apverčiate. Tai darbinė atmintis, ta pati, kurios reikia skaičiuojant mintyse."],
+    },
+    longer: {
+      h2: "Kaip įsiminti daugiau skaitmenų",
+      items: [
+        "**Grupuokite.** 4 7 1 9 lengviau kaip 47 ir 19.",
+        "**Ieškokite prasmės.** Metai, namo numeris, kaina.",
+        "**Kartokite ritmu**, mintyse, kol ateis laikas atsakyti.",
+      ],
+      p: "Garsiame eksperimente studentas po daugiau nei 230 valandų pratybų nuo 7 skaitmenų pasiekė 79. Jis išmoko skaitmenis paversti prasmingomis grupėmis. Tai įgūdis dirbti su skaičiais, o ne geresnė atmintis viskam.",
+    },
+    faq: [
+      ["Koks rezultatas geras?", "Septyni skaitmenys pirmyn ir penki atbulai viršija lentelėje nurodyto tyrimo vidurkį. Šeši ir keturi yra visiškai įprasta."],
+      ["Ar skaičių atmintis su amžiumi silpsta?", "Truputį. Tyrime su 362 italais nuo 20 iki 90 metų vyresnių rezultatai buvo žemesni. Aukščiau esančioje lentelėje skirtumas tarp grupių nedidelis."],
+      ["Kodėl atbulai sunkiau?", "Darote du dalykus vienu metu: laikote skaitmenis ir keičiate jų tvarką."],
+      ["Ar testas parodo atminties sutrikimus?", "Ne. Jis skirtas pažinti save ir pasitreniruoti. Jei atmintis kelia nerimą, pasikalbėkite su gydytoju."],
+    ],
+  },
+  swap: {
+    slug: "multitaskingo-testas",
+    name: "Daugiadarbystės testas",
+    blurb: "Išmatuokite, kiek milisekundžių prarandate kaskart keisdami užduotį.",
+    title: "Daugiadarbystės testas: kiek kainuoja užduoties keitimas",
+    description: "Nemokamas daugiadarbystės testas: per minutę pamatysite, kiek laiko prarandate keisdami užduotį ir kodėl keli darbai vienu metu tik atrodo greitai.",
+    h1: "Daugiadarbystės testas: kiek jums kainuoja užduoties keitimas?",
+    lead: "Kiekvienas užduoties keitimas kainuoja laiko, net jei abi užduotys visai paprastos. Šis **vienos minutės testas** išmatuoja jūsų persijungimo kainą milisekundėmis.",
+    tool: {
+      intro: "Ženklas virš figūros sako, į ką žiūrėti: 🎨 – spalva, ●■ – forma. Kairysis mygtukas: mėlyna arba skritulys. Dešinysis: oranžinė arba kvadratas.",
+      start: "Pradėti",
+      again: "Dar kartą",
+      repeat: "Ta pati užduotis",
+      switch: "Po pakeitimo",
+      cost: "Jūsų persijungimo kaina",
+      errors: "Klaidos",
+    },
+    takeaways: [
+      "**Persijungimo kaina** – tai skirtumas tarp atsakymų pakeitus užduotį ir atsakymų, kai užduotis ta pati.",
+      "Ją turi beveik kiekvienas. Pasiruošimas ją sumažina, bet nepanaikina.",
+      "Tai, ką vadiname daugiadarbyste, dažniausiai yra greitas šokinėjimas, ir kiekvienas šuolis kainuoja.",
+    ],
+    measures: {
+      h2: "Ką matuoja daugiadarbystės testas",
+      p: "Taisyklės dvi: rūšiuoti pagal spalvą arba pagal formą. Kartais taisyklė kartojasi, kartais be įspėjimo pasikeičia. Testas palygina jūsų greitį abiem atvejais.",
+      items: [
+        "**Ta pati užduotis:** taisyklė jau galvoje, atsakote greičiau.",
+        "**Po pakeitimo:** reikia paleisti senąją taisyklę ir prisiminti naująją.",
+        "**Klaidos** irgi svarbios: iškart po pakeitimo jų būna daugiau.",
+      ],
+    },
+    multi: {
+      h2: "Kodėl keli darbai vienu metu jus lėtina",
+      p: "Psichologai tai tiria dešimtmečius su tokiomis pat paprastomis užduotimis. Atsakymas iškart po pakeitimo lėtesnis ir ne toks tikslus. Net jei apie pakeitimą žinote iš anksto ir turite laiko pasiruošti, dalis nuostolio lieka.",
+      myth: "Kai kurie žmonės tikrai gali vienu metu daryti du sudėtingus dalykus.",
+      fact: "Eiti ir kalbėtis pavyksta kartu, nes ėjimui beveik nereikia dėmesio. Dvi užduotys, kurioms reikia galvoti, pavyzdžiui, rašyti laišką ir klausytis susirinkimo, atliekamos pakaitomis.",
+    },
+    media: {
+      h2: "Ar keli ekranai vienu metu kenkia dėmesiui?",
+      p: "2009 metais Stanfordo mokslininkai pastebėjo, kad žmonės, dažnai naudojantys kelias medijas vienu metu, prasčiau atliko užduočių keitimo testą. Vėlesni tyrimai nebuvo tokie aiškūs. 2017 metų visų paskelbtų duomenų apžvalga rado tik silpną ryšį su išsiblaškymu. Taigi sakyti, kad ekranai griauna dėmesį, dar anksti.",
+    },
+    less: {
+      h2: "Kaip rečiau persijungti ir mažiau prarasti",
+      steps: [
+        ["Sudėkite panašius darbus kartu", "Į visas žinutes atsakykite vienu kartu, o ne dešimt kartų per dieną."],
+        ["Užbaikite mažą žingsnį", "Sustokite aiškioje vietoje, o ne sakinio viduryje."],
+        ["Palikite sau pastabą", "Viena eilutė apie kitą žingsnį palengvina grįžimą."],
+        ["Išjunkite pranešimus", "Kiekvienas jų kviečia keisti užduotį."],
+      ],
+    },
+    faq: [
+      ["Koks rezultatas geras?", "Kuo mažesnis skirtumas tarp dviejų laikų, tuo geriau. Šiai trumpai versijai nėra griežtos normos, todėl lyginkite su savo ankstesniais rezultatais."],
+      ["O jei persijungimo kaina neigiama?", "Trumpame teste taip gali nutikti atsitiktinai. Atlikite jį dar du tris kartus."],
+      ["Koks yra užduoties keitimo pavyzdys?", "Rašote ataskaitą, ateina žinutė, atsakote ir grįžtate prie ataskaitos. Tai du keitimai."],
+      ["Ar daugiadarbystę galima treniruoti?", "Šiame teste – taip: treniruodamiesi atsakote greičiau. Mažai įrodymų, kad tai persikelia į darbą, todėl labiau padeda rečiau persijungti."],
+    ],
+  },
+};

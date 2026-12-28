@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const SK: Batch2 = {
+  read: {
+    slug: "ako-dlho-trva-precitat-100-stran",
+    name: "Ako dlho trvá prečítať 100 strán",
+    blurb: "Kalkulačka pre vaše tempo a tabuľka od 10 do 500 strán.",
+    title: "Ako dlho trvá prečítať 100 strán? Kalkulačka",
+    description: "Prečítať 100 strán trvá väčšine ľudí dve až tri hodiny. Odmerajte jednu stranu svojej knihy a kalkulačka vypočíta čas pre 10 až 500 strán.",
+    h1: "Ako dlho trvá prečítať 100 strán?",
+    lead: "Väčšina ľudí prečíta 100 strán románu za **dve až tri hodiny**, teda jednu až dve minúty na stranu. Učebnica môže zabrať päť hodín aj viac. Odmerajte si nižšie jednu stranu svojej knihy a zistíte vlastný čas.",
+    calc: { pages: "Počet strán", perPage: "Čas na stranu", measure: "Odmerať jednu stranu", stop: "Stop", total: "Budete potrebovať" },
+    takeaways: [
+      "Ľahký román sa číta tempom **1–1,5 minúty na stranu**, takže 100 strán zaberie asi dve hodiny.",
+      "Odborný text alebo učebnica trvá dvakrát až trikrát dlhšie.",
+      "Najpresnejšie je merať na vlastnej knihe: písmo a formát menia čas viac, než sa zdá.",
+    ],
+    table: {
+      h2: "Čas čítania 10, 50, 100, 300 a 500 strán",
+      p: "Nájdite svoje tempo v hornom riadku. Minúta na stranu je rýchle čítanie ľahkej prózy, dve minúty pokojné tempo a tri sú bežné pri štúdiu.",
+      pages: "Strany",
+      perPage: "Čas čítania podľa tempa na stranu",
+      note: "Čistý čas čítania bez prestávok.",
+    },
+    own: {
+      h2: "Ako zistiť vlastné tempo čítania",
+      steps: [
+        ["Otvorte knihu, ktorú práve čítate", "Formát, písmo a téma ovplyvňujú výsledok najviac."],
+        ["Odmerajte jednu celú stranu", "Stlačte tlačidlo v kalkulačke, čítajte ako zvyčajne a stlačte „Stop“. Strany s obrázkami a konce kapitol sa nerátajú."],
+        ["Zopakujte to na ďalších dvoch stranách", "Vezmite prostrednú hodnotu. Jedna strana môže byť výnimočne ľahká alebo ťažká."],
+      ],
+      tip: "Čítajte kvôli obsahu, nie na čas. Ak stranu neviete zhrnúť jednou vetou, meranie neplatí.",
+    },
+    slow: {
+      h2: "Prečo sa niektoré strany čítajú dlhšie",
+      items: [
+        "**Neznáma téma.** Nové pojmy vás nútia zastaviť sa a vracať sa.",
+        "**Hustá sadzba.** Strana s drobným písmom môže mať dvakrát viac slov.",
+        "**Účel.** Na skúšku sa číta pomalšie než pre radosť a je to tak správne.",
+        "**Vyrušenie.** Po každom pohľade do telefónu čítate pár riadkov znova.",
+      ],
+    },
+    day: {
+      h2: "Dá sa prečítať 100 strán denne?",
+      p: "Áno, ak máte dve až tri voľné hodiny. Po častiach je to ľahšie ako naraz:",
+      items: [
+        "25 strán ráno, 25 na obed a 50 večer;",
+        "pri 100 stranách denne dočítate tristostranový román za tri dni;",
+        "aj 20 minút denne znamená 10–15 strán, teda knihu s 300 stranami za tri až štyri týždne.",
+      ],
+    },
+    faq: [
+      ["Dá sa prečítať 100 strán za hodinu?", "To je 36 sekúnd na stranu, takmer dvakrát rýchlejšie než zvyčajne. Ľahký a známy text sa tak dá preletieť, ale porozumenie klesá. Ukazujú to výskumy rýchločítania."],
+      ["Ako dlho trvá prečítať 300 strán?", "Päť hodín pri minúte na stranu a desať hodín pri dvoch minútach. Na priemerný román rátajte so šiestimi až ôsmimi hodinami."],
+      ["Koľko strán sa dá prečítať za 30 minút?", "Zvyčajne 15–30 strán románu alebo asi 10 strán učebnice."],
+      ["Je 100 strán denne veľa?", "Je to náročné tempo: dve až tri hodiny čítania každý deň. Ako zvyk sa oveľa ľahšie udrží 10–20 strán denne."],
+    ],
+  },
+  react: {
+    slug: "reakcny-cas-podla-veku",
+    name: "Reakčný čas podľa veku",
+    blurb: "Priemerný reakčný čas od 18 do 65 rokov v jednej tabuľke a test na porovnanie.",
+    title: "Priemerný reakčný čas človeka podľa veku: tabuľka",
+    description: "Priemerný reakčný čas podľa veku: od 218 ms vo veku 18–24 rokov po 239 ms vo veku 59–65 rokov. Tabuľka, online test a prečo vám doma vyjde viac.",
+    h1: "Priemerný reakčný čas človeka podľa veku",
+    lead: "V štúdii s 1469 ľuďmi bol priemerný reakčný čas **218 ms vo veku 18–24 rokov a 239 ms vo veku 59–65 rokov**. To je len pol milisekundy za rok. Urobte si test a nájdite svoj vek v tabuľke.",
+    takeaways: [
+      "Medzi najmladšou a najstaršou skupinou je len **21 ms**, oveľa menej, než väčšina ľudí čaká.",
+      "Online testy ukazujú vyššie čísla než laboratórium, lebo obrazovka, myš a prehliadač pridávajú vlastné oneskorenie.",
+      "Dvaja rovesníci sa často líšia viac než dve susedné vekové skupiny.",
+    ],
+    table: {
+      h2: "Tabuľka: reakčný čas podľa veku",
+      p: "Úloha bola jednoduchá: stlačiť tlačidlo, len čo sa na obrazovke objaví terč. V tabuľke sú priemery skupín.",
+      age: "Vek",
+      time: "Priemerný reakčný čas",
+      note: "Woods a kol., 2015: 1469 ľudí, laboratórne vybavenie. V rámci skupiny je bežný rozptyl 20–28 ms oboma smermi.",
+    },
+    why: {
+      h2: "Prečo je online výsledok vyšší",
+      p: "V laboratóriu sa oneskorenie prístrojov meria a drží na minime. Doma monitor vykreslí obraz o chvíľku neskôr a myš alebo dotyková obrazovka neohlásia stlačenie hneď. Preto je 250–350 ms v prehliadači bežný výsledok, nie zlé znamenie.",
+      tip: "Porovnávajte sa so svojimi staršími výsledkami na tom istom zariadení, nie s tabuľkou na milisekundu.",
+    },
+    slows: {
+      h2: "Čo sa vekom naozaj spomaľuje",
+      p: "Vedci rozdelili reakciu na dve časti: všimnúť si signál a pohnúť prstom. Výsledok prekvapí.",
+      items: [
+        "**Všimnúť si signál** trvalo asi 131 ms a s vekom sa to nemenilo.",
+        "**Samotný pohyb** sa spomaľoval a vysvetľuje väčšinu rozdielu.",
+        "**Výber** z viacerých odpovedí sa spomaľuje po celý dospelý život, kým jednoduchá reakcia zostáva približne do päťdesiatky takmer rovnaká. Ukázalo to zisťovanie medzi 7130 dospelými vo Veľkej Británii.",
+      ],
+    },
+    fair: {
+      h2: "Ako poctivo zmerať reakčný čas",
+      steps: [
+        ["Používajte to isté zariadenie", "Telefón a počítač dávajú u toho istého človeka rôzne čísla."],
+        ["Zahrejte sa", "Prvé kolo nerátajte."],
+        ["Sledujte priemer", "Jedno šťastné kliknutie veľa nepovie. Test zopakujte v rôzne dni."],
+      ],
+    },
+    faq: [
+      ["Je 250 ms zlý reakčný čas?", "Nie. V online teste je to dobrý výsledok: časť času pripadá na obrazovku a myš."],
+      ["V akom veku je reakcia najrýchlejšia?", "V tejto štúdii bola najrýchlejšia najmladšia skupina, 18–24 rokov: 218 ms. Ďalšia skupina zaostala len o 3 ms."],
+      ["Aký je reakčný čas v 70 rokoch?", "Tabuľka sa končí pri 65 rokoch, preto presné číslo neuvádzame. Iné zisťovania ukazujú, že po päťdesiatke sa reakcie spomaľujú citeľnejšie a ľudia sa od seba viac líšia."],
+      ["Dá sa reakčný čas zlepšiť?", "V teste, ktorý trénujete, budete rýchlejší. Pomáha aj dobrý spánok a menej rušivých vplyvov. Že taký tréning zrýchli všetko ostatné, dokázané nie je."],
+    ],
+  },
+  digit: {
+    slug: "test-pamati-na-cisla",
+    name: "Test pamäti na čísla",
+    blurb: "Koľko číslic udržíte v hlave, odpredu a odzadu?",
+    title: "Test pamäti na čísla online: odpredu a odzadu",
+    description: "Test pamäti na čísla zadarmo (digit span): opakujte číslice odpredu a odzadu. Koľko číslic si ľudia pamätajú podľa veku a aký výsledok je dobrý.",
+    h1: "Test pamäti na čísla: odpredu a odzadu",
+    lead: "Číslice sa objavujú po jednej, vy rad zopakujete a zakaždým je dlhší. Väčšina dospelých zvládne **5–7 číslic odpredu** a **3–5 odzadu**. Vyberte si režim a zistite svoj pamäťový rozsah.",
+    takeaways: [
+      "**Odpredu** sa ukáže, koľko toho udržíte niekoľko sekúnd.",
+      "**Odzadu** to býva o jednu až dve číslice menej, pretože rad musíte ešte otočiť.",
+      "Spánok, hluk a pravidlá testu výsledok menia. Hodnoťte až po niekoľkých pokusoch.",
+    ],
+    how: {
+      h2: "Ako prebieha test pamäti na čísla",
+      steps: [
+        ["Vyberte poradie", "Začnite odpredu, je to ľahšie."],
+        ["Najprv sa pozerajte, potom píšte", "Nič si nezapisujte a číslice nehovorte nahlas."],
+        ["Pokračujte do dvoch chýb za sebou", "Váš výsledok je najdlhší rad zopakovaný bez chyby."],
+      ],
+    },
+    norm: {
+      h2: "Koľko číslic si človek zapamätá, podľa veku",
+      p: "Tabuľka ukazuje najdlhší rad, ktorý dospelí v jednej štúdii v priemere zopakovali.",
+      age: "Vek",
+      forward: "Odpredu",
+      backward: "Odzadu",
+      note: "Zimmermann a kol., 2015: 84 dospelých v Brazílii s najmenej 9 rokmi vzdelania. Vzorka je malá, berte ju ako orientáciu. Každý test má svoje pravidlá, preto sa výsledky líšia.",
+    },
+    diff: {
+      h2: "Odpredu a odzadu: aký je v tom rozdiel",
+      forward: ["Odpredu: udržať", "Držíte číslice v poradí, v akom ste ich videli. To je krátkodobá pamäť."],
+      backward: ["Odzadu: udržať a preskupiť", "Držíte rad a zároveň ho otáčate. To je pracovná pamäť, tá istá ako pri počítaní z hlavy."],
+    },
+    longer: {
+      h2: "Ako si zapamätať viac číslic",
+      items: [
+        "**Spájajte ich.** 4 7 1 9 sa pamätá lepšie ako 47 a 19.",
+        "**Hľadajte význam.** Letopočet, číslo domu, cena.",
+        "**Opakujte v rytme**, potichu, kým nepríde čas odpovedať.",
+      ],
+      p: "V známom experimente sa študent dostal zo 7 na 79 číslic po viac ako 230 hodinách cvičenia. Naučil sa meniť číslice na skupiny, ktoré dávajú zmysel. Je to zručnosť s číslami, nie lepšia pamäť na všetko.",
+    },
+    faq: [
+      ["Aký výsledok je dobrý?", "Sedem číslic odpredu a päť odzadu je nad priemerom štúdie v tabuľke. Šesť a štyri sú úplne bežné."],
+      ["Zhoršuje sa pamäť na čísla s vekom?", "Trochu. V štúdii s 362 Talianmi vo veku 20 až 90 rokov mali starší nižšie výsledky. V tabuľke vyššie je rozdiel medzi skupinami malý."],
+      ["Prečo je odzadu ťažšie?", "Robíte dve veci naraz: držíte číslice a meníte ich poradie."],
+      ["Odhalí test problémy s pamäťou?", "Nie. Slúži na sebapoznanie a tréning. Ak vám vaša pamäť robí starosti, porozprávajte sa s lekárom."],
+    ],
+  },
+  swap: {
+    slug: "test-multitaskingu",
+    name: "Test multitaskingu",
+    blurb: "Odmerajte, koľko milisekúnd strácate pri každej zmene úlohy.",
+    title: "Test multitaskingu: koľko vás stojí zmena úlohy",
+    description: "Test multitaskingu zadarmo: za minútu uvidíte, koľko času strácate pri každej zmene úlohy a prečo multitasking len vyzerá rýchlo.",
+    h1: "Test multitaskingu: koľko vás stojí zmena úlohy?",
+    lead: "Každá zmena úlohy stojí čas, aj keď sú obe úlohy úplne jednoduché. Tento **minútový test** odmeria vašu cenu za prepnutie v milisekundách.",
+    tool: {
+      intro: "Znak nad obrazcom hovorí, čo si všímať: 🎨 je farba, ●■ je tvar. Ľavé tlačidlo: modrá alebo kruh. Pravé: oranžová alebo štvorec.",
+      start: "Štart",
+      again: "Znova",
+      repeat: "Rovnaká úloha",
+      switch: "Po zmene",
+      cost: "Cena za prepnutie",
+      errors: "Chyby",
+    },
+    takeaways: [
+      "**Cena za prepnutie** je rozdiel medzi odpoveďami po zmene úlohy a odpoveďami, keď úloha ostáva rovnaká.",
+      "Má ju takmer každý. Príprava ju zmenší, ale neodstráni.",
+      "To, čo voláme multitasking, je väčšinou rýchle preskakovanie a každý preskok niečo stojí.",
+    ],
+    measures: {
+      h2: "Čo test multitaskingu meria",
+      p: "Pravidlá sú dve: triediť podľa farby alebo podľa tvaru. Niekedy sa pravidlo opakuje, inokedy sa bez varovania zmení. Test porovná vašu rýchlosť v oboch prípadoch.",
+      items: [
+        "**Rovnaká úloha:** pravidlo už máte v hlave a odpovedáte rýchlejšie.",
+        "**Po zmene:** staré pravidlo treba pustiť a vybaviť si nové.",
+        "**Chyby** sa rátajú tiež: hneď po zmene ich býva viac.",
+      ],
+    },
+    multi: {
+      h2: "Prečo vás multitasking spomaľuje",
+      p: "Psychológovia to skúmajú desiatky rokov na rovnako jednoduchých úlohách. Odpoveď hneď po zmene je pomalšia a menej presná. Aj keď o zmene viete vopred a máte čas pripraviť sa, časť straty zostáva.",
+      myth: "Niektorí ľudia naozaj zvládnu dve náročné veci naraz.",
+      fact: "Kráčať a rozprávať sa ide spolu, lebo chôdza takmer nepotrebuje pozornosť. Dve úlohy, pri ktorých treba myslieť, napríklad písanie e-mailu a počúvanie na porade, sa striedajú.",
+    },
+    media: {
+      h2: "Kazí používanie viacerých obrazoviek pozornosť?",
+      p: "V roku 2009 vedci zo Stanfordu zistili, že ľudia, ktorí často používajú viac médií naraz, dopadli v teste prepínania horšie. Neskoršie štúdie už také jasné neboli. Prehľad všetkých zverejnených údajov z roku 2017 našiel len slabú súvislosť s roztržitosťou. Tvrdiť, že obrazovky ničia pozornosť, je teda predčasné.",
+    },
+    less: {
+      h2: "Ako prepínať menej a menej strácať",
+      steps: [
+        ["Spojte podobné veci", "Odpovedzte na všetky správy naraz, nie desaťkrát za deň."],
+        ["Dokončite malý krok", "Prestaňte na jasnom mieste, nie uprostred vety."],
+        ["Nechajte si poznámku", "Jeden riadok o tom, čo ďalej, uľahčí návrat."],
+        ["Vypnite upozornenia", "Každé z nich vás pozýva zmeniť úlohu."],
+      ],
+    },
+    faq: [
+      ["Aký výsledok je dobrý?", "Čím menší rozdiel medzi oboma časmi, tým lepšie. Pre túto krátku verziu neexistuje pevná norma, porovnávajte sa teda so svojimi staršími výsledkami."],
+      ["Čo ak mi cena za prepnutie vyjde záporná?", "V krátkom teste sa to môže stať náhodou. Skúste ho ešte dvakrát alebo trikrát."],
+      ["Aký je príklad prepínania medzi úlohami?", "Píšete prácu, príde vám SMS, odpoviete a vrátite sa k písaniu. To sú dve prepnutia."],
+      ["Dá sa multitasking trénovať?", "V tomto teste áno: s cvikom odpovedáte rýchlejšie. Že sa to prenáša do práce, je doložené málo, takže viac pomôže menej prepínať."],
+    ],
+  },
+};

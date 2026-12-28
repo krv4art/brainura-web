@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const SV: Batch2 = {
+  read: {
+    slug: "hur-lang-tid-tar-det-att-lasa-100-sidor",
+    name: "Hur lång tid tar 100 sidor",
+    blurb: "En räknare för din egen takt och en tabell från 10 till 500 sidor.",
+    title: "Hur lång tid tar det att läsa 100 sidor? Räknare",
+    description: "De flesta läser 100 sidor på två till tre timmar. Ta tid på en sida i din egen bok så räknar vi ut lästiden, från 10 till 500 sidor.",
+    h1: "Hur lång tid tar det att läsa 100 sidor?",
+    lead: "De flesta läser 100 sidor i en roman på **två till tre timmar**, alltså en till två minuter per sida. En kursbok kan ta fem timmar eller mer. Ta tid på en sida i din egen bok här nedanför så får du ditt eget svar.",
+    calc: { pages: "Sidor", perPage: "Tid per sida", measure: "Ta tid på en sida", stop: "Stopp", total: "Du behöver" },
+    takeaways: [
+      "En lättläst roman går på **1–1,5 minuter per sida**, så 100 sidor tar ungefär två timmar.",
+      "Facktext och kurslitteratur tar två till tre gånger så lång tid.",
+      "Säkrast är att mäta i din egen bok: typsnitt och format påverkar mer än man tror.",
+    ],
+    table: {
+      h2: "Lästid för 10, 50, 100, 300 och 500 sidor",
+      p: "Hitta din takt i översta raden. En minut per sida är snabb läsning av lätt prosa, två är lugnt och tre är vanligt när man pluggar.",
+      pages: "Sidor",
+      perPage: "Lästid vid olika takt per sida",
+      note: "Bara lästiden, utan pauser.",
+    },
+    own: {
+      h2: "Så hittar du din egen lästakt",
+      steps: [
+        ["Ta boken du läser just nu", "Format, typsnitt och ämne är det som påverkar tiden mest."],
+        ["Ta tid på en hel sida", "Tryck på knappen i räknaren, läs som vanligt och tryck på ”Stopp”. Sidor med bilder och halvtomma kapitelslut räknas inte."],
+        ["Upprepa med två sidor till", "Ta den mellersta tiden. En enstaka sida kan vara ovanligt lätt eller svår."],
+      ],
+      tip: "Läs för att förstå, inte mot klockan. Kan du inte sammanfatta sidan i en mening räknas inte tiden.",
+    },
+    slow: {
+      h2: "Därför tar vissa sidor längre tid",
+      items: [
+        "**Nytt ämne.** Okända begrepp får dig att stanna och gå tillbaka.",
+        "**Tätt satt text.** En sida med liten stil kan ha dubbelt så många ord.",
+        "**Syfte.** Man läser långsammare inför en tenta än för nöjes skull, och så ska det vara.",
+        "**Avbrott.** Efter varje blick på mobilen läser du om några rader.",
+      ],
+    },
+    day: {
+      h2: "Går det att läsa 100 sidor om dagen?",
+      p: "Ja, om du har två till tre lediga timmar. Det är lättare i omgångar än på en gång:",
+      items: [
+        "25 sidor på morgonen, 25 vid lunch och 50 på kvällen;",
+        "med 100 sidor om dagen är en roman på 300 sidor slut på tre dagar;",
+        "redan 20 minuter om dagen ger 10–15 sidor, alltså en bok på 300 sidor på tre till fyra veckor.",
+      ],
+    },
+    faq: [
+      ["Går det att läsa 100 sidor på en timme?", "Det blir 36 sekunder per sida, nästan dubbelt så fort som normalt. En lätt och bekant text går att skumma så, men förståelsen sjunker. Det visar forskning om snabbläsning."],
+      ["Hur lång tid tar det att läsa 300 sidor?", "Fem timmar med en minut per sida och tio timmar med två minuter. Räkna med sex till åtta timmar för en vanlig roman."],
+      ["Hur många sidor hinner man läsa på 30 minuter?", "Oftast 15–30 sidor i en roman eller omkring 10 sidor i en kursbok."],
+      ["Är 100 sidor om dagen mycket?", "Det är en krävande takt: två till tre timmars läsning varje dag. Som vana är 10–20 sidor om dagen mycket lättare att hålla."],
+    ],
+  },
+  react: {
+    slug: "reaktionstid-efter-alder",
+    name: "Reaktionstid efter ålder",
+    blurb: "Genomsnittlig reaktionstid från 18 till 65 år i en tabell, med ett test att jämföra med.",
+    title: "Genomsnittlig reaktionstid efter ålder: tabell och test",
+    description: "Genomsnittlig reaktionstid efter ålder: från 218 ms vid 18–24 år till 239 ms vid 59–65 år. Tabell, test online och varför resultatet blir högre hemma.",
+    h1: "Genomsnittlig reaktionstid efter ålder",
+    lead: "I en studie med 1469 personer var den genomsnittliga reaktionstiden **218 ms vid 18–24 år och 239 ms vid 59–65 år**. Det är bara en halv millisekund per år. Gör testet och leta upp din ålder i tabellen.",
+    takeaways: [
+      "Mellan den yngsta och den äldsta gruppen skiljer det bara **21 ms**, mycket mindre än de flesta tror.",
+      "Test på nätet ger högre siffror än ett labb, eftersom skärm, mus och webbläsare lägger till egen fördröjning.",
+      "Två jämnåriga skiljer sig ofta mer åt än två närliggande åldersgrupper.",
+    ],
+    table: {
+      h2: "Tabell: reaktionstid efter ålder",
+      p: "Uppgiften var enkel: tryck på en knapp så fort en måltavla syns på skärmen. Tabellen visar gruppernas medelvärden.",
+      age: "Ålder",
+      time: "Genomsnittlig reaktionstid",
+      note: "Woods m.fl., 2015: 1469 personer, laboratorieutrustning. Inom en grupp är det normalt att variera 20–28 ms uppåt eller nedåt.",
+    },
+    why: {
+      h2: "Därför är ditt resultat på nätet högre",
+      p: "I labbet mäts utrustningens fördröjning och hålls så liten som möjligt. Hemma ritar skärmen bilden lite för sent, och musen eller pekskärmen meddelar inte trycket direkt. Därför är 250–350 ms i webbläsaren ett vanligt resultat och inget dåligt tecken.",
+      tip: "Jämför dig med dina egna tidigare resultat på samma enhet, inte med tabellen på millisekunden.",
+    },
+    slows: {
+      h2: "Vad som faktiskt blir långsammare med åldern",
+      p: "Forskarna delade upp reaktionen i två delar: att märka signalen och att röra fingret. Resultatet är oväntat.",
+      items: [
+        "**Att märka signalen** tog omkring 131 ms och ändrades inte med åldern.",
+        "**Själva rörelsen** blev långsammare och förklarar det mesta av skillnaden.",
+        "**Att välja** mellan flera svar går långsammare genom hela vuxenlivet, medan den enkla reaktionen är nästan oförändrad till omkring 50. Det visade en undersökning av 7130 vuxna i Storbritannien.",
+      ],
+    },
+    fair: {
+      h2: "Så mäter du din reaktionstid rättvist",
+      steps: [
+        ["Använd samma enhet", "Mobil och dator ger olika siffror för samma person."],
+        ["Värm upp", "Räkna inte den första omgången."],
+        ["Titta på snittet", "Ett enstaka turklick säger inte mycket. Gör testet flera olika dagar."],
+      ],
+    },
+    faq: [
+      ["Är 250 ms en dålig reaktionstid?", "Nej. I ett test på nätet är det ett bra resultat: en del av tiden kommer från skärmen och musen."],
+      ["Vid vilken ålder är man snabbast?", "I den här studien var den yngsta gruppen, 18–24 år, snabbast med 218 ms. Nästa grupp låg bara 3 ms efter."],
+      ["Vad är reaktionstiden vid 70 år?", "Tabellen slutar vid 65, så vi anger ingen exakt siffra. Andra undersökningar visar att reaktionerna blir tydligare långsammare efter 50 och att människor då skiljer sig mer åt."],
+      ["Kan man förbättra sin reaktionstid?", "Du blir snabbare på ett test du övar på. God sömn och färre störningar hjälper också. Att träningen gör allt annat snabbare är inte visat."],
+    ],
+  },
+  digit: {
+    slug: "sifferminne-test",
+    name: "Sifferminnestest",
+    blurb: "Hur många siffror kan du hålla i huvudet, framlänges och baklänges?",
+    title: "Sifferminnestest online: framlänges och baklänges",
+    description: "Gratis sifferminnestest (digit span): upprepa siffror framlänges och baklänges. Se genomsnittet efter ålder och vad som är ett bra resultat.",
+    h1: "Sifferminnestest: framlänges och baklänges",
+    lead: "Siffrorna visas en i taget, du upprepar raden och den blir längre varje gång. De flesta vuxna klarar **5–7 siffror framlänges** och **3–5 baklänges**. Välj ett läge och ta reda på ditt minnesspann.",
+    takeaways: [
+      "**Framlänges** visar hur mycket du kan hålla kvar i några sekunder.",
+      "**Baklänges** blir oftast en eller två siffror kortare, eftersom du också måste vända på raden.",
+      "Sömn, buller och testets regler påverkar resultatet. Bedöm efter flera försök.",
+    ],
+    how: {
+      h2: "Så gör du sifferminnestestet",
+      steps: [
+        ["Välj ordning", "Börja framlänges, det är lättare."],
+        ["Titta först, skriv sedan", "Anteckna inget och säg inte siffrorna högt."],
+        ["Fortsätt till två fel i rad", "Ditt resultat är den längsta raden du upprepade rätt."],
+      ],
+    },
+    norm: {
+      h2: "Hur många siffror minns man i snitt, efter ålder",
+      p: "Tabellen visar den längsta raden som vuxna i en studie upprepade i genomsnitt.",
+      age: "Ålder",
+      forward: "Framlänges",
+      backward: "Baklänges",
+      note: "Zimmermann m.fl., 2015: 84 vuxna i Brasilien med minst 9 års utbildning. Gruppen är liten, så se det som en riktlinje. Olika test har olika regler och därför skiljer sig resultaten.",
+    },
+    diff: {
+      h2: "Framlänges och baklänges: skillnaden",
+      forward: ["Framlänges: hålla kvar", "Du behåller siffrorna i den ordning du såg dem. Det är korttidsminnet."],
+      backward: ["Baklänges: hålla kvar och ordna om", "Du håller kvar raden och vänder på den samtidigt. Det är arbetsminnet, samma som vid huvudräkning."],
+    },
+    longer: {
+      h2: "Så minns du fler siffror",
+      items: [
+        "**Gruppera.** 4 7 1 9 är lättare som 47 och 19.",
+        "**Leta efter en mening.** Ett årtal, ett husnummer, ett pris.",
+        "**Upprepa i en rytm**, tyst, tills det är dags att svara.",
+      ],
+      p: "I ett känt experiment gick en student från 7 till 79 siffror efter mer än 230 timmars övning. Han hade lärt sig att göra om siffror till grupper med mening. Det är en färdighet med siffror och inte ett bättre minne för allt.",
+    },
+    faq: [
+      ["Vad är ett bra resultat?", "Sju siffror framlänges och fem baklänges ligger över snittet i studien i tabellen. Sex och fyra är helt normalt."],
+      ["Blir sifferminnet sämre med åldern?", "Lite. I en studie av 362 italienare mellan 20 och 90 år hade de äldre lägre resultat. I tabellen ovan är skillnaden mellan grupperna liten."],
+      ["Varför är det svårare baklänges?", "Du gör två saker samtidigt: håller kvar siffrorna och ändrar ordningen."],
+      ["Kan testet upptäcka minnesproblem?", "Nej. Det är till för nyfikenhet och övning. Oroar du dig för ditt minne, prata med en läkare."],
+    ],
+  },
+  swap: {
+    slug: "multitasking-test",
+    name: "Multitaskingtest",
+    blurb: "Mät hur många millisekunder du förlorar vid varje byte av uppgift.",
+    title: "Multitaskingtest: vad kostar ett byte av uppgift?",
+    description: "Gratis multitaskingtest: på en minut ser du hur mycket tid du förlorar vid varje byte av uppgift och varför multitasking bara känns snabbt.",
+    h1: "Multitaskingtest: vad kostar det dig att byta uppgift?",
+    lead: "Varje byte av uppgift kostar tid, även när båda uppgifterna är väldigt enkla. Det här **testet på en minut** mäter din egen växlingskostnad i millisekunder.",
+    tool: {
+      intro: "Tecknet ovanför figuren visar vad du ska titta på: 🎨 är färg, ●■ är form. Vänster knapp: blå eller cirkel. Höger knapp: orange eller kvadrat.",
+      start: "Start",
+      again: "En gång till",
+      repeat: "Samma uppgift",
+      switch: "Efter ett byte",
+      cost: "Din växlingskostnad",
+      errors: "Fel",
+    },
+    takeaways: [
+      "**Växlingskostnad** är skillnaden mellan svaren efter ett byte och svaren när uppgiften är densamma.",
+      "Nästan alla har en. Förberedelse gör den mindre men tar inte bort den.",
+      "Det vi kallar multitasking är mest att hoppa snabbt fram och tillbaka, och varje hopp kostar.",
+    ],
+    measures: {
+      h2: "Vad multitaskingtestet mäter",
+      p: "Det finns två regler: sortera efter färg eller efter form. Ibland upprepas regeln, ibland ändras den utan förvarning. Testet jämför hur snabb du är i de två fallen.",
+      items: [
+        "**Samma uppgift:** regeln finns redan i huvudet och du svarar snabbare.",
+        "**Efter ett byte:** du måste släppa den gamla regeln och plocka fram den nya.",
+        "**Felen** räknas också: de blir fler direkt efter ett byte.",
+      ],
+    },
+    multi: {
+      h2: "Därför gör multitasking dig långsammare",
+      p: "Psykologer har studerat det i årtionden med lika enkla uppgifter. Svaret direkt efter ett byte är långsammare och mindre säkert. Även om man vet om bytet och hinner förbereda sig finns en del av förlusten kvar.",
+      myth: "Vissa människor klarar verkligen två krävande saker samtidigt.",
+      fact: "Det går att gå och prata, för att gå kräver nästan ingen uppmärksamhet. Två uppgifter där man måste tänka, som att skriva ett mejl och lyssna på ett möte, turas om.",
+    },
+    media: {
+      h2: "Skadar flera skärmar samtidigt uppmärksamheten?",
+      p: "År 2009 såg forskare vid Stanford att personer som ofta använder flera medier samtidigt klarade ett växlingstest sämre. Senare studier har varit mindre tydliga. En genomgång från 2017 av alla publicerade data hittade bara ett svagt samband med att bli distraherad. Det är alltså för tidigt att säga att skärmar förstör uppmärksamheten.",
+    },
+    less: {
+      h2: "Byt mer sällan och förlora mindre",
+      steps: [
+        ["Samla liknande saker", "Svara på alla meddelanden på en gång i stället för tio gånger om dagen."],
+        ["Gör klart ett litet steg", "Sluta på ett tydligt ställe, inte mitt i en mening."],
+        ["Lämna en lapp till dig själv", "En rad om vad som kommer härnäst gör det lättare att komma tillbaka."],
+        ["Stäng av aviseringar", "Var och en av dem lockar dig att byta uppgift."],
+      ],
+    },
+    faq: [
+      ["Vad är ett bra resultat?", "Ju mindre skillnad mellan de två tiderna, desto bättre. Den här korta versionen har ingen fast norm, så jämför med dina egna tidigare resultat."],
+      ["Om växlingskostnaden blir negativ?", "I ett kort test kan det hända av en slump. Gör det två eller tre gånger till."],
+      ["Vad är ett exempel på att byta uppgift?", "Du skriver en rapport, det kommer ett meddelande, du svarar och går tillbaka till rapporten. Det är två byten."],
+      ["Går det att träna multitasking?", "I det här testet, ja: med övning svarar du snabbare. Det finns få belägg för att det följer med till jobbet, så att byta mer sällan hjälper mer."],
+    ],
+  },
+};

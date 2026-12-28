@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const FR: Batch2 = {
+  read: {
+    slug: "combien-de-temps-pour-lire-100-pages",
+    name: "Combien de temps pour lire 100 pages",
+    blurb: "Un calculateur à votre rythme et un tableau de 10 à 500 pages.",
+    title: "Combien de temps pour lire 100 pages ? Calculateur",
+    description: "Il faut en général deux à trois heures pour lire 100 pages. Chronométrez une page de votre livre : le calculateur donne votre temps, de 10 à 500 pages.",
+    h1: "Combien de temps faut-il pour lire 100 pages ?",
+    lead: "La plupart des gens lisent 100 pages d'un roman en **deux à trois heures**, soit une à deux minutes par page. Un manuel peut demander cinq heures ou plus. Chronométrez ci-dessous une page de votre livre pour connaître votre propre temps.",
+    calc: { pages: "Pages", perPage: "Temps par page", measure: "Chronométrer une page", stop: "Arrêter", total: "Il vous faudra" },
+    takeaways: [
+      "Un roman facile se lit en **1 à 1,5 minute par page** : 100 pages en deux heures environ.",
+      "Un texte technique ou un manuel prend deux à trois fois plus de temps.",
+      "Le plus fiable est de mesurer avec votre livre : la police et le format comptent plus qu'on ne le croit.",
+    ],
+    table: {
+      h2: "Temps de lecture pour 10, 50, 100, 300 et 500 pages",
+      p: "Repérez votre rythme sur la première ligne. Une minute par page, c'est une lecture rapide de prose facile ; deux minutes, un rythme tranquille ; trois minutes, le rythme habituel pour étudier.",
+      pages: "Pages",
+      perPage: "Temps de lecture selon le rythme par page",
+      note: "Temps de lecture seul, sans les pauses.",
+    },
+    own: {
+      h2: "Comment trouver votre rythme de lecture",
+      steps: [
+        ["Prenez le livre que vous lisez en ce moment", "Le format, la police et le sujet changent le résultat plus que tout le reste."],
+        ["Chronométrez une page entière", "Appuyez sur le bouton du calculateur, lisez comme d'habitude, puis appuyez sur « Arrêter ». Évitez les pages illustrées et les fins de chapitre."],
+        ["Recommencez sur deux autres pages", "Gardez la valeur du milieu. Une page isolée peut être très facile ou très difficile."],
+      ],
+      tip: "Lisez pour comprendre, pas contre la montre. Si vous ne pouvez pas résumer la page en une phrase, la mesure ne compte pas.",
+    },
+    slow: {
+      h2: "Pourquoi certaines pages prennent plus de temps",
+      items: [
+        "**Un sujet nouveau.** Les termes inconnus obligent à s'arrêter et à revenir en arrière.",
+        "**Une page dense.** En petits caractères, elle peut contenir deux fois plus de mots.",
+        "**Le but.** On lit plus lentement pour un examen que pour le plaisir, et c'est normal.",
+        "**Les interruptions.** Après chaque coup d'œil au téléphone, on relit quelques lignes.",
+      ],
+    },
+    day: {
+      h2: "Peut-on lire 100 pages par jour ?",
+      p: "Oui, avec deux à trois heures devant vous. C'est plus facile en plusieurs fois que d'une traite :",
+      items: [
+        "25 pages le matin, 25 à midi et 50 le soir ;",
+        "à 100 pages par jour, un roman de 300 pages est fini en trois jours ;",
+        "avec 20 minutes par jour, vous lisez déjà 10 à 15 pages, soit un livre de 300 pages en trois à quatre semaines.",
+      ],
+    },
+    faq: [
+      ["Peut-on lire 100 pages en une heure ?", "Cela fait 36 secondes par page, presque deux fois plus vite que la normale. Un texte facile et connu se survole à cette allure, mais on comprend moins bien : les études sur la lecture rapide le montrent."],
+      ["Combien de temps pour lire 300 pages ?", "Cinq heures à une minute par page, dix heures à deux minutes. Pour un roman moyen, comptez six à huit heures."],
+      ["Combien de pages peut-on lire en 30 minutes ?", "En général 15 à 30 pages d'un roman, ou une dizaine de pages d'un manuel."],
+      ["100 pages par jour, est-ce beaucoup ?", "C'est un rythme exigeant : deux à trois heures de lecture chaque jour. Pour une habitude durable, 10 à 20 pages par jour sont bien plus faciles à tenir."],
+    ],
+  },
+  react: {
+    slug: "temps-de-reaction-selon-l-age",
+    name: "Temps de réaction selon l'âge",
+    blurb: "Le temps de réaction moyen de 18 à 65 ans dans un tableau, avec un test pour vous situer.",
+    title: "Temps de réaction moyen selon l'âge : tableau et test",
+    description: "Temps de réaction moyen selon l'âge : de 218 ms à 18–24 ans à 239 ms à 59–65 ans. Tableau, test en ligne et explication des résultats plus élevés chez soi.",
+    h1: "Temps de réaction moyen selon l'âge",
+    lead: "Dans une étude menée auprès de 1469 personnes, le temps de réaction moyen était de **218 ms à 18–24 ans et de 239 ms à 59–65 ans**. Cela ne fait qu'une demi-milliseconde par an. Passez le test, puis cherchez votre âge dans le tableau.",
+    takeaways: [
+      "Entre le groupe le plus jeune et le plus âgé, l'écart n'est que de **21 ms**, bien moins qu'on ne l'imagine.",
+      "Un test en ligne donne des chiffres plus élevés qu'un laboratoire : l'écran, la souris et le navigateur ajoutent leur propre retard.",
+      "Deux personnes du même âge diffèrent souvent plus que deux groupes d'âge voisins.",
+    ],
+    table: {
+      h2: "Tableau du temps de réaction par âge",
+      p: "La tâche était simple : appuyer sur un bouton dès qu'une cible apparaît à l'écran. Le tableau indique la moyenne de chaque groupe.",
+      age: "Âge",
+      time: "Temps de réaction moyen",
+      note: "Woods et al., 2015 : 1469 personnes, matériel de laboratoire. Au sein d'un groupe, l'écart habituel est de 20 à 28 ms en plus ou en moins.",
+    },
+    why: {
+      h2: "Pourquoi votre résultat en ligne est plus élevé",
+      p: "En laboratoire, les retards du matériel sont mesurés et réduits au minimum. Chez vous, l'écran affiche l'image avec un léger décalage, et la souris ou l'écran tactile ne signalent pas l'appui tout de suite. Un résultat de 250 à 350 ms dans un navigateur est donc courant et n'a rien d'inquiétant.",
+      tip: "Comparez-vous à vos anciens résultats sur le même appareil, pas au tableau à la milliseconde près.",
+    },
+    slows: {
+      h2: "Ce qui ralentit vraiment avec l'âge",
+      p: "Les chercheurs ont séparé la réaction en deux parties : remarquer le signal et bouger le doigt. Le résultat surprend.",
+      items: [
+        "**Remarquer le signal** prenait environ 131 ms et ne changeait pas avec l'âge.",
+        "**Le mouvement** devenait plus lent, et il explique l'essentiel de la différence.",
+        "**Choisir** entre plusieurs réponses ralentit tout au long de la vie adulte, alors que la réaction simple reste presque stable jusqu'à 50 ans environ. C'est ce qu'a montré une enquête auprès de 7130 adultes au Royaume-Uni.",
+      ],
+    },
+    fair: {
+      h2: "Bien mesurer votre temps de réaction",
+      steps: [
+        ["Gardez le même appareil", "Téléphone et ordinateur donnent des chiffres différents pour la même personne."],
+        ["Échauffez-vous", "Ne comptez pas la première série."],
+        ["Regardez la moyenne", "Un clic chanceux ne dit pas grand-chose. Refaites le test plusieurs jours."],
+      ],
+    },
+    faq: [
+      ["250 ms, est-ce un mauvais temps de réaction ?", "Non. Pour un test en ligne, c'est un bon résultat : une partie du temps vient de l'écran et de la souris."],
+      ["À quel âge réagit-on le plus vite ?", "Dans cette étude, le groupe le plus jeune, 18–24 ans, était le plus rapide : 218 ms. Le suivant n'était qu'à 3 ms."],
+      ["Quel est le temps de réaction à 70 ans ?", "Le tableau s'arrête à 65 ans, nous ne donnons donc pas de chiffre exact. D'autres enquêtes montrent qu'après 50 ans, les réactions ralentissent plus nettement et que les écarts entre personnes augmentent."],
+      ["Peut-on améliorer son temps de réaction ?", "On devient plus rapide au test que l'on pratique. Bien dormir et limiter les distractions aide aussi. Rien ne prouve que cet entraînement accélère tout le reste."],
+    ],
+  },
+  digit: {
+    slug: "test-empan-de-chiffres",
+    name: "Test d'empan de chiffres",
+    blurb: "Combien de chiffres retenez-vous, à l'endroit et à l'envers ?",
+    title: "Test d'empan de chiffres en ligne : endroit et envers",
+    description: "Test gratuit de mémoire des chiffres (empan, digit span) : répétez les chiffres à l'endroit et à l'envers. Moyennes par âge et résultat à considérer comme bon.",
+    h1: "Test d'empan de chiffres : à l'endroit et à l'envers",
+    lead: "Les chiffres apparaissent un par un, vous répétez la suite, et elle s'allonge à chaque fois. La plupart des adultes retiennent **5 à 7 chiffres à l'endroit** et **3 à 5 à l'envers**. Choisissez un mode et découvrez votre empan mnésique.",
+    takeaways: [
+      "**L'empan endroit** montre combien vous retenez pendant quelques secondes.",
+      "**L'empan envers** est en général plus court d'un ou deux chiffres, car il faut aussi retourner la suite.",
+      "Le sommeil, le bruit et les règles du test changent le résultat. Jugez sur plusieurs essais.",
+    ],
+    how: {
+      h2: "Comment passer le test d'empan",
+      steps: [
+        ["Choisissez l'ordre", "Commencez à l'endroit, c'est plus facile."],
+        ["Regardez, puis tapez", "Ne notez rien et ne dites pas les chiffres à voix haute."],
+        ["Continuez jusqu'à deux erreurs de suite", "Votre empan est la plus longue suite répétée sans faute."],
+      ],
+    },
+    norm: {
+      h2: "Combien de chiffres retient-on en moyenne, par âge",
+      p: "Le tableau indique la plus longue suite que des adultes ont répétée en moyenne dans une étude.",
+      age: "Âge",
+      forward: "À l'endroit",
+      backward: "À l'envers",
+      note: "Zimmermann et al., 2015 : 84 adultes au Brésil, au moins 9 ans d'études. L'échantillon est petit, c'est un simple repère. Les règles varient d'un test à l'autre, les scores aussi.",
+    },
+    diff: {
+      h2: "Empan endroit et empan envers : la différence",
+      forward: ["À l'endroit : retenir", "Vous gardez les chiffres dans l'ordre où vous les avez vus. C'est la mémoire à court terme."],
+      backward: ["À l'envers : retenir et réorganiser", "Vous gardez la suite et la retournez en même temps. C'est la mémoire de travail, celle du calcul mental."],
+    },
+    longer: {
+      h2: "Comment retenir plus de chiffres",
+      items: [
+        "**Regroupez.** 4 7 1 9 se retient mieux sous la forme 47 et 19.",
+        "**Cherchez un sens.** Une année, un numéro de rue, un prix.",
+        "**Répétez en rythme**, dans votre tête, jusqu'au moment de répondre.",
+      ],
+      p: "Dans une expérience célèbre, un étudiant est passé de 7 à 79 chiffres après plus de 230 heures d'entraînement. Il avait appris à transformer les chiffres en groupes qui ont un sens. C'est un savoir-faire avec les chiffres, pas une meilleure mémoire pour tout.",
+    },
+    faq: [
+      ["Quel est un bon score ?", "Sept chiffres à l'endroit et cinq à l'envers dépassent la moyenne de l'étude du tableau. Six et quatre sont tout à fait normaux."],
+      ["L'empan diminue-t-il avec l'âge ?", "Un peu. Dans une étude portant sur 362 Italiens de 20 à 90 ans, les plus âgés avaient des scores plus bas. Dans le tableau ci-dessus, l'écart entre les groupes est faible."],
+      ["Pourquoi l'envers est-il plus difficile ?", "Vous faites deux choses à la fois : garder les chiffres et changer leur ordre."],
+      ["Ce test détecte-t-il un problème de mémoire ?", "Non. Il sert à se connaître et à s'entraîner. Si votre mémoire vous inquiète, parlez-en à votre médecin."],
+    ],
+  },
+  swap: {
+    slug: "test-multitache",
+    name: "Test multitâche",
+    blurb: "Mesurez combien de millisecondes vous perdez à chaque changement de tâche.",
+    title: "Test multitâche : combien coûte un changement de tâche",
+    description: "Test multitâche gratuit : en une minute, voyez combien de temps vous perdez à chaque changement de tâche et pourquoi le multitâche ne fait que sembler rapide.",
+    h1: "Test multitâche : que vous coûte un changement de tâche ?",
+    lead: "Chaque changement de tâche prend du temps, même quand les deux tâches sont très simples. Ce **test d'une minute** mesure votre propre coût de changement en millisecondes.",
+    tool: {
+      intro: "Le signe au-dessus de la figure indique ce qu'il faut regarder : 🎨 pour la couleur, ●■ pour la forme. Bouton gauche : bleu ou rond. Bouton droit : orange ou carré.",
+      start: "Commencer",
+      again: "Encore une fois",
+      repeat: "Même tâche",
+      switch: "Après un changement",
+      cost: "Votre coût de changement",
+      errors: "Erreurs",
+    },
+    takeaways: [
+      "**Le coût de changement** est l'écart entre les réponses données après un changement et celles données quand la tâche reste la même.",
+      "Presque tout le monde en a un. Se préparer le réduit sans le supprimer.",
+      "Ce qu'on appelle multitâche, c'est surtout passer très vite d'une tâche à l'autre, et chaque passage se paie.",
+    ],
+    measures: {
+      h2: "Ce que mesure le test multitâche",
+      p: "Il y a deux règles : trier par couleur ou par forme. Parfois la règle se répète, parfois elle change sans prévenir. Le test compare votre vitesse dans les deux cas.",
+      items: [
+        "**Même tâche :** la règle est déjà en tête, vous répondez plus vite.",
+        "**Après un changement :** il faut abandonner l'ancienne règle et retrouver la nouvelle.",
+        "**Les erreurs** comptent aussi : elles sont plus nombreuses juste après un changement.",
+      ],
+    },
+    multi: {
+      h2: "Pourquoi le multitâche ralentit",
+      p: "Les psychologues l'étudient depuis des décennies avec des tâches tout aussi simples. La réponse qui suit un changement est plus lente et moins précise. Même quand on connaît le changement à l'avance et qu'on a le temps de s'y préparer, une partie du coût demeure.",
+      myth: "Certaines personnes savent vraiment faire deux choses difficiles à la fois.",
+      fact: "Marcher et parler vont ensemble parce que marcher demande peu d'attention. Deux tâches qui exigent de réfléchir, comme écrire un e-mail et suivre une réunion, se relaient.",
+    },
+    media: {
+      h2: "Utiliser plusieurs écrans abîme-t-il l'attention ?",
+      p: "En 2009, des chercheurs de Stanford ont constaté que les personnes qui utilisent souvent plusieurs médias à la fois réussissaient moins bien un test de changement de tâche. La suite est moins nette. Une synthèse de 2017 portant sur toutes les données publiées n'a trouvé qu'un lien faible avec la distraction. Il est donc trop tôt pour dire que les écrans détruisent l'attention.",
+    },
+    less: {
+      h2: "Changer moins souvent, perdre moins",
+      steps: [
+        ["Regroupez ce qui se ressemble", "Répondez à tous vos messages en une fois plutôt que dix fois par jour."],
+        ["Finissez une petite étape", "Arrêtez-vous à un endroit clair, pas au milieu d'une phrase."],
+        ["Laissez-vous une note", "Une ligne sur la suite à donner facilite la reprise."],
+        ["Coupez les notifications", "Chacune est une invitation à changer de tâche."],
+      ],
+    },
+    faq: [
+      ["Quel est un bon résultat ?", "Plus l'écart entre les deux temps est petit, mieux c'est. Il n'existe pas de norme fixe pour cette version courte : comparez avec vos résultats précédents."],
+      ["Et si mon coût de changement est négatif ?", "Dans un test court, cela arrive par hasard. Refaites-le deux ou trois fois."],
+      ["Quel est un exemple de changement de tâche ?", "Vous rédigez un rapport, un message arrive, vous répondez, puis vous revenez au rapport. Cela fait deux changements."],
+      ["Peut-on s'entraîner au multitâche ?", "Dans ce test, oui : avec la pratique, on répond plus vite. Peu d'éléments montrent que cela se transfère au travail ; changer moins souvent de tâche est plus utile."],
+    ],
+  },
+};

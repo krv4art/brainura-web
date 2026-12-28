@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const EN: Batch2 = {
+  read: {
+    slug: "how-long-to-read-100-pages",
+    name: "How long to read 100 pages",
+    blurb: "A calculator for your own pace, plus a table from 10 to 500 pages.",
+    title: "How Long Does It Take to Read 100 Pages? Calculator",
+    description: "Reading 100 pages takes most people two to three hours. Time one page of your own book and the calculator gives you the answer, for 10 to 500 pages.",
+    h1: "How long does it take to read 100 pages?",
+    lead: "Most people need **two to three hours** to read 100 pages of a novel, at one to two minutes a page. A textbook can take five hours or more. Time one page of your book below to get your own number.",
+    calc: { pages: "Pages", perPage: "Time per page", measure: "Time one page", stop: "Stop", total: "You will need" },
+    takeaways: [
+      "A page of a novel holds roughly **250–300 words**. At the average silent reading speed of 238 words a minute, that is a little over a minute.",
+      "So 100 pages of light fiction take about **two hours** of pure reading, and closer to three with pauses.",
+      "Dense or technical text easily doubles the time.",
+    ],
+    table: {
+      h2: "Reading time for 10 to 500 pages",
+      p: "Find your pace in the top row. One minute a page is quick reading of light prose, two minutes is relaxed, three is typical for study material.",
+      pages: "Pages",
+      perPage: "Reading time by pace per page",
+      note: "Pure reading time, without breaks.",
+    },
+    own: {
+      h2: "How to find your own reading pace",
+      steps: [
+        ["Open the book you are actually reading", "Page size, font and subject change the result more than anything else."],
+        ["Time one full page", "Press the button in the calculator, read as usual, press stop. Skip pages with pictures or half-empty chapter ends."],
+        ["Repeat on two more pages", "Use the middle result. One page can be unusually easy or hard."],
+      ],
+      tip: "Read for meaning, not for the clock. If you cannot retell the page in a sentence, the time does not count.",
+    },
+    slow: {
+      h2: "What makes a page take longer",
+      items: [
+        "**Unfamiliar subject.** New terms make you stop and go back.",
+        "**Dense layout.** Small type and wide pages can hold twice as many words.",
+        "**Purpose.** Reading to pass an exam is slower than reading for pleasure, and it should be.",
+        "**Interruptions.** After every glance at the phone you reread a few lines.",
+      ],
+    },
+    day: {
+      h2: "Can you read 100 pages in a day?",
+      p: "Yes, if you have two to three free hours. It is easier in parts than in one sitting:",
+      items: [
+        "25 pages in the morning, 25 at lunch and 50 in the evening;",
+        "at 100 pages a day, a 300-page novel takes three days;",
+        "with only 20 minutes a day you will still read about 10–15 pages, which is a 300-page book every three to four weeks.",
+      ],
+    },
+    faq: [
+      ["Is it possible to read 100 pages in an hour?", "That is 36 seconds a page, or about 450 words a minute, nearly twice the average. With a light, familiar text you can skim at that pace, but research on speed reading shows that understanding drops."],
+      ["How long does it take to read 300 pages?", "About five hours at one minute a page and ten hours at two minutes a page. For an average novel, plan on six to eight hours."],
+      ["How many pages can you read in 30 minutes?", "Usually 15 to 30 pages of fiction and around 10 pages of a textbook."],
+      ["Is 100 pages a day a lot?", "It is a demanding pace: two to three hours of reading every day. For a lasting habit, 10 to 20 pages a day is far easier to keep up."],
+    ],
+  },
+  react: {
+    slug: "average-reaction-time-by-age",
+    name: "Reaction time by age",
+    blurb: "Average reaction time from 18 to 65 in one table, with a test to compare yourself.",
+    title: "Average Reaction Time by Age: Chart and Free Test",
+    description: "Average reaction time by age, from 218 ms at 18–24 to 239 ms at 59–65, measured in 1,469 people. Take the test and see why online results read higher.",
+    h1: "Average reaction time by age",
+    lead: "In a study of 1,469 people, average reaction time rose from **218 ms at age 18–24 to 239 ms at 59–65**. That is only about half a millisecond a year. Take the test, then find your age in the table.",
+    takeaways: [
+      "Between the youngest and the oldest group the gap is **21 ms**, far less than most people expect.",
+      "Online tests read higher than the lab, because the screen, mouse and browser add their own delay.",
+      "Differences between two people of the same age are usually bigger than differences between age groups.",
+    ],
+    table: {
+      h2: "Reaction time chart by age",
+      p: "The task was simple: press a button as soon as a target appears on the screen. These are group averages.",
+      age: "Age",
+      time: "Average reaction time",
+      note: "Woods et al., 2015: 1,469 people, laboratory equipment. Typical spread within a group is about 20–28 ms either way.",
+    },
+    why: {
+      h2: "Why your online result is higher",
+      p: "In the lab, delays are measured and kept small. At home the monitor draws the picture with a lag, and a mouse or touchscreen reports your press a little late. That is why 250–350 ms is a common result in a browser, and not a sign that something is wrong.",
+      tip: "Compare yourself with your own earlier results on the same device, not with the table to the millisecond.",
+    },
+    slows: {
+      h2: "What actually slows down with age",
+      p: "The researchers split a reaction into two parts: noticing the signal and moving the finger. The result was unexpected.",
+      items: [
+        "**Noticing the signal** took about 131 ms and did not change with age.",
+        "**The movement itself** got slower, and that explains most of the difference.",
+        "**Choosing** between several answers slows throughout adult life, while a simple reaction stays almost level until around 50, according to a survey of 7,130 adults in the UK.",
+      ],
+    },
+    fair: {
+      h2: "How to measure your reaction time fairly",
+      steps: [
+        ["Use the same device", "A phone and a computer give different numbers for the same person."],
+        ["Warm up", "Do not count the first run."],
+        ["Look at the average", "One lucky press means little. Take several runs on different days."],
+      ],
+    },
+    faq: [
+      ["Is 250 ms a bad reaction time?", "No. For an online test 250 ms is a good result: part of it is the delay of your screen and mouse."],
+      ["At what age is reaction time fastest?", "In this study the youngest group, 18–24, was the fastest at 218 ms. The next group was only 3 ms behind."],
+      ["What is the average reaction time of a 70-year-old?", "This table ends at 65, so we do not give an exact number. Other surveys show that after 50 reactions slow more noticeably and people differ more from each other."],
+      ["Can you improve your reaction time?", "You get faster at a test you practise. Good sleep and fewer distractions also help. That practice speeds up everything else has not been shown."],
+    ],
+  },
+  digit: {
+    slug: "digit-span-test",
+    name: "Digit span test",
+    blurb: "How many digits can you hold in your head, forwards and backwards?",
+    title: "Digit Span Test Online: Forward and Backward",
+    description: "Free digit span test online: repeat numbers forward and backward and find your span. Average scores by age and what a good result looks like.",
+    h1: "Digit span test: forward and backward",
+    lead: "Digits appear one by one, and you repeat them. Each time the row gets longer. Most adults manage **5 to 7 digits forward** and **3 to 5 backward**. Choose a mode and find your span.",
+    takeaways: [
+      "**Forward span** shows how much you can hold for a few seconds.",
+      "**Backward span** is one or two digits shorter, because you also have to rearrange the row.",
+      "Your result depends on sleep, noise and the rules of the test. Judge by several tries.",
+    ],
+    how: {
+      h2: "How to take the digit span test",
+      steps: [
+        ["Choose forward or backward", "Start with forward. It is the easier one."],
+        ["Watch, then type", "Do not write anything down or say the digits aloud."],
+        ["Go on until two misses in a row", "Your span is the longest row you repeated correctly."],
+      ],
+    },
+    norm: {
+      h2: "Average digit span by age",
+      p: "The table shows the longest row of digits that adults repeated on average in one study.",
+      age: "Age",
+      forward: "Forward",
+      backward: "Backward",
+      note: "Zimmermann et al., 2015: 84 adults in Brazil with at least 9 years of education. The sample is small, so treat it as a guide. Rules differ between tests, and so do the scores.",
+    },
+    diff: {
+      h2: "Forward and backward digit span: the difference",
+      forward: ["Forward: hold", "You keep the digits in the order you saw them. This is short-term memory."],
+      backward: ["Backward: hold and rearrange", "You keep the row and turn it around at the same time. This is working memory, the one you use for mental arithmetic."],
+    },
+    longer: {
+      h2: "How to remember more digits",
+      items: [
+        "**Group them.** 4 7 1 9 is easier as 47 and 19.",
+        "**Find a meaning.** A year, a house number, a price.",
+        "**Repeat in a rhythm**, silently, until it is time to answer.",
+      ],
+      p: "In a famous experiment one student went from 7 to 79 digits after more than 230 hours of practice. He had learned to turn digits into meaningful groups. That is a skill with digits, not a better memory for everything.",
+    },
+    faq: [
+      ["What is a good digit span score?", "Seven digits forward is above average in the study above, and so is five backward. Six and four are perfectly normal."],
+      ["Does digit span decline with age?", "Slightly. A study of 362 Italians aged 20 to 90 found lower results in older people. In the table above the difference between age groups is small."],
+      ["Why is backward digit span harder?", "You have to do two things at once: hold the digits and change their order."],
+      ["Can this test detect memory problems?", "No. It is for self-knowledge and practice. If your memory worries you, talk to a doctor."],
+    ],
+  },
+  swap: {
+    slug: "task-switching-test",
+    name: "Task switching test",
+    blurb: "Measure how many milliseconds you lose each time you change tasks.",
+    title: "Task Switching Test: What Multitasking Costs You",
+    description: "A free one-minute task switching test shows how many milliseconds you lose at every switch, and why multitasking feels fast but slows you down.",
+    h1: "Task switching test: what does multitasking cost you?",
+    lead: "Every change of task costs time, even when both tasks are very simple. This **one-minute test** measures your own switch cost in milliseconds.",
+    tool: {
+      intro: "The sign above the figure tells you what to look at: 🎨 is color, ●■ is shape. Left button: blue or circle. Right button: orange or square.",
+      start: "Start",
+      again: "Try again",
+      repeat: "Same task again",
+      switch: "After a switch",
+      cost: "Your switch cost",
+      errors: "Mistakes",
+    },
+    takeaways: [
+      "**Switch cost** is the difference between answers after a switch and answers when the task stays the same.",
+      "Almost everyone has one. Preparing for the switch makes it smaller but does not remove it.",
+      "What we call multitasking is mostly fast switching, and we pay for each switch.",
+    ],
+    measures: {
+      h2: "What the task switching test measures",
+      p: "There are two rules: sort by color or sort by shape. Sometimes the rule repeats, sometimes it changes without warning. The test compares your speed in the two cases.",
+      items: [
+        "**Same task again:** the rule is already in your head, so you answer faster.",
+        "**After a switch:** you have to drop the old rule and load the new one.",
+        "**Mistakes** also count: people make more of them right after a switch.",
+      ],
+    },
+    multi: {
+      h2: "Why multitasking slows you down",
+      p: "Psychologists have studied this for decades with tasks as simple as yours. The answer right after a switch is slower and less accurate. Even when people know about the switch in advance and have time to prepare, part of the cost remains.",
+      myth: "Some people can really do two demanding things at once.",
+      fact: "Walking and talking work together because walking needs little attention. Two tasks that both need thinking, such as writing an email and listening in a meeting, take turns.",
+    },
+    media: {
+      h2: "Does constant media multitasking change your attention?",
+      p: "In 2009 Stanford researchers found that people who often use several media at once did worse on a task switching test. Later studies were less clear: a 2017 review of all the published data found only a weak link with distractibility. So it is too early to say that screens ruin attention.",
+    },
+    less: {
+      h2: "How to switch less and lose less",
+      steps: [
+        ["Group similar tasks", "Answer all messages in one go instead of ten times a day."],
+        ["Finish a small step first", "Stop at a clear point, not in the middle of a sentence."],
+        ["Leave yourself a note", "One line about what comes next makes it easier to return."],
+        ["Silence notifications", "Each one is an invitation to switch."],
+      ],
+    },
+    faq: [
+      ["What is a good task switching score?", "The smaller the difference between your two times, the better. There is no fixed norm for this short version, so compare with your own earlier results."],
+      ["What if my switch cost is negative?", "That happens by chance in a short test. Take it two or three more times."],
+      ["What is an example of task switching?", "You are writing a report, a message arrives, you answer it and return to the report. That is two switches."],
+      ["Can you train task switching?", "In this test, yes: with practice you answer faster. There is little proof that this carries over to work, so having fewer switches helps more."],
+    ],
+  },
+};

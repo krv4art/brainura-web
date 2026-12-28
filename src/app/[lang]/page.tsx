@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { LandingView } from "@/components/landing";
+import { HomeBlog } from "@/components/seo/home-blog";
 import { LangCatalog, LangHomeView } from "@/components/seo/views";
 import { homeVersions } from "@/content/registry";
 import { landingFor } from "@/content/landing";
@@ -33,6 +34,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
   return (
     <>
       <LandingView lang={lang} />
+      <HomeBlog lang={lang} />
       <LangCatalog lang={lang} title={landing.catalog.title} lead={landing.catalog.lead} />
     </>
   );

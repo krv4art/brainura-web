@@ -414,10 +414,16 @@ export function isLocale(x: string): x is Locale {
   return Object.prototype.hasOwnProperty.call(LOCALES, x);
 }
 
+/**
+ * Только для локальной проверки: SITE_ONLY_LOCALES=ru,de — собрать английский и эти языки (минуты вместо
+ * получаса). На Vercel игнорируется: там собираются все языки.
+ */
+const ONLY = process.env.VERCEL ? null : process.env.SITE_ONLY_LOCALES?.split(",");
+
 /** Языки на поддоменах, которые собираются в этой сборке. */
 export function subdomainLocales(): Locale[] {
   return (Object.keys(LOCALES) as Locale[]).filter(
-    (l) => l !== DEFAULT_LOCALE && (!LOCALES[l].preview || QA_ENABLED),
+    (l) => l !== DEFAULT_LOCALE && (!LOCALES[l].preview || QA_ENABLED) && (!ONLY || ONLY.includes(l)),
   );
 }
 

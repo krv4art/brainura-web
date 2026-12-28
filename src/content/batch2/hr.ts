@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const HR: Batch2 = {
+  read: {
+    slug: "koliko-treba-za-procitati-100-stranica",
+    name: "Koliko treba za 100 stranica",
+    blurb: "Kalkulator za vaš tempo i tablica od 10 do 500 stranica.",
+    title: "Koliko treba da se pročita 100 stranica? Kalkulator",
+    description: "Većina ljudi pročita 100 stranica za dva do tri sata. Izmjerite jednu stranicu svoje knjige, a kalkulator će izračunati vrijeme za 10 do 500 stranica.",
+    h1: "Koliko vremena treba da se pročita 100 stranica?",
+    lead: "Većina ljudi pročita 100 stranica romana za **dva do tri sata**, dakle minutu ili dvije po stranici. Udžbenik može odnijeti pet sati i više. Izmjerite ispod jednu stranicu svoje knjige i saznajte svoje vrijeme.",
+    calc: { pages: "Broj stranica", perPage: "Vrijeme po stranici", measure: "Izmjeri jednu stranicu", stop: "Stop", total: "Trebat će vam" },
+    takeaways: [
+      "Lagan roman čita se tempom od **1 do 1,5 minute po stranici**, pa 100 stranica traje oko dva sata.",
+      "Stručni tekst ili udžbenik traži dva do tri puta više vremena.",
+      "Najtočnije je mjeriti na vlastitoj knjizi: slova i format mijenjaju vrijeme više nego što se čini.",
+    ],
+    table: {
+      h2: "Vrijeme čitanja za 10, 50, 100, 300 i 500 stranica",
+      p: "Pronađite svoj tempo u gornjem retku. Minuta po stranici brzo je čitanje lagane proze, dvije su miran tempo, a tri su uobičajene kad se uči.",
+      pages: "Stranice",
+      perPage: "Vrijeme čitanja prema tempu po stranici",
+      note: "Samo vrijeme čitanja, bez stanki.",
+    },
+    own: {
+      h2: "Kako saznati vlastiti tempo čitanja",
+      steps: [
+        ["Uzmite knjigu koju upravo čitate", "Format, slova i tema najviše utječu na rezultat."],
+        ["Izmjerite jednu punu stranicu", "Pritisnite gumb u kalkulatoru, čitajte kao i inače i pritisnite „Stop”. Stranice sa slikama i poluprazni krajevi poglavlja ne vrijede."],
+        ["Ponovite s još dvije stranice", "Uzmite srednju vrijednost. Jedna stranica može biti neobično laka ili teška."],
+      ],
+      tip: "Čitajte zbog smisla, a ne protiv sata. Ako stranicu ne možete sažeti u jednu rečenicu, mjerenje se ne računa.",
+    },
+    slow: {
+      h2: "Zašto neke stranice traju dulje",
+      items: [
+        "**Nepoznata tema.** Novi pojmovi tjeraju vas da stanete i vratite se.",
+        "**Gust slog.** Stranica sa sitnim slovima može imati dvostruko više riječi.",
+        "**Svrha.** Za ispit se čita sporije nego iz užitka i tako treba biti.",
+        "**Prekidi.** Nakon svakog pogleda na mobitel ponovno čitate nekoliko redaka.",
+      ],
+    },
+    day: {
+      h2: "Može li se pročitati 100 stranica na dan?",
+      p: "Može, ako imate dva do tri slobodna sata. U dijelovima je lakše nego odjednom:",
+      items: [
+        "25 stranica ujutro, 25 za ručkom i 50 navečer;",
+        "uz 100 stranica na dan roman od 300 stranica gotov je za tri dana;",
+        "već 20 minuta na dan daje 10–15 stranica, a to je knjiga od 300 stranica za tri do četiri tjedna.",
+      ],
+    },
+    faq: [
+      ["Može li se pročitati 100 stranica za sat vremena?", "To je 36 sekundi po stranici, gotovo dvostruko brže nego inače. Lagan i poznat tekst tako se može preletjeti, ali razumijevanje pada. To pokazuju istraživanja o brzom čitanju."],
+      ["Koliko treba za 300 stranica?", "Pet sati uz minutu po stranici i deset sati uz dvije minute. Za prosječan roman računajte na šest do osam sati."],
+      ["Koliko se stranica pročita za 30 minuta?", "Obično 15–30 stranica romana ili oko 10 stranica udžbenika."],
+      ["Je li 100 stranica na dan puno?", "To je zahtjevan tempo: dva do tri sata čitanja svaki dan. Kao navika, 10–20 stranica na dan puno se lakše održi."],
+    ],
+  },
+  react: {
+    slug: "vrijeme-reakcije-po-dobi",
+    name: "Vrijeme reakcije po dobi",
+    blurb: "Prosječno vrijeme reakcije od 18 do 65 godina u jednoj tablici, uz test za usporedbu.",
+    title: "Prosječno vrijeme reakcije po dobi: tablica i test",
+    description: "Prosječno vrijeme reakcije po dobi: od 218 ms u dobi 18–24 do 239 ms u dobi 59–65 godina. Tablica, online test i zašto kod kuće ispadne više.",
+    h1: "Prosječno vrijeme reakcije po dobi",
+    lead: "U istraživanju s 1469 ljudi prosječno vrijeme reakcije bilo je **218 ms u dobi 18–24 i 239 ms u dobi 59–65 godina**. To je samo pola milisekunde na godinu. Riješite test i pronađite svoju dob u tablici.",
+    takeaways: [
+      "Između najmlađe i najstarije skupine samo je **21 ms**, mnogo manje nego što većina očekuje.",
+      "Online testovi daju veće brojke od laboratorija jer zaslon, miš i preglednik dodaju vlastito kašnjenje.",
+      "Dvoje vršnjaka često se razlikuje više nego dvije susjedne dobne skupine.",
+    ],
+    table: {
+      h2: "Tablica: vrijeme reakcije po dobi",
+      p: "Zadatak je bio jednostavan: pritisnuti tipku čim se na zaslonu pojavi meta. U tablici su prosjeci skupina.",
+      age: "Dob",
+      time: "Prosječno vrijeme reakcije",
+      note: "Woods i sur., 2015: 1469 ljudi, laboratorijska oprema. Unutar skupine uobičajeno je odstupanje od 20 do 28 ms u oba smjera.",
+    },
+    why: {
+      h2: "Zašto je vaš online rezultat veći",
+      p: "U laboratoriju se kašnjenje uređaja mjeri i drži na najmanjoj mogućoj mjeri. Kod kuće monitor crta sliku malo kasnije, a miš ili dodirni zaslon ne jave pritisak odmah. Zato je 250–350 ms u pregledniku uobičajen rezultat, a ne loš znak.",
+      tip: "Uspoređujte se sa svojim ranijim rezultatima na istom uređaju, a ne s tablicom u milisekundu.",
+    },
+    slows: {
+      h2: "Što s godinama doista postaje sporije",
+      p: "Istraživači su reakciju podijelili na dva dijela: primijetiti znak i pomaknuti prst. Rezultat iznenađuje.",
+      items: [
+        "**Primijetiti znak** trajalo je oko 131 ms i nije se mijenjalo s dobi.",
+        "**Sam pokret** postajao je sporiji i objašnjava većinu razlike.",
+        "**Biranje** između više odgovora usporava tijekom cijelog odraslog života, dok jednostavna reakcija ostaje gotovo ista do otprilike 50. godine. Pokazalo je to istraživanje sa 7130 odraslih u Ujedinjenom Kraljevstvu.",
+      ],
+    },
+    fair: {
+      h2: "Kako pošteno izmjeriti vrijeme reakcije",
+      steps: [
+        ["Koristite isti uređaj", "Mobitel i računalo istoj osobi daju različite brojke."],
+        ["Zagrijte se", "Prvi krug nemojte računati."],
+        ["Gledajte prosjek", "Jedan sretan klik ne govori mnogo. Ponovite test u različite dane."],
+      ],
+    },
+    faq: [
+      ["Je li 250 ms loše vrijeme reakcije?", "Nije. Za online test to je dobar rezultat: dio vremena otpada na zaslon i miš."],
+      ["U kojoj je dobi reakcija najbrža?", "U ovom istraživanju najbrža je bila najmlađa skupina, 18–24 godine: 218 ms. Sljedeća je zaostala samo 3 ms."],
+      ["Koliko je vrijeme reakcije sa 70 godina?", "Tablica završava na 65 godina, pa točan broj ne navodimo. Druga istraživanja pokazuju da se nakon 50. reakcije osjetnije usporavaju i da se ljudi više razlikuju među sobom."],
+      ["Može li se vrijeme reakcije poboljšati?", "U testu koji vježbate postat ćete brži. Pomažu i dobar san te manje ometanja. Nije dokazano da takva vježba ubrzava sve ostalo."],
+    ],
+  },
+  digit: {
+    slug: "test-pamcenja-brojeva",
+    name: "Test pamćenja brojeva",
+    blurb: "Koliko znamenki možete zadržati u glavi, unaprijed i unatrag?",
+    title: "Test pamćenja brojeva online: unaprijed i unatrag",
+    description: "Besplatan test pamćenja brojeva (digit span): ponavljajte znamenke unaprijed i unatrag. Koliko ih ljudi pamte po dobi i koji je rezultat dobar.",
+    h1: "Test pamćenja brojeva: unaprijed i unatrag",
+    lead: "Znamenke se pojavljuju jedna po jedna, vi ponavljate niz, a on je svaki put dulji. Većina odraslih zapamti **5–7 znamenki unaprijed** i **3–5 unatrag**. Odaberite način i saznajte svoj raspon pamćenja.",
+    takeaways: [
+      "**Unaprijed** se vidi koliko možete zadržati nekoliko sekundi.",
+      "**Unatrag** je obično znamenku ili dvije manje jer niz treba i okrenuti.",
+      "San, buka i pravila testa mijenjaju rezultat. Sudite nakon više pokušaja.",
+    ],
+    how: {
+      h2: "Kako se radi test pamćenja brojeva",
+      steps: [
+        ["Odaberite redoslijed", "Počnite unaprijed, to je lakše."],
+        ["Prvo gledajte, zatim upisujte", "Ništa ne zapisujte i ne izgovarajte znamenke naglas."],
+        ["Nastavite do dvije pogreške zaredom", "Vaš rezultat je najdulji niz ponovljen bez greške."],
+      ],
+    },
+    norm: {
+      h2: "Koliko znamenki čovjek pamti u prosjeku, po dobi",
+      p: "Tablica pokazuje najdulji niz koji su odrasli u jednom istraživanju prosječno ponovili.",
+      age: "Dob",
+      forward: "Unaprijed",
+      backward: "Unatrag",
+      note: "Zimmermann i sur., 2015: 84 odrasle osobe u Brazilu s najmanje 9 godina školovanja. Uzorak je malen, pa ga uzmite kao orijentir. Svaki test ima svoja pravila, zato se rezultati razlikuju.",
+    },
+    diff: {
+      h2: "Unaprijed i unatrag: u čemu je razlika",
+      forward: ["Unaprijed: zadržati", "Čuvate znamenke redom kojim ste ih vidjeli. To je kratkoročno pamćenje."],
+      backward: ["Unatrag: zadržati i presložiti", "Držite niz i istodobno ga okrećete. To je radno pamćenje, isto ono koje trebate za računanje napamet."],
+    },
+    longer: {
+      h2: "Kako zapamtiti više znamenki",
+      items: [
+        "**Grupirajte.** 4 7 1 9 lakše je kao 47 i 19.",
+        "**Tražite značenje.** Godina, kućni broj, cijena.",
+        "**Ponavljajte u ritmu**, u sebi, dok ne dođe vrijeme za odgovor.",
+      ],
+      p: "U poznatom eksperimentu jedan je student nakon više od 230 sati vježbe došao sa 7 na 79 znamenki. Naučio je pretvarati znamenke u smislene skupine. To je vještina s brojevima, a ne bolje pamćenje za sve.",
+    },
+    faq: [
+      ["Koji je rezultat dobar?", "Sedam znamenki unaprijed i pet unatrag više je od prosjeka istraživanja iz tablice. Šest i četiri sasvim su uobičajeni."],
+      ["Slabi li pamćenje brojeva s godinama?", "Malo. U istraživanju s 362 Talijana od 20 do 90 godina stariji su imali niže rezultate. U tablici iznad razlika među skupinama je mala."],
+      ["Zašto je unatrag teže?", "Radite dvije stvari odjednom: držite znamenke i mijenjate im redoslijed."],
+      ["Može li test otkriti probleme s pamćenjem?", "Ne. Služi za upoznavanje sebe i vježbu. Ako vas pamćenje brine, razgovarajte s liječnikom."],
+    ],
+  },
+  swap: {
+    slug: "test-multitaskinga",
+    name: "Test multitaskinga",
+    blurb: "Izmjerite koliko milisekundi gubite pri svakoj promjeni zadatka.",
+    title: "Test multitaskinga: koliko košta promjena zadatka",
+    description: "Besplatan test multitaskinga: za minutu vidite koliko vremena gubite pri svakoj promjeni zadatka i zašto multitasking samo djeluje brzo.",
+    h1: "Test multitaskinga: koliko vas košta promjena zadatka?",
+    lead: "Svaka promjena zadatka stoji vremena, čak i kad su oba zadatka posve jednostavna. Ovaj **test od jedne minute** mjeri vašu cijenu prebacivanja u milisekundama.",
+    tool: {
+      intro: "Znak iznad lika govori na što gledati: 🎨 je boja, ●■ je oblik. Lijeva tipka: plavo ili krug. Desna tipka: narančasto ili kvadrat.",
+      start: "Start",
+      again: "Ponovno",
+      repeat: "Isti zadatak",
+      switch: "Nakon promjene",
+      cost: "Vaša cijena prebacivanja",
+      errors: "Pogreške",
+    },
+    takeaways: [
+      "**Cijena prebacivanja** razlika je između odgovora nakon promjene zadatka i odgovora kad je zadatak isti.",
+      "Ima je gotovo svatko. Priprema je smanjuje, ali ne uklanja.",
+      "Ono što zovemo multitasking uglavnom je brzo skakanje s jednog na drugo, a svaki skok nešto košta.",
+    ],
+    measures: {
+      h2: "Što mjeri test multitaskinga",
+      p: "Postoje dva pravila: razvrstavati po boji ili po obliku. Katkad se pravilo ponovi, katkad se promijeni bez upozorenja. Test uspoređuje vašu brzinu u ta dva slučaja.",
+      items: [
+        "**Isti zadatak:** pravilo je već u glavi i odgovarate brže.",
+        "**Nakon promjene:** treba pustiti staro pravilo i prizvati novo.",
+        "**Pogreške** se također broje: odmah nakon promjene ima ih više.",
+      ],
+    },
+    multi: {
+      h2: "Zašto vas multitasking usporava",
+      p: "Psiholozi to desetljećima proučavaju na jednako jednostavnim zadacima. Odgovor odmah nakon promjene sporiji je i manje točan. Čak i kad za promjenu znate unaprijed i imate se vremena pripremiti, dio gubitka ostaje.",
+      myth: "Neki ljudi doista mogu raditi dvije zahtjevne stvari istodobno.",
+      fact: "Hodati i razgovarati ide zajedno jer hodanje traži malo pažnje. Dva zadatka pri kojima treba misliti, poput pisanja e-maila i slušanja na sastanku, izmjenjuju se.",
+    },
+    media: {
+      h2: "Šteti li pažnji korištenje više zaslona odjednom?",
+      p: "Istraživači sa Stanforda 2009. su vidjeli da ljudi koji često koriste više medija odjednom lošije prolaze na testu promjene zadatka. Kasnija istraživanja nisu bila tako jasna. Pregled svih objavljenih podataka iz 2017. našao je samo slabu vezu s ometanjem. Prerano je, dakle, reći da zasloni uništavaju pažnju.",
+    },
+    less: {
+      h2: "Kako se rjeđe prebacivati i manje gubiti",
+      steps: [
+        ["Skupite slične poslove", "Odgovorite na sve poruke odjednom, a ne deset puta na dan."],
+        ["Dovršite mali korak", "Stanite na jasnom mjestu, ne usred rečenice."],
+        ["Ostavite si bilješku", "Jedan redak o tome što slijedi olakšava povratak."],
+        ["Isključite obavijesti", "Svaka od njih poziva vas da promijenite zadatak."],
+      ],
+    },
+    faq: [
+      ["Koji je rezultat dobar?", "Što je manja razlika između dvaju vremena, to bolje. Za ovu kratku verziju nema čvrste norme, pa se uspoređujte sa svojim ranijim rezultatima."],
+      ["Što ako je cijena prebacivanja negativna?", "U kratkom testu to se može dogoditi slučajno. Riješite ga još dva-tri puta."],
+      ["Koji je primjer promjene zadatka?", "Pišete izvještaj, stigne poruka, odgovorite i vratite se izvještaju. To su dvije promjene."],
+      ["Može li se multitasking uvježbati?", "U ovom testu može: s vježbom odgovarate brže. Malo je dokaza da se to prenosi na posao, pa više pomaže rjeđe prebacivanje."],
+    ],
+  },
+};

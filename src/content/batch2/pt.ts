@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const PT: Batch2 = {
+  read: {
+    slug: "quanto-tempo-para-ler-100-paginas",
+    name: "Quanto tempo para ler 100 páginas",
+    blurb: "Calculadora com o seu ritmo e uma tabela de 10 a 500 páginas.",
+    title: "Quanto tempo leva para ler 100 páginas? Calculadora",
+    description: "A maioria leva de duas a três horas para ler 100 páginas. Cronometre uma página do seu livro e a calculadora mostra o tempo, de 10 a 500 páginas.",
+    h1: "Quanto tempo leva para ler 100 páginas?",
+    lead: "A maioria das pessoas lê 100 páginas de um romance em **duas a três horas**, com um a dois minutos por página. Um livro didático pode levar cinco horas ou mais. Cronometre abaixo uma página do seu livro e descubra o seu tempo.",
+    calc: { pages: "Páginas", perPage: "Tempo por página", measure: "Cronometrar uma página", stop: "Parar", total: "Você vai precisar de" },
+    takeaways: [
+      "Um romance leve anda a **1 ou 1,5 minuto por página**: 100 páginas em cerca de duas horas.",
+      "Texto técnico ou de estudo leva o dobro ou o triplo.",
+      "O mais certo é medir no seu próprio livro: letra e formato mudam o tempo mais do que parece.",
+    ],
+    table: {
+      h2: "Tempo de leitura de 10, 50, 100, 300 e 500 páginas",
+      p: "Ache o seu ritmo na linha de cima. Um minuto por página é leitura rápida de prosa leve, dois é um ritmo tranquilo e três é comum no estudo.",
+      pages: "Páginas",
+      perPage: "Tempo de leitura conforme o ritmo por página",
+      note: "Só o tempo de leitura, sem pausas.",
+    },
+    own: {
+      h2: "Como descobrir o seu ritmo de leitura",
+      steps: [
+        ["Abra o livro que você está lendo", "Formato, letra e assunto são o que mais muda o resultado."],
+        ["Cronometre uma página inteira", "Aperte o botão da calculadora, leia normalmente e aperte “Parar”. Páginas com imagens e finais de capítulo não valem."],
+        ["Repita em mais duas páginas", "Fique com o valor do meio. Uma página sozinha pode ser fácil ou difícil demais."],
+      ],
+      tip: "Leia para entender, não contra o relógio. Se você não consegue resumir a página em uma frase, o tempo não vale.",
+    },
+    slow: {
+      h2: "Por que algumas páginas demoram mais",
+      items: [
+        "**Assunto novo.** Termos desconhecidos fazem você parar e voltar.",
+        "**Página cheia.** Com letra miúda pode haver o dobro de palavras.",
+        "**Objetivo.** Para uma prova se lê mais devagar do que por prazer, e tudo bem.",
+        "**Interrupções.** A cada olhada no celular você relê algumas linhas.",
+      ],
+    },
+    day: {
+      h2: "Dá para ler 100 páginas em um dia?",
+      p: "Dá, se você tiver duas a três horas livres. Em partes é mais fácil do que de uma vez só:",
+      items: [
+        "25 páginas de manhã, 25 no almoço e 50 à noite;",
+        "com 100 páginas por dia, um romance de 300 termina em três dias;",
+        "com só 20 minutos por dia você lê de 10 a 15 páginas, ou seja, um livro de 300 páginas em três a quatro semanas.",
+      ],
+    },
+    faq: [
+      ["É possível ler 100 páginas em uma hora?", "Seriam 36 segundos por página, quase o dobro da velocidade normal. Um texto leve e conhecido pode ser folheado assim, mas a compreensão cai: é o que mostram os estudos sobre leitura dinâmica."],
+      ["Quanto tempo leva para ler 300 páginas?", "Cinco horas com um minuto por página e dez horas com dois minutos. Para um romance comum, reserve de seis a oito horas."],
+      ["Quantas páginas dá para ler em 30 minutos?", "Em geral, de 15 a 30 páginas de um romance ou umas 10 de um livro didático."],
+      ["Ler 100 páginas por dia é muito?", "É um ritmo puxado: duas a três horas de leitura todos os dias. Como hábito, é bem mais fácil manter de 10 a 20 páginas por dia."],
+    ],
+  },
+  react: {
+    slug: "tempo-de-reacao-por-idade",
+    name: "Tempo de reação por idade",
+    blurb: "O tempo de reação médio dos 18 aos 65 anos em uma tabela, com um teste para você se comparar.",
+    title: "Tempo de reação por idade: tabela e teste grátis",
+    description: "Tempo de reação médio por idade: de 218 ms aos 18–24 anos a 239 ms aos 59–65. Tabela, teste online e por que o resultado em casa é sempre mais alto.",
+    h1: "Tempo de reação médio por idade",
+    lead: "Em um estudo com 1469 pessoas, o tempo de reação médio foi de **218 ms aos 18–24 anos e de 239 ms aos 59–65**. É só meio milissegundo por ano. Faça o teste e procure a sua idade na tabela.",
+    takeaways: [
+      "Entre o grupo mais jovem e o mais velho há só **21 ms**, bem menos do que a maioria imagina.",
+      "Testes online dão números mais altos que o laboratório: tela, mouse e navegador somam o próprio atraso.",
+      "Duas pessoas da mesma idade costumam diferir mais do que dois grupos de idade vizinhos.",
+    ],
+    table: {
+      h2: "Tabela do tempo de reação por idade",
+      p: "A tarefa era simples: apertar um botão assim que um alvo aparecesse na tela. A tabela mostra a média de cada grupo.",
+      age: "Idade",
+      time: "Tempo de reação médio",
+      note: "Woods et al., 2015: 1469 pessoas, equipamento de laboratório. Dentro de cada grupo, o normal é variar de 20 a 28 ms para cima ou para baixo.",
+    },
+    why: {
+      h2: "Por que o seu resultado online é mais alto",
+      p: "No laboratório, os atrasos do equipamento são medidos e reduzidos ao mínimo. Em casa, o monitor desenha a imagem com atraso e o mouse ou a tela sensível ao toque não avisam na hora. Por isso, de 250 a 350 ms é um resultado comum no navegador, e não um mau sinal.",
+      tip: "Compare com os seus resultados anteriores no mesmo aparelho, e não com a tabela no milissegundo.",
+    },
+    slows: {
+      h2: "O que fica mais lento com a idade",
+      p: "Os pesquisadores dividiram a reação em duas partes: perceber o sinal e mexer o dedo. O resultado surpreende.",
+      items: [
+        "**Perceber o sinal** levava uns 131 ms e não mudava com a idade.",
+        "**O movimento** ficava mais lento, e é ele que explica quase toda a diferença.",
+        "**Escolher** entre várias respostas fica mais lento ao longo de toda a vida adulta, enquanto a reação simples quase não muda até perto dos 50. Foi o que mostrou um levantamento com 7130 adultos no Reino Unido.",
+      ],
+    },
+    fair: {
+      h2: "Como medir bem o seu tempo de reação",
+      steps: [
+        ["Use sempre o mesmo aparelho", "Celular e computador dão números diferentes para a mesma pessoa."],
+        ["Aqueça", "Não conte a primeira rodada."],
+        ["Olhe para a média", "Um clique de sorte diz pouco. Repita o teste em dias diferentes."],
+      ],
+    },
+    faq: [
+      ["250 ms é um tempo de reação ruim?", "Não. Em um teste online é um bom resultado: parte dele vem da tela e do mouse."],
+      ["Com que idade a reação é mais rápida?", "Neste estudo, o grupo mais jovem, de 18 a 24 anos, foi o mais rápido: 218 ms. O grupo seguinte ficou só 3 ms atrás."],
+      ["Qual é o tempo de reação aos 70 anos?", "A tabela vai até os 65, então não damos um número exato. Outros estudos mostram que depois dos 50 a reação fica mais lenta de forma mais clara e as pessoas diferem mais entre si."],
+      ["Dá para melhorar o tempo de reação?", "Com a prática você fica mais rápido no próprio teste. Dormir bem e ter menos distrações também ajuda. Não está provado que esse treino acelere todo o resto."],
+    ],
+  },
+  digit: {
+    slug: "teste-de-memoria-de-numeros",
+    name: "Teste de memória de números",
+    blurb: "Quantos números você guarda na cabeça, na ordem direta e na inversa?",
+    title: "Teste de memória de números online: direto e inverso",
+    description: "Teste grátis de memória de números (digit span): repita os dígitos na ordem direta e inversa. Veja a média por idade e qual resultado é bom.",
+    h1: "Teste de memória de números: ordem direta e inversa",
+    lead: "Os números aparecem um a um, você repete a sequência e ela fica cada vez mais longa. A maioria dos adultos guarda **de 5 a 7 dígitos na ordem direta** e **de 3 a 5 na inversa**. Escolha um modo e descubra a sua amplitude de memória.",
+    takeaways: [
+      "**A ordem direta** mostra quanto você consegue guardar por alguns segundos.",
+      "**A ordem inversa** costuma ficar um ou dois dígitos abaixo, porque também é preciso virar a sequência.",
+      "Sono, barulho e as regras do teste mudam o resultado. Avalie depois de várias tentativas.",
+    ],
+    how: {
+      h2: "Como fazer o teste de memória de números",
+      steps: [
+        ["Escolha a ordem", "Comece pela direta, que é mais fácil."],
+        ["Olhe e depois digite", "Não anote nada nem fale os números em voz alta."],
+        ["Continue até errar duas vezes seguidas", "O seu resultado é a sequência mais longa que você repetiu certo."],
+      ],
+    },
+    norm: {
+      h2: "Quantos números uma pessoa consegue guardar, por idade",
+      p: "A tabela mostra a sequência mais longa que adultos brasileiros repetiram, em média, em um estudo.",
+      age: "Idade",
+      forward: "Ordem direta",
+      backward: "Ordem inversa",
+      note: "Zimmermann et al., 2015: 84 adultos no Brasil com pelo menos 9 anos de estudo. A amostra é pequena, use como referência. Cada teste tem suas regras, por isso os números variam.",
+    },
+    diff: {
+      h2: "Ordem direta e inversa: qual é a diferença",
+      forward: ["Direta: guardar", "Você mantém os dígitos como viu. É a memória de curto prazo."],
+      backward: ["Inversa: guardar e reorganizar", "Você segura a sequência e a vira ao mesmo tempo. É a memória de trabalho, a mesma das contas de cabeça."],
+    },
+    longer: {
+      h2: "Como memorizar mais números",
+      items: [
+        "**Agrupe.** 4 7 1 9 é mais fácil como 47 e 19.",
+        "**Procure um sentido.** Um ano, o número de uma casa, um preço.",
+        "**Repita em ritmo**, em silêncio, até a hora de responder.",
+      ],
+      p: "Em um experimento famoso, um estudante passou de 7 para 79 dígitos depois de mais de 230 horas de prática. Ele aprendeu a transformar dígitos em grupos com sentido. É uma habilidade com números, não uma memória melhor para tudo.",
+    },
+    faq: [
+      ["Qual resultado é bom?", "Sete dígitos na ordem direta e cinco na inversa ficam acima da média do estudo da tabela. Seis e quatro são perfeitamente normais."],
+      ["A memória de números piora com a idade?", "Um pouco. Em um estudo com 362 italianos de 20 a 90 anos, os mais velhos tiveram resultados menores. Na tabela acima a diferença entre os grupos é pequena."],
+      ["Por que a ordem inversa é mais difícil?", "Porque você faz duas coisas ao mesmo tempo: segura os dígitos e muda a ordem deles."],
+      ["O teste detecta problemas de memória?", "Não. Ele serve para se conhecer e praticar. Se a sua memória preocupa você, fale com um médico."],
+    ],
+  },
+  swap: {
+    slug: "teste-de-multitarefa",
+    name: "Teste de multitarefa",
+    blurb: "Meça quantos milissegundos você perde a cada troca de tarefa.",
+    title: "Teste de multitarefa: quanto custa trocar de tarefa",
+    description: "Teste de multitarefa grátis: em um minuto você vê quanto tempo perde a cada troca de tarefa e por que fazer várias coisas ao mesmo tempo só parece rápido.",
+    h1: "Teste de multitarefa: quanto custa trocar de tarefa?",
+    lead: "Toda troca de tarefa custa tempo, mesmo quando as duas são bem simples. Este **teste de um minuto** mede o seu custo de troca em milissegundos.",
+    tool: {
+      intro: "O sinal acima da figura diz o que observar: 🎨 é a cor, ●■ é a forma. Botão esquerdo: azul ou círculo. Botão direito: laranja ou quadrado.",
+      start: "Começar",
+      again: "De novo",
+      repeat: "Mesma tarefa",
+      switch: "Depois da troca",
+      cost: "Seu custo de troca",
+      errors: "Erros",
+    },
+    takeaways: [
+      "**Custo de troca** é a diferença entre responder depois de uma troca e responder quando a tarefa continua a mesma.",
+      "Quase todo mundo tem. Preparar-se diminui o custo, mas não o elimina.",
+      "O que chamamos de multitarefa é, na maior parte, troca rápida entre tarefas, e cada troca tem seu preço.",
+    ],
+    measures: {
+      h2: "O que o teste de multitarefa mede",
+      p: "São duas regras: separar pela cor ou pela forma. Às vezes a regra se repete, às vezes muda sem aviso. O teste compara a sua velocidade nos dois casos.",
+      items: [
+        "**Mesma tarefa:** a regra já está na cabeça e você responde mais rápido.",
+        "**Depois da troca:** é preciso largar a regra antiga e lembrar a nova.",
+        "**Os erros** também contam: logo depois de uma troca eles aumentam.",
+      ],
+    },
+    multi: {
+      h2: "Por que a multitarefa deixa você mais lento",
+      p: "Psicólogos estudam isso há décadas com tarefas tão simples quanto esta. A resposta logo após a troca é mais lenta e menos precisa. Mesmo sabendo da troca e tendo tempo para se preparar, parte da perda continua.",
+      myth: "Algumas pessoas conseguem mesmo fazer duas coisas difíceis ao mesmo tempo.",
+      fact: "Andar e conversar dá certo porque andar quase não exige atenção. Duas tarefas que pedem raciocínio, como escrever um e-mail e ouvir uma reunião, se revezam.",
+    },
+    media: {
+      h2: "Usar várias telas ao mesmo tempo prejudica a atenção?",
+      p: "Em 2009, pesquisadores de Stanford viram que quem usa várias mídias ao mesmo tempo com frequência ia pior em um teste de troca de tarefas. Os estudos seguintes foram menos claros. Uma revisão de 2017 com todos os dados publicados achou só uma ligação fraca com a distração. Ainda é cedo para dizer que as telas destroem a atenção.",
+    },
+    less: {
+      h2: "Como trocar menos e perder menos",
+      steps: [
+        ["Junte o que é parecido", "Responda todas as mensagens de uma vez, e não dez vezes por dia."],
+        ["Termine um pequeno passo", "Pare em um ponto claro, não no meio de uma frase."],
+        ["Deixe um recado para você", "Uma linha com o próximo passo facilita a volta."],
+        ["Silencie as notificações", "Cada uma é um convite para trocar de tarefa."],
+      ],
+    },
+    faq: [
+      ["Qual resultado é bom?", "Quanto menor a diferença entre os dois tempos, melhor. Não há uma norma fixa para esta versão curta, então compare com os seus resultados anteriores."],
+      ["E se o meu custo de troca for negativo?", "Em um teste curto isso acontece por acaso. Faça mais duas ou três vezes."],
+      ["Qual é um exemplo de troca de tarefa?", "Você escreve um relatório, chega uma mensagem, você responde e volta ao relatório. São duas trocas."],
+      ["Dá para treinar a multitarefa?", "Neste teste, sim: com a prática você responde mais rápido. Há poucas provas de que isso passe para o trabalho, então trocar menos ajuda mais."],
+    ],
+  },
+};

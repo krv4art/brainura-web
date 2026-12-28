@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const TR: Batch2 = {
+  read: {
+    slug: "100-sayfa-kac-saatte-okunur",
+    name: "100 sayfa kaç saatte okunur",
+    blurb: "Kendi hızına göre hesaplayıcı ve 10 sayfadan 500 sayfaya tablo.",
+    title: "100 sayfa kaç saatte okunur? Hesaplayıcı ve tablo",
+    description: "100 sayfa çoğu kişi için iki üç saat sürer. Kendi kitabından bir sayfanın süresini tut, hesaplayıcı 10 ile 500 sayfa arası süreyi göstersin.",
+    h1: "100 sayfa kaç saatte okunur?",
+    lead: "Çoğu kişi 100 sayfalık romanı **iki üç saatte** okur; sayfa başına bir iki dakika düşer. Ders kitabı beş saat ya da daha uzun sürebilir. Aşağıda kendi kitabından bir sayfanın süresini tut, sana özel sonucu gör.",
+    calc: { pages: "Sayfa sayısı", perPage: "Sayfa başına süre", measure: "Bir sayfanın süresini tut", stop: "Dur", total: "Gereken süre" },
+    takeaways: [
+      "Kolay bir roman **sayfa başına 1–1,5 dakikada** okunur; 100 sayfa yaklaşık iki saat eder.",
+      "Akademik metin ve ders kitabı iki üç kat daha uzun sürer.",
+      "En doğrusu kendi kitabında ölçmek: yazı boyutu ve sayfa düzeni süreyi sanıldığından çok değiştirir.",
+    ],
+    table: {
+      h2: "10, 50, 100, 300 ve 500 sayfa ne kadar sürer?",
+      p: "Üst satırda kendi hızını bul. Sayfa başına bir dakika kolay metinde hızlı okuma, iki dakika rahat tempo, üç dakika ders çalışırken olağan hızdır.",
+      pages: "Sayfa",
+      perPage: "Sayfa başına hıza göre okuma süresi",
+      note: "Yalnızca okuma süresi, molalar hariç.",
+    },
+    own: {
+      h2: "Kendi okuma hızını nasıl bulursun?",
+      steps: [
+        ["Şu an okuduğun kitabı aç", "Sayfa boyutu, yazı tipi ve konu sonucu en çok değiştiren şeylerdir."],
+        ["Tam bir sayfanın süresini tut", "Hesaplayıcıdaki düğmeye bas, her zamanki gibi oku, “Dur”a bas. Resimli sayfalar ve yarım kalan bölüm sonları sayılmaz."],
+        ["İki sayfada daha tekrarla", "Ortadaki değeri al. Tek bir sayfa fazla kolay ya da fazla zor olabilir."],
+      ],
+      tip: "Saate karşı değil, anlamak için oku. Sayfayı bir cümleyle özetleyemiyorsan o süre sayılmaz.",
+    },
+    slow: {
+      h2: "Bazı sayfalar neden daha uzun sürer?",
+      items: [
+        "**Yabancı konu.** Yeni terimler seni durdurur ve geri döndürür.",
+        "**Sıkışık sayfa.** Küçük yazılı bir sayfada iki kat fazla kelime olabilir.",
+        "**Amaç.** Sınav için okumak, keyif için okumaktan yavaştır ve öyle olması gerekir.",
+        "**Bölünme.** Telefona her bakıştan sonra birkaç satırı yeniden okursun.",
+      ],
+    },
+    day: {
+      h2: "Günde 100 sayfa okunur mu?",
+      p: "İki üç saat boş vaktin varsa evet. Parça parça okumak bir oturuşta bitirmekten kolaydır:",
+      items: [
+        "sabah 25, öğlen 25, akşam 50 sayfa;",
+        "günde 100 sayfayla 300 sayfalık roman üç günde biter;",
+        "günde yalnızca 20 dakika bile 10–15 sayfa eder; bu da 300 sayfalık kitabı üç dört haftada bitirir.",
+      ],
+    },
+    faq: [
+      ["100 sayfa bir saatte okunur mu?", "Bu, sayfa başına 36 saniye demek; normal hızın neredeyse iki katı. Kolay ve bildik bir metne böyle göz atılabilir ama anlama düşer. Hızlı okuma araştırmaları bunu gösteriyor."],
+      ["300 sayfa kaç saatte okunur?", "Sayfa başına bir dakikayla beş saat, iki dakikayla on saat. Ortalama bir roman için altı ile sekiz saat ayır."],
+      ["30 dakikada kaç sayfa okunur?", "Genellikle romanda 15–30 sayfa, ders kitabında 10 sayfa kadar."],
+      ["Günde 100 sayfa çok mu?", "Zorlu bir tempo: her gün iki üç saat okumak demek. Alışkanlık için günde 10–20 sayfayı sürdürmek çok daha kolay."],
+    ],
+  },
+  react: {
+    slug: "yasa-gore-reaksiyon-suresi",
+    name: "Yaşa göre reaksiyon süresi",
+    blurb: "18–65 yaş arası ortalama reaksiyon süresi tek tabloda, kendini karşılaştırman için testle birlikte.",
+    title: "Yaşa göre ortalama reaksiyon süresi: tablo ve test",
+    description: "Yaşa göre ortalama reaksiyon süresi: 18–24 yaşta 218 ms, 59–65 yaşta 239 ms. Tablo, online test ve evde sonucun neden daha yüksek çıktığı.",
+    h1: "Yaşa göre ortalama reaksiyon süresi",
+    lead: "1469 kişiyle yapılan bir araştırmada ortalama reaksiyon süresi **18–24 yaşta 218 ms, 59–65 yaşta 239 ms** çıktı. Bu, yılda yalnızca yarım milisaniye demek. Testi çöz, sonra tabloda yaşını bul.",
+    takeaways: [
+      "En genç grupla en yaşlı grup arasında yalnızca **21 ms** var; çoğu kişinin beklediğinden çok daha az.",
+      "Online testler laboratuvardan yüksek çıkar, çünkü ekran, fare ve tarayıcı kendi gecikmesini ekler.",
+      "Aynı yaştaki iki kişi, çoğu zaman komşu iki yaş grubundan daha farklıdır.",
+    ],
+    table: {
+      h2: "Yaşa göre reaksiyon süresi tablosu",
+      p: "Görev basitti: ekranda hedef belirir belirmez düğmeye basmak. Tablodaki sayılar grup ortalamalarıdır.",
+      age: "Yaş",
+      time: "Ortalama reaksiyon süresi",
+      note: "Woods ve ark., 2015: 1469 kişi, laboratuvar ekipmanı. Bir grubun içinde 20–28 ms yukarı ya da aşağı oynamak olağandır.",
+    },
+    why: {
+      h2: "Online sonucun neden daha yüksek?",
+      p: "Laboratuvarda cihazların gecikmesi ölçülür ve en azda tutulur. Evde ise ekran görüntüyü biraz geç çizer, fare ya da dokunmatik ekran da basışı hemen bildirmez. Bu yüzden tarayıcıda 250–350 ms olağan bir sonuçtur, kötüye işaret değildir.",
+      tip: "Kendini milisaniyesine kadar tabloyla değil, aynı cihazdaki eski sonuçlarınla karşılaştır.",
+    },
+    slows: {
+      h2: "Yaşla gerçekte ne yavaşlıyor?",
+      p: "Araştırmacılar reaksiyonu ikiye ayırdı: işareti fark etmek ve parmağı oynatmak. Sonuç şaşırtıcı.",
+      items: [
+        "**İşareti fark etmek** yaklaşık 131 ms sürdü ve yaşla değişmedi.",
+        "**Hareketin kendisi** yavaşladı; farkın çoğu buradan geliyor.",
+        "**Seçim yapmak** yetişkinlik boyunca yavaşlar, basit reaksiyon ise 50 yaş dolayına kadar neredeyse aynı kalır. Bunu Birleşik Krallık'ta 7130 yetişkinle yapılan bir araştırma gösterdi.",
+      ],
+    },
+    fair: {
+      h2: "Reaksiyon süresi doğru nasıl ölçülür?",
+      steps: [
+        ["Hep aynı cihazı kullan", "Telefon ve bilgisayar aynı kişide farklı sayılar verir."],
+        ["Isın", "İlk turu sayma."],
+        ["Ortalamaya bak", "Tek bir şanslı basış pek bir şey anlatmaz. Testi farklı günlerde tekrarla."],
+      ],
+    },
+    faq: [
+      ["250 ms kötü bir reaksiyon süresi mi?", "Hayır. Online test için iyi bir sonuç: sürenin bir kısmı ekrandan ve fareden gelir."],
+      ["Reaksiyon en hızlı hangi yaşta?", "Bu araştırmada en hızlısı en genç gruptu: 18–24 yaş, 218 ms. Sonraki grup yalnızca 3 ms gerideydi."],
+      ["70 yaşında reaksiyon süresi ne kadar?", "Tablo 65 yaşta bitiyor, bu yüzden kesin sayı vermiyoruz. Başka araştırmalar 50 yaştan sonra reaksiyonun daha belirgin yavaşladığını ve insanlar arasındaki farkın arttığını gösteriyor."],
+      ["Reaksiyon süresi geliştirilebilir mi?", "Çalıştığın testte hızlanırsın. İyi uyku ve daha az dikkat dağıtıcı da yardımcı olur. Bu çalışmanın diğer her şeyi hızlandırdığı kanıtlanmış değil."],
+    ],
+  },
+  digit: {
+    slug: "sayi-hafiza-testi",
+    name: "Sayı hafıza testi",
+    blurb: "Düz ve ters sırayla kaç rakamı aklında tutabilirsin?",
+    title: "Sayı hafıza testi online: düz ve ters sayı dizisi",
+    description: "Ücretsiz sayı hafıza testi (sayı dizisi, digit span): rakamları düz ve ters sırayla tekrarla. Yaşa göre ortalama kaç rakam akılda kalır, iyi sonuç nedir?",
+    h1: "Sayı hafıza testi: düz ve ters sıra",
+    lead: "Rakamlar tek tek belirir, sen diziyi tekrarlarsın ve dizi her seferinde uzar. Yetişkinlerin çoğu **düz sırayla 5–7**, **ters sırayla 3–5 rakam** tutar. Bir mod seç ve hafıza kapasiteni öğren.",
+    takeaways: [
+      "**Düz sıra**, birkaç saniye boyunca ne kadar tutabildiğini gösterir.",
+      "**Ters sıra** genellikle bir iki rakam kısa kalır, çünkü diziyi bir de çevirmen gerekir.",
+      "Uyku, gürültü ve testin kuralları sonucu değiştirir. Birkaç denemeye göre karar ver.",
+    ],
+    how: {
+      h2: "Sayı hafıza testi nasıl yapılır?",
+      steps: [
+        ["Sırayı seç", "Düz sırayla başla, o daha kolay."],
+        ["Önce izle, sonra yaz", "Hiçbir şey not alma, rakamları yüksek sesle söyleme."],
+        ["Art arda iki hataya kadar devam et", "Sonucun, doğru tekrarladığın en uzun dizidir."],
+      ],
+    },
+    norm: {
+      h2: "İnsan ortalama kaç rakam aklında tutar? Yaşa göre tablo",
+      p: "Tablo, bir araştırmada yetişkinlerin ortalama olarak tekrarladığı en uzun diziyi gösteriyor.",
+      age: "Yaş",
+      forward: "Düz sıra",
+      backward: "Ters sıra",
+      note: "Zimmermann ve ark., 2015: Brezilya'dan en az 9 yıl eğitim görmüş 84 yetişkin. Grup küçük, bir fikir vermesi için bak. Her testin kuralı farklı olduğundan sonuçlar da farklıdır.",
+    },
+    diff: {
+      h2: "Düz ve ters sıra arasındaki fark",
+      forward: ["Düz: tutmak", "Rakamları gördüğün sırayla saklarsın. Bu kısa süreli bellektir."],
+      backward: ["Ters: tutmak ve yeniden sıralamak", "Diziyi tutarken aynı anda çevirirsin. Bu çalışma belleğidir; kafadan hesap yaparken de onu kullanırsın."],
+    },
+    longer: {
+      h2: "Daha çok rakam nasıl akılda tutulur?",
+      items: [
+        "**Grupla.** 4 7 1 9 yerine 47 ve 19 daha kolaydır.",
+        "**Anlam bul.** Bir yıl, bir kapı numarası, bir fiyat.",
+        "**Ritimle tekrarla**, cevap verene kadar içinden.",
+      ],
+      p: "Ünlü bir deneyde bir öğrenci 230 saatten fazla çalışarak 7 rakamdan 79 rakama çıktı. Rakamları anlamlı gruplara çevirmeyi öğrenmişti. Bu, rakamlarla ilgili bir beceridir; her konuda daha iyi bir hafıza değildir.",
+    },
+    faq: [
+      ["İyi sonuç kaçtır?", "Düz sırada yedi, ters sırada beş rakam tablodaki araştırmanın ortalamasının üstündedir. Altı ve dört gayet normaldir."],
+      ["Sayı hafızası yaşla zayıflar mı?", "Biraz. 20–90 yaş arası 362 İtalyan'la yapılan araştırmada yaşlıların sonuçları daha düşüktü. Yukarıdaki tabloda gruplar arası fark küçük."],
+      ["Ters sıra neden daha zor?", "Aynı anda iki iş yaparsın: rakamları tutar ve sıralarını değiştirirsin."],
+      ["Bu test hafıza sorununu gösterir mi?", "Hayır. Kendini tanımak ve alıştırma yapmak içindir. Hafızan seni endişelendiriyorsa bir doktorla konuş."],
+    ],
+  },
+  swap: {
+    slug: "multitasking-testi",
+    name: "Multitasking testi",
+    blurb: "Her görev değişiminde kaç milisaniye kaybettiğini ölç.",
+    title: "Multitasking testi: görev değiştirmek kaça mal oluyor?",
+    description: "Ücretsiz multitasking testi: her görev değişiminde ne kadar zaman kaybettiğini bir dakikada gör ve aynı anda çok iş yapmanın neden yavaşlattığını öğren.",
+    h1: "Multitasking testi: görev değiştirmek sana kaça mal oluyor?",
+    lead: "İki görev de çok basit olsa bile her geçiş zaman alır. Bu **bir dakikalık test**, senin geçiş maliyetini milisaniye olarak ölçer.",
+    tool: {
+      intro: "Şeklin üstündeki işaret neye bakacağını söyler: 🎨 renk, ●■ şekil. Sol düğme: mavi ya da daire. Sağ düğme: turuncu ya da kare.",
+      start: "Başla",
+      again: "Tekrar dene",
+      repeat: "Aynı görev",
+      switch: "Geçişten sonra",
+      cost: "Geçiş maliyetin",
+      errors: "Hatalar",
+    },
+    takeaways: [
+      "**Geçiş maliyeti**, geçişten sonraki cevaplarla aynı görevdeki cevaplar arasındaki farktır.",
+      "Neredeyse herkeste vardır. Hazırlanmak onu azaltır ama yok etmez.",
+      "Multitasking dediğimiz şey çoğunlukla hızlı gidip gelmektir ve her geçişin bir bedeli var.",
+    ],
+    measures: {
+      h2: "Multitasking testi neyi ölçer?",
+      p: "İki kural var: renge göre ya da şekle göre ayırmak. Kural bazen aynı kalır, bazen haber vermeden değişir. Test iki durumdaki hızını karşılaştırır.",
+      items: [
+        "**Aynı görev:** kural zaten aklında, daha hızlı cevap verirsin.",
+        "**Geçişten sonra:** eski kuralı bırakıp yenisini hatırlaman gerekir.",
+        "**Hatalar** da sayılır: geçişin hemen ardından artarlar.",
+      ],
+    },
+    multi: {
+      h2: "Multitasking seni neden yavaşlatır?",
+      p: "Psikologlar bunu onlarca yıldır bu kadar basit görevlerle inceliyor. Geçişten hemen sonraki cevap daha yavaş ve daha az isabetlidir. Geçişi önceden bilsen ve hazırlanacak vaktin olsa bile kaybın bir kısmı kalır.",
+      myth: "Bazı insanlar iki zor işi gerçekten aynı anda yapabilir.",
+      fact: "Yürürken konuşabilirsin, çünkü yürümek pek dikkat istemez. İkisi de düşünmeyi gerektiren işler, örneğin e-posta yazmak ve toplantı dinlemek, sırayla yapılır.",
+    },
+    media: {
+      h2: "Aynı anda birkaç ekran kullanmak dikkati bozar mı?",
+      p: "2009'da Stanford araştırmacıları, sık sık birkaç medyayı birden kullananların görev değiştirme testinde daha kötü olduğunu gördü. Sonraki araştırmalar bu kadar net değildi. Yayımlanmış tüm verileri toplayan 2017 tarihli derleme, dikkat dağınıklığıyla yalnızca zayıf bir ilişki buldu. Yani ekranların dikkati yok ettiğini söylemek için henüz erken.",
+    },
+    less: {
+      h2: "Daha az geç, daha az kaybet",
+      steps: [
+        ["Benzer işleri topla", "Mesajların hepsine günde on kez değil, tek seferde cevap ver."],
+        ["Küçük bir adımı bitir", "Cümlenin ortasında değil, belirgin bir yerde dur."],
+        ["Kendine not bırak", "Sırada ne olduğunu anlatan tek satır dönüşü kolaylaştırır."],
+        ["Bildirimleri kapat", "Her biri seni başka göreve çağırır."],
+      ],
+    },
+    faq: [
+      ["İyi sonuç nedir?", "İki süre arasındaki fark ne kadar küçükse o kadar iyi. Bu kısa sürüm için sabit bir norm yok; kendi eski sonuçlarınla karşılaştır."],
+      ["Geçiş maliyetim eksi çıkarsa?", "Kısa bir testte tesadüfen olabilir. İki üç kez daha dene."],
+      ["Görev değiştirmeye örnek nedir?", "Rapor yazıyorsun, mesaj geliyor, cevaplayıp rapora dönüyorsun. Bu iki geçiş eder."],
+      ["Multitasking geliştirilebilir mi?", "Bu testte evet: alıştıkça daha hızlı cevap verirsin. Bunun işe yansıdığına dair kanıt az, bu yüzden daha seyrek geçiş yapmak daha çok işe yarar."],
+    ],
+  },
+};

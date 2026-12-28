@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const SL: Batch2 = {
+  read: {
+    slug: "koliko-casa-traja-branje-100-strani",
+    name: "Koliko časa traja 100 strani",
+    blurb: "Kalkulator za tvoj tempo in tabela od 10 do 500 strani.",
+    title: "Koliko časa traja branje 100 strani? Kalkulator",
+    description: "Večina ljudi prebere 100 strani v dveh do treh urah. Izmeri eno stran svoje knjige in kalkulator izračuna čas za 10 do 500 strani.",
+    h1: "Koliko časa traja branje 100 strani?",
+    lead: "Večina ljudi prebere 100 strani romana v **dveh do treh urah**, torej v minuti ali dveh na stran. Učbenik lahko vzame pet ur in več. Spodaj izmeri eno stran svoje knjige in izvedel boš svoj čas.",
+    calc: { pages: "Število strani", perPage: "Čas na stran", measure: "Izmeri eno stran", stop: "Stop", total: "Potreben čas" },
+    takeaways: [
+      "Lahek roman teče s tempom **1–1,5 minute na stran**, zato 100 strani traja približno dve uri.",
+      "Strokovno besedilo ali učbenik vzame dva- do trikrat več časa.",
+      "Najbolj natančno je meriti na lastni knjigi: črke in format spremenijo čas bolj, kot se zdi.",
+    ],
+    table: {
+      h2: "Čas branja za 10, 50, 100, 300 in 500 strani",
+      p: "Poišči svoj tempo v zgornji vrstici. Minuta na stran je hitro branje lahke proze, dve sta umirjen tempo, tri pa so običajne pri učenju.",
+      pages: "Strani",
+      perPage: "Čas branja glede na tempo na stran",
+      note: "Samo čas branja, brez premorov.",
+    },
+    own: {
+      h2: "Kako ugotoviš svoj tempo branja",
+      steps: [
+        ["Vzemi knjigo, ki jo pravkar bereš", "Format, črke in tema najbolj vplivajo na rezultat."],
+        ["Izmeri eno celo stran", "Pritisni gumb v kalkulatorju, beri kot običajno in pritisni »Stop«. Strani s slikami in napol prazni konci poglavij ne štejejo."],
+        ["Ponovi še z dvema stranema", "Vzemi srednjo vrednost. Ena sama stran je lahko nenavadno lahka ali težka."],
+      ],
+      tip: "Beri zaradi vsebine, ne proti uri. Če strani ne znaš povzeti z enim stavkom, meritev ne šteje.",
+    },
+    slow: {
+      h2: "Zakaj nekatere strani trajajo dlje",
+      items: [
+        "**Neznana tema.** Novi pojmi te ustavijo in vrnejo nazaj.",
+        "**Gosta stran.** Z drobnimi črkami ima lahko dvakrat več besed.",
+        "**Namen.** Za izpit bereš počasneje kot za užitek in tako je prav.",
+        "**Prekinitve.** Po vsakem pogledu na telefon znova prebereš nekaj vrstic.",
+      ],
+    },
+    day: {
+      h2: "Se da prebrati 100 strani na dan?",
+      p: "Da, če imaš dve do tri proste ure. Po delih je lažje kot naenkrat:",
+      items: [
+        "25 strani zjutraj, 25 opoldne in 50 zvečer;",
+        "s 100 stranmi na dan je roman s 300 stranmi končan v treh dneh;",
+        "že 20 minut na dan prinese 10–15 strani, torej knjigo s 300 stranmi v treh do štirih tednih.",
+      ],
+    },
+    faq: [
+      ["Se da 100 strani prebrati v eni uri?", "To je 36 sekund na stran, skoraj dvakrat hitreje kot običajno. Lahko in znano besedilo lahko tako preletiš, vendar razumevanje upade. To kažejo raziskave hitrega branja."],
+      ["Koliko časa traja 300 strani?", "Pet ur pri minuti na stran in deset ur pri dveh minutah. Za povprečen roman računaj na šest do osem ur."],
+      ["Koliko strani prebereš v 30 minutah?", "Običajno 15–30 strani romana ali približno 10 strani učbenika."],
+      ["Je 100 strani na dan veliko?", "To je zahteven tempo: dve do tri ure branja vsak dan. Kot navado je veliko lažje ohraniti 10–20 strani na dan."],
+    ],
+  },
+  react: {
+    slug: "reakcijski-cas-glede-na-starost",
+    name: "Reakcijski čas glede na starost",
+    blurb: "Povprečni reakcijski čas od 18 do 65 let v eni tabeli, s testom za primerjavo.",
+    title: "Povprečni reakcijski čas glede na starost: tabela",
+    description: "Povprečni reakcijski čas glede na starost: od 218 ms pri 18–24 letih do 239 ms pri 59–65 letih. Tabela, spletni test in zakaj doma nameriš več.",
+    h1: "Povprečni reakcijski čas glede na starost",
+    lead: "V raziskavi s 1469 ljudmi je bil povprečni reakcijski čas **218 ms pri 18–24 letih in 239 ms pri 59–65 letih**. To je le pol milisekunde na leto. Opravi test in poišči svojo starost v tabeli.",
+    takeaways: [
+      "Med najmlajšo in najstarejšo skupino je samo **21 ms**, precej manj, kot pričakuje večina.",
+      "Spletni testi dajo višje številke kot laboratorij, ker zaslon, miška in brskalnik dodajo svojo zakasnitev.",
+      "Dva vrstnika se pogosto razlikujeta bolj kot dve sosednji starostni skupini.",
+    ],
+    table: {
+      h2: "Tabela: reakcijski čas glede na starost",
+      p: "Naloga je bila preprosta: pritisniti gumb, takoj ko se na zaslonu pokaže tarča. V tabeli so povprečja skupin.",
+      age: "Starost",
+      time: "Povprečni reakcijski čas",
+      note: "Woods in sod., 2015: 1469 ljudi, laboratorijska oprema. Znotraj skupine je običajno odstopanje 20–28 ms v obe smeri.",
+    },
+    why: {
+      h2: "Zakaj je tvoj spletni rezultat višji",
+      p: "V laboratoriju zakasnitev naprav izmerijo in jo držijo čim nižjo. Doma monitor sliko nariše malo pozneje, miška ali zaslon na dotik pa pritiska ne javita takoj. Zato je 250–350 ms v brskalniku običajen rezultat in ne slab znak.",
+      tip: "Primerjaj se s svojimi prejšnjimi rezultati na isti napravi, ne s tabelo na milisekundo natančno.",
+    },
+    slows: {
+      h2: "Kaj se s starostjo res upočasni",
+      p: "Raziskovalci so reakcijo razdelili na dva dela: opaziti znak in premakniti prst. Rezultat preseneti.",
+      items: [
+        "**Opaziti znak** je trajalo približno 131 ms in se s starostjo ni spreminjalo.",
+        "**Sam gib** je postajal počasnejši in pojasni večino razlike.",
+        "**Izbira** med več odgovori se upočasnjuje vse odraslo življenje, preprosta reakcija pa ostane skoraj enaka do približno 50. leta. To je pokazala raziskava s 7130 odraslimi v Združenem kraljestvu.",
+      ],
+    },
+    fair: {
+      h2: "Kako pošteno izmeriš reakcijski čas",
+      steps: [
+        ["Uporabljaj isto napravo", "Telefon in računalnik isti osebi pokažeta različni številki."],
+        ["Ogrej se", "Prvega kroga ne štej."],
+        ["Glej povprečje", "En srečen klik ne pove veliko. Test ponovi v različnih dneh."],
+      ],
+    },
+    faq: [
+      ["Je 250 ms slab reakcijski čas?", "Ne. Za spletni test je to dober rezultat: del časa gre na račun zaslona in miške."],
+      ["Pri kateri starosti je reakcija najhitrejša?", "V tej raziskavi je bila najhitrejša najmlajša skupina, 18–24 let: 218 ms. Naslednja je zaostala le za 3 ms."],
+      ["Kakšen je reakcijski čas pri 70 letih?", "Tabela se konča pri 65 letih, zato natančne številke ne navajamo. Druge raziskave kažejo, da se po 50. letu reakcije upočasnijo opazneje in da se ljudje med seboj bolj razlikujejo."],
+      ["Se da reakcijski čas izboljšati?", "V testu, ki ga vadiš, boš hitrejši. Pomagata tudi dober spanec in manj motenj. Ni dokazano, da taka vadba pohitri vse drugo."],
+    ],
+  },
+  digit: {
+    slug: "test-spomina-za-stevilke",
+    name: "Test spomina za številke",
+    blurb: "Koliko števk zadržiš v glavi, naprej in nazaj?",
+    title: "Test spomina za številke na spletu: naprej in nazaj",
+    description: "Brezplačen test spomina za številke (digit span): ponavljaj števke naprej in nazaj. Koliko si jih ljudje zapomnijo glede na starost in kaj je dober rezultat.",
+    h1: "Test spomina za številke: naprej in nazaj",
+    lead: "Števke se prikazujejo ena za drugo, ti ponoviš niz, ta pa je vsakič daljši. Večina odraslih si zapomni **5–7 števk naprej** in **3–5 nazaj**. Izberi način in odkrij svoj spominski obseg.",
+    takeaways: [
+      "**Naprej** pokaže, koliko lahko zadržiš nekaj sekund.",
+      "**Nazaj** je običajno števko ali dve manj, ker moraš niz še obrniti.",
+      "Spanec, hrup in pravila testa spremenijo rezultat. Presojaj po več poskusih.",
+    ],
+    how: {
+      h2: "Kako poteka test spomina za številke",
+      steps: [
+        ["Izberi vrstni red", "Začni naprej, to je lažje."],
+        ["Najprej glej, nato vpiši", "Ničesar si ne zapisuj in števk ne izgovarjaj na glas."],
+        ["Nadaljuj do dveh napak zapored", "Tvoj rezultat je najdaljši niz, ponovljen brez napake."],
+      ],
+    },
+    norm: {
+      h2: "Koliko števk si človek zapomni v povprečju, po starosti",
+      p: "Tabela kaže najdaljši niz, ki so ga odrasli v eni raziskavi v povprečju ponovili.",
+      age: "Starost",
+      forward: "Naprej",
+      backward: "Nazaj",
+      note: "Zimmermann in sod., 2015: 84 odraslih v Braziliji z najmanj 9 leti šolanja. Vzorec je majhen, zato naj bo le v orientacijo. Vsak test ima svoja pravila, zato se rezultati razlikujejo.",
+    },
+    diff: {
+      h2: "Naprej in nazaj: v čem je razlika",
+      forward: ["Naprej: zadržati", "Števke hraniš v vrstnem redu, v katerem si jih videl. To je kratkoročni spomin."],
+      backward: ["Nazaj: zadržati in preurediti", "Niz držiš v mislih in ga hkrati obračaš. To je delovni spomin, isti kot pri računanju na pamet."],
+    },
+    longer: {
+      h2: "Kako si zapomniš več števk",
+      items: [
+        "**Združuj.** 4 7 1 9 je lažje kot 47 in 19.",
+        "**Išči pomen.** Letnica, hišna številka, cena.",
+        "**Ponavljaj v ritmu**, v mislih, dokler ni čas za odgovor.",
+      ],
+      p: "V znanem poskusu je študent po več kot 230 urah vaje prišel s 7 na 79 števk. Naučil se je števke spreminjati v smiselne skupine. To je veščina s števili in ne boljši spomin za vse.",
+    },
+    faq: [
+      ["Kaj je dober rezultat?", "Sedem števk naprej in pet nazaj je nad povprečjem raziskave iz tabele. Šest in štiri sta povsem običajna."],
+      ["Ali spomin za številke s starostjo slabi?", "Malo. V raziskavi s 362 Italijani, starimi od 20 do 90 let, so imeli starejši nižje rezultate. V zgornji tabeli je razlika med skupinami majhna."],
+      ["Zakaj je nazaj težje?", "Delaš dve stvari hkrati: držiš števke in spreminjaš njihov vrstni red."],
+      ["Ali test odkrije težave s spominom?", "Ne. Namenjen je spoznavanju sebe in vaji. Če te spomin skrbi, se pogovori z zdravnikom."],
+    ],
+  },
+  swap: {
+    slug: "test-multitaskinga",
+    name: "Test multitaskinga",
+    blurb: "Izmeri, koliko milisekund izgubiš ob vsaki menjavi naloge.",
+    title: "Test multitaskinga: koliko te stane menjava naloge",
+    description: "Brezplačen test multitaskinga: v eni minuti vidiš, koliko časa izgubiš ob vsaki menjavi naloge in zakaj se zdi delo na več stvareh hkrati le navidezno hitro.",
+    h1: "Test multitaskinga: koliko te stane menjava naloge?",
+    lead: "Vsaka menjava naloge vzame čas, tudi če sta obe nalogi čisto preprosti. Ta **enominutni test** izmeri tvojo ceno preklopa v milisekundah.",
+    tool: {
+      intro: "Znak nad likom pove, na kaj glej: 🎨 je barva, ●■ je oblika. Levi gumb: modra ali krog. Desni gumb: oranžna ali kvadrat.",
+      start: "Začni",
+      again: "Znova",
+      repeat: "Ista naloga",
+      switch: "Po menjavi",
+      cost: "Tvoja cena preklopa",
+      errors: "Napake",
+    },
+    takeaways: [
+      "**Cena preklopa** je razlika med odgovori po menjavi naloge in odgovori, ko naloga ostane ista.",
+      "Ima jo skoraj vsak. Priprava jo zmanjša, a je ne odpravi.",
+      "To, čemur pravimo multitasking, je večinoma hitro preskakovanje, vsak preskok pa nekaj stane.",
+    ],
+    measures: {
+      h2: "Kaj meri test multitaskinga",
+      p: "Pravili sta dve: razvrščaj po barvi ali po obliki. Včasih se pravilo ponovi, včasih se brez opozorila spremeni. Test primerja tvojo hitrost v obeh primerih.",
+      items: [
+        "**Ista naloga:** pravilo je že v glavi in odgovoriš hitreje.",
+        "**Po menjavi:** staro pravilo moraš izpustiti in priklicati novo.",
+        "**Napake** tudi štejejo: takoj po menjavi jih je več.",
+      ],
+    },
+    multi: {
+      h2: "Zakaj te multitasking upočasni",
+      p: "Psihologi to že desetletja preučujejo z enako preprostimi nalogami. Odgovor takoj po menjavi je počasnejši in manj natančen. Tudi če za menjavo veš vnaprej in se imaš čas pripraviti, del izgube ostane.",
+      myth: "Nekateri ljudje res zmorejo dve zahtevni stvari hkrati.",
+      fact: "Hoditi in govoriti gre skupaj, ker hoja skoraj ne zahteva pozornosti. Dve nalogi, pri katerih je treba misliti, na primer pisanje e-pošte in poslušanje na sestanku, se izmenjujeta.",
+    },
+    media: {
+      h2: "Ali uporaba več zaslonov hkrati škodi pozornosti?",
+      p: "Leta 2009 so raziskovalci s Stanforda opazili, da so se ljudje, ki pogosto uporabljajo več medijev hkrati, slabše odrezali na testu menjave nalog. Poznejše raziskave niso bile tako jasne. Pregled vseh objavljenih podatkov iz leta 2017 je našel le šibko povezavo z raztresenostjo. Prezgodaj je torej trditi, da zasloni uničujejo pozornost.",
+    },
+    less: {
+      h2: "Kako manj preklapljaš in manj izgubiš",
+      steps: [
+        ["Združi podobna opravila", "Na vsa sporočila odgovori naenkrat, ne desetkrat na dan."],
+        ["Dokončaj majhen korak", "Ustavi se na jasnem mestu, ne sredi stavka."],
+        ["Pusti si zapisek", "Ena vrstica o tem, kaj sledi, olajša vrnitev."],
+        ["Izklopi obvestila", "Vsako te vabi, da zamenjaš nalogo."],
+      ],
+    },
+    faq: [
+      ["Kaj je dober rezultat?", "Manjša ko je razlika med obema časoma, bolje je. Za to kratko različico ni trdne norme, zato se primerjaj s svojimi prejšnjimi rezultati."],
+      ["Kaj pa, če je cena preklopa negativna?", "V kratkem testu se to lahko zgodi po naključju. Opravi ga še dvakrat ali trikrat."],
+      ["Kaj je primer menjave naloge?", "Pišeš poročilo, pride sporočilo, odgovoriš in se vrneš k poročilu. To sta dve menjavi."],
+      ["Se da multitasking natrenirati?", "V tem testu da: z vajo odgovarjaš hitreje. Malo je dokazov, da se to prenese na delo, zato bolj pomaga, da redkeje preklapljaš."],
+    ],
+  },
+};

@@ -1,7 +1,7 @@
 // Общие блоки SEO-страниц (SEO_PLAN §2, шаг 0.6): JSON-LD, хлебные крошки,
 // FAQ, источники, «скачать», связанные страницы.
 
-import Link from "next/link";
+import Link from "@/components/link";
 import { BrainCircuit, ChevronDown, ChevronRight, Play, Puzzle, Apple as AppleStore } from "lucide-react";
 import { APP_STORE_URL, CHROME_URL, playUrl } from "@/lib/site";
 import type { Crumb } from "@/lib/schema";

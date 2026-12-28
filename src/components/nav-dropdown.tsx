@@ -10,7 +10,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import Link from "next/link";
+import Link from "@/components/link";
 import { ChevronDown } from "lucide-react";
 import type { MenuGroup } from "./mobile-menu";
 

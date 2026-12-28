@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/link";
 import { sectionPath, supportPath, type Locale } from "@/lib/i18n";
 import { supportFor } from "@/content/support";
 // Переключатель языка (./lang-switch.tsx) временно снят с шапки по просьбе владельца 13.11.

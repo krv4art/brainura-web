@@ -5,7 +5,7 @@
 
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
-import Link from "next/link";
+import Link from "@/components/link";
 import { Menu, X } from "lucide-react";
 
 export interface MenuGroup {

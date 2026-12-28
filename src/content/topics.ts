@@ -2827,6 +2827,10 @@ export const ARTICLE_TOPIC: Record<string, TopicKey> = {
   "working-memory": "memory",
   "dunning-kruger-effect": "thinking",
   "pomodoro-technique": "attention",
+  "how-long-to-read-100-pages": "reading",
+  "average-reaction-time-by-age": "attention",
+  "digit-span-test": "memory",
+  "task-switching-test": "attention",
 };
 
 export function articlesOf(lang: Locale): Article[] {

@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const IT: Batch2 = {
+  read: {
+    slug: "quanto-ci-vuole-per-leggere-100-pagine",
+    name: "Quanto ci vuole per leggere 100 pagine",
+    blurb: "Un calcolatore sul tuo ritmo e una tabella da 10 a 500 pagine.",
+    title: "Quanto ci vuole per leggere 100 pagine? Calcolatore",
+    description: "Per leggere 100 pagine servono in genere due o tre ore. Cronometra una pagina del tuo libro e il calcolatore ti dà il tempo, da 10 a 500 pagine.",
+    h1: "Quanto tempo ci vuole per leggere 100 pagine?",
+    lead: "Quasi tutti leggono 100 pagine di un romanzo in **due o tre ore**, cioè uno o due minuti a pagina. Un manuale può richiedere cinque ore o più. Cronometra qui sotto una pagina del tuo libro e scopri il tuo tempo.",
+    calc: { pages: "Pagine", perPage: "Tempo per pagina", measure: "Cronometra una pagina", stop: "Stop", total: "Ti serviranno" },
+    takeaways: [
+      "Un romanzo leggero scorre a **1 o 1,5 minuti per pagina**: 100 pagine in circa due ore.",
+      "Un testo tecnico o di studio richiede il doppio o il triplo.",
+      "Il modo più preciso è misurare sul tuo libro: carattere e formato contano più di quanto sembri.",
+    ],
+    table: {
+      h2: "Tempo di lettura per 10, 50, 100, 300 e 500 pagine",
+      p: "Trova il tuo ritmo nella prima riga. Un minuto a pagina è una lettura veloce di prosa leggera, due sono un ritmo tranquillo, tre sono normali quando si studia.",
+      pages: "Pagine",
+      perPage: "Tempo di lettura in base al ritmo per pagina",
+      note: "Solo lettura, pause escluse.",
+    },
+    own: {
+      h2: "Come trovare il tuo ritmo di lettura",
+      steps: [
+        ["Prendi il libro che stai leggendo", "Formato, carattere e argomento sono le cose che cambiano di più il risultato."],
+        ["Cronometra una pagina intera", "Premi il pulsante del calcolatore, leggi come al solito, premi «Stop». Le pagine con figure e le fini di capitolo non valgono."],
+        ["Ripeti con altre due pagine", "Tieni il valore di mezzo. Una pagina sola può essere troppo facile o troppo difficile."],
+      ],
+      tip: "Leggi per capire, non contro il tempo. Se non riesci a riassumere la pagina in una frase, la misura non vale.",
+    },
+    slow: {
+      h2: "Perché alcune pagine richiedono più tempo",
+      items: [
+        "**Argomento nuovo.** I termini sconosciuti ti fanno fermare e tornare indietro.",
+        "**Pagina fitta.** Con i caratteri piccoli può contenere il doppio delle parole.",
+        "**Scopo.** Per un esame si legge più lentamente che per piacere, ed è giusto così.",
+        "**Interruzioni.** Dopo ogni occhiata al telefono rileggi qualche riga.",
+      ],
+    },
+    day: {
+      h2: "Si possono leggere 100 pagine al giorno?",
+      p: "Sì, se hai due o tre ore libere. A pezzi è più facile che tutto d'un fiato:",
+      items: [
+        "25 pagine al mattino, 25 a pranzo e 50 la sera;",
+        "a 100 pagine al giorno un romanzo di 300 finisce in tre giorni;",
+        "con soli 20 minuti al giorno leggi 10–15 pagine, cioè un libro di 300 pagine in tre o quattro settimane.",
+      ],
+    },
+    faq: [
+      ["Si possono leggere 100 pagine in un'ora?", "Sono 36 secondi a pagina, quasi il doppio della velocità normale. Un testo facile e già noto si può scorrere così, ma si capisce meno: lo mostrano gli studi sulla lettura veloce."],
+      ["Quanto ci vuole per leggere 300 pagine?", "Cinque ore a un minuto per pagina, dieci ore a due minuti. Per un romanzo medio calcola da sei a otto ore."],
+      ["Quante pagine si leggono in 30 minuti?", "Di solito da 15 a 30 pagine di un romanzo o circa 10 di un manuale."],
+      ["100 pagine al giorno sono tante?", "È un ritmo impegnativo: due o tre ore di lettura ogni giorno. Come abitudine è molto più facile mantenere 10–20 pagine al giorno."],
+    ],
+  },
+  react: {
+    slug: "tempo-di-reazione-per-eta",
+    name: "Tempo di reazione per età",
+    blurb: "Il tempo di reazione medio dai 18 ai 65 anni in una tabella, con un test per confrontarti.",
+    title: "Tempo di reazione medio per età: tabella e test",
+    description: "Tempo di reazione medio per età: da 218 ms a 18–24 anni a 239 ms a 59–65 anni. Tabella, test online e perché a casa il risultato è sempre più alto.",
+    h1: "Tempo di reazione medio per età",
+    lead: "In uno studio su 1469 persone il tempo di reazione medio era di **218 ms a 18–24 anni e di 239 ms a 59–65 anni**. È solo mezzo millisecondo all'anno. Fai il test e cerca la tua età nella tabella.",
+    takeaways: [
+      "Tra il gruppo più giovane e il più anziano ci sono solo **21 ms**, molto meno di quanto ci si aspetti.",
+      "I test online danno valori più alti del laboratorio: schermo, mouse e browser aggiungono il loro ritardo.",
+      "Due coetanei spesso differiscono più di due fasce d'età vicine.",
+    ],
+    table: {
+      h2: "Tabella del tempo di reazione per età",
+      p: "Il compito era semplice: premere un pulsante appena sullo schermo compare un bersaglio. La tabella riporta la media di ogni gruppo.",
+      age: "Età",
+      time: "Tempo di reazione medio",
+      note: "Woods et al., 2015: 1469 persone, strumenti di laboratorio. All'interno di un gruppo è normale una variazione di 20–28 ms in più o in meno.",
+    },
+    why: {
+      h2: "Perché il tuo risultato online è più alto",
+      p: "In laboratorio i ritardi degli strumenti vengono misurati e ridotti al minimo. A casa il monitor disegna l'immagine un po' dopo, e il mouse o il touchscreen non segnalano subito la pressione. Per questo 250–350 ms nel browser è un risultato comune e non un brutto segno.",
+      tip: "Confrontati con i tuoi risultati precedenti sullo stesso dispositivo, non con la tabella al millisecondo.",
+    },
+    slows: {
+      h2: "Che cosa rallenta davvero con l'età",
+      p: "I ricercatori hanno diviso la reazione in due parti: notare il segnale e muovere il dito. Il risultato sorprende.",
+      items: [
+        "**Notare il segnale** richiedeva circa 131 ms e non cambiava con l'età.",
+        "**Il movimento** diventava più lento, e spiega quasi tutta la differenza.",
+        "**Scegliere** tra più risposte rallenta per tutta la vita adulta, mentre la reazione semplice resta quasi uguale fino ai 50 anni circa. Lo ha mostrato un'indagine su 7130 adulti nel Regno Unito.",
+      ],
+    },
+    fair: {
+      h2: "Come misurare bene il tuo tempo di reazione",
+      steps: [
+        ["Usa sempre lo stesso dispositivo", "Telefono e computer danno numeri diversi per la stessa persona."],
+        ["Scaldati", "Non contare la prima serie."],
+        ["Guarda la media", "Un clic fortunato dice poco. Rifai il test in giorni diversi."],
+      ],
+    },
+    faq: [
+      ["250 ms è un cattivo tempo di reazione?", "No. Per un test online è un buon risultato: una parte del tempo dipende da schermo e mouse."],
+      ["A che età si reagisce più in fretta?", "In questo studio il gruppo più giovane, 18–24 anni, era il più veloce: 218 ms. Quello dopo era indietro di soli 3 ms."],
+      ["Qual è il tempo di reazione a 70 anni?", "La tabella si ferma a 65 anni, quindi non diamo un numero preciso. Altre indagini mostrano che dopo i 50 le reazioni rallentano in modo più evidente e le persone si differenziano di più."],
+      ["Si può migliorare il tempo di reazione?", "Con la pratica diventi più veloce nel test stesso. Aiutano anche dormire bene e avere meno distrazioni. Che questo allenamento velocizzi tutto il resto non è dimostrato."],
+    ],
+  },
+  digit: {
+    slug: "test-digit-span",
+    name: "Test digit span",
+    blurb: "Quante cifre riesci a tenere a mente, in avanti e all'indietro?",
+    title: "Test digit span online: memoria di cifre avanti e indietro",
+    description: "Test digit span gratis online: ripeti le cifre in avanti e all'indietro. Quante cifre si ricordano in media per età e quale risultato è buono.",
+    h1: "Test digit span: cifre in avanti e all'indietro",
+    lead: "Le cifre appaiono una alla volta, tu ripeti la serie e ogni volta si allunga. La maggior parte degli adulti ricorda **da 5 a 7 cifre in avanti** e **da 3 a 5 all'indietro**. Scegli una modalità e scopri il tuo span di memoria.",
+    takeaways: [
+      "**Lo span in avanti** mostra quanto riesci a trattenere per qualche secondo.",
+      "**Lo span all'indietro** di solito è più corto di una o due cifre, perché devi anche rovesciare la serie.",
+      "Sonno, rumore e regole del test cambiano il risultato. Giudica dopo più tentativi.",
+    ],
+    how: {
+      h2: "Come si fa il test digit span",
+      steps: [
+        ["Scegli l'ordine", "Comincia in avanti, è più facile."],
+        ["Guarda, poi scrivi", "Non prendere appunti e non dire le cifre ad alta voce."],
+        ["Continua fino a due errori di fila", "Il tuo span è la serie più lunga ripetuta senza errori."],
+      ],
+    },
+    norm: {
+      h2: "Quante cifre si ricordano in media, per età",
+      p: "La tabella mostra la serie più lunga che gli adulti di uno studio hanno ripetuto in media.",
+      age: "Età",
+      forward: "In avanti",
+      backward: "All'indietro",
+      note: "Zimmermann et al., 2015: 84 adulti in Brasile con almeno 9 anni di scuola. Il campione è piccolo, prendilo come riferimento. Ogni test ha le sue regole, quindi i punteggi cambiano.",
+    },
+    diff: {
+      h2: "Digit span avanti e indietro: la differenza",
+      forward: ["In avanti: trattenere", "Tieni le cifre nell'ordine in cui le hai viste. È la memoria a breve termine."],
+      backward: ["All'indietro: trattenere e riordinare", "Tieni la serie e intanto la rovesci. È la memoria di lavoro, quella dei conti a mente."],
+    },
+    longer: {
+      h2: "Come ricordare più cifre",
+      items: [
+        "**Raggruppa.** 4 7 1 9 è più facile come 47 e 19.",
+        "**Cerca un significato.** Un anno, un numero civico, un prezzo.",
+        "**Ripeti a ritmo**, in silenzio, finché non è ora di rispondere.",
+      ],
+      p: "In un esperimento famoso uno studente passò da 7 a 79 cifre dopo oltre 230 ore di pratica. Aveva imparato a trasformare le cifre in gruppi sensati. È un'abilità con le cifre, non una memoria migliore per tutto.",
+    },
+    faq: [
+      ["Qual è un buon risultato?", "Sette cifre in avanti e cinque all'indietro superano la media dello studio in tabella. Sei e quattro sono del tutto normali."],
+      ["Lo span di cifre cala con l'età?", "Un po'. In uno studio su 362 italiani tra 20 e 90 anni i più anziani avevano risultati più bassi. Nella tabella qui sopra la differenza tra i gruppi è piccola."],
+      ["Perché all'indietro è più difficile?", "Fai due cose insieme: trattieni le cifre e ne cambi l'ordine."],
+      ["Il test rivela problemi di memoria?", "No. Serve a conoscersi e ad allenarsi. Se la tua memoria ti preoccupa, parlane con il medico."],
+    ],
+  },
+  swap: {
+    slug: "test-multitasking",
+    name: "Test multitasking",
+    blurb: "Misura quanti millisecondi perdi a ogni cambio di attività.",
+    title: "Test multitasking: quanto ti costa cambiare attività",
+    description: "Test multitasking gratis: in un minuto vedi quanto tempo perdi a ogni cambio di attività e perché fare più cose insieme sembra soltanto veloce.",
+    h1: "Test multitasking: quanto ti costa cambiare attività?",
+    lead: "Ogni cambio di attività costa tempo, anche quando i due compiti sono semplicissimi. Questo **test di un minuto** misura il tuo costo di cambio in millisecondi.",
+    tool: {
+      intro: "Il segno sopra la figura ti dice che cosa guardare: 🎨 è il colore, ●■ è la forma. Pulsante sinistro: blu o cerchio. Pulsante destro: arancione o quadrato.",
+      start: "Inizia",
+      again: "Ancora una volta",
+      repeat: "Stesso compito",
+      switch: "Dopo un cambio",
+      cost: "Il tuo costo di cambio",
+      errors: "Errori",
+    },
+    takeaways: [
+      "**Il costo di cambio** è la differenza tra le risposte dopo un cambio e quelle quando il compito resta lo stesso.",
+      "Ce l'hanno quasi tutti. Prepararsi lo riduce, ma non lo elimina.",
+      "Quello che chiamiamo multitasking è quasi sempre un passaggio rapido da una cosa all'altra, e ogni passaggio si paga.",
+    ],
+    measures: {
+      h2: "Che cosa misura il test multitasking",
+      p: "Le regole sono due: ordinare per colore o per forma. A volte la regola si ripete, a volte cambia senza preavviso. Il test confronta la tua velocità nei due casi.",
+      items: [
+        "**Stesso compito:** la regola è già in testa e rispondi prima.",
+        "**Dopo un cambio:** devi lasciare la regola vecchia e richiamare quella nuova.",
+        "**Gli errori** contano anche loro: subito dopo un cambio aumentano.",
+      ],
+    },
+    multi: {
+      h2: "Perché il multitasking rallenta",
+      p: "Gli psicologi lo studiano da decenni con compiti altrettanto semplici. La risposta subito dopo un cambio è più lenta e meno precisa. Anche sapendo del cambio e avendo il tempo di prepararsi, una parte del costo rimane.",
+      myth: "Alcune persone sanno davvero fare due cose impegnative insieme.",
+      fact: "Camminare e parlare funziona perché camminare richiede poca attenzione. Due compiti che chiedono di pensare, come scrivere un'e-mail e seguire una riunione, si alternano.",
+    },
+    media: {
+      h2: "Usare più schermi insieme rovina l'attenzione?",
+      p: "Nel 2009 alcuni ricercatori di Stanford trovarono che chi usa spesso più media insieme andava peggio in un test di cambio di compito. Gli studi successivi sono stati meno chiari. Una rassegna del 2017 su tutti i dati pubblicati ha trovato solo un legame debole con la distrazione. È presto per dire che gli schermi distruggono l'attenzione.",
+    },
+    less: {
+      h2: "Cambiare meno, perdere meno",
+      steps: [
+        ["Raggruppa le cose simili", "Rispondi a tutti i messaggi in una volta sola, non dieci volte al giorno."],
+        ["Finisci un piccolo passo", "Fermati in un punto chiaro, non a metà di una frase."],
+        ["Lasciati un appunto", "Una riga su che cosa fare dopo rende più facile riprendere."],
+        ["Silenzia le notifiche", "Ognuna è un invito a cambiare attività."],
+      ],
+    },
+    faq: [
+      ["Qual è un buon risultato?", "Più piccola è la differenza tra i due tempi, meglio è. Per questa versione breve non esiste una norma fissa: confrontati con i tuoi risultati precedenti."],
+      ["E se il costo di cambio è negativo?", "In un test breve può capitare per caso. Rifallo altre due o tre volte."],
+      ["Un esempio di cambio di attività?", "Stai scrivendo una relazione, arriva un messaggio, rispondi e torni alla relazione. Sono due cambi."],
+      ["Il multitasking si può allenare?", "In questo test sì: con la pratica rispondi più in fretta. Ci sono poche prove che il vantaggio passi al lavoro, quindi aiuta di più cambiare meno spesso."],
+    ],
+  },
+};

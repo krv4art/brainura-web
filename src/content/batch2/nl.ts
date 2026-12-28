@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const NL: Batch2 = {
+  read: {
+    slug: "hoe-lang-duurt-100-paginas-lezen",
+    name: "Hoelang duurt 100 pagina's lezen",
+    blurb: "Een rekenhulp voor je eigen tempo en een tabel van 10 tot 500 pagina's.",
+    title: "Hoelang doe je over 100 pagina's lezen? Rekenhulp",
+    description: "Over 100 pagina's doen de meeste mensen twee tot drie uur. Klok één pagina van je eigen boek en de rekenhulp geeft je leestijd, van 10 tot 500 pagina's.",
+    h1: "Hoelang doe je over 100 pagina's lezen?",
+    lead: "De meeste mensen lezen 100 pagina's van een roman in **twee tot drie uur**, dus één tot twee minuten per pagina. Een studieboek kan vijf uur of meer kosten. Klok hieronder één pagina van je eigen boek en je weet jouw tijd.",
+    calc: { pages: "Pagina's", perPage: "Tijd per pagina", measure: "Klok één pagina", stop: "Stop", total: "Je hebt nodig" },
+    takeaways: [
+      "Een luchtige roman leest in **1 tot 1,5 minuut per pagina**: 100 pagina's in ongeveer twee uur.",
+      "Vakliteratuur en studieboeken kosten twee tot drie keer zoveel tijd.",
+      "Meten met je eigen boek is het nauwkeurigst: letter en formaat maken meer uit dan je denkt.",
+    ],
+    table: {
+      h2: "Leestijd voor 10, 50, 100, 300 en 500 pagina's",
+      p: "Zoek je tempo in de bovenste rij. Eén minuut per pagina is vlot lezen van lichte fictie, twee minuten is rustig, drie minuten is gewoon bij studeren.",
+      pages: "Pagina's",
+      perPage: "Leestijd bij verschillend tempo per pagina",
+      note: "Alleen de leestijd, zonder pauzes.",
+    },
+    own: {
+      h2: "Zo vind je je eigen leestempo",
+      steps: [
+        ["Pak het boek dat je nu leest", "Formaat, letter en onderwerp hebben de meeste invloed op je tijd."],
+        ["Klok één volle pagina", "Druk op de knop in de rekenhulp, lees zoals altijd en druk op ‘Stop’. Pagina's met plaatjes en halflege hoofdstukeindes tellen niet."],
+        ["Herhaal het met nog twee pagina's", "Neem de middelste tijd. Eén pagina kan toevallig heel makkelijk of moeilijk zijn."],
+      ],
+      tip: "Lees om het te begrijpen, niet tegen de klok. Kun je de pagina niet in één zin samenvatten, dan telt de tijd niet.",
+    },
+    slow: {
+      h2: "Waarom de ene pagina langer duurt dan de andere",
+      items: [
+        "**Onbekend onderwerp.** Bij nieuwe termen stop je en lees je terug.",
+        "**Volle bladspiegel.** Een pagina met kleine letters kan twee keer zoveel woorden hebben.",
+        "**Doel.** Voor een tentamen lees je langzamer dan voor je plezier, en dat hoort zo.",
+        "**Onderbrekingen.** Na elke blik op je telefoon lees je een paar regels opnieuw.",
+      ],
+    },
+    day: {
+      h2: "Kun je 100 pagina's per dag lezen?",
+      p: "Ja, als je twee tot drie uur vrij hebt. In delen gaat het makkelijker dan in één keer:",
+      items: [
+        "25 pagina's 's ochtends, 25 tijdens de lunch en 50 's avonds;",
+        "met 100 pagina's per dag is een roman van 300 pagina's in drie dagen uit;",
+        "met 20 minuten per dag lees je al 10 tot 15 pagina's, dus een boek van 300 pagina's in drie tot vier weken.",
+      ],
+    },
+    faq: [
+      ["Kun je 100 pagina's in een uur lezen?", "Dat is 36 seconden per pagina, bijna twee keer zo snel als normaal. Een makkelijke, bekende tekst kun je zo doorbladeren, maar je begrijpt er minder van. Dat blijkt uit onderzoek naar snellezen."],
+      ["Hoelang doe je over 300 pagina's?", "Vijf uur bij één minuut per pagina en tien uur bij twee minuten. Reken voor een gemiddelde roman op zes tot acht uur."],
+      ["Hoeveel pagina's lees je in 30 minuten?", "Meestal 15 tot 30 pagina's van een roman of ongeveer 10 van een studieboek."],
+      ["Is 100 pagina's per dag veel?", "Het is een stevig tempo: elke dag twee tot drie uur lezen. Als gewoonte houd je 10 tot 20 pagina's per dag veel makkelijker vol."],
+    ],
+  },
+  react: {
+    slug: "reactietijd-per-leeftijd",
+    name: "Reactietijd per leeftijd",
+    blurb: "De gemiddelde reactietijd van 18 tot 65 jaar in één tabel, met een test om jezelf te vergelijken.",
+    title: "Gemiddelde reactietijd per leeftijd: tabel en test",
+    description: "Gemiddelde reactietijd per leeftijd: van 218 ms bij 18–24 jaar tot 239 ms bij 59–65 jaar. Met tabel, online test en uitleg waarom je thuis hoger scoort.",
+    h1: "Gemiddelde reactietijd per leeftijd",
+    lead: "In een onderzoek met 1469 mensen was de gemiddelde reactietijd **218 ms bij 18–24 jaar en 239 ms bij 59–65 jaar**. Dat is maar een halve milliseconde per jaar. Doe de test en zoek je leeftijd op in de tabel.",
+    takeaways: [
+      "Tussen de jongste en de oudste groep zit maar **21 ms**, veel minder dan de meeste mensen denken.",
+      "Online tests geven hogere cijfers dan een lab: scherm, muis en browser voegen hun eigen vertraging toe.",
+      "Twee leeftijdgenoten verschillen vaak meer van elkaar dan twee naburige leeftijdsgroepen.",
+    ],
+    table: {
+      h2: "Tabel: reactietijd per leeftijd",
+      p: "De taak was simpel: druk op een knop zodra er een doel op het scherm verschijnt. De tabel geeft het gemiddelde per groep.",
+      age: "Leeftijd",
+      time: "Gemiddelde reactietijd",
+      note: "Woods et al., 2015: 1469 mensen, laboratoriumapparatuur. Binnen een groep is een spreiding van 20 tot 28 ms naar boven of beneden gewoon.",
+    },
+    why: {
+      h2: "Waarom je online resultaat hoger is",
+      p: "In het lab wordt de vertraging van apparatuur gemeten en zo klein mogelijk gehouden. Thuis tekent je beeldscherm het beeld net iets later, en een muis of touchscreen meldt je druk niet meteen. Daarom is 250 tot 350 ms in een browser een gewoon resultaat en geen slecht teken.",
+      tip: "Vergelijk jezelf met je eerdere resultaten op hetzelfde apparaat, niet op de milliseconde met de tabel.",
+    },
+    slows: {
+      h2: "Wat er echt trager wordt met de jaren",
+      p: "De onderzoekers splitsten de reactie in twee delen: het signaal opmerken en de vinger bewegen. De uitkomst is verrassend.",
+      items: [
+        "**Het signaal opmerken** kostte zo'n 131 ms en veranderde niet met de leeftijd.",
+        "**De beweging zelf** werd trager en verklaart het grootste deel van het verschil.",
+        "**Kiezen** tussen meerdere antwoorden wordt je hele volwassen leven langzamer, terwijl de simpele reactie tot ongeveer je vijftigste bijna gelijk blijft. Dat bleek uit een onderzoek onder 7130 volwassenen in het Verenigd Koninkrijk.",
+      ],
+    },
+    fair: {
+      h2: "Zo meet je je reactietijd eerlijk",
+      steps: [
+        ["Gebruik steeds hetzelfde apparaat", "Telefoon en computer geven andere cijfers voor dezelfde persoon."],
+        ["Warm op", "Tel de eerste ronde niet mee."],
+        ["Kijk naar het gemiddelde", "Eén gelukstreffer zegt weinig. Doe de test op verschillende dagen."],
+      ],
+    },
+    faq: [
+      ["Is 250 ms een slechte reactietijd?", "Nee. Voor een online test is dat een goed resultaat: een deel van de tijd komt van je scherm en muis."],
+      ["Op welke leeftijd reageer je het snelst?", "In dit onderzoek was de jongste groep, 18–24 jaar, het snelst met 218 ms. De volgende groep zat er maar 3 ms achter."],
+      ["Wat is de reactietijd van iemand van 70?", "De tabel stopt bij 65 jaar, dus een exact getal geven we niet. Ander onderzoek laat zien dat reacties na je vijftigste duidelijker trager worden en dat mensen dan meer van elkaar verschillen."],
+      ["Kun je je reactietijd verbeteren?", "In een test die je oefent word je sneller. Goed slapen en minder afleiding helpen ook. Dat die oefening al het andere versnelt, is niet aangetoond."],
+    ],
+  },
+  digit: {
+    slug: "cijferreeksen-test",
+    name: "Cijferreeksen-test",
+    blurb: "Hoeveel cijfers kun je onthouden, vooruit en achteruit?",
+    title: "Cijferreeksen-test online: vooruit en achteruit",
+    description: "Gratis cijferreeksen-test (digit span): herhaal cijfers vooruit en achteruit. Met gemiddelden per leeftijd en uitleg over wat een goede score is.",
+    h1: "Cijferreeksen-test: cijfers onthouden, vooruit en achteruit",
+    lead: "De cijfers verschijnen één voor één, jij herhaalt de reeks en elke keer wordt die langer. De meeste volwassenen halen **5 tot 7 cijfers vooruit** en **3 tot 5 achteruit**. Kies een modus en ontdek je geheugenspan.",
+    takeaways: [
+      "**Vooruit** laat zien hoeveel je een paar seconden kunt vasthouden.",
+      "**Achteruit** is meestal één of twee cijfers korter, omdat je de reeks ook moet omdraaien.",
+      "Slaap, lawaai en de regels van de test veranderen je score. Kijk naar meerdere pogingen.",
+    ],
+    how: {
+      h2: "Zo doe je de cijferreeksen-test",
+      steps: [
+        ["Kies vooruit of achteruit", "Begin vooruit, dat is makkelijker."],
+        ["Kijk eerst, typ daarna", "Schrijf niets op en zeg de cijfers niet hardop."],
+        ["Ga door tot twee fouten op rij", "Je score is de langste reeks die je foutloos herhaalde."],
+      ],
+    },
+    norm: {
+      h2: "Hoeveel cijfers onthoudt iemand gemiddeld, per leeftijd",
+      p: "De tabel laat zien welke langste reeks volwassenen in één onderzoek gemiddeld herhaalden.",
+      age: "Leeftijd",
+      forward: "Vooruit",
+      backward: "Achteruit",
+      note: "Zimmermann et al., 2015: 84 volwassenen in Brazilië met minstens 9 jaar onderwijs. De groep is klein, dus zie het als richtlijn. Elke test heeft eigen regels, daarom verschillen de scores.",
+    },
+    diff: {
+      h2: "Cijferreeksen vooruit en achteruit: het verschil",
+      forward: ["Vooruit: vasthouden", "Je bewaart de cijfers in de volgorde waarin je ze zag. Dat is je kortetermijngeheugen."],
+      backward: ["Achteruit: vasthouden en omzetten", "Je houdt de reeks vast en draait hem tegelijk om. Dat is je werkgeheugen, hetzelfde als bij hoofdrekenen."],
+    },
+    longer: {
+      h2: "Zo onthoud je meer cijfers",
+      items: [
+        "**Maak groepjes.** 4 7 1 9 onthoud je makkelijker als 47 en 19.",
+        "**Zoek een betekenis.** Een jaartal, een huisnummer, een prijs.",
+        "**Herhaal in een ritme**, in stilte, tot je mag antwoorden.",
+      ],
+      p: "In een beroemd experiment ging een student van 7 naar 79 cijfers na ruim 230 uur oefenen. Hij leerde cijfers om te zetten in groepjes met betekenis. Dat is een vaardigheid met cijfers en geen beter geheugen voor alles.",
+    },
+    faq: [
+      ["Wat is een goede score?", "Zeven cijfers vooruit en vijf achteruit liggen boven het gemiddelde van het onderzoek in de tabel. Zes en vier zijn heel normaal."],
+      ["Onthoud je minder cijfers als je ouder wordt?", "Iets minder. In een onderzoek onder 362 Italianen van 20 tot 90 jaar scoorden ouderen lager. In de tabel hierboven is het verschil tussen de groepen klein."],
+      ["Waarom is achteruit moeilijker?", "Je doet twee dingen tegelijk: de cijfers vasthouden en hun volgorde veranderen."],
+      ["Spoort de test geheugenproblemen op?", "Nee. Hij is bedoeld om jezelf te leren kennen en te oefenen. Maak je je zorgen over je geheugen, praat dan met je huisarts."],
+    ],
+  },
+  swap: {
+    slug: "multitasken-test",
+    name: "Multitask-test",
+    blurb: "Meet hoeveel milliseconden je verliest bij elke wissel van taak.",
+    title: "Multitask-test: wat kost wisselen van taak je?",
+    description: "Gratis multitask-test: in één minuut zie je hoeveel tijd je verliest bij elke wissel van taak en waarom multitasken alleen maar snel lijkt.",
+    h1: "Multitask-test: wat kost wisselen van taak je?",
+    lead: "Elke wissel van taak kost tijd, ook als beide taken heel simpel zijn. Deze **test van één minuut** meet jouw wisselkosten in milliseconden.",
+    tool: {
+      intro: "Het teken boven de figuur zegt waar je op let: 🎨 is kleur, ●■ is vorm. Linkerknop: blauw of cirkel. Rechterknop: oranje of vierkant.",
+      start: "Start",
+      again: "Nog een keer",
+      repeat: "Zelfde taak",
+      switch: "Na een wissel",
+      cost: "Jouw wisselkosten",
+      errors: "Fouten",
+    },
+    takeaways: [
+      "**Wisselkosten** zijn het verschil tussen antwoorden na een wissel en antwoorden bij dezelfde taak.",
+      "Bijna iedereen heeft ze. Voorbereiding maakt ze kleiner, maar niet nul.",
+      "Wat we multitasken noemen is meestal snel heen en weer springen, en elke sprong kost iets.",
+    ],
+    measures: {
+      h2: "Wat de multitask-test meet",
+      p: "Er zijn twee regels: sorteren op kleur of op vorm. Soms blijft de regel gelijk, soms verandert hij zonder waarschuwing. De test vergelijkt je snelheid in beide gevallen.",
+      items: [
+        "**Zelfde taak:** de regel zit al in je hoofd en je antwoordt sneller.",
+        "**Na een wissel:** je moet de oude regel loslaten en de nieuwe ophalen.",
+        "**Fouten** tellen ook: vlak na een wissel maak je er meer.",
+      ],
+    },
+    multi: {
+      h2: "Waarom multitasken je trager maakt",
+      p: "Psychologen onderzoeken dit al tientallen jaren met net zulke simpele taken. Het antwoord vlak na een wissel is trager en minder nauwkeurig. Zelfs als je de wissel ziet aankomen en je kunt voorbereiden, blijft een deel van het verlies over.",
+      myth: "Sommige mensen kunnen echt twee moeilijke dingen tegelijk.",
+      fact: "Lopen en praten gaat samen omdat lopen weinig aandacht vraagt. Twee taken waarbij je moet nadenken, zoals een mail schrijven en luisteren in een vergadering, wisselen elkaar af.",
+    },
+    media: {
+      h2: "Is het gebruik van meerdere schermen slecht voor je aandacht?",
+      p: "In 2009 zagen onderzoekers van Stanford dat mensen die vaak meerdere media tegelijk gebruiken slechter scoorden op een wisseltest. Later onderzoek was minder duidelijk. Een overzicht uit 2017 van alle gepubliceerde gegevens vond alleen een zwak verband met afleidbaarheid. Het is dus te vroeg om te zeggen dat schermen je aandacht kapotmaken.",
+    },
+    less: {
+      h2: "Minder wisselen, minder verliezen",
+      steps: [
+        ["Bundel wat op elkaar lijkt", "Beantwoord al je berichten in één keer in plaats van tien keer per dag."],
+        ["Maak een kleine stap af", "Stop op een duidelijk punt, niet midden in een zin."],
+        ["Laat een briefje achter", "Eén regel over de volgende stap maakt terugkeren makkelijker."],
+        ["Zet meldingen uit", "Elke melding nodigt uit om te wisselen."],
+      ],
+    },
+    faq: [
+      ["Wat is een goede score?", "Hoe kleiner het verschil tussen je twee tijden, hoe beter. Voor deze korte versie bestaat geen vaste norm, dus vergelijk met je eigen eerdere resultaten."],
+      ["Wat als mijn wisselkosten negatief zijn?", "In een korte test kan dat toeval zijn. Doe hem nog twee of drie keer."],
+      ["Wat is een voorbeeld van wisselen van taak?", "Je schrijft een verslag, er komt een bericht, je antwoordt en gaat terug naar het verslag. Dat zijn twee wissels."],
+      ["Kun je multitasken trainen?", "In deze test wel: met oefening antwoord je sneller. Er is weinig bewijs dat je daar op je werk iets aan hebt. Minder vaak wisselen helpt meer."],
+    ],
+  },
+};

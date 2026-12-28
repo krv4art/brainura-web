@@ -13,6 +13,8 @@ import type { BlockSection } from "@/components/seo/blocks";
 import type { Locale } from "@/lib/i18n";
 import type { Article } from "../articles";
 import type { GamePageContent } from "../games";
+import { BATCH2 } from "../batch2";
+import { buildBatch2 } from "../batch2/build";
 import { QA } from "./qa";
 import { RU } from "./ru";
 import { UK } from "./uk";
@@ -199,3 +201,9 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   lo: LO,
   qa: QA,
 };
+
+// Статьи пачки 2 (src/content/batch2) — у языков, на которых они написаны.
+for (const [lang, c] of Object.entries(L10N) as [Locale, LocaleContent][]) {
+  const text = BATCH2[lang];
+  if (text) L10N[lang] = { ...c, articles: [...c.articles, ...buildBatch2(text, lang, c.tests)] };
+}
