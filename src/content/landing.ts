@@ -8863,7 +8863,135 @@ const LO: Landing = {
   catalog: { title: "ແບບທົດສອບ, ເກມ ແລະ ບົດຄວາມ", lead: "ລອງຝຶກສະໝອງໃນບຣາວເຊີໄດ້ທັນທີ ແລ້ວເບິ່ງວ່າເປັນແນວໃດ." },
 };
 
-export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI, lo: LO };
+// rm: 27.12.2026 — 28 gieus, 13 gratuits (sco en las autras linguas). Скриншоты английские: в приложении rm ещё нет, и лендинг
+// говорит об этом прямо (карточка «linguas» и FAQ). Когда локаль появится — убрать оба места (STATUS_rm.md).
+const RM: Landing = {
+  meta: {
+    title: "Brainura – Trenescha tes tscharvè 5 minutas per di",
+    description:
+      "Trenescha tes tscharvè tschintg minutas per di: 28 curts gieus per memoria, concentraziun, sveltezza e logica, cun in plan per mintga di e senza reclama.",
+  },
+  badge: "28 gieus dal tscharvè · Senza reclama",
+  h1: { before: "Trenescha tes tscharvè ", nowrap: "5 minutas", accent: " per di", after: "." },
+  lead:
+    "Brainura è ina collecziun da curts gieus che treneschan memoria, concentraziun, sveltezza e logica. Gioga sulet u sfida tias amias e tes amis, suonda il plan per mintga di e guarda co che tia seria crescha. Senza reclama.",
+  stores: {
+    playTop: "Telechargiar sin",
+    playName: "Google Play",
+    appleTop: "Telechargiar sin",
+    appleName: "App Store",
+    chromeTop: "Agiuntar a Chrome",
+    chromeName: "Extensiun da Chrome",
+    note: "Installaziun gratuita · 13 gieus èn e restan gratuits",
+  },
+  areas: ["Memoria", "Concentraziun", "Sveltezza", "Logica", "Intelligenza emoziunala"],
+  screenshots: {
+    title: "Uschia vesa ella ora",
+    lead: "In'egliada en l'app per Android (qua per englais): trenament da mintga di, l'Arena, la collecziun da gieus e las recumpensas.",
+    shots: [
+      { src: "/screenshots/en/1_hero.jpg", caption: "Trenament da mintga di en 5 minutas" },
+      { src: "/screenshots/en/2_catalog.jpg", caption: "28 gieus per differentas abilitads" },
+      { src: "/screenshots/en/3_arena.jpg", caption: "Duels directs cun amias ed amis" },
+      { src: "/screenshots/en/4_reward.jpg", caption: "Rimna XP e serra si success" },
+    ],
+  },
+  features: {
+    title: "Quai chattas ti",
+    accent: "en l'app",
+    lead:
+      "Curts gieus che sa basan sin incumbensas classicas da la psicologia cognitiva, ordinads tenor l'abilitad ch'els treneschan: memoria, concentraziun, sveltezza, logica ed intelligenza emoziunala.",
+    items: [
+      {
+        icon: "brain",
+        title: "28 gieus dal tscharvè",
+        body:
+          "Test da Stroop, tabellas da Schulte, sudoku, anagrams, pèrs da chartas, emoziuns e bler dapli. Mintga gieu trenescha memoria, concentraziun, sveltezza, logica u intelligenza emoziunala. 13 gieus èn e restan gratuits; ils auters fan part da Premium.",
+      },
+      {
+        icon: "timer",
+        title: "In plan per mintga di en tschintg minutas",
+        body: "Curtas sessiuns, in plan per mintga di e regurdientschas, cura che ti vuls. Construescha ina seria da dis, senza sacrifitgar la saira.",
+      },
+      {
+        icon: "users",
+        title: "Duels cun amias ed amis",
+        body:
+          "En la sfida dal di en l'Arena schlian tuts la medema incumbensa; en in duel direct giogas ti immediat cunter in'amia u in ami. Disponibel sin Android.",
+      },
+      {
+        icon: "target",
+        title: "Difficultad che s'adatta a tai",
+        body:
+          "Ils blers gieus han fin 80 nivels. Sch'i va bain, crescha il nivel; sch'i va mal, sa sbassa el: grev avunda per betg esser lungurus, ma senza vias tschorventas.",
+      },
+      {
+        icon: "trophy",
+        title: "Serias, XP e success",
+        body: "Passa 100 success, serias da dis e puncts d'experientscha mussan tia perseveranza.",
+      },
+      {
+        icon: "shield",
+        title: "Senza reclama, en passa 40 linguas",
+        body:
+          "Nagina reclama tranter ils gieus. L'app datti en passa 40 linguas, tranter auter per tudestg, talian e franzos. In'interfatscha rumantscha n'ha ella anc betg; las engiavineras cun dumbers e maletgs funcziunan en mintga lingua.",
+      },
+    ],
+  },
+  faq: {
+    title: "Dumondas frequentas",
+    lead: "Curtas respostas. Sche la tia manca, guarda sin {support}.",
+    supportLink: "la pagina d'agid",
+    items: [
+      {
+        q: "Quant temp dovra quai?",
+        a: "Ina sessiun dura var tschintg minutas: tscherna il gieu che ta plascha u suonda il plan dal di. Sche ti has dapli temp, pos ti giugar pli ditg.",
+      },
+      {
+        q: "Datti l'app era per rumantsch?",
+        a: "Anc betg: questa pagina è per rumantsch, l'app sezza anc betg. En las preferenzas pos ti tscherner tranter passa 40 linguas, tranter auter tudestg, talian e franzos.",
+      },
+      {
+        q: "È quai propi scientific?",
+        a: "Ils gieus sa basan sin incumbensas classicas da la psicologia cognitiva: il test da Stroop, tabellas da Schulte, exercizis per il temp da reacziun e la memoria da lavur. Brainura è in'app per exercitar e sa divertir, betg in instrument medicinal, e nus na pretendain betg ch'ella diagnostitgeschia, tractia u impedeschia ina malsogna.",
+      },
+      {
+        q: "Quant custa l'app?",
+        a: "L'installaziun è gratuita. 13 gieus èn e restan gratuits. Ils auters fan part da Premium, in abunament che ti pos far per in mais u per in onn. Il pretsch variescha tenor pajais e vegn mussà en il shop (en ils Stadis Unids per exempel 5.99 USD per mais u 21.99 USD per onn).",
+      },
+      {
+        q: "Hai jau basegn d'in conto?",
+        a: "Na. Nagina registraziun: avra l'app e cumenza. Ils blers gieus funcziunan senza internet; l'Arena ed intginas autras funcziuns dovran ina colliaziun.",
+      },
+      {
+        q: "Vegn mes progress sincronisà tranter iPhone ed Android?",
+        a: "Anc betg. Brainura n'ha nagins contos d'utilisaders: tes progress resta sin l'apparat, sin il qual ti has giugà. Abunaments vegnan cumprads tras Apple u Google, uschia ch'ina cumpra sin ina plattafurma na vegn betg surpigliada automaticamain sin l'autra.",
+      },
+      {
+        q: "Per tgi è l'app?",
+        a: "Per tut quels che vulan in curt trenament dal tscharvè mintga di. La difficultad va da simpel fin fitg grev: principiants e persunas versadas chattan lur nivel.",
+      },
+      {
+        q: "Tge è l'extensiun da Chrome?",
+        a: "In'extensiun gratuita cun 6 gieus per curtas pausas a la lavur. Ti l'installeschas or dal Chrome Web Store cun il buttun survart.",
+      },
+    ],
+  },
+  cta: {
+    title: "Fa oz tia emprima sessiun da tschintg minutas",
+    body: "Installaziun gratuita. 13 gieus èn e restan gratuits.",
+    play: "Telechargiar sin Google Play",
+    apple: "Telechargiar en l'App Store",
+    chrome: "Agiuntar l'extensiun da Chrome",
+    help: "Dovras agid? {link}.",
+    helpLink: "Contactescha nus",
+  },
+  catalog: {
+    title: "Tests, gieus ed artitgels",
+    lead: "Emprova il trenament dal tscharvè directamain en il navigatur e guarda co ch'el funcziuna.",
+  },
+};
+
+export const LANDING: Partial<Record<Locale, Landing>> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, rm: RM, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI, lo: LO };
 
 export function landingFor(lang: Locale): Landing | undefined {
   return LANDING[lang];

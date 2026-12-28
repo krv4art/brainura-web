@@ -2612,7 +2612,42 @@ const LO: Strings = {
   ],
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI, lo: LO };
+const RM: Strings = {
+  title: "Stima l'emprim tes resultat",
+  intro: "Diesch curtas dumondas davart logica e savida generala. Stima avant che cumenzar quantas che ti respundas correctamain. A la fin vesas ti la differenza tranter tia stimaziun e tes resultat.",
+  start: "Cumenzar",
+  estimateQ: "Quantas da las 10 dumondas respundas ti correctamain?",
+  estimateHint: "Tscherna in dumber. Nagina stimaziun è faussa.",
+  progress: (i, n) => `Dumonda ${i} da ${n}`,
+  resultTitle: "Tia stimaziun e tes resultat",
+  guessed: "Stimaziun",
+  scored: "Resultat",
+  verdict: {
+    over: (d) => `Tia stimaziun era ${d} ${d === 1 ? "resposta" : "respostas"} pli auta che tes resultat.`,
+    under: (d) => `Tia stimaziun era ${d} ${d === 1 ? "resposta" : "respostas"} pli bassa che tes resultat.`,
+    close: "Tia stimaziun era maximalmain ina resposta davent da tes resultat. Quai è ina valitaziun precisa.",
+  },
+  why: "In sulet quiz di pauc davart tai: l'effect descriva la media da bleras persunas, e diesch dumondas èn ina mesiraziun groppa. Util è la disa da cumparegliar il sentiment da segirezza cun in resultat.",
+  review: "Respostas",
+  yourAnswer: "Tia resposta",
+  correct: "correct",
+  again: "Anc ina giada",
+  privacy: "Tias respostas na vegnan ni tramessas ni memorisadas.",
+  questions: [
+    { q: "In carnet ed in rispli custan ensemen 1.10 francs. Il carnet custa 1 franc dapli ch'il rispli. Quant custa il rispli?", options: ["10 raps", "5 raps", "1 rap", "15 raps"], answer: 1 },
+    { q: "5 stampadurs stampan 5 paginas en 5 minutas. Quant ditg dovran 100 stampadurs per stampar 100 paginas?", options: ["100 minutas", "20 minutas", "5 minutas", "1 minuta"], answer: 2 },
+    { q: "Algas en in lai sa dubleschan mintga di. Il di 48 cuvran ellas l'entir lai. Tge di han ellas cuvert la mesadad?", options: ["Di 24", "Di 47", "Di 36", "Di 46"], answer: 1 },
+    { q: "Tge planet è il pli datiers dal sulegl?", options: ["Venus", "Mars", "Mercur", "La terra"], answer: 2 },
+    { q: "«Tut las rosas èn flurs. Intginas flurs seccan svelt. Perquai seccan intginas rosas svelt.» Resulta la conclusiun da las premissas?", options: ["Gea, ella sto esser vaira", "Na, ella na resulta betg", "Mo la stad", "Gea, sch'i dat bleras rosas"], answer: 1 },
+    { q: "Tge dumber vegn sco proxim: 2, 6, 12, 20, 30, …?", options: ["40", "42", "44", "36"], answer: 1 },
+    { q: "La mamma dad Anna ha quatter uffants: Primavaira, Stad ed Atun. Co ha num il quart uffant?", options: ["Enviern", "Anna", "Stagiun", "Quai na po ins betg savair"], answer: 1 },
+    { q: "Igl è las 3:15. Quant grond è l'angul tranter la frizza da las uras e quella da las minutas?", options: ["0°", "7,5°", "15°", "30°"], answer: 1 },
+    { q: "Ina munaida gista è crudada tschintg giadas ina suenter l'autra sin la medema vart. Quant probabel èsi ch'ella croda la proxima giada puspè sin quella vart?", options: ["Main che 50%", "Exactamain 50%", "Dapli che 50%", "Var 3%"], answer: 1 },
+    { q: "In onn da glisch è in'unitad per…", options: ["il temp", "la distanza", "la sveltezza", "la clerezza"], answer: 1 },
+  ],
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, rm: RM, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI, lo: LO };
 
 type Step = "intro" | "estimate" | "quiz" | "result";
 

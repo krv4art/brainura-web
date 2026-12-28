@@ -2490,7 +2490,46 @@ const LO: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI, lo: LO };
+// rm: 27.12.2026. L'app n'ha anc nagina interfatscha rumantscha: ils nums dals menus stattan perquai per tudestg (telefonins en Svizra).
+const RM: Support = {
+  meta: { title: "Agid", description: "Agid per Brainura: scriva a nus u chatta la resposta en las dumondas frequentas. Disdir l'abunament, restaurar cumpras, restituziuns e stizzar datas." },
+  h1: { before: "Nus ta gidain ", accent: "gugent" },
+  lead: "Las bleras respostas chattas ti qua sutvart. Sche la tia manca, scriva a nus: nus respundain entaifer in di da lavur.",
+  email: { title: "Agid per e-mail", body: "Scriva a l'adressa sutvart cura che ti vuls: nus legiain mintga messadi." },
+  faqTitle: "Dumondas frequentas",
+  items: [
+    {
+      q: "Co disdi jau mes abunament?",
+      a: "Abunaments vegnan administrads en l'App Store (iOS) ed en Google Play (Android). Sin l'iPhone: Einstellungen → tes num → Abonnements → Brainura → Abo kündigen. Sin Android: Google Play → icona dal profil → Zahlungen und Abos → Abos → Brainura → Abo kündigen. Premium funcziuna fin a la fin da la perioda pajada.",
+    },
+    {
+      q: "Jau hai cumprà Premium, ma el na funcziuna betg en l'app.",
+      a: `Avra la pagina Premium en Brainura e tscherna «Käufe wiederherstellen» (restaurar cumpras). Sche quai na gida betg, serra l'app dal tut ed avra ella da nov. Anc adina nagut? Scriva a ${SUPPORT_EMAIL} ed agiuntescha la quittanza: nus schliain il problem entaifer 24 uras.`,
+    },
+    {
+      q: "Datti l'app era per rumantsch?",
+      a: "Anc betg. Questa pagina d'internet è per rumantsch, l'app sezza datti en passa 40 autras linguas, tranter auter per tudestg, talian e franzos. La lingua pos ti midar en las preferenzas da l'app.",
+    },
+    {
+      q: "Poss jau transferir mes progress tranter iPhone ed Android?",
+      a: "Anc betg. Brainura n'ha nagins contos d'utilisaders: tes progress resta pia sin l'apparat, sin il qual ti has giugà. Abunaments vegnan cumprads tras Apple u Google, uschia ch'ina cumpra sin ina plattafurma na vegn betg surpigliada automaticamain sin l'autra.",
+    },
+    {
+      q: "Tge capita cun mias datas, sch'ins stizza l'app?",
+      a: `Sche ti stizzas l'app, svanescha tut quai ch'è memorisà sin l'apparat. Sche ti vuls mo cumenzar da nov, avra Einstellungen → «Gefahrenzone» → «Fortschritt zurücksetzen». Sche ti vuls era laschar stizzar datas ch'èn vegnidas sincronisadas cun noss server, scriva a ${SUPPORT_EMAIL} cun il tema «Data Deletion Request»: nus stizzain ellas entaifer 30 dis. Perquai che Brainura n'ha nagins contos, ans gida tes surnum en l'app, sche ti has tschernì in: uschia pudain nus chattar tias datas.`,
+    },
+    {
+      q: "Co survegn jau enavos mes daners?",
+      a: "Restituziuns per abunaments tractan Apple e Google: reportaproblem.apple.com (iOS) u play.google.com/store/account (Android). Per ordinari vegnan restituids ils daners per periodas pajadas che n'èn betg vegnidas duvradas. Cumpras en l'App Store u en Google Play na pudain nus betg restituir sezs.",
+    },
+    {
+      q: "È Brainura adattà per persunas pli veglias u cun demenza?",
+      a: "Brainura è in'app per exercitar e sa divertir, betg in instrument medicinal. Ella n'è betg fatga per diagnostitgar, tractar u guarir malsognas cognitivas. Sche tia memoria u tes patratg ta fan quitads, discurra cun tia media u tes medi.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, rm: RM, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI, lo: LO };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

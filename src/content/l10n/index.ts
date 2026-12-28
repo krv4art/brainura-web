@@ -80,6 +80,7 @@ import { SQ } from "./sq";
 import { AF } from "./af";
 import { EU } from "./eu";
 import { GL } from "./gl";
+import { RM } from "./rm";
 import { MK } from "./mk";
 import { MN } from "./mn";
 import { SI } from "./si";
@@ -189,6 +190,7 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   af: AF,
   eu: EU,
   gl: GL,
+  rm: RM,
   mk: MK,
   mn: MN,
   si: SI,

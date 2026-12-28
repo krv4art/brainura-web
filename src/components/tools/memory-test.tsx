@@ -2789,7 +2789,44 @@ const LO: Strings = {
     `ຕອບຖືກໜຶ່ງເທື່ອ ລຳດັບຈະຍາວຂຶ້ນອີກໜຶ່ງ${m === "grid" ? "ຊ່ອງ" : "ຕົວ"}. ແຕ່ລະຄວາມຍາວມີສອງໂອກາດ: ຜິດສອງເທື່ອຕິດກັນ ການທົດສອບຈະຈົບ. ຜົນທີ່ດີທີ່ສຸດບັນທຶກໄວ້ໃນອຸປະກອນນີ້.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI, lo: LO };
+const RM: Strings = {
+  modes: { digits: "Cifras", backwards: "Cifras enavos", grid: "Chaschettas en successiun" },
+  modeGroup: "Varianta dal test",
+  best: "Record:",
+  length: "Lunghezza",
+  lastTry: " · ultima emprova",
+  unit: (m, n) => `${n} ${m === "grid" ? (n === 1 ? "chaschetta" : "chaschettas") : (n === 1 ? "cifra" : "cifras")}`,
+  unitWord: (m) => (m === "grid" ? "chaschettas" : "cifras"),
+  cell: (n) => `Chaschetta ${n}`,
+  typeInOrder: "Scriva las cifras en il medem urden",
+  typeReverse: "Scriva las cifras en urden invers",
+  check: "Controllar",
+  tapInOrder: (d, t) => `Clicca sin las chaschettas en il medem urden (${d}/${t})`,
+  intro: {
+    grid: "Las chaschettas s'illumineschan ina suenter l'autra. Clicca lura sin ellas en il medem urden.",
+    backwards: "Las cifras cumparan ina suenter l'autra. Scriva ellas lura enavos: 4 7 1 daventa 174.",
+    digits: "Las cifras cumparan ina suenter l'autra. Scriva ellas lura en il medem urden.",
+  },
+  start: "Cumenzar",
+  correct: "Correct!",
+  notQuite: "Quasi",
+  next: (w) => `Proxima lunghezza: ${w}.`,
+  sequenceWas: "La successiun era",
+  cellsOrder: " (chaschettas dumbradas da sanestra a dretga e da sisum fin giudim)",
+  oneMore: (w) => `. Anc in'emprova: ${w}.`,
+  cont: "Cuntinuar",
+  yourSpan: "Tia capacitad",
+  tryAgain: "Anc ina giada",
+  typical: {
+    digits: "Las bleras persunas creschidas tegnan endament 6 fin 8 cifras en il dretg urden.",
+    backwards: "Enavos èsi pli grev: las bleras persunas creschidas cuntanschan 4 fin 6 cifras.",
+    grid: "En talas incumbensas repetan las bleras persunas creschidas 5 fin 7 chaschettas.",
+  },
+  note: (m) =>
+    `Mintga resposta correcta agiuntescha ${m === "grid" ? "ina chaschetta" : "ina cifra"}. Ti has duas emprovas per lunghezza; dus sbagls in suenter l'auter fineschan il test. Tes meglier resultat vegn memorisà mo sin quest apparat.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, rm: RM, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI, lo: LO };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

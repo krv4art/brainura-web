@@ -1764,7 +1764,31 @@ const LO: Strings = {
   ms: "ມິລລິວິນາທີ",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI, lo: LO };
+// rm: emprims bustabs differents (C, V, B, M) → tastas da bustabs.
+const RM: Strings = {
+  colors: {
+    red: { label: "Cotschen", hotkey: "C" },
+    green: { label: "Verd", hotkey: "V" },
+    blue: { label: "Blau", hotkey: "B" },
+    yellow: { label: "Mellen", hotkey: "M" },
+  },
+  intro: (n, keys) => [
+    "Il num d'ina colur cumpara en bustabs colurads. Clicca sin ",
+    "la colur dals bustabs",
+    `, betg sin il pled. ${n} pleds, uschè svelt e precis sco pussaivel. Tastatura: ${keys}.`,
+  ],
+  start: "Cumenzar il test da Stroop",
+  effect: "Tes effect da Stroop",
+  matching: "Adattà",
+  mismatched: "Betg adattà",
+  accuracy: "Precisiun",
+  again: "Anc ina giada",
+  explain: "L'effect da Stroop mussa quant pli plaun che ti respundas, sch'il pled e la colur na correspundan betg. Mo respostas correctas quintan.",
+  smallest: "Tes pli pitschen effect fin ussa:",
+  ms: "ms",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, rm: RM, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI, lo: LO };
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
@@ -1855,7 +1879,8 @@ export function StroopTest({ lang = "en" }: { lang?: Locale }) {
         )}
         {phase === "run" && t && (
           <>
-            <span className="select-none text-6xl font-extrabold uppercase tracking-wide sm:text-7xl" style={{ color: inkOf(t.ink) }}>
+            {/* 8+ букв («COTSCHEN», rm) в text-6xl не влезают в экран 360 px */}
+            <span className={`select-none font-extrabold uppercase tracking-wide sm:text-7xl ${colors.find((c) => c.key === t.word)!.label.length > 7 ? "text-5xl" : "text-6xl"}`} style={{ color: inkOf(t.ink) }}>
               {colors.find((c) => c.key === t.word)!.label}
             </span>
             <span className="mt-4 text-sm tabular-nums text-white/60">

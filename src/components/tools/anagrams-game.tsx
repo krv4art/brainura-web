@@ -504,7 +504,17 @@ const WORDS_ZU = [
   "isihlalo", "ibhubesi", "umnyango", "ushukela", "usawoti", "idolobha", "ulwandle", "inkanyezi", "inhliziyo", "ifasitela",
 ];
 
-const WORDS: Record<Locale, string[]> = { en: WORDS_EN, am: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE, fa: WORDS_EN, ur: WORDS_EN, hi: WORDS_EN, mr: WORDS_EN, ne: WORDS_EN, bn: WORDS_EN, ta: WORDS_EN, te: WORDS_EN, gu: WORDS_EN, kn: WORDS_EN, ml: WORDS_EN, th: WORDS_EN, ko: WORDS_EN, pa: WORDS_EN, km: WORDS_EN, ky: WORDS_KY, my: WORDS_EN, az: WORDS_AZ, be: WORDS_BE , uz: WORDS_UZ, kk: WORDS_KK, tg: WORDS_TG, zh: WORDS_EN, zhs: WORDS_EN, is: WORDS_IS, hy: WORDS_HY, ka: WORDS_KA, sw: WORDS_SW, sq: WORDS_SQ, af: WORDS_AF, mk: WORDS_MK, zu: WORDS_ZU, mn: WORDS_MN, eu: WORDS_EU, gl: WORDS_GL, si: WORDS_EN, lo: WORDS_EN };
+// rm: simpels pleds da mintgadi en rumantsch grischun, senza accents (scriver sin mintga tastatura) e senza dublas schliaziuns enconuschentas.
+const WORDS_RM = [
+  "chasa", "scola", "cudesch", "aua", "terra", "glina", "staila", "sulegl", "vent", "fieu",
+  "punt", "via", "flur", "pastg", "guaud", "lai", "naiv", "chaun", "giat", "nivel",
+  "vatga", "paun", "latg", "chaschiel", "mail", "maisa", "sutga", "fanestra", "porta", "letg",
+  "maun", "egl", "bucca", "cor", "chau", "ami", "famiglia", "uffant", "gieu", "musica",
+  "lingua", "pled", "patratg", "memoria", "logica", "lavur", "viadi", "muntogna", "vallada", "stagiun",
+  "primavaira", "stad", "atun", "enviern", "damaun", "saira", "colur", "maletg", "chanzun", "legria",
+];
+
+const WORDS: Record<Locale, string[]> = { en: WORDS_EN, am: WORDS_EN, ru: WORDS_RU, uk: WORDS_UK, de: WORDS_DE, es: WORDS_ES, pt: WORDS_PT, qa: WORDS_EN, it: WORDS_IT, fr: WORDS_FR, pl: WORDS_PL, nl: WORDS_NL , ja: WORDS_EN, tr: WORDS_TR, cs: WORDS_CS, sv: WORDS_SV, ro: WORDS_RO, hu: WORDS_HU, el: WORDS_EL, id: WORDS_ID, vi: WORDS_VI, da: WORDS_DA, nb: WORDS_NB, fi: WORDS_FI, sk: WORDS_SK, hr: WORDS_HR, bg: WORDS_BG, sr: WORDS_SR, sl: WORDS_SL, lt: WORDS_LT, lv: WORDS_LV, et: WORDS_ET, ms: WORDS_MS, ar: WORDS_EN, fil: WORDS_FIL, ca: WORDS_CA, he: WORDS_HE, fa: WORDS_EN, ur: WORDS_EN, hi: WORDS_EN, mr: WORDS_EN, ne: WORDS_EN, bn: WORDS_EN, ta: WORDS_EN, te: WORDS_EN, gu: WORDS_EN, kn: WORDS_EN, ml: WORDS_EN, th: WORDS_EN, ko: WORDS_EN, pa: WORDS_EN, km: WORDS_EN, ky: WORDS_KY, my: WORDS_EN, az: WORDS_AZ, be: WORDS_BE , uz: WORDS_UZ, kk: WORDS_KK, tg: WORDS_TG, zh: WORDS_EN, zhs: WORDS_EN, is: WORDS_IS, hy: WORDS_HY, ka: WORDS_KA, sw: WORDS_SW, sq: WORDS_SQ, af: WORDS_AF, rm: WORDS_RM, mk: WORDS_MK, zu: WORDS_ZU, mn: WORDS_MN, eu: WORDS_EU, gl: WORDS_GL, si: WORDS_EN, lo: WORDS_EN };
 
 function scramble(word: string): string[] {
   const letters = [...word];
@@ -1133,7 +1143,19 @@ const ZU: Strings = {
   sec: "s",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, am: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE, fa: EN, ur: EN, hi: EN, mr: EN, ne: EN, bn: EN, ta: EN, te: EN, gu: EN, kn: EN, ml: EN, th: EN, ko: EN, pa: EN, km: EN, ky: KY, my: EN, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, zh: EN, zhs: EN, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: EN, lo: EN };
+const RM: Strings = {
+  words: (n) => `${n} ${n === 1 ? "pled" : "pleds"}`,
+  best: "Record:",
+  start: "Cumenzar · 60 sec.",
+  result: (n) => `${n} ${n === 1 ? "pled" : "pleds"} en 60 sec. – anc ina giada`,
+  skip: "Sursiglir",
+  clear: "Stizzar",
+  answerWas: (w) => `Il pled era «${w}»`,
+  hint: "Furma en 60 secundas tants pleds sco pussaivel cun ils bustabs maschadads. Clicca sin ils bustabs en urden u scriva il pled. Ti na vegns betg vinavant? Sursiglia il pled: il temp curra vinavant.",
+  sec: "sec.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, am: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: EN, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: EN, fil: FIL, ca: CA, he: HE, fa: EN, ur: EN, hi: EN, mr: EN, ne: EN, bn: EN, ta: EN, te: EN, gu: EN, kn: EN, ml: EN, th: EN, ko: EN, pa: EN, km: EN, ky: KY, my: EN, az: AZ, be: BE , uz: UZ, kk: KK, tg: TG, zh: EN, zhs: EN, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, rm: RM, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: EN, lo: EN };
 
 export function AnagramsGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
