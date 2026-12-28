@@ -109,7 +109,7 @@ export const ZU_GAMES_2: LocalizedGame[] = [
       h1: "Ukudweba esibukweni: qedela isithombe",
       cluster: "ukudweba esibukweni · mirror drawing · symmetry",
       lead:
-        "Ingxenye yesithombe isegridini. Dweba enye ingxenye: umfanekiso oqondile njengokungathi isibuko simi emgqeni wamachashazi, ngomunwe wakho, isikwele ngesikwele. Ku-Brainura umdlalo ubizwa ngo-“Ukudweba Esibukweni”.",
+        "Ingxenye yesithombe isegridini. Dweba enye ingxenye: umfanekiso oqondile njengokungathi isibuko simi emgqeni wamachashazi, ngomunwe wakho, isikwele ngesikwele.",
       howToPlay: [
         { title: "Qala emgqeni wesibuko", text: "Thepha indawo yokuqala emgqeni wamachashazi." },
         { title: "Dweba", text: "Hambisa umunwe. Umugqa uhlala uqondile, ikhona livaleka uma ushintsha uhlangothi." },
@@ -290,7 +290,7 @@ export const ZU_GAMES_2: LocalizedGame[] = [
       h1: "Landela umugqa ngamehlo akho",
       cluster: "landela umugqa · line tracing · ukubona nokunaka",
       lead:
-        "Izinombolo kwesokunxele, izinhlamvu kwesokudla, phakathi inqwaba yemigqa ephambanayo. Khetha owodwa, uwulandele ngamehlo kuphela, uthephe uhlamvu lapho ugcina khona. Akuwona umsebenzi wasenkulisa: kunokuphambana okuningi nesikhathi esihambayo. Ku-Brainura umdlalo ubizwa ngo-“Landela Umugqa”.",
+        "Izinombolo kwesokunxele, izinhlamvu kwesokudla, phakathi inqwaba yemigqa ephambanayo. Khetha owodwa, uwulandele ngamehlo kuphela, uthephe uhlamvu lapho ugcina khona. Akuwona umsebenzi wasenkulisa: kunokuphambana okuningi nesikhathi esihambayo.",
       howToPlay: [
         { title: "Thola isiqalo", text: "Ngaphansi kwemigqa kuvela inombolo. Thola umugqa wayo kwesokunxele." },
         { title: "Ngamehlo kuphela", text: "Gcina amehlo emgqeni ngaso sonke isikhathi, ungasebenzisi umunwe." },
@@ -317,7 +317,7 @@ export const ZU_GAMES_2: LocalizedGame[] = [
         },
         {
           id: "amacebiso",
-          h2: "Landela umugqa ungawulahli: amacebiso",
+          h2: "Ungawulahli umugqa: amacebiso",
           blocks: [
             {
               t: "ul",

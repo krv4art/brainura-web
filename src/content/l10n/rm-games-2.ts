@@ -118,7 +118,7 @@ export const RM_GAMES_2: LocalizedGame[] = [
       sections: [
         {
           id: "pertge-grev",
-          h2: "Pertge che dissegnar en il spievel è pli grev ch'i para",
+          h2: "Pertge che quai è pli grev ch'i para",
           blocks: [
             {
               t: "p",
