@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const AZ: Batch2 = {
+  read: {
+    slug: "100-sehife-nece-saata-oxunur",
+    name: "100 səhifə neçə saata oxunur",
+    blurb: "Öz sürətinizə görə hesablayıcı və 10 səhifədən 500 səhifəyə qədər cədvəl.",
+    title: "100 səhifə neçə saata oxunur? Hesablayıcı",
+    description: "Çoxları 100 səhifəni iki-üç saata oxuyur. Kitabınızın bir səhifəsinin vaxtını ölçün və 10–500 səhifə üçün lazım olan vaxtı öyrənin.",
+    h1: "100 səhifə neçə saata oxunur?",
+    lead: "Çoxları romanın 100 səhifəsini **iki-üç saata** oxuyur, yəni bir səhifəyə bir-iki dəqiqə gedir. Dərslik beş saat və daha çox vaxt apara bilər. Aşağıda kitabınızın bir səhifəsini ölçün və öz vaxtınızı öyrənin.",
+    calc: { pages: "Səhifə sayı", perPage: "Bir səhifəyə vaxt", measure: "Bir səhifəni ölç", stop: "Dayan", total: "Lazım olan vaxt" },
+    takeaways: [
+      "Yüngül roman **səhifəyə 1–1,5 dəqiqə** sürətlə oxunur, deməli, 100 səhifə təxminən iki saat çəkir.",
+      "Elmi mətn və ya dərslik iki-üç dəfə çox vaxt aparır.",
+      "Ən dəqiqi öz kitabınızla ölçməkdir: şrift və format vaxtı düşündüyünüzdən çox dəyişir.",
+    ],
+    table: {
+      h2: "10, 50, 100, 300 və 500 səhifənin oxunma vaxtı",
+      p: "Öz sürətinizi yuxarı sətirdə tapın. Səhifəyə bir dəqiqə yüngül mətnin sürətli oxunuşudur, iki dəqiqə rahat tempdir, üç dəqiqə isə dərs oxuyanda adi haldır.",
+      pages: "Səhifə",
+      perPage: "Səhifəyə düşən sürətə görə oxu vaxtı",
+      note: "Yalnız oxu vaxtı, fasilələr daxil deyil.",
+    },
+    own: {
+      h2: "Öz oxu sürətinizi necə tapmalı",
+      steps: [
+        ["İndi oxuduğunuz kitabı açın", "Nəticəni ən çox format, şrift və mövzu dəyişir."],
+        ["Bir tam səhifəni ölçün", "Hesablayıcıda düyməni basın, adi qaydada oxuyun və “Dayan” düyməsini basın. Şəkilli səhifələr və fəsillərin yarımboş sonları sayılmır."],
+        ["Daha iki səhifə ilə təkrarlayın", "Ortadakı nəticəni götürün. Tək bir səhifə həddən artıq asan və ya çətin ola bilər."],
+      ],
+      tip: "Saatla yarışmaq üçün yox, başa düşmək üçün oxuyun. Səhifəni bir cümlə ilə danışa bilmirsinizsə, ölçü sayılmır.",
+    },
+    slow: {
+      h2: "Bəzi səhifələr niyə daha çox vaxt aparır",
+      items: [
+        "**Tanış olmayan mövzu.** Yeni terminlər sizi dayandırır və geri qaytarır.",
+        "**Sıx mətn.** Xırda şriftli səhifədə iki dəfə çox söz ola bilər.",
+        "**Məqsəd.** İmtahana hazırlaşanda zövq üçün oxuyandan daha yavaş oxunur və belə də olmalıdır.",
+        "**Diqqətin yayınması.** Telefona hər baxışdan sonra bir neçə sətri yenidən oxuyursunuz.",
+      ],
+    },
+    day: {
+      h2: "Gündə 100 səhifə oxumaq olarmı?",
+      p: "Bəli, iki-üç saat boş vaxtınız varsa. Hissə-hissə oxumaq bir dəfəyə oxumaqdan asandır:",
+      items: [
+        "səhər 25, günorta 25 və axşam 50 səhifə;",
+        "gündə 100 səhifə ilə 300 səhifəlik roman üç günə bitir;",
+        "gündə cəmi 20 dəqiqə də 10–15 səhifə deməkdir, bu isə 300 səhifəlik kitabı üç-dörd həftəyə bitirir.",
+      ],
+    },
+    faq: [
+      ["100 səhifəni bir saata oxumaq olarmı?", "Bu, səhifəyə 36 saniyə deməkdir, adi haldan təxminən iki dəfə sürətli. Asan və tanış mətnə belə göz gəzdirmək olar, amma anlama zəifləyir. Bunu sürətli oxu üzrə tədqiqatlar göstərir."],
+      ["300 səhifə neçə saata oxunur?", "Səhifəyə bir dəqiqə ilə beş saata, iki dəqiqə ilə on saata. Adi roman üçün altı-səkkiz saat ayırın."],
+      ["30 dəqiqəyə neçə səhifə oxumaq olar?", "Adətən romandan 15–30, dərslikdən isə təxminən 10 səhifə."],
+      ["Gündə 100 səhifə çoxdurmu?", "Bu, ağır tempdir: hər gün iki-üç saat oxumaq. Vərdiş kimi gündə 10–20 səhifəni davam etdirmək xeyli asandır."],
+    ],
+  },
+  react: {
+    slug: "yasa-gore-reaksiya-sureti",
+    name: "Yaşa görə reaksiya sürəti",
+    blurb: "18 yaşdan 65 yaşa qədər orta reaksiya sürəti bir cədvəldə, müqayisə üçün testlə.",
+    title: "Yaşa görə orta reaksiya sürəti: cədvəl və test",
+    description: "Yaşa görə orta reaksiya sürəti: 18–24 yaşda 218 ms, 59–65 yaşda 239 ms. Cədvəl, onlayn test və evdə nəticənin niyə yüksək çıxması.",
+    h1: "Yaşa görə orta reaksiya sürəti",
+    lead: "1469 nəfərin iştirak etdiyi tədqiqatda orta reaksiya vaxtı **18–24 yaşda 218 ms, 59–65 yaşda 239 ms** olub. Bu, ildə cəmi yarım millisaniyədir. Testi keçin və cədvəldə öz yaşınızı tapın.",
+    takeaways: [
+      "Ən gənc və ən yaşlı qrup arasında cəmi **21 ms** fərq var, çoxlarının gözlədiyindən xeyli az.",
+      "Onlayn testlər laboratoriyadan böyük rəqəm göstərir, çünki ekran, siçan və brauzer öz gecikməsini əlavə edir.",
+      "İki yaşıd çox vaxt iki qonşu yaş qrupundan daha çox fərqlənir.",
+    ],
+    table: {
+      h2: "Cədvəl: yaşa görə reaksiya sürəti",
+      p: "Tapşırıq sadə idi: ekranda hədəf görünən kimi düyməni basmaq. Cədvəldə qrupların orta göstəriciləri verilib.",
+      age: "Yaş",
+      time: "Orta reaksiya vaxtı",
+      note: "Woods və həmmüəlliflər, 2015: 1469 nəfər, laboratoriya avadanlığı. Qrup daxilində hər iki tərəfə 20–28 ms fərq adi haldır.",
+    },
+    why: {
+      h2: "Onlayn nəticəniz niyə daha yüksəkdir",
+      p: "Laboratoriyada cihazların gecikməsi ölçülür və minimumda saxlanılır. Evdə isə ekran şəkli bir az gec göstərir, siçan və ya sensorlu ekran da basışı dərhal bildirmir. Buna görə brauzerdə 250–350 ms adi nəticədir, pis əlamət deyil.",
+      tip: "Özünüzü cədvəllə millisaniyəsinə qədər yox, eyni cihazdakı əvvəlki nəticələrinizlə müqayisə edin.",
+    },
+    slows: {
+      h2: "Yaşla əslində nə yavaşlayır",
+      p: "Tədqiqatçılar reaksiyanı iki hissəyə böldülər: siqnalı görmək və barmağı tərpətmək. Nəticə gözlənilməz oldu.",
+      items: [
+        "**Siqnalı görmək** təxminən 131 ms çəkdi və yaşla dəyişmədi.",
+        "**Hərəkətin özü** yavaşladı və fərqin çox hissəsi buradan gəlir.",
+        "**Bir neçə cavabdan seçim** bütün yetkinlik dövründə yavaşlayır, sadə reaksiya isə təxminən 50 yaşa qədər demək olar, dəyişmir. Bunu Böyük Britaniyada 7130 yetkin arasında aparılan sorğu göstərib.",
+      ],
+    },
+    fair: {
+      h2: "Reaksiya sürətini düzgün necə ölçməli",
+      steps: [
+        ["Eyni cihazdan istifadə edin", "Telefon və kompüter eyni adam üçün fərqli rəqəmlər göstərir."],
+        ["Əvvəlcə isinin", "Birinci cəhdi saymayın."],
+        ["Orta göstəriciyə baxın", "Bir uğurlu klik çox şey demir. Testi müxtəlif günlərdə təkrarlayın."],
+      ],
+    },
+    faq: [
+      ["250 ms pis nəticədir?", "Xeyr. Onlayn test üçün yaxşı nəticədir: vaxtın bir hissəsi ekran və siçana aiddir."],
+      ["Reaksiya hansı yaşda ən sürətlidir?", "Bu tədqiqatda ən sürətlisi ən gənc qrup, 18–24 yaş olub: 218 ms. Növbəti qrup cəmi 3 ms geri qalıb."],
+      ["70 yaşda reaksiya sürəti necədir?", "Cədvəl 65 yaşda bitir, ona görə dəqiq rəqəm demirik. Başqa sorğular göstərir ki, 50 yaşdan sonra reaksiya daha nəzərəçarpan yavaşlayır və insanlar arasında fərq artır."],
+      ["Reaksiyanı yaxşılaşdırmaq olarmı?", "Məşq etdiyiniz testdə sürətlənəcəksiniz. Yaxşı yuxu və diqqəti yayındıran şeylərin azlığı da kömək edir. Belə məşqin qalan hər şeyi sürətləndirdiyi sübut olunmayıb."],
+    ],
+  },
+  digit: {
+    slug: "reqem-yaddasi-testi",
+    name: "Rəqəm yaddaşı testi",
+    blurb: "Düz və tərs ardıcıllıqla neçə rəqəmi yadda saxlaya bilirsiniz?",
+    title: "Rəqəm yaddaşı testi onlayn: düz və tərs sıra",
+    description: "Pulsuz rəqəm yaddaşı testi (digit span): rəqəmləri düz və tərs ardıcıllıqla təkrarlayın. Yaşa görə orta göstəricilər və hansı nəticə yaxşı sayılır.",
+    h1: "Rəqəm yaddaşı testi: düz və tərs ardıcıllıq",
+    lead: "Rəqəmlər bir-bir görünür, siz sıranı təkrarlayırsınız və hər dəfə sıra uzanır. Yetkinlərin çoxu **düz ardıcıllıqla 5–7**, **tərs ardıcıllıqla 3–5 rəqəm** yadda saxlayır. Rejim seçin və yaddaşınızın həcmini öyrənin.",
+    takeaways: [
+      "**Düz ardıcıllıq** bir neçə saniyə ərzində nə qədər saxlaya bildiyinizi göstərir.",
+      "**Tərs ardıcıllıq** adətən bir-iki rəqəm qısa olur, çünki sıranı həm də çevirmək lazımdır.",
+      "Yuxu, səs-küy və testin qaydaları nəticəni dəyişir. Bir neçə cəhddən sonra qiymətləndirin.",
+    ],
+    how: {
+      h2: "Rəqəm yaddaşı testi necə keçirilir",
+      steps: [
+        ["Ardıcıllığı seçin", "Düz ardıcıllıqla başlayın, o daha asandır."],
+        ["Əvvəl baxın, sonra yazın", "Heç nə qeyd etməyin və rəqəmləri ucadan deməyin."],
+        ["Dalbadal iki səhvə qədər davam edin", "Nəticəniz səhvsiz təkrarladığınız ən uzun sıradır."],
+      ],
+    },
+    norm: {
+      h2: "İnsan orta hesabla neçə rəqəm yadda saxlayır, yaşa görə",
+      p: "Cədvəl bir tədqiqatda yetkinlərin orta hesabla təkrarladığı ən uzun sıranı göstərir.",
+      age: "Yaş",
+      forward: "Düz",
+      backward: "Tərs",
+      note: "Zimmermann və həmmüəlliflər, 2015: Braziliyada ən azı 9 il təhsil almış 84 yetkin. Seçmə kiçikdir, yalnız istiqamət kimi götürün. Hər testin öz qaydaları var, ona görə nəticələr fərqlənir.",
+    },
+    diff: {
+      h2: "Düz və tərs ardıcıllıq nə ilə fərqlənir",
+      forward: ["Düz: saxlamaq", "Rəqəmləri gördüyünüz sıra ilə saxlayırsınız. Bu, qısamüddətli yaddaşdır."],
+      backward: ["Tərs: saxlamaq və yenidən düzmək", "Sıranı saxlayır və eyni zamanda çevirirsiniz. Bu, işçi yaddaşdır, beyində hesablayanda da ondan istifadə edirsiniz."],
+    },
+    longer: {
+      h2: "Daha çox rəqəmi necə yadda saxlamalı",
+      items: [
+        "**Qruplaşdırın.** 4 7 1 9 əvəzinə 47 və 19 daha asandır.",
+        "**Məna axtarın.** İl, ev nömrəsi, qiymət.",
+        "**Ritmlə təkrarlayın**, ürəyinizdə, cavab vaxtı çatana qədər.",
+      ],
+      p: "Məşhur bir təcrübədə tələbə 230 saatdan çox məşqdən sonra 7 rəqəmdən 79 rəqəmə çatıb. O, rəqəmləri mənalı qruplara çevirməyi öyrənmişdi. Bu, rəqəmlərlə işləmək bacarığıdır, hər şey üçün daha yaxşı yaddaş deyil.",
+    },
+    faq: [
+      ["Hansı nəticə yaxşı sayılır?", "Düz yeddi və tərs beş rəqəm cədvəldəki tədqiqatın orta göstəricisindən yüksəkdir. Altı və dörd tamamilə adi nəticədir."],
+      ["Rəqəm yaddaşı yaşla zəifləyirmi?", "Bir az. 20–90 yaşlı 362 italyanla aparılan tədqiqatda yaşlıların nəticələri aşağı olub. Yuxarıdakı cədvəldə qruplar arasında fərq kiçikdir."],
+      ["Tərs ardıcıllıq niyə çətindir?", "Eyni anda iki iş görürsünüz: rəqəmləri saxlayır və onların sırasını dəyişirsiniz."],
+      ["Test yaddaş problemini göstərirmi?", "Xeyr. O, özünüzü tanımaq və məşq etmək üçündür. Yaddaşınız sizi narahat edirsə, həkimlə danışın."],
+    ],
+  },
+  swap: {
+    slug: "multitaskinq-testi",
+    name: "Multitaskinq testi",
+    blurb: "Hər dəfə iş dəyişəndə neçə millisaniyə itirdiyinizi ölçün.",
+    title: "Multitaskinq testi: iş dəyişmək neçəyə başa gəlir?",
+    description: "Pulsuz multitaskinq testi: hər dəfə iş dəyişəndə nə qədər vaxt itirdiyinizi bir dəqiqəyə görün və bir neçə işin niyə yalnız sürətli göründüyünü öyrənin.",
+    h1: "Multitaskinq testi: iş dəyişmək sizə neçəyə başa gəlir?",
+    lead: "Hər iki iş çox sadə olsa belə, birindən digərinə keçmək vaxt aparır. Bu **bir dəqiqəlik test** sizin keçid qiymətinizi millisaniyə ilə ölçür.",
+    tool: {
+      intro: "Fiqurun üstündəki işarə nəyə baxmalı olduğunuzu deyir: 🎨 rəng, ●■ forma. Sol düymə: mavi və ya dairə. Sağ düymə: narıncı və ya kvadrat.",
+      start: "Başla",
+      again: "Yenidən",
+      repeat: "Eyni iş",
+      switch: "Dəyişəndən sonra",
+      cost: "Keçid qiymətiniz",
+      errors: "Səhvlər",
+    },
+    takeaways: [
+      "**Keçid qiyməti** iş dəyişəndən sonrakı cavablarla iş eyni qalanda verilən cavablar arasındakı fərqdir.",
+      "O, demək olar, hamıda var. Hazırlıq onu azaldır, amma tam aradan qaldırmır.",
+      "Multitaskinq dediyimiz şey əsasən sürətlə o yan-bu yana keçməkdir və hər keçidin qiyməti var.",
+    ],
+    measures: {
+      h2: "Multitaskinq testi nəyi ölçür",
+      p: "İki qayda var: rəngə görə və ya formaya görə ayırmaq. Bəzən qayda təkrarlanır, bəzən xəbərdarlıqsız dəyişir. Test bu iki halda sürətinizi müqayisə edir.",
+      items: [
+        "**Eyni iş:** qayda artıq yadınızdadır və daha tez cavab verirsiniz.",
+        "**Dəyişəndən sonra:** köhnə qaydanı buraxıb yenisini xatırlamaq lazımdır.",
+        "**Səhvlər** də vacibdir: dəyişəndən dərhal sonra onlar çoxalır.",
+      ],
+    },
+    multi: {
+      h2: "Multitaskinq sizi niyə yavaşladır",
+      p: "Psixoloqlar bunu onilliklərdir eyni dərəcədə sadə tapşırıqlarla öyrənirlər. Dəyişəndən dərhal sonrakı cavab daha yavaş və daha az dəqiqdir. Dəyişikliyi əvvəlcədən bilsəniz və hazırlaşmağa vaxtınız olsa belə, itkinin bir hissəsi qalır.",
+      myth: "Bəzi insanlar iki çətin işi həqiqətən eyni anda görə bilir.",
+      fact: "Yeriyə-yeriyə danışmaq olur, çünki yerimək diqqət tələb etmir. Düşünmək lazım olan iki iş, məsələn, məktub yazmaq və iclasa qulaq asmaq, növbə ilə görülür.",
+    },
+    media: {
+      h2: "Eyni anda bir neçə ekran diqqətə ziyan vururmu?",
+      p: "2009-cu ildə Stenford tədqiqatçıları gördülər ki, tez-tez bir neçə mediadan birdən istifadə edənlər iş dəyişmə testində daha zəif nəticə göstərir. Sonrakı tədqiqatlar bu qədər aydın olmayıb. 2017-ci ildə bütün dərc olunmuş məlumatların icmalı diqqət dağınıqlığı ilə yalnız zəif əlaqə tapıb. Deməli, ekranların diqqəti məhv etdiyini demək hələ tezdir.",
+    },
+    less: {
+      h2: "Az keçid edin, az itirin",
+      steps: [
+        ["Oxşar işləri birləşdirin", "Bütün mesajlara gündə on dəfə yox, bir dəfəyə cavab verin."],
+        ["Kiçik bir addımı bitirin", "Cümlənin ortasında yox, aydın bir yerdə dayanın."],
+        ["Özünüzə qeyd qoyun", "Növbəti addım haqqında bir sətir geri qayıtmağı asanlaşdırır."],
+        ["Bildirişləri söndürün", "Hər bildiriş sizi iş dəyişməyə çağırır."],
+      ],
+    },
+    faq: [
+      ["Hansı nəticə yaxşıdır?", "İki vaxt arasındakı fərq nə qədər kiçikdirsə, bir o qədər yaxşıdır. Bu qısa versiya üçün sabit norma yoxdur, ona görə əvvəlki nəticələrinizlə müqayisə edin."],
+      ["Keçid qiyməti mənfi çıxsa?", "Qısa testdə bu, təsadüfən baş verə bilər. Testi daha iki-üç dəfə keçin."],
+      ["İş dəyişməyə nümunə nədir?", "Hesabat yazırsınız, mesaj gəlir, cavab verib hesabata qayıdırsınız. Bu, iki keçiddir."],
+      ["Multitaskinqi məşq etmək olarmı?", "Bu testdə olar: məşq etdikcə daha tez cavab verirsiniz. Bunun işə keçdiyinə dair sübut azdır, ona görə daha seyrək keçid etmək daha çox kömək edir."],
+    ],
+  },
+};

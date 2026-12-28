@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const UZ: Batch2 = {
+  read: {
+    slug: "100-bet-necha-soatda-oqiladi",
+    name: "100 bet necha soatda o‘qiladi",
+    blurb: "O‘z tezligingizga mos kalkulyator va 10 betdan 500 betgacha jadval.",
+    title: "100 bet necha soatda o‘qiladi? Kalkulyator",
+    description: "Ko‘pchilik 100 betni ikki-uch soatda o‘qiydi. Kitobingizning bir betini vaqtga olib ko‘ring va 10–500 bet uchun kerakli vaqtni bilib oling.",
+    h1: "100 bet necha soatda o‘qiladi?",
+    lead: "Ko‘pchilik romanning 100 betini **ikki-uch soatda** o‘qiydi, ya’ni bir betga bir-ikki daqiqa ketadi. Darslik besh soat va undan ko‘p vaqt olishi mumkin. Quyida kitobingizning bir betini vaqtga oling va o‘z vaqtingizni bilib oling.",
+    calc: { pages: "Betlar soni", perPage: "Bir betga vaqt", measure: "Bir betni o‘lchash", stop: "To‘xtatish", total: "Kerakli vaqt" },
+    takeaways: [
+      "Yengil roman **bir betga 1–1,5 daqiqa** tezlikda o‘qiladi, demak, 100 bet taxminan ikki soat oladi.",
+      "Ilmiy matn yoki darslik ikki-uch barobar ko‘p vaqt talab qiladi.",
+      "Eng aniq yo‘l — o‘z kitobingizda o‘lchash: shrift va format vaqtga o‘ylagandan ko‘ra kuchliroq ta’sir qiladi.",
+    ],
+    table: {
+      h2: "10, 50, 100, 300 va 500 betni o‘qish vaqti",
+      p: "Yuqori qatordan o‘z tezligingizni toping. Bir betga bir daqiqa — yengil matnni tez o‘qish, ikki daqiqa — xotirjam sur’at, uch daqiqa esa dars tayyorlashda odatiy hol.",
+      pages: "Betlar",
+      perPage: "Bir betga ketadigan vaqtga qarab o‘qish vaqti",
+      note: "Faqat o‘qish vaqti, tanaffuslarsiz.",
+    },
+    own: {
+      h2: "O‘z o‘qish tezligingizni qanday bilish mumkin",
+      steps: [
+        ["Hozir o‘qiyotgan kitobingizni oching", "Natijaga eng ko‘p format, shrift va mavzu ta’sir qiladi."],
+        ["Bitta to‘liq betni vaqtga oling", "Kalkulyatordagi tugmani bosing, odatdagidek o‘qing va “To‘xtatish”ni bosing. Rasmli betlar va boblarning yarim bo‘sh oxiri hisobga kirmaydi."],
+        ["Yana ikki bet bilan takrorlang", "O‘rtadagi natijani oling. Bitta bet tasodifan juda oson yoki juda qiyin bo‘lishi mumkin."],
+      ],
+      tip: "Soat bilan poyga qilish uchun emas, tushunish uchun o‘qing. Betni bir jumlada aytib berolmasangiz, o‘lchov hisobga olinmaydi.",
+    },
+    slow: {
+      h2: "Nega ayrim betlar ko‘proq vaqt oladi",
+      items: [
+        "**Notanish mavzu.** Yangi atamalar to‘xtashga va orqaga qaytishga majbur qiladi.",
+        "**Zich matn.** Mayda shriftli betda so‘zlar ikki barobar ko‘p bo‘lishi mumkin.",
+        "**Maqsad.** Imtihonga tayyorlanganda zavq uchun o‘qigandan ko‘ra sekinroq o‘qiladi, shunday bo‘lishi ham kerak.",
+        "**Chalg‘ish.** Telefonga har qaraganingizdan keyin bir necha qatorni qayta o‘qiysiz.",
+      ],
+    },
+    day: {
+      h2: "Kuniga 100 bet o‘qish mumkinmi?",
+      p: "Ha, agar ikki-uch soat bo‘sh vaqtingiz bo‘lsa. Bo‘lib o‘qish bir o‘tirishda o‘qishdan osonroq:",
+      items: [
+        "ertalab 25, tushda 25 va kechqurun 50 bet;",
+        "kuniga 100 betdan o‘qilsa, 300 betlik roman uch kunda tugaydi;",
+        "kuniga atigi 20 daqiqa ham 10–15 bet beradi, bu esa 300 betlik kitobni uch-to‘rt haftada tugatadi.",
+      ],
+    },
+    faq: [
+      ["100 betni bir soatda o‘qib bo‘ladimi?", "Bu bir betga 36 soniya degani, odatdagidan deyarli ikki barobar tez. Oson va tanish matnni shunday ko‘zdan kechirish mumkin, lekin tushunish pasayadi. Buni tez o‘qish bo‘yicha tadqiqotlar ko‘rsatadi."],
+      ["300 bet necha soatda o‘qiladi?", "Bir betga bir daqiqadan besh soat, ikki daqiqadan o‘n soat. O‘rtacha roman uchun olti-sakkiz soat ajrating."],
+      ["30 daqiqada necha bet o‘qish mumkin?", "Odatda romandan 15–30 bet yoki darslikdan 10 betcha."],
+      ["Kuniga 100 bet ko‘pmi?", "Bu og‘ir sur’at: har kuni ikki-uch soat o‘qish. Odat sifatida kuniga 10–20 betni davom ettirish ancha oson."],
+    ],
+  },
+  react: {
+    slug: "yoshga-qarab-reaksiya-tezligi",
+    name: "Yoshga qarab reaksiya tezligi",
+    blurb: "18 yoshdan 65 yoshgacha o‘rtacha reaksiya tezligi bitta jadvalda, solishtirish uchun test bilan.",
+    title: "Yoshga qarab o‘rtacha reaksiya tezligi: jadval, test",
+    description: "Yoshga qarab o‘rtacha reaksiya tezligi: 18–24 yoshda 218 ms, 59–65 yoshda 239 ms. Jadval, onlayn test va uyda natija nega kattaroq chiqishi.",
+    h1: "Yoshga qarab o‘rtacha reaksiya tezligi",
+    lead: "1469 kishi qatnashgan tadqiqotda o‘rtacha reaksiya vaqti **18–24 yoshda 218 ms, 59–65 yoshda 239 ms** bo‘lgan. Bu yiliga atigi yarim millisoniya. Testdan o‘ting va jadvaldan o‘z yoshingizni toping.",
+    takeaways: [
+      "Eng yosh va eng katta guruh orasida atigi **21 ms** farq bor, ko‘pchilik kutganidan ancha kam.",
+      "Onlayn testlar laboratoriyadan kattaroq raqam ko‘rsatadi, chunki ekran, sichqoncha va brauzer o‘z kechikishini qo‘shadi.",
+      "Ikki tengdosh ko‘pincha ikki qo‘shni yosh guruhidan ham ko‘proq farq qiladi.",
+    ],
+    table: {
+      h2: "Jadval: yoshga qarab reaksiya tezligi",
+      p: "Vazifa oddiy edi: ekranda nishon paydo bo‘lishi bilan tugmani bosish. Jadvalda guruhlarning o‘rtacha ko‘rsatkichlari berilgan.",
+      age: "Yosh",
+      time: "O‘rtacha reaksiya vaqti",
+      note: "Woods va hammualliflar, 2015: 1469 kishi, laboratoriya uskunalari. Guruh ichida ikki tomonga 20–28 ms farq odatiy hol.",
+    },
+    why: {
+      h2: "Nega onlayn natijangiz kattaroq",
+      p: "Laboratoriyada uskunalarning kechikishi o‘lchanadi va eng kam darajada ushlanadi. Uyda esa ekran tasvirni biroz kech chizadi, sichqoncha yoki sensorli ekran ham bosilganini darrov bildirmaydi. Shuning uchun brauzerda 250–350 ms odatiy natija, yomon belgi emas.",
+      tip: "O‘zingizni jadval bilan millisoniyagacha emas, shu qurilmadagi avvalgi natijalaringiz bilan solishtiring.",
+    },
+    slows: {
+      h2: "Yosh o‘tishi bilan aslida nima sekinlashadi",
+      p: "Tadqiqotchilar reaksiyani ikki qismga bo‘lishdi: signalni payqash va barmoqni qimirlatish. Natija kutilmagan bo‘ldi.",
+      items: [
+        "**Signalni payqash** taxminan 131 ms olgan va yosh bilan o‘zgarmagan.",
+        "**Harakatning o‘zi** sekinlashgan, farqning katta qismi shundan.",
+        "**Bir necha javobdan tanlash** butun voyaga yetgan davrda sekinlashib boradi, oddiy reaksiya esa taxminan 50 yoshgacha deyarli o‘zgarmaydi. Buni Buyuk Britaniyada 7130 nafar kattalar ishtirokidagi so‘rov ko‘rsatgan.",
+      ],
+    },
+    fair: {
+      h2: "Reaksiya tezligini qanday to‘g‘ri o‘lchash kerak",
+      steps: [
+        ["Bitta qurilmadan foydalaning", "Telefon va kompyuter bir odamga har xil raqam ko‘rsatadi."],
+        ["Avval mashq qilib oling", "Birinchi urinishni hisoblamang."],
+        ["O‘rtacha natijaga qarang", "Bitta omadli bosish ko‘p narsa anglatmaydi. Testni turli kunlarda takrorlang."],
+      ],
+    },
+    faq: [
+      ["250 ms yomon natijami?", "Yo‘q. Onlayn test uchun yaxshi natija: vaqtning bir qismi ekran va sichqonchaga ketadi."],
+      ["Reaksiya qaysi yoshda eng tez?", "Bu tadqiqotda eng yosh, 18–24 yoshli guruh eng tez bo‘lgan: 218 ms. Keyingi guruh atigi 3 ms ortda qolgan."],
+      ["70 yoshda reaksiya tezligi qancha?", "Jadval 65 yoshda tugaydi, shuning uchun aniq raqam aytmaymiz. Boshqa so‘rovlar 50 yoshdan keyin reaksiya sezilarliroq sekinlashishini va odamlar orasidagi farq ortishini ko‘rsatadi."],
+      ["Reaksiyani yaxshilash mumkinmi?", "Mashq qilgan testingizda tezlashasiz. Yaxshi uyqu va kamroq chalg‘ish ham yordam beradi. Bunday mashq qolgan hamma narsani tezlashtirishi isbotlanmagan."],
+    ],
+  },
+  digit: {
+    slug: "raqamlarni-eslab-qolish-testi",
+    name: "Raqamlarni eslab qolish testi",
+    blurb: "To‘g‘ri va teskari tartibda nechta raqamni eslab qola olasiz?",
+    title: "Raqamlarni eslab qolish testi: to‘g‘ri va teskari",
+    description: "Raqamlarni eslab qolish bo‘yicha bepul test (digit span): raqamlarni to‘g‘ri va teskari tartibda takrorlang. Yoshga qarab o‘rtacha natijalar va yaxshi natija.",
+    h1: "Raqamlarni eslab qolish testi: to‘g‘ri va teskari tartib",
+    lead: "Raqamlar birma-bir chiqadi, siz qatorni takrorlaysiz va u har safar uzayadi. Kattalarning ko‘pi **to‘g‘ri tartibda 5–7 ta**, **teskari tartibda 3–5 ta raqamni** eslab qoladi. Rejimni tanlang va xotirangiz hajmini bilib oling.",
+    takeaways: [
+      "**To‘g‘ri tartib** bir necha soniya davomida qancha ushlab tura olishingizni ko‘rsatadi.",
+      "**Teskari tartib** odatda bir-ikki raqamga qisqaroq, chunki qatorni ag‘darish ham kerak.",
+      "Uyqu, shovqin va test qoidalari natijani o‘zgartiradi. Bir necha urinishdan keyin xulosa qiling.",
+    ],
+    how: {
+      h2: "Raqamlar testi qanday o‘tadi",
+      steps: [
+        ["Tartibni tanlang", "To‘g‘ri tartibdan boshlang, u osonroq."],
+        ["Avval qarang, keyin yozing", "Hech narsani yozib olmang va raqamlarni ovoz chiqarib aytmang."],
+        ["Ketma-ket ikki xatogacha davom eting", "Natijangiz — xatosiz takrorlangan eng uzun qator."],
+      ],
+    },
+    norm: {
+      h2: "Odam o‘rtacha nechta raqamni eslab qoladi, yoshga qarab",
+      p: "Jadvalda bir tadqiqotda kattalar o‘rtacha takrorlagan eng uzun qator ko‘rsatilgan.",
+      age: "Yosh",
+      forward: "To‘g‘ri",
+      backward: "Teskari",
+      note: "Zimmermann va hammualliflar, 2015: Braziliyada kamida 9 yil ta’lim olgan 84 nafar kattalar. Tanlanma kichik, shuning uchun buni mo‘ljal deb biling. Har bir testning o‘z qoidasi bor, natijalar ham shuning uchun farq qiladi.",
+    },
+    diff: {
+      h2: "To‘g‘ri va teskari tartibning farqi",
+      forward: ["To‘g‘ri: ushlab turish", "Raqamlarni ko‘rgan tartibingizda saqlaysiz. Bu qisqa muddatli xotira."],
+      backward: ["Teskari: ushlab turish va qayta tartiblash", "Qatorni eslab turib, bir vaqtda uni ag‘darasiz. Bu ishchi xotira, xayolda hisoblaganda ham undan foydalanasiz."],
+    },
+    longer: {
+      h2: "Ko‘proq raqamni qanday eslab qolish mumkin",
+      items: [
+        "**Guruhlang.** 4 7 1 9 o‘rniga 47 va 19 osonroq.",
+        "**Ma’no qidiring.** Yil, uy raqami, narx.",
+        "**Ohang bilan takrorlang**, ichingizda, javob berguncha.",
+      ],
+      p: "Mashhur tajribada bir talaba 230 soatdan ortiq mashqdan so‘ng 7 ta raqamdan 79 taga yetgan. U raqamlarni ma’noli guruhlarga aylantirishni o‘rgangan. Bu raqamlar bilan ishlash ko‘nikmasi, hamma narsa uchun yaxshiroq xotira emas.",
+    },
+    faq: [
+      ["Qanday natija yaxshi hisoblanadi?", "To‘g‘ri tartibda yetti, teskari tartibda besh raqam jadvaldagi tadqiqot o‘rtachasidan yuqori. Olti va to‘rt — mutlaqo odatiy natija."],
+      ["Raqamlar xotirasi yosh bilan pasayadimi?", "Biroz. 20–90 yoshli 362 nafar italiyalik qatnashgan tadqiqotda kattaroq yoshdagilarning natijasi pastroq bo‘lgan. Yuqoridagi jadvalda guruhlar farqi kichik."],
+      ["Nega teskari tartib qiyinroq?", "Bir vaqtda ikki ishni qilasiz: raqamlarni ushlab turasiz va tartibini o‘zgartirasiz."],
+      ["Test xotira muammosini ko‘rsatadimi?", "Yo‘q. U o‘zini bilish va mashq qilish uchun. Xotirangiz sizni xavotirga solsa, shifokor bilan gaplashing."],
+    ],
+  },
+  swap: {
+    slug: "multitasking-testi",
+    name: "Multitasking testi",
+    blurb: "Har safar ishni almashtirganda necha millisoniya yo‘qotishingizni o‘lchang.",
+    title: "Multitasking testi: ish almashtirish qanchaga tushadi?",
+    description: "Bepul multitasking testi: ishni har almashtirganda qancha vaqt yo‘qotishingizni bir daqiqada ko‘ring va bir necha ish nega faqat tez tuyulishini bilib oling.",
+    h1: "Multitasking testi: ish almashtirish sizga qanchaga tushadi?",
+    lead: "Ikkala ish juda oddiy bo‘lsa ham, biridan ikkinchisiga o‘tish vaqt oladi. Bu **bir daqiqalik test** sizning almashish narxingizni millisoniyalarda o‘lchaydi.",
+    tool: {
+      intro: "Shakl ustidagi belgi nimaga qarashni aytadi: 🎨 — rang, ●■ — shakl. Chap tugma: ko‘k yoki doira. O‘ng tugma: to‘q sariq yoki kvadrat.",
+      start: "Boshlash",
+      again: "Yana urinish",
+      repeat: "O‘sha ish",
+      switch: "Almashgandan keyin",
+      cost: "Almashish narxi",
+      errors: "Xatolar",
+    },
+    takeaways: [
+      "**Almashish narxi** — ish almashgandan keyingi javoblar bilan ish o‘zgarmagandagi javoblar orasidagi farq.",
+      "U deyarli hammada bor. Tayyorgarlik uni kamaytiradi, lekin yo‘qotmaydi.",
+      "Multitasking deganimiz ko‘pincha tez u yoqdan bu yoqqa sakrash, har bir sakrashning esa narxi bor.",
+    ],
+    measures: {
+      h2: "Multitasking testi nimani o‘lchaydi",
+      p: "Ikkita qoida bor: rangiga yoki shakliga qarab ajratish. Ba’zan qoida takrorlanadi, ba’zan ogohlantirishsiz o‘zgaradi. Test shu ikki holatdagi tezligingizni solishtiradi.",
+      items: [
+        "**O‘sha ish:** qoida allaqachon yodingizda, tezroq javob berasiz.",
+        "**Almashgandan keyin:** eski qoidani qo‘yib, yangisini eslash kerak.",
+        "**Xatolar** ham muhim: almashgan zahoti ular ko‘payadi.",
+      ],
+    },
+    multi: {
+      h2: "Nega multitasking sizni sekinlashtiradi",
+      p: "Psixologlar buni o‘nlab yillardan beri xuddi shunday oddiy topshiriqlar bilan o‘rganishadi. Almashgan zahotiyoq berilgan javob sekinroq va kamroq aniq bo‘ladi. O‘zgarishni oldindan bilsangiz va tayyorlanishga vaqtingiz bo‘lsa ham, yo‘qotishning bir qismi qoladi.",
+      myth: "Ayrim odamlar ikki qiyin ishni haqiqatan bir vaqtda qila oladi.",
+      fact: "Yurib turib gaplashish mumkin, chunki yurish deyarli diqqat talab qilmaydi. O‘ylash kerak bo‘lgan ikki ish, masalan, xat yozish va yig‘ilishni tinglash, navbat bilan bajariladi.",
+    },
+    media: {
+      h2: "Bir vaqtda bir necha ekran diqqatga zarar qiladimi?",
+      p: "2009-yilda Stenford tadqiqotchilari tez-tez bir necha mediadan birdan foydalanadiganlar ish almashtirish testida yomonroq natija ko‘rsatganini aniqlagan. Keyingi tadqiqotlar bunchalik aniq bo‘lmagan. 2017-yilda chop etilgan barcha ma’lumotlar sharhi chalg‘ish bilan faqat kuchsiz bog‘liqlik topgan. Demak, ekranlar diqqatni buzadi deyishga hali erta.",
+    },
+    less: {
+      h2: "Kamroq almashib, kamroq yo‘qotish",
+      steps: [
+        ["O‘xshash ishlarni birlashtiring", "Barcha xabarlarga kuniga o‘n marta emas, bir yo‘la javob bering."],
+        ["Kichik bir qadamni tugating", "Jumla o‘rtasida emas, aniq joyda to‘xtang."],
+        ["O‘zingizga eslatma qoldiring", "Keyingi qadam haqidagi bir qator qaytishni osonlashtiradi."],
+        ["Bildirishnomalarni o‘chiring", "Har biri sizni ishni almashtirishga chorlaydi."],
+      ],
+    },
+    faq: [
+      ["Qanday natija yaxshi?", "Ikki vaqt orasidagi farq qancha kichik bo‘lsa, shuncha yaxshi. Bu qisqa versiya uchun qat’iy me’yor yo‘q, avvalgi natijalaringiz bilan solishtiring."],
+      ["Almashish narxi manfiy chiqsa-chi?", "Qisqa testda bu tasodifan bo‘lishi mumkin. Yana ikki-uch marta o‘ting."],
+      ["Ish almashtirishga misol nima?", "Hisobot yozyapsiz, xabar keladi, javob berasiz va hisobotga qaytasiz. Bu ikki marta almashish."],
+      ["Multitaskingni mashq qilib bo‘ladimi?", "Bu testda ha: mashq bilan tezroq javob berasiz. Bu ishga ham o‘tishiga dalil kam, shuning uchun kamroq almashish ko‘proq yordam beradi."],
+    ],
+  },
+};
