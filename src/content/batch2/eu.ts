@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const EU: Batch2 = {
+  read: {
+    slug: "zenbat-denbora-100-orrialde-irakurtzeko",
+    name: "Zenbat denbora behar da 100 orrialde irakurtzeko",
+    blurb: "Zure erritmorako kalkulagailua eta 10etik 500 orrialdera arteko taula.",
+    title: "Zenbat denbora behar da 100 orrialde irakurtzeko?",
+    description: "Jende gehienak bi edo hiru ordutan irakurtzen ditu 100 orrialde. Neurtu zure liburuko orrialde bat eta jakin zenbat behar duzun 10–500 orrialderako.",
+    h1: "Zenbat denbora behar da 100 orrialde irakurtzeko?",
+    lead: "Jende gehienak **bi edo hiru ordutan** irakurtzen ditu eleberri baten 100 orrialde, hau da, minutu bat edo bi orrialdeko. Testuliburu batek bost ordu edo gehiago eska ditzake. Neurtu behean zure liburuko orrialde bat eta jakin zure denbora.",
+    calc: { pages: "Orrialde kopurua", perPage: "Denbora orrialdeko", measure: "Neurtu orrialde bat", stop: "Gelditu", total: "Behar duzun denbora" },
+    takeaways: [
+      "Eleberri arin bat **1–1,5 minutu orrialdeko** erritmoan irakurtzen da; beraz, 100 orrialdek bi ordu inguru eskatzen dituzte.",
+      "Testu tekniko batek edo testuliburu batek bi edo hiru aldiz denbora gehiago behar du.",
+      "Zehatzena zure liburuarekin neurtzea da: letra-tamainak eta formatuak uste baino gehiago aldatzen dute denbora.",
+    ],
+    table: {
+      h2: "10, 50, 100, 300 eta 500 orrialde irakurtzeko denbora",
+      p: "Bilatu zure erritmoa goiko lerroan. Minutu bat orrialdeko prosa arinaren irakurketa azkarra da, bi minutu erritmo lasaia, eta hiru minutu ohikoa da ikastean.",
+      pages: "Orrialdeak",
+      perPage: "Irakurtzeko denbora, orrialdeko erritmoaren arabera",
+      note: "Irakurtzeko denbora soilik, atsedenaldirik gabe.",
+    },
+    own: {
+      h2: "Nola jakin zure irakurketa-erritmoa",
+      steps: [
+        ["Ireki orain irakurtzen ari zaren liburua", "Formatuak, letrak eta gaiak eragiten dute gehien emaitzan."],
+        ["Neurtu orrialde oso bat", "Sakatu kalkulagailuko botoia, irakurri ohi bezala eta sakatu «Gelditu». Irudiak dituzten orrialdeek eta kapituluen amaiera erdi hutsek ez dute balio."],
+        ["Errepikatu beste bi orrialderekin", "Hartu erdiko balioa. Orrialde bakar bat oso erraza edo oso zaila izan daiteke kasualitatez."],
+      ],
+      tip: "Irakurri ulertzeko, ez erlojuaren kontra. Ezin baduzu orrialdea esaldi batean laburtu, neurketak ez du balio.",
+    },
+    slow: {
+      h2: "Zergatik behar duten orrialde batzuek denbora gehiago",
+      items: [
+        "**Gai ezezaguna.** Termino berriek gelditzera eta atzera egitera behartzen zaituzte.",
+        "**Testu trinkoa.** Letra txikiko orrialde batek hitz bikoitza izan dezake.",
+        "**Helburua.** Azterketa baterako astiroago irakurtzen da plazererako baino, eta hala behar du.",
+        "**Etenak.** Telefonoari begiratzen diozun bakoitzean lerro batzuk berriro irakurtzen dituzu.",
+      ],
+    },
+    day: {
+      h2: "Irakur al daitezke 100 orrialde egun batean?",
+      p: "Bai, bizpahiru ordu libre badituzu. Zatika errazagoa da dena batera baino:",
+      items: [
+        "25 orrialde goizean, 25 eguerdian eta 50 iluntzean;",
+        "egunean 100 orrialderekin, 300 orrialdeko eleberri bat hiru egunean bukatzen da;",
+        "egunean 20 minutuk ere 10–15 orrialde ematen dituzte: 300 orrialdeko liburu bat hiru edo lau astean.",
+      ],
+    },
+    faq: [
+      ["Irakur al daitezke 100 orrialde ordubetean?", "Hori 36 segundo da orrialdeko, ohikoa baino ia bi aldiz azkarrago. Testu erraz eta ezagun bat hala begirada batez ikus daiteke, baina ulermena jaitsi egiten da. Hala erakusten dute irakurketa azkarrari buruzko ikerketek."],
+      ["Zenbat denbora behar da 300 orrialde irakurtzeko?", "Bost ordu, orrialde bakoitzak minutu bat eskatzen badu, eta hamar ordu, bi eskatzen baditu. Eleberri arrunt baterako kalkulatu sei eta zortzi ordu artean."],
+      ["Zenbat orrialde irakur daitezke 30 minututan?", "Normalean eleberri baten 15–30 orrialde edo testuliburu baten 10 orrialde inguru."],
+      ["Asko al da egunean 100 orrialde?", "Erritmo gogorra da: egunero bizpahiru ordu irakurtzen. Ohitura gisa, askoz errazagoa da egunean 10–20 orrialderi eustea."],
+    ],
+  },
+  react: {
+    slug: "erreakzio-denbora-adinaren-arabera",
+    name: "Erreakzio-denbora adinaren arabera",
+    blurb: "18 urtetik 65era arteko batez besteko erreakzio-denbora taula batean, alderatzeko testarekin.",
+    title: "Batez besteko erreakzio-denbora adinaren arabera: taula",
+    description: "Batez besteko erreakzio-denbora adinaren arabera: 218 ms 18–24 urterekin eta 239 ms 59–65 urterekin. Taula, online testa eta zergatik ateratzen den gehiago etxean.",
+    h1: "Batez besteko erreakzio-denbora adinaren arabera",
+    lead: "1469 lagunekin egindako ikerketa batean, batez besteko erreakzio-denbora **218 ms izan zen 18–24 urterekin, eta 239 ms 59–65 urterekin**. Hori milisegundo erdi baino ez da urteko. Egin testa eta bilatu zure adina taulan.",
+    takeaways: [
+      "Talde gazteenaren eta zaharrenaren artean **21 ms** baino ez daude, jende gehienak uste baino askoz gutxiago.",
+      "Online testek laborategiak baino zenbaki handiagoak ematen dituzte, pantailak, saguak eta nabigatzaileak beren atzerapena gehitzen dutelako.",
+      "Adin bereko bi lagun sarritan gehiago aldentzen dira elkarrengandik ondoz ondoko bi adin-talde baino.",
+    ],
+    table: {
+      h2: "Taula: erreakzio-denbora adinaren arabera",
+      p: "Zeregina erraza zen: botoia sakatzea, helburua pantailan agertu bezain laster. Taulan taldeen batez bestekoak daude.",
+      age: "Adina",
+      time: "Batez besteko erreakzio-denbora",
+      note: "Woods eta beste, 2015: 1469 lagun, laborategiko ekipoa. Talde baten barruan ohikoa da 20–28 ms gorago edo beherago egotea.",
+    },
+    why: {
+      h2: "Zergatik den handiagoa zure online emaitza",
+      p: "Laborategian gailuen atzerapena neurtu eta ahalik eta txikiena izatea lortzen da. Etxean pantailak pixka bat beranduago marrazten du irudia, eta saguak edo ukipen-pantailak ez du berehala jakinarazten sakatu duzula. Horregatik, nabigatzailean 250–350 ms emaitza arrunta da, ez seinale txarra.",
+      tip: "Alderatu zure buruarekin, gailu berean lortutako emaitzekin, eta ez taularekin milisegundoraino.",
+    },
+    slows: {
+      h2: "Zer moteltzen den benetan adinarekin",
+      p: "Ikertzaileek bi zatitan banatu zuten erreakzioa: seinalea antzematea eta hatza mugitzea. Emaitza harrigarria izan zen.",
+      items: [
+        "**Seinalea antzemateak** 131 ms inguru behar izan zituen, eta ez zen adinarekin aldatu.",
+        "**Mugimendua bera** moteldu egin zen, eta hortik dator alde gehiena.",
+        "**Aukeratzea** hainbat erantzunen artean moteltzen joaten da helduaro osoan; erreakzio soila, berriz, ia berdin mantentzen da 50 urte ingurura arte. Hala erakutsi zuen Erresuma Batuko 7130 helduren inkesta batek.",
+      ],
+    },
+    fair: {
+      h2: "Nola neurtu ondo erreakzio-denbora",
+      steps: [
+        ["Erabili beti gailu bera", "Telefonoak eta ordenagailuak zenbaki desberdinak ematen dizkiote pertsona berari."],
+        ["Berotu lehenik", "Ez zenbatu lehen saialdia."],
+        ["Begiratu batez bestekoari", "Zortezko ukitu batek ez du asko esaten. Errepikatu testa beste egun batzuetan."],
+      ],
+    },
+    faq: [
+      ["Emaitza txarra al da 250 ms?", "Ez. Online test baterako emaitza ona da: denboraren zati bat pantailarena eta saguarena da."],
+      ["Zein adinetan da azkarrena erreakzioa?", "Ikerketa honetan talde gazteena izan zen azkarrena, 18–24 urtekoa: 218 ms. Hurrengo taldea 3 ms baino ez zen atzeratu."],
+      ["Zenbatekoa da erreakzio-denbora 70 urterekin?", "Taula 65 urterekin amaitzen da; beraz, ez dugu zenbaki zehatzik ematen. Beste inkesta batzuen arabera, 50 urtetik aurrera erreakzioa nabarmenago moteltzen da, eta jendearen arteko aldeak handitu egiten dira."],
+      ["Hobetu al daiteke erreakzio-denbora?", "Azkarrago ibiliko zara entrenatzen duzun testean. Ondo lo egiteak eta eten gutxiago izateak ere laguntzen dute. Ez dago frogatuta entrenamendu horrek beste guztia azkartzen duenik."],
+    ],
+  },
+  digit: {
+    slug: "zenbakien-memoria-testa",
+    name: "Zenbakien memoria-testa",
+    blurb: "Zenbat zifra gogora ditzakezu aurrera eta atzera?",
+    title: "Zenbakien memoria-testa: aurrera eta atzera",
+    description: "Doako zenbakien memoria-testa (digit span): errepikatu zifrak aurrera eta atzekoz aurrera. Ikusi batez bestekoa adinaren arabera eta zein emaitza den ona.",
+    h1: "Zenbakien memoria-testa: aurrera eta atzekoz aurrera",
+    lead: "Zifrak banan-banan agertzen dira, zuk segida errepikatzen duzu, eta aldiro luzatzen da. Heldu gehienek **5–7 zifra gogoratzen dituzte aurrera** eta **3–5 atzekoz aurrera**. Aukeratu modua eta jakin zenbat hartzen duen zure memoriak.",
+    takeaways: [
+      "**Aurrera** eginda ikusten da zenbat gorde dezakezun segundo batzuetan.",
+      "**Atzekoz aurrera** zifra bat edo bi laburragoa izan ohi da, segida irauli ere egin behar delako.",
+      "Loak, zaratak eta testaren arauek emaitza aldatzen dute. Epaitu saialdi batzuen ondoren.",
+    ],
+    how: {
+      h2: "Nola egin zenbakien testa",
+      steps: [
+        ["Aukeratu ordena", "Hasi aurrera, errazagoa da."],
+        ["Begiratu lehenik, idatzi gero", "Ez apuntatu ezer, eta ez esan zifrak ozen."],
+        ["Jarraitu bi akats jarraian egin arte", "Akatsik gabe errepikatutako segida luzeena da zure emaitza."],
+      ],
+    },
+    norm: {
+      h2: "Zenbat zifra gogoratzen diren batez beste, adinaren arabera",
+      p: "Taulak ikerketa bateko helduek batez beste errepikatu zuten segida luzeena erakusten du.",
+      age: "Adina",
+      forward: "Aurrera",
+      backward: "Atzekoz aurrera",
+      note: "Zimmermann eta beste, 2015: Brasilgo 84 heldu, gutxienez 9 urteko ikasketekin. Taldea txikia da; beraz, hartu gutxi gorabeherako erreferentzia gisa. Test bakoitzak bere arauak ditu, eta horregatik aldatzen dira emaitzak.",
+    },
+    diff: {
+      h2: "Zer alde dagoen aurreraren eta atzekoz aurreraren artean",
+      forward: ["Aurrera: gordetzea", "Zifrak ikusi dituzun ordenan gordetzen dituzu. Epe laburreko memoria da hori."],
+      backward: ["Atzekoz aurrera: gorde eta berrantolatzea", "Segida gogoan duzula iraultzen duzu. Laneko memoria da, buruz kalkulatzean erabiltzen duzun bera."],
+    },
+    longer: {
+      h2: "Nola gogoratu zifra gehiago",
+      items: [
+        "**Multzokatu.** 4 7 1 9 errazagoa da 47 eta 19 gisa.",
+        "**Bilatu zentzua.** Urte bat, etxe-zenbaki bat, prezio bat.",
+        "**Errepikatu erritmoan**, zeure artean, erantzuteko unera arte.",
+      ],
+      p: "Esperimentu ospetsu batean, ikasle bat 7 zifratik 79 zifrara iritsi zen 230 ordu baino gehiago entrenatu ondoren. Zifrak zentzuzko multzo bihurtzen ikasi zuen. Zenbakiekin aritzeko trebetasuna da hori, ez denerako memoria hobea.",
+    },
+    faq: [
+      ["Zein emaitza da ona?", "Zazpi zifra aurrera eta bost atzekoz aurrera taulako ikerketaren batez bestekoaren gainetik daude. Sei eta lau guztiz ohikoak dira."],
+      ["Jaisten al da zenbakien memoria adinarekin?", "Pixka bat. 20 eta 90 urte arteko 362 italiarrekin egindako ikerketan, adinekoen emaitzak apalagoak ziren. Goiko taulan taldeen arteko aldea txikia da."],
+      ["Zergatik da zailagoa atzekoz aurrera?", "Bi gauza batera egiten dituzu: zifrak gogoan gorde eta haien ordena aldatu."],
+      ["Memoria-arazoak antzematen al ditu testak?", "Ez. Zure burua ezagutzeko eta entrenatzeko da. Memoriak kezkatzen bazaitu, hitz egin medikuarekin."],
+    ],
+  },
+  swap: {
+    slug: "multitasking-testa",
+    name: "Multitasking testa",
+    blurb: "Neurtu zenbat milisegundo galtzen dituzun zeregina aldatzen duzun bakoitzean.",
+    title: "Multitasking testa: zenbat balio du zeregina aldatzeak",
+    description: "Doako multitasking testa: ikusi minutu batean zenbat denbora galtzen duzun zeregina aldatzean, eta zergatik dirudien soilik azkarra hainbat gauza batera egiteak.",
+    h1: "Multitasking testa: zenbat kostatzen zaizu zeregina aldatzea?",
+    lead: "Zeregin batetik bestera pasatzeak denbora eskatzen du, biak oso errazak izanda ere. **Minutu bateko test** honek zure aldaketa-kostua neurtzen du, milisegundotan.",
+    tool: {
+      intro: "Irudiaren gaineko ikurrak esaten dizu zeri begiratu: 🎨 kolorea da, ●■ forma. Ezkerreko botoia: urdina edo zirkulua. Eskuineko botoia: laranja edo karratua.",
+      start: "Hasi",
+      again: "Saiatu berriro",
+      repeat: "Zeregin bera",
+      switch: "Aldatu ondoren",
+      cost: "Zure aldaketa-kostua",
+      errors: "Akatsak",
+    },
+    takeaways: [
+      "**Aldaketa-kostua** zeregina aldatu ondorengo erantzunen eta zeregin bereko erantzunen arteko aldea da.",
+      "Ia denok dugu. Prestatzeak txikitu egiten du, baina ez du ezabatzen.",
+      "Multitasking deitzen duguna, gehienetan, batetik bestera azkar jauzi egitea da, eta jauzi bakoitzak bere prezioa du.",
+    ],
+    measures: {
+      h2: "Zer neurtzen duen multitasking testak",
+      p: "Bi arau daude: kolorearen arabera edo formaren arabera sailkatzea. Batzuetan araua errepikatu egiten da, eta besteetan abisatu gabe aldatzen da. Testak bi kasuetako abiadura alderatzen du.",
+      items: [
+        "**Zeregin bera:** araua buruan duzu jada, eta azkarrago erantzuten duzu.",
+        "**Aldatu ondoren:** arau zaharra utzi eta berria gogoratu behar da.",
+        "**Akatsek** ere garrantzia dute: aldatu eta berehala ugaritzen dira.",
+      ],
+    },
+    multi: {
+      h2: "Zergatik moteltzen zaituen multitaskingak",
+      p: "Psikologoek hamarkadak daramatzate hau aztertzen, hain zeregin errazekin. Aldatu eta berehalako erantzuna motelagoa da, eta ez hain zehatza. Aldaketa aldez aurretik jakinda eta prestatzeko denbora izanda ere, galeraren zati bat geratzen da.",
+      myth: "Pertsona batzuek benetan egin ditzakete bi gauza zail batera.",
+      fact: "Ibili eta hitz egin batera egin daiteke, ibiltzeak ia ez duelako arretarik eskatzen. Pentsatzea eskatzen duten bi zeregin, mezu bat idaztea eta bilera bat entzutea esaterako, txandaka egiten dira.",
+    },
+    media: {
+      h2: "Arretari kalte egiten al dio hainbat pantaila batera erabiltzeak?",
+      p: "2009an Stanfordeko ikertzaileek ikusi zuten sarritan hainbat hedabide batera erabiltzen dituztenek okerrago egiten zutela zeregin-aldaketako testa. Ondorengo ikerketak ez ziren hain argiak izan. 2017an argitaratutako datu guztien berrikuspen batek lotura ahula baino ez zuen aurkitu arreta galtzearekin. Beraz, goizegi da esateko pantailek arreta suntsitzen dutela.",
+    },
+    less: {
+      h2: "Gutxiago aldatu, gutxiago galdu",
+      steps: [
+        ["Elkartu antzeko zereginak", "Erantzun mezu guztiei batera, ez egunean hamar aldiz."],
+        ["Bukatu urrats txiki bat", "Gelditu leku argi batean, ez esaldi baten erdian."],
+        ["Utzi ohar bat zeuretzat", "Hurrengo urratsari buruzko lerro batek itzulera errazten du."],
+        ["Itzali jakinarazpenak", "Bakoitza zeregina aldatzeko gonbidapena da."],
+      ],
+    },
+    faq: [
+      ["Zein emaitza da ona?", "Zenbat eta txikiagoa izan bi denboren arteko aldea, orduan eta hobeto. Bertsio labur honek ez du arau finkorik; beraz, alderatu zure aurreko emaitzekin."],
+      ["Eta aldaketa-kostua negatiboa bada?", "Test labur batean kasualitatez gerta daiteke. Egin beste bi edo hiru aldiz."],
+      ["Zein da zeregina aldatzearen adibide bat?", "Txosten bat idazten ari zara, mezu bat iristen da, erantzun eta txostenera itzultzen zara. Bi aldaketa dira horiek."],
+      ["Entrenatu al daiteke multitaskinga?", "Test honetan bai: praktikarekin azkarrago erantzuten da. Froga gutxi dago hori lanera pasatzen denik; beraz, gutxiagotan aldatzeak gehiago laguntzen du."],
+    ],
+  },
+};

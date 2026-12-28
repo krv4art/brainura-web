@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const RM: Batch2 = {
+  read: {
+    slug: "quant-ditg-per-leger-100-paginas",
+    name: "Quant ditg dovri per leger 100 paginas",
+    blurb: "In calculatur per tes agen tempo ed ina tabella da 10 fin 500 paginas.",
+    title: "Quant ditg dovri per leger 100 paginas? Calculatur",
+    description: "La gronda part da la glieud legia 100 paginas en duas fin trais uras. Mesira ina pagina da tes cudesch e ve a savair il temp per 10 fin 500 paginas.",
+    h1: "Quant ditg dovri per leger 100 paginas?",
+    lead: "La gronda part da la glieud legia 100 paginas d'in roman en **duas fin trais uras**, pia ina u duas minutas per pagina. In cudesch da scola po duvrar tschintg uras u dapli. Mesira qua sut ina pagina da tes cudesch e ve a savair tes temp.",
+    calc: { pages: "Dumber da paginas", perPage: "Temp per pagina", measure: "Mesirar ina pagina", stop: "Fermar", total: "Temp necessari" },
+    takeaways: [
+      "In roman lev vegn legì cun **1–1,5 minutas per pagina**, perquai dovran 100 paginas var duas uras.",
+      "In text spezialisà u in cudesch da scola dovra duas fin trais giadas dapli temp.",
+      "Il pli exact è da mesirar cun l'agen cudesch: la scrittira ed il format midan il temp dapli ch'ins pensa.",
+    ],
+    table: {
+      h2: "Temp da lectura per 10, 50, 100, 300 e 500 paginas",
+      p: "Tschertga tes tempo en la lingia sura. Ina minuta per pagina è lectura svelta da prosa leva, duas minutas èn in tempo ruassaivel, e trais minutas èn normalas cun emprender.",
+      pages: "Paginas",
+      perPage: "Temp da lectura tenor il tempo per pagina",
+      note: "Mo il temp da lectura, senza pausas.",
+    },
+    own: {
+      h2: "Co chattar tes tempo da lectura",
+      steps: [
+        ["Avra il cudesch che ti legias gist", "Il format, la scrittira ed il tema influenzeschan il resultat il pli fitg."],
+        ["Mesira ina pagina entira", "Smatga sin il buttun dal calculatur, legia sco adina e smatga «Fermar». Paginas cun maletgs e fins da chapitels mez vidas na quintan betg."],
+        ["Repeta cun duas autras paginas", "Prenda la valur dal mez. Ina suletta pagina po per cas esser fitg simpla u fitg greva."],
+      ],
+      tip: "Legia per chapir, betg cunter l'ura. Sche ti na pos betg resumar la pagina en ina frasa, na quinta la mesiraziun betg.",
+    },
+    slow: {
+      h2: "Pertge che tschertas paginas dovran dapli temp",
+      items: [
+        "**Tema nunenconuschent.** Novs terms sforzan da sa fermar e da turnar enavos.",
+        "**Text spess.** Ina pagina cun scrittira pitschna po avair il dubel da pleds.",
+        "**Intent.** Per in examen leg'ins pli plaun che per plaschair, ed uschia duai quai esser.",
+        "**Interrupziuns.** Suenter mintga egliada sin il telefonin legias ti puspè in pèr lingias.",
+      ],
+    },
+    day: {
+      h2: "Pon ins leger 100 paginas en in di?",
+      p: "Gea, sche ti has duas fin trais uras libras. En parts vai pli tgunsch che tut en ina giada:",
+      items: [
+        "25 paginas la damaun, 25 da mezdi e 50 la saira;",
+        "cun 100 paginas a di è in roman da 300 paginas finì en trais dis;",
+        "era mo 20 minutas a di dattan 10–15 paginas, quai vul dir in cudesch da 300 paginas en trais fin quatter emnas.",
+      ],
+    },
+    faq: [
+      ["Pon ins leger 100 paginas en in'ura?", "Quai èn 36 secundas per pagina, quasi il dubel dal tempo usità. In text simpel ed enconuschent pon ins survolar uschia, ma la chapientscha sa sbassa. Quai mussan ils studis davart la lectura svelta."],
+      ["Quant ditg dovri per 300 paginas?", "Tschintg uras, sche ina pagina dovra ina minuta, e diesch uras, sch'ella dovra duas. Quinta per in roman normal cun sis fin otg uras."],
+      ["Quantas paginas pon ins leger en 30 minutas?", "Normalmain 15–30 paginas d'in roman u var 10 paginas d'in cudesch da scola."],
+      ["Èn 100 paginas a di bler?", "Quai è in tempo pretensius: mintga di duas fin trais uras lectura. Sco disa èn 10–20 paginas a di bler pli simplas da mantegnair."],
+    ],
+  },
+  react: {
+    slug: "temp-da-reacziun-tenor-vegliadetgna",
+    name: "Temp da reacziun tenor vegliadetgna",
+    blurb: "Il temp da reacziun mesaun da 18 fin 65 onns en ina tabella, cun in test per cumparegliar.",
+    title: "Temp da reacziun mesaun tenor vegliadetgna: tabella",
+    description: "Temp da reacziun mesaun tenor vegliadetgna: 218 ms cun 18–24 onns e 239 ms cun 59–65 onns. Tabella, test online e pertge ch'il resultat è a chasa pli aut.",
+    h1: "Temp da reacziun mesaun tenor vegliadetgna",
+    lead: "En in studi cun 1469 persunas era il temp da reacziun mesaun **218 ms cun 18–24 onns e 239 ms cun 59–65 onns**. Quai è mo ina mesa millisecunda per onn. Fa il test e tschertga tia vegliadetgna en la tabella.",
+    takeaways: [
+      "Tranter la gruppa la pli giuvna e la pli veglia datti mo **21 ms**, bler damain che quai che blers spetgan.",
+      "Tests online mussan cifras pli grondas ch'in labor, perquai ch'il visur, la mieur ed il navigatur agiunteschan lur retard.",
+      "Duas persunas da la medema vegliadetgna sa differenzieschan savens dapli che duas gruppas vischinas.",
+    ],
+    table: {
+      h2: "Tabella: temp da reacziun tenor vegliadetgna",
+      p: "L'incumbensa era simpla: smatgar in buttun uschespert che la mira cumpara sin il visur. En la tabella èn las mesauns da las gruppas.",
+      age: "Vegliadetgna",
+      time: "Temp da reacziun mesaun",
+      note: "Woods ed auters, 2015: 1469 persunas, apparats da labor. Entaifer ina gruppa èn 20–28 ms dapli u damain normals.",
+    },
+    why: {
+      h2: "Pertge che tes resultat online è pli aut",
+      p: "En in labor vegn il retard dals apparats mesirà e tegnì uschè pitschen sco pussaivel. A chasa dissegna il visur il maletg in zic pli tard, e la mieur u il visur tactil n'annunzia betg immediat che ti has smatgà. Perquai èn 250–350 ms en il navigatur in resultat normal e betg in mal segn.",
+      tip: "Cumpareglia cun tes agens resultats sin il medem apparat, betg cun la tabella fin sin la millisecunda.",
+    },
+    slows: {
+      h2: "Tge che vegn propi pli plaun cun la vegliadetgna",
+      p: "Las persunas che han fatg il studi han dividì la reacziun en duas parts: percepir il signal e mover il det. Il resultat è stà surprendent.",
+      items: [
+        "**Percepir il signal** ha durà var 131 ms e n'è betg sa midà cun la vegliadetgna.",
+        "**Il moviment sez** è daventà pli plaun, e la gronda part da la differenza vegn da qua.",
+        "**La tscherna** tranter pliras respostas vegn pli plauna durant l'entira vita da creschì; la reacziun simpla resta percunter quasi tuttina fin var 50 onns. Quai ha mussà ina retschertga cun 7130 creschids en il Reginavel Unì.",
+      ],
+    },
+    fair: {
+      h2: "Co mesirar endretg il temp da reacziun",
+      steps: [
+        ["Dovra adina il medem apparat", "Telefonin e computer dattan a la medema persuna differentas cifras."],
+        ["Fa l'emprim in'emprova", "Na quinta betg l'emprima giada."],
+        ["Guarda sin la media", "In smatg cun fortuna na di betg bler. Repeta il test en differents dis."],
+      ],
+    },
+    faq: [
+      ["Èn 250 ms in nausch resultat?", "Na. Per in test online è quai in bun resultat: ina part dal temp tutga al visur ed a la mieur."],
+      ["En tge vegliadetgna è la reacziun la pli svelta?", "En quest studi era la gruppa la pli giuvna, 18–24 onns, la pli svelta: 218 ms. La proxima gruppa era mo 3 ms pli plauna."],
+      ["Quant grond è il temp da reacziun cun 70 onns?", "La tabella finescha cun 65 onns, perquai na numnain nus betg ina cifra exacta. Autras retschertgas mussan che la reacziun vegn pli plauna en moda pli cleara suenter 50 e che las differenzas tranter las persunas creschan."],
+      ["Pon ins meglierar il temp da reacziun?", "Ti vegns pli svelt en il test che ti trenescas. Er in bun sien e paucas interrupziuns gidan. I n'è betg cumprovà che quest trenament acceleria tut il rest."],
+    ],
+  },
+  digit: {
+    slug: "test-da-memoria-per-cifras",
+    name: "Test da memoria per cifras",
+    blurb: "Quantas cifras pos ti tegnair endament enavant ed enavos?",
+    title: "Test da memoria per cifras: enavant ed enavos",
+    description: "Test da memoria per cifras gratuit (digit span): repeta las cifras enavant ed enavos. Guarda la media tenor vegliadetgna e tge resultat ch'è bun.",
+    h1: "Test da memoria per cifras: enavant ed enavos",
+    lead: "Las cifras cumparan ina suenter l'autra, ti repetas la retscha, ed ella vegn mintga giada pli lunga. La gronda part dals creschids tegna endament **5–7 cifras enavant** e **3–5 enavos**. Tscherna il modus e ve a savair quant che tia memoria tegna.",
+    takeaways: [
+      "**Enavant** mussa quant che ti pos tegnair per in pèr secundas.",
+      "**Enavos** è per ordinari ina u duas cifras pli curt, perquai ch'ins sto era volver la retscha.",
+      "Sien, canera e las reglas dal test midan il resultat. Giuditgescha pir suenter in pèr emprovas.",
+    ],
+    how: {
+      h2: "Co far il test da cifras",
+      steps: [
+        ["Tscherna l'urden", "Cumenza cun enavant, quai è pli simpel."],
+        ["Guarda l'emprim, tippa suenter", "Na noda nagut e na di betg las cifras dad aut."],
+        ["Cuntinuescha fin a dus sbagls in suenter l'auter", "La pli lunga retscha repetida senza sbagl è tes resultat."],
+      ],
+    },
+    norm: {
+      h2: "Quantas cifras ch'ins tegna endament en media, tenor vegliadetgna",
+      p: "La tabella mussa la pli lunga retscha ch'ils creschids d'in studi han repetì en media.",
+      age: "Vegliadetgna",
+      forward: "Enavant",
+      backward: "Enavos",
+      note: "Zimmermann ed auters, 2015: 84 creschids en Brasilia cun almain 9 onns scola. La gruppa è pitschna, prenda perquai las cifras sco orientaziun. Mintga test ha sias atgnas reglas, perquai variescan ils resultats.",
+    },
+    diff: {
+      h2: "La differenza tranter enavant ed enavos",
+      forward: ["Enavant: tegnair", "Ti tegnas las cifras en l'urden che ti has vis. Quai è la memoria a curta vista."],
+      backward: ["Enavos: tegnair e reurdinar", "Ti tegnas la retscha endament e la volvas a medem temp. Quai è la memoria da lavur, la medema che ti dovras per quintar a chau."],
+    },
+    longer: {
+      h2: "Co tegnair endament dapli cifras",
+      items: [
+        "**Fa gruppas.** 4 7 1 9 è pli simpel sco 47 e 19.",
+        "**Tschertga in senn.** In onn, in numer da chasa, in pretsch.",
+        "**Repeta cun ritmus**, en chau, fin a la resposta.",
+      ],
+      p: "En in experiment enconuschent è in student arrivà da 7 cifras a 79 cifras suenter dapli che 230 uras trenament. El aveva emprendì da midar cifras en gruppas cun in senn. Quai è ina abilitad cun cifras e betg ina meglra memoria per tut.",
+    },
+    faq: [
+      ["Tge resultat è bun?", "Set cifras enavant e tschintg enavos èn sur la media dal studi en la tabella. Sis e quatter èn dal tuttafatg normalas."],
+      ["Sa sbassa la memoria per cifras cun la vegliadetgna?", "In pau. En in studi cun 362 persunas da l'Italia tranter 20 e 90 onns eran ils resultats da las pli veglias pli bass. En la tabella sura è la differenza tranter las gruppas pitschna."],
+      ["Pertge è enavos pli grev?", "Ti fas duas chaussas a medem temp: ti tegnas las cifras endament e midas lur urden."],
+      ["Mussa il test problems da memoria?", "Na. El è per enconuscher sasez e per trenar. Sche tia memoria ta fa quitads, discurra cun ina media u in medi."],
+    ],
+  },
+  swap: {
+    slug: "test-da-multitasking",
+    name: "Test da multitasking",
+    blurb: "Mesira quantas millisecundas che ti perdas mintga giada che ti midas l'incumbensa.",
+    title: "Test da multitasking: tge custa midar l'incumbensa?",
+    description: "Test da multitasking gratuit: guarda en ina minuta quant temp che ti perdas cun midar l'incumbensa e pertge che far pliras chaussas ensemen para mo svelt.",
+    h1: "Test da multitasking: quant ta custa il midar d'ina incumbensa?",
+    lead: "Midar d'ina incumbensa a l'autra dovra temp, er sche omaduas èn fitg simplas. Quest **test d'ina minuta** mesira tes custs da midada en millisecundas.",
+    tool: {
+      intro: "Il segn sur la figura di sin tge che ti duais guardar: 🎨 è la colur, ●■ la furma. Buttun sanester: blau u rudi. Buttun dretg: oransch u quadrat.",
+      start: "Cumenzar",
+      again: "Anc ina giada",
+      repeat: "Medema incumbensa",
+      switch: "Suenter la midada",
+      cost: "Tes custs da midada",
+      errors: "Sbagls",
+    },
+    takeaways: [
+      "**Ils custs da midada** èn la differenza tranter las respostas suenter ina midada e las respostas cun la medema incumbensa.",
+      "Quasi tuts als han. Sa preparar als reducescha, ma n'als fa betg svanir.",
+      "Quai che nus numnain multitasking è per gronda part in siglir svelt d'ina chaussa a l'autra, e mintga sigl ha ses pretsch.",
+    ],
+    measures: {
+      h2: "Tge ch'il test da multitasking mesira",
+      p: "I dat duas reglas: zavrar tenor colur u tenor furma. Mintgatant sa repeta la regla, mintgatant mida ella senza avertiment. Il test cumpareglia tia sveltezza en quests dus cas.",
+      items: [
+        "**Medema incumbensa:** la regla è gia en tes chau e ti respundas pli svelt.",
+        "**Suenter la midada:** ti stos laschar ir la veglia regla e ta regurdar da la nova.",
+        "**Ils sbagls** èn er impurtants: gist suenter ina midada datti dapli.",
+      ],
+    },
+    multi: {
+      h2: "Pertge ch'il multitasking ta fa pli plaun",
+      p: "La psicologia perscrutescha quai dapi decennis cun incumbensas tuttina simplas. La resposta gist suenter ina midada è pli plauna e main precisa. Er sche ti sas ordavant da la midada ed has temp per ta preparar, resta ina part da la perdita.",
+      myth: "Tschertas persunas pon propi far duas chaussas grevas a medem temp.",
+      fact: "Ir e discurrer va ensemen, perquai che l'ir na dovra quasi nagina attenziun. Duas incumbensas che pretendan da pensar, sco scriver in e-mail e tadlar ina sesida, vegnan fatgas alternativamain.",
+    },
+    media: {
+      h2: "Fan plirs visurs a medem temp donn a l'attenziun?",
+      p: "L'onn 2009 han persunas da perscrutaziun a Stanford observà che quels che dovran savens pliras medias a medem temp fan pli mal il test da midar l'incumbensa. Studis posteriurs n'èn betg stads uschè clers. Ina survista da tut las datas publitgadas da l'onn 2017 ha chattà mo ina flaivla relaziun cun la distracziun. I è pia anc memia baud per dir ch'ils visurs destrueschian l'attenziun.",
+    },
+    less: {
+      h2: "Midar pli darar, perder damain",
+      steps: [
+        ["Metta ensemen incumbensas sumegliantas", "Respunda a tut ils messadis en ina giada e betg diesch giadas a di."],
+        ["Finescha in pitschen pass", "Ta ferma en in lieu cler e betg amez ina frasa."],
+        ["Lascha ina notizia per tai", "Ina lingia davart il proxim pass facilitescha il return."],
+        ["Deactivescha las communicaziuns", "Mintgina è in invit da midar l'incumbensa."],
+      ],
+    },
+    faq: [
+      ["Tge resultat è bun?", "Pli pitschna che la differenza tranter ils dus temps è, e meglier. Per questa versiun curta na datti nagina norma fixa, cumpareglia perquai cun tes resultats precedents."],
+      ["E sch'ils custs da midada èn negativs?", "En in test curt po quai capitar per cas. Fa il anc duas u trais giadas."],
+      ["Tge è in exempel per midar l'incumbensa?", "Ti scrivas in rapport, i arriva in messadi, ti respundas e turnas al rapport. Quai èn duas midadas."],
+      ["Pon ins trenar il multitasking?", "En quest test gea: cun pratica respundan ins pli svelt. I dat paucas cumprovas che quai gida en la lavur da mintgadi, perquai gida midar pli darar dapli."],
+    ],
+  },
+};

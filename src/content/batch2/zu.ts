@@ -1,0 +1,215 @@
+import type { Batch2 } from "./types";
+
+export const ZU: Batch2 = {
+  read: {
+    slug: "kuthatha-isikhathi-esingakanani-ukufunda-amakhasi-100",
+    name: "Kuthatha isikhathi esingakanani ukufunda amakhasi angu-100",
+    blurb: "Isibali sejubane lakho nethebula kusukela emakhasini angu-10 kuya kwangu-500.",
+    title: "Kuthatha isikhathi esingakanani ukufunda amakhasi angu-100?",
+    description: "Abantu abaningi bafunda amakhasi angu-100 ngamahora amabili kuya kwamathathu. Kala ikhasi elilodwa lencwadi yakho, wazi isikhathi samakhasi angu-10 kuya ku-500.",
+    h1: "Kuthatha isikhathi esingakanani ukufunda amakhasi angu-100?",
+    lead: "Abantu abaningi bafunda amakhasi enoveli angu-100 **ngamahora amabili kuya kwamathathu**, okungukuthi umzuzu owodwa noma emibili ekhasini ngalinye. Incwadi yesikole ingathatha amahora amahlanu noma ngaphezulu. Kala ikhasi elilodwa lencwadi yakho ngezansi, wazi isikhathi sakho.",
+    calc: { pages: "Inani lamakhasi", perPage: "Isikhathi ekhasini", measure: "Kala ikhasi elilodwa", stop: "Misa", total: "Isikhathi osidingayo" },
+    takeaways: [
+      "Inoveli elula ifundwa ngejubane lika-**1–1.5 weminithi ekhasini**, ngakho amakhasi angu-100 athatha cishe amahora amabili.",
+      "Umbhalo wobuchwepheshe noma incwadi yesikole idinga isikhathi esiphindwe kabili noma kathathu.",
+      "Indlela enembe kakhulu ukukala ngencwadi yakho: usayizi wezinhlamvu nowekhasi ushintsha isikhathi ukwedlula lokho okucabangayo.",
+    ],
+    table: {
+      h2: "Isikhathi sokufunda amakhasi angu-10, 50, 100, 300 no-500",
+      p: "Thola ijubane lakho emgqeni ophezulu. Umzuzu owodwa ekhasini ukufunda ngokushesha indaba elula, emibili ijubane elizolile, kanti emithathu ijwayelekile uma ufundela isikole.",
+      pages: "Amakhasi",
+      perPage: "Isikhathi sokufunda ngokwejubane lekhasi",
+      note: "Isikhathi sokufunda kuphela, ngaphandle kwamakhefu.",
+    },
+    own: {
+      h2: "Ungalazi kanjani ijubane lakho lokufunda",
+      steps: [
+        ["Vula incwadi oyifundayo manje", "Usayizi wekhasi, izinhlamvu nesihloko yikho okushintsha umphumela kakhulu."],
+        ["Kala ikhasi elilodwa eligcwele", "Cindezela inkinobho yesibali, funda njengenjwayelo, bese ucindezela «Misa». Amakhasi anezithombe nokuphela kwezahluko okungenalutho kancane akubalwa."],
+        ["Phinda ngamanye amakhasi amabili", "Thatha inani eliphakathi. Ikhasi elilodwa lingaba lula kakhulu noma libe nzima kakhulu ngengozi."],
+      ],
+      tip: "Funda ukuze uqonde, hhayi ukuncintisana newashi. Uma ungakwazi ukusho ikhasi ngomusho owodwa, isikhathi leso asibalwa.",
+    },
+    slow: {
+      h2: "Kungani amanye amakhasi ethatha isikhathi eside",
+      items: [
+        "**Isihloko ongasazi.** Amagama amasha akwenza ume ubuyele emuva.",
+        "**Umbhalo ominyene.** Ikhasi elinezinhlamvu ezincane lingaba namagama aphindwe kabili.",
+        "**Inhloso.** Ukufundela isivivinyo kuhamba kancane kunokufundela ukuzijabulisa, futhi kufanele kube njalo.",
+        "**Iziphazamiso.** Ngemva kokubheka ifoni uphinda ufunde imigqa embalwa.",
+      ],
+    },
+    day: {
+      h2: "Ungawafunda amakhasi angu-100 ngosuku?",
+      p: "Yebo, uma unamahora amabili noma amathathu akhululekile. Kulula ngezingxenye kunakanye:",
+      items: [
+        "amakhasi angu-25 ekuseni, angu-25 emini nangu-50 kusihlwa;",
+        "ngamakhasi angu-100 ngosuku, inoveli enamakhasi angu-300 iphela ngezinsuku ezintathu;",
+        "ngisho nemizuzu engu-20 ngosuku inika amakhasi angu-10–15, okungukuthi incwadi enamakhasi angu-300 ngamasonto amathathu noma amane.",
+      ],
+    },
+    faq: [
+      ["Ungawafunda amakhasi angu-100 ngehora?", "Lokho kungamasekhondi angu-36 ekhasini, cishe ijubane eliphindwe kabili kunelijwayelekile. Umbhalo olula owaziyo ungawubheka ngokushesha kanjalo, kodwa ukuqonda kuyehla. Yilokho okuboniswa ucwaningo lokufunda ngokushesha."],
+      ["Kuthatha isikhathi esingakanani ukufunda amakhasi angu-300?", "Amahora amahlanu uma ikhasi lithatha umzuzu owodwa, namahora ayishumi uma lithatha emibili. Enoveleni ejwayelekile bala amahora ayisithupha kuya kwayisishiyagalombili."],
+      ["Mangaki amakhasi ongawafunda ngemizuzu engu-30?", "Ngokuvamile amakhasi enoveli angu-15–30 noma cishe amakhasi angu-10 encwadi yesikole."],
+      ["Ingabe amakhasi angu-100 ngosuku maningi?", "Lijubane elinzima: amahora amabili noma amathathu okufunda nsuku zonke. Njengomkhuba, amakhasi angu-10–20 ngosuku kulula kakhulu ukuwagcina."],
+    ],
+  },
+  react: {
+    slug: "isikhathi-sokusabela-ngobudala",
+    name: "Isikhathi sokusabela ngobudala",
+    blurb: "Isikhathi sokusabela esimaphakathi kusukela eminyakeni engu-18 kuya ku-65 ethebuleni elilodwa, nohlolo lokuqhathanisa.",
+    title: "Isikhathi sokusabela esimaphakathi ngobudala: ithebula",
+    description: "Isikhathi sokusabela esimaphakathi ngobudala: 218 ms eminyakeni engu-18–24 no-239 ms kwengu-59–65. Ithebula, uhlolo lwe-inthanethi nokuthi kungani ekhaya siphakama.",
+    h1: "Isikhathi sokusabela esimaphakathi ngobudala",
+    lead: "Ocwaningweni lwabantu abangu-1469 isikhathi sokusabela esimaphakathi sasingu-**218 ms eminyakeni engu-18–24 no-239 ms eminyakeni engu-59–65**. Lokho kuyingxenye yemillisecond ngonyaka kuphela. Yenza uhlolo bese uthola ubudala bakho ethebuleni.",
+    takeaways: [
+      "Phakathi kweqembu elincane kakhulu nelidala kakhulu kunomehluko ongu-**21 ms** kuphela, omncane kakhulu kunalokho abantu abakulindele.",
+      "Uhlolo lwe-inthanethi lunika izinombolo ezinkulu kunelabhorethri, ngoba isikrini, igundane nesiphequluli kwengeza ukubambezeleka kwakho.",
+      "Abantu ababili abalingana ngobudala bavame ukwehluka ukwedlula amaqembu amabili obudala alandelanayo.",
+    ],
+    table: {
+      h2: "Ithebula: isikhathi sokusabela ngobudala",
+      p: "Umsebenzi wawulula: ukucindezela inkinobho lapho nje kuvela uphawu esikrinini. Ithebula libonisa isilinganiso seqembu ngalinye.",
+      age: "Ubudala",
+      time: "Isikhathi sokusabela esimaphakathi",
+      note: "Woods nabanye, 2015: abantu abangu-1469, imishini yelabhorethri. Eqenjini elilodwa kuvamile ukuba ngaphezulu noma ngaphansi ngo-20–28 ms.",
+    },
+    why: {
+      h2: "Kungani umphumela wakho we-inthanethi uphakeme",
+      p: "Elabhorethri ukubambezeleka kwemishini kuyakalwa kugcinwe kukuncane. Ekhaya isikrini sibonisa isithombe sekwephuze kancane, futhi igundane noma isikrini esithintwayo akwazisi ngokushesha ukuthi ucindezele. Ngakho u-250–350 ms esipheqululini ngumphumela ojwayelekile, awulona uphawu olubi.",
+      tip: "Ziqhathanise nemiphumela yakho yangaphambilini kudivayisi efanayo, hhayi nethebula kuze kufike kuma-millisecond.",
+    },
+    slows: {
+      h2: "Yini ngempela ehamba kancane njengoba ukhula",
+      p: "Abacwaningi bahlukanise ukusabela izingxenye ezimbili: ukubona uphawu nokunyakazisa umunwe. Umphumela wabamangaza.",
+      items: [
+        "**Ukubona uphawu** kwathatha cishe u-131 ms, futhi akushintshanga ngobudala.",
+        "**Ukunyakaza uqobo** kwahamba kancane, futhi umehluko omningi uvela lapha.",
+        "**Ukukhetha** phakathi kwezimpendulo eziningana kuya ngokuya kuhamba kancane empilweni yonke yobudala, kanti ukusabela okulula kuhlala cishe kufana kuze kube yiminyaka engaba ngu-50. Lokhu kwaboniswa inhlolovo yabantu abadala abangu-7130 e-United Kingdom.",
+      ],
+    },
+    fair: {
+      h2: "Ungasikala kanjani kahle isikhathi sokusabela",
+      steps: [
+        ["Sebenzisa idivayisi efanayo njalo", "Ifoni nekhompyutha kunika umuntu oyedwa izinombolo ezihlukile."],
+        ["Zilolonge kuqala", "Ungawubali umzamo wokuqala."],
+        ["Bheka isilinganiso", "Ukucindezela okukodwa kwenhlanhla akusho lutho olutheni. Phinda uhlolo ngezinsuku ezihlukene."],
+      ],
+    },
+    faq: [
+      ["Ingabe u-250 ms ngumphumela omubi?", "Cha. Ohlolweni lwe-inthanethi ngumphumela omuhle: ingxenye yesikhathi ngeyesikrini negundane."],
+      ["Kukubuphi ubudala lapho ukusabela kushesha khona kakhulu?", "Kulolu cwaningo iqembu elincane kakhulu, iminyaka engu-18–24, yilona elasheshayo: 218 ms. Iqembu elilandelayo lasalela ngo-3 ms kuphela."],
+      ["Siyini isikhathi sokusabela eminyakeni engu-70?", "Ithebula liphela eminyakeni engu-65, ngakho asikunikezi inombolo eqondile. Olunye ucwaningo lubonisa ukuthi ngemva kuka-50 ukusabela kuhamba kancane ngokugqamile futhi umehluko phakathi kwabantu uyakhula."],
+      ["Ungasithuthukisa isikhathi sokusabela?", "Uzoshesha ohlolweni ozilolonga ngalo. Ukulala kahle neziphazamiso ezimbalwa nakho kuyasiza. Akukho bufakazi bokuthi lokhu kuzilolonga kusheshisa konke okunye."],
+    ],
+  },
+  digit: {
+    slug: "uhlolo-lokukhumbula-izinombolo",
+    name: "Uhlolo lokukhumbula izinombolo",
+    blurb: "Zingaki izinombolo ongazikhumbula uya phambili nangokuhlehla?",
+    title: "Uhlolo lokukhumbula izinombolo: phambili nangokuhlehla",
+    description: "Uhlolo lwamahhala lokukhumbula izinombolo (digit span): phinda izinombolo uya phambili nangokuhlehla. Bona isilinganiso ngobudala nomphumela omuhle.",
+    h1: "Uhlolo lokukhumbula izinombolo: phambili nangokuhlehla",
+    lead: "Izinombolo zivela ngayinye, uphinda uchungechunge, futhi luba lude isikhathi ngasinye. Abantu abadala abaningi bakhumbula izinombolo **ezingu-5–7 baya phambili** nezingu-**3–5 ngokuhlehla**. Khetha indlela, wazi ukuthi inkumbulo yakho iphatha okungakanani.",
+    takeaways: [
+      "**Phambili** kubonisa ukuthi ungabamba okungakanani imizuzwana embalwa.",
+      "**Ngokuhlehla** kuvame ukuba mfushane ngenombolo eyodwa noma ezimbili, ngoba kumelwe uphinde uphendule uchungechunge.",
+      "Ukulala, umsindo nemithetho yohlolo kushintsha umphumela. Yahlulela ngemva kwemizamo embalwa.",
+    ],
+    how: {
+      h2: "Lwenziwa kanjani uhlolo lwezinombolo",
+      steps: [
+        ["Khetha ukulandelana", "Qala ngokuya phambili, kulula."],
+        ["Bheka kuqala, bese uyathayipha", "Ungabhali lutho phansi futhi ungazisho izinombolo kakhulu."],
+        ["Qhubeka kuze kube amaphutha amabili alandelanayo", "Uchungechunge olude kunazo zonke oluphinde ngaphandle kwephutha ngumphumela wakho."],
+      ],
+    },
+    norm: {
+      h2: "Zingaki izinombolo umuntu azikhumbulayo ngokwesilinganiso, ngobudala",
+      p: "Ithebula libonisa uchungechunge olude kunazo zonke abantu abadala ocwaningweni olulodwa abaluphinde ngokwesilinganiso.",
+      age: "Ubudala",
+      forward: "Phambili",
+      backward: "Ngokuhlehla",
+      note: "Zimmermann nabanye, 2015: abantu abadala abangu-84 eBrazil, okungenani iminyaka engu-9 yesikole. Iqembu lincane, ngakho lithathe njengomhlahlandlela nje. Uhlolo ngalunye lunemithetho yalo, yingakho imiphumela ihluka.",
+    },
+    diff: {
+      h2: "Uyini umehluko phakathi kokuya phambili nokuhlehla",
+      forward: ["Phambili: ukubamba", "Ugcina izinombolo ngendlela ozibone ngayo. Lena yinkumbulo yesikhathi esifushane."],
+      backward: ["Ngokuhlehla: ukubamba nokuhlela kabusha", "Ukhumbula uchungechunge futhi uluphendula ngesikhathi esisodwa. Lena yinkumbulo yokusebenza, yona oyisebenzisa uma ubala ngekhanda."],
+    },
+    longer: {
+      h2: "Ungazikhumbula kanjani izinombolo eziningi",
+      items: [
+        "**Yenza amaqembu.** U-4 7 1 9 ulula njengo-47 no-19.",
+        "**Thola incazelo.** Unyaka, inombolo yendlu, intengo.",
+        "**Phinda ngesigqi**, enhliziyweni, kuze kufike isikhathi sokuphendula.",
+      ],
+      p: "Ekuhlolweni okudumile umfundi wasuka ezinombolweni ezingu-7 wafika kwezingu-79 ngemva kwamahora angaphezu kuka-230 ezilolonga. Wafunda ukuguqula izinombolo zibe amaqembu anencazelo. Leli yikhono lezinombolo, akuyona inkumbulo engcono yakho konke.",
+    },
+    faq: [
+      ["Yimuphi umphumela omuhle?", "Izinombolo eziyisikhombisa phambili nezinhlanu ngokuhlehla zingaphezu kwesilinganiso socwaningo olusethebuleni. Isithupha nane kujwayeleke ngokuphelele."],
+      ["Ingabe inkumbulo yezinombolo iyehla ngobudala?", "Kancane. Ocwaningweni lwamaNtaliyane angu-362 aneminyaka engu-20 kuya ku-90 abantu abadala banemiphumela ephansi. Ethebuleni elingenhla umehluko phakathi kwamaqembu mncane."],
+      ["Kungani kunzima ukuhlehla?", "Wenza izinto ezimbili ngesikhathi esisodwa: ubamba izinombolo futhi ushintsha ukulandelana kwazo."],
+      ["Ingabe uhlolo luveza izinkinga zenkumbulo?", "Cha. Olokuzazi nokuzilolonga. Uma inkumbulo yakho ikukhathaza, khuluma nodokotela."],
+    ],
+  },
+  swap: {
+    slug: "uhlolo-lwe-multitasking",
+    name: "Uhlolo lwe-multitasking",
+    blurb: "Kala ukuthi ulahlekelwa ama-millisecond amangaki njalo uma ushintsha umsebenzi.",
+    title: "Uhlolo lwe-multitasking: kubiza malini ukushintsha?",
+    description: "Uhlolo lwamahhala lwe-multitasking: bona ngomzuzu owodwa ukuthi ulahlekelwa isikhathi esingakanani uma ushintsha umsebenzi, nokuthi kungani kubonakala kushesha kuphela.",
+    h1: "Uhlolo lwe-multitasking: kukubiza kangakanani ukushintsha umsebenzi?",
+    lead: "Ukusuka komunye umsebenzi uye komunye kuthatha isikhathi, noma ngabe yomibili ilula kakhulu. Lolu **hlolo lomzuzu owodwa** lukala izindleko zakho zokushintsha ngama-millisecond.",
+    tool: {
+      intro: "Uphawu olungaphezu komumo lukutshela ukuthi ubheke ini: 🎨 umbala, ●■ umumo. Inkinobho yesokunxele: okuluhlaza okwesibhakabhaka noma indilinga. Inkinobho yesokudla: okuwolintshi noma isikwele.",
+      start: "Qala",
+      again: "Zama futhi",
+      repeat: "Umsebenzi ofanayo",
+      switch: "Ngemva kokushintsha",
+      cost: "Izindleko zakho zokushintsha",
+      errors: "Amaphutha",
+    },
+    takeaways: [
+      "**Izindleko zokushintsha** ngumehluko phakathi kwezimpendulo ngemva kokushintsha nezimpendulo zomsebenzi ofanayo.",
+      "Cishe wonke umuntu unazo. Ukulungiselela kuyazinciphisa, kodwa akuzisusi.",
+      "Lokho esikubiza nge-multitasking kuvame ukuba ukugxuma ngokushesha usuka kokunye uye kokunye, futhi ukugxuma ngakunye kunentengo.",
+    ],
+    measures: {
+      h2: "Lukala ini uhlolo lwe-multitasking",
+      p: "Kunemithetho emibili: ukuhlukanisa ngombala noma ngomumo. Kwesinye isikhathi umthetho uyaphindeka, kwesinye uyashintsha ngaphandle kwesexwayiso. Uhlolo luqhathanisa ijubane lakho kulezi zimo ezimbili.",
+      items: [
+        "**Umsebenzi ofanayo:** umthetho usukhona ekhanda, uphendula ngokushesha.",
+        "**Ngemva kokushintsha:** kumelwe uyeke umthetho omdala ukhumbule omusha.",
+        "**Amaphutha** nawo abalulekile: ayanda ngemva nje kokushintsha.",
+      ],
+    },
+    multi: {
+      h2: "Kungani i-multitasking ikwenza uhambe kancane",
+      p: "Izazi zokusebenza kwengqondo sezicwaninge lokhu amashumi eminyaka ngemisebenzi elula kanje. Impendulo engemva nje kokushintsha ihamba kancane futhi ayinembi kangako. Noma wazi kusengaphambili futhi unesikhathi sokulungiselela, ingxenye yokulahlekelwa isala.",
+      myth: "Abanye abantu bangenza ngempela izinto ezimbili ezinzima ngesikhathi esisodwa.",
+      fact: "Ungahamba ukhuluma, ngoba ukuhamba cishe akudingi kunaka. Imisebenzi emibili edinga ukucabanga, njengokubhala i-imeyili nokulalela umhlangano, yenziwa ngokushintshana.",
+    },
+    media: {
+      h2: "Ingabe izikrini eziningi ngesikhathi esisodwa zilimaza ukunaka?",
+      p: "Ngo-2009 abacwaningi baseStanford bathola ukuthi abantu abavame ukusebenzisa imidiya eminingi ngesikhathi esisodwa benza kabi ohlolweni lokushintsha umsebenzi. Ucwaningo olulandelayo lwalungacacile kangako. Ukubuyekezwa kwango-2017 kwayo yonke idatha eshicilelwe kwathola ukuxhumana okubuthakathaka kuphela nokuphazamiseka. Ngakho kusesekuseni ukuthi izikrini zibhubhisa ukunaka.",
+    },
+    less: {
+      h2: "Shintsha kancane, ulahlekelwe kancane",
+      steps: [
+        ["Hlanganisa imisebenzi efanayo", "Phendula yonke imilayezo kanyekanye, hhayi izikhathi eziyishumi ngosuku."],
+        ["Qeda isinyathelo esincane", "Yima endaweni ecacile, hhayi phakathi nomusho."],
+        ["Zishiyele inothi", "Umugqa owodwa ngesinyathelo esilandelayo wenza ukubuya kube lula."],
+        ["Vala izaziso", "Isaziso ngasinye siyisimemo sokushintsha umsebenzi."],
+      ],
+    },
+    faq: [
+      ["Yimuphi umphumela omuhle?", "Uma umehluko phakathi kwezikhathi ezimbili umncane, kungcono. Lolu hlolo olufushane alunasilinganiso esimisiwe, ngakho qhathanisa nemiphumela yakho yangaphambilini."],
+      ["Kuthiwani uma izindleko zokushintsha zingaphansi kukaziro?", "Ohlolweni olufushane kungenzeka ngengozi. Phinda kabili noma kathathu."],
+      ["Yisiphi isibonelo sokushintsha umsebenzi?", "Ubhala umbiko, kufika umlayezo, uyaphendula bese ubuyela embikweni. Lokho ukushintsha kabili."],
+      ["Ungazilolonga kwi-multitasking?", "Kulolu hlolo yebo: ngokuzilolonga uphendula ngokushesha. Bumbalwa ubufakazi bokuthi lokhu kusiza emsebenzini wansuku zonke, ngakho ukushintsha kancane kusiza kakhulu."],
+    ],
+  },
+};
