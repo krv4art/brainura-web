@@ -82,6 +82,7 @@ import { EU } from "./eu";
 import { GL } from "./gl";
 import { MK } from "./mk";
 import { MN } from "./mn";
+import { SI } from "./si";
 
 /** Инструменты в браузере — у каждого свой словарь строк по языкам. */
 export type ToolKey = "memory-test" | "reading-speed-test" | "reaction-time-test" | "schulte-table" | "stroop-test";
@@ -187,5 +188,6 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   gl: GL,
   mk: MK,
   mn: MN,
+  si: SI,
   qa: QA,
 };

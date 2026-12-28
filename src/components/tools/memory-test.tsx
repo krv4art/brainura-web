@@ -2640,7 +2640,44 @@ const EU: Strings = {
     `Erantzun zuzen bakoitzak ${m === "grid" ? "gelaxka bat" : "zifra bat"} gehitzen du. Luzera bakoitzeko bi saiakera dituzu; jarraian bi akats eginez gero, testa amaitzen da. Zure emaitzarik onena gailu honetan bakarrik gordetzen da.`,
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL };
+const SI: Strings = {
+  modes: { digits: "ඉලක්කම්", backwards: "ආපස්සට ඉලක්කම්", grid: "කොටු අනුපිළිවෙළ" },
+  modeGroup: "පරීක්ෂණ වර්ගය",
+  best: "හොඳම:",
+  length: "දිග",
+  lastTry: " · අවසන් උත්සාහය",
+  unit: (m, n) => `${m === "grid" ? "කොටු" : "ඉලක්කම්"} ${n}`,
+  unitWord: (m) => (m === "grid" ? "කොටු" : "ඉලක්කම්"),
+  cell: (n) => `කොටුව ${n}`,
+  typeInOrder: "ඉලක්කම් එම පිළිවෙළටම ටයිප් කරන්න",
+  typeReverse: "ඉලක්කම් අග සිට මුලට ටයිප් කරන්න",
+  check: "පරීක්ෂා කරන්න",
+  tapInOrder: (d, t) => `කොටු එම පිළිවෙළටම ඔබන්න (${d}/${t})`,
+  intro: {
+    grid: "කොටු එකින් එක දැල්වේ. ඉන්පසු ඒවා එම පිළිවෙළටම ඔබන්න.",
+    backwards: "ඉලක්කම් එකින් එක දිස් වේ. ඉන්පසු ඒවා අග සිට මුලට ටයිප් කරන්න: 4 7 1 නම් 174.",
+    digits: "ඉලක්කම් එකින් එක දිස් වේ. ඉන්පසු ඒවා එම පිළිවෙළටම ටයිප් කරන්න.",
+  },
+  start: "අරඹන්න",
+  correct: "නිවැරදියි!",
+  notQuite: "පොඩ්ඩක් වැරදියි",
+  next: (w) => `ඊළඟට: ${w}.`,
+  sequenceWas: "අනුපිළිවෙළ වූයේ",
+  cellsOrder: " (කොටු ගණන් කරන්නේ වමේ සිට දකුණට, ඉහළ සිට පහළට)",
+  oneMore: (w) => `. තව එක් උත්සාහයක්: ${w}.`,
+  cont: "ඉදිරියට",
+  yourSpan: "ඔබේ මතක පරාසය",
+  tryAgain: "නැවත උත්සාහ කරන්න",
+  typical: {
+    digits: "බොහෝ වැඩිහිටියන්ට ඉලක්කම් 6–8ක් පිළිවෙළට මතක තබාගත හැකිය.",
+    backwards: "ආපස්සට කීම වඩා අපහසුයි: බොහෝ වැඩිහිටියන්ට ඉලක්කම් 4–6ක් හැකිය.",
+    grid: "මෙවැනි කාර්යවලදී බොහෝ වැඩිහිටියන් කොටු 5–7ක් නිවැරදිව නැවත ඔබයි.",
+  },
+  note: (m) =>
+    `සෑම නිවැරදි පිළිතුරකින්ම තව ${m === "grid" ? "කොටුවක්" : "ඉලක්කමක්"} එකතු වේ. සෑම දිගකටම උත්සාහ දෙකක් ඇත; පිට පිට දෙවරක් වැරදුණොත් පරීක්ෂණය අවසන් වේ. හොඳම ප්‍රතිඵලය සුරැකෙන්නේ මෙම උපාංගයේ පමණි.`,
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL, si: SI };
 
 export function MemoryTest({ lang = "en" }: { lang?: Locale }) {
   const t = STRINGS[lang];

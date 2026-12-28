@@ -2347,7 +2347,46 @@ const EU: Support = {
   ],
 };
 
-export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL };
+// si (27.12.2026): сингальского интерфейса в приложении нет — кнопки названы по-английски, как их видит человек.
+const SI: Support = {
+  meta: { title: "සහාය", description: "Brainura සහාය: අපට විද්‍යුත් තැපෑලක් එවන්න, නැතහොත් නිතර අසන ප්‍රශ්න බලන්න. දායකත්වය අවලංගු කිරීම, මිලදී ගැනීම් යළි ලබාගැනීම, දත්ත සහ මුදල් ආපසු." },
+  h1: { before: "අපි ඔබට ", accent: "උදව් කරන්න සූදානම්" },
+  lead: "බොහෝ පිළිතුරු පහතින් ඇත. අවශ්‍ය දේ හමු නොවුණොත් අපට ලියන්න: එක් වැඩ කරන දිනයක් ඇතුළත පිළිතුරු දෙන්නෙමු.",
+  email: { title: "විද්‍යුත් තැපෑලෙන් සහාය", body: "ඕනෑම වේලාවක පහත ලිපිනයට ලියන්න: අපි සෑම පණිවිඩයක්ම කියවමු." },
+  faqTitle: "නිතර අසන ප්‍රශ්න",
+  items: [
+    {
+      q: "දායකත්වය අවලංගු කරන්නේ කොහොමද?",
+      a: "දායකත්ව කළමනාකරණය කරන්නේ App Store (iOS) සහ Google Play (Android) මගිනි. iPhone: Settings → ඔබේ නම → Subscriptions → Brainura → Cancel Subscription. Android: Google Play → පැතිකඩ රූපය → Payments & subscriptions → Subscriptions → Brainura → Cancel subscription. ගෙවූ කාලය අවසන් වන තෙක් Premium දිගටම ක්‍රියා කරයි.",
+    },
+    {
+      q: "Premium මිලදී ගත්තත් යෙදුමේ ක්‍රියාත්මක නැත. කුමක් කළ යුතුද?",
+      a: `Brainura යෙදුමේ Premium තිරය විවෘත කර “Restore Purchases” ඔබන්න. එයින් විසඳුණේ නැත්නම්, යෙදුම සම්පූර්ණයෙන් වසා නැවත විවෘත කරන්න. තවමත් නොහැකිද? මිලදී ගැනීමේ රිසිට්පත සමඟ ${SUPPORT_EMAIL} වෙත ලියන්න: පැය 24ක් ඇතුළත අපි පරීක්ෂා කරන්නෙමු.`,
+    },
+    {
+      q: "iPhone සහ Android අතර ප්‍රගතිය ගෙනයා හැකිද?",
+      a: "තවම නොහැක. Brainura යෙදුමේ ගිණුම් නැති නිසා, ප්‍රගතිය පවතින්නේ ඔබ ක්‍රීඩා කළ උපාංගයේය. දායකත්ව මිලදී ගන්නේ Apple හෝ Google හරහාය. එබැවින් එක් පද්ධතියක මිලදී ගැනීමක් අනෙකට ස්වයංක්‍රීයව මාරු නොවේ.",
+    },
+    {
+      q: "යෙදුම මකා දැමුවොත් මගේ දත්තවලට කුමක් වේද?",
+      a: `යෙදුම මකා දැමූ විට උපාංගයේ ගබඩා කළ සියල්ල ඉවත් වේ. යෙදුම තබාගෙන ප්‍රගතිය පමණක් මකන්න: Settings → Danger Zone → Reset All Data. අපේ සේවාදායක වෙත සමමුහුර්ත වූ දත්තද මැකීමට, “Data Deletion Request” යන මාතෘකාව යොදා ${SUPPORT_EMAIL} වෙත ලියන්න: දින 30ක් ඇතුළත ඒවා මකා දමන්නෙමු. ගිණුම් නැති නිසා, යෙදුමේ අන්වර්ථ නාමයක් යොදා ඇත්නම් එයත් සඳහන් කරන්න. එවිට ඔබේ දත්ත සොයාගැනීම පහසුය.`,
+    },
+    {
+      q: "මුදල් ආපසු ඉල්ලන්නේ කොහොමද?",
+      a: "දායකත්ව සඳහා මුදල් ආපසු දීම තීරණය කරන්නේ Apple සහ Google විසින්මය: reportaproblem.apple.com (iOS) හෝ play.google.com/store/account (Android). භාවිත නොකළ කාලය සඳහා ඔවුන් සාමාන්‍යයෙන් මුදල් ආපසු දෙයි. App Store / Google Play මිලදී ගැනීම් සඳහා අපට සෘජුව මුදල් ආපසු දිය නොහැක.",
+    },
+    {
+      q: "වයස්ගත අයට හෝ ඩිමෙන්ශියාව ඇති අයට Brainura සුදුසුද?",
+      a: "Brainura යනු පුහුණුව සහ විනෝදය සඳහා වූ යෙදුමකි, වෛද්‍ය උපකරණයක් නොවේ. එය කිසිදු සංජානන තත්ත්වයක් හඳුනාගැනීමට, ප්‍රතිකාර කිරීමට හෝ සුව කිරීමට නිර්මාණය කර නැත. මතකයේ හෝ සිතීමේ වෙනසක් ගැන ඔබට කනස්සල්ලක් ඇත්නම්, සුදුසුකම් ලත් වෛද්‍යවරයෙකු හමුවන්න.",
+    },
+    {
+      q: "යෙදුම සිංහලෙන් තිබේද?",
+      a: "තවම නැත. වෙබ් අඩවිය සිංහලෙන් තිබුණත්, යෙදුමේ අතුරුමුහුණත දැනට සිංහලෙන් නැති අතර සිංහල දුරකථනයක එය ඉංග්‍රීසියෙන් විවෘත වේ. සංඛ්‍යා, කාඩ්පත් සහ හැඩ මත පදනම් වූ ක්‍රීඩාවලට භාෂා දැනුමක් අවශ්‍ය නොවන තරම්ය.",
+    },
+  ],
+};
+
+export const SUPPORT: Partial<Record<Locale, Support>> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL, ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL, si: SI };
 
 export function supportFor(lang: Locale): Support | undefined {
   return SUPPORT[lang];

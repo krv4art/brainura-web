@@ -917,7 +917,19 @@ const EU: Strings = {
   board: "Zenbakien taula. Mugitu fitxak gezi-teklekin.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL };
+const SI: Strings = {
+  score: "ලකුණු",
+  best: "හොඳම",
+  start: "අරඹන්න",
+  newGame: "නව ක්‍රීඩාවක්",
+  over: (s) => `තවත් පියවර නැත · ලකුණු ${s} – නැවත ක්‍රීඩා කරන්න`,
+  won: "ඔබ 2048 වෙත ළඟා විය!",
+  keepGoing: "දිගටම ක්‍රීඩා කරන්න",
+  hint: "ඊතල යතුරුවලින් හෝ ඇඟිල්ලෙන් අදිමින් සියලු කැට එකවර තල්ලු කරන්න. එකම අංකය ඇති කැට දෙකක් එකක් බවට එකතු වේ. පියවර කිහිපයක් ඉදිරියට සිතන්න: විශාලතම කැටය මුල්ලක තබා, එය වටා ගොඩනඟන්න.",
+  board: "අංක පුවරුව. කැට ගෙනයාමට ඊතල යතුරු භාවිත කරන්න.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, mn: MN, eu: EU, gl: GL, si: SI };
 
 const KEYS: Record<string, Dir> = {
   ArrowLeft: "left",

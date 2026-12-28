@@ -49,6 +49,13 @@ h1, h2, h3 {
   line-height: 1.45;
 }
 
+/* Сингальский (si, 27.12.2026): знаки над и под буквой (ි ු) в плотных заголовках касались соседней строки. */
+:lang(si) h1,
+:lang(si) h2,
+:lang(si) h3 {
+  line-height: 1.3;
+}
+
 /* Появление новой плитки в «Слиянии чисел» (components/tools/merge-numbers-game.tsx). */
 @keyframes pop {
   from { transform: scale(0.6); opacity: 0.4; }
