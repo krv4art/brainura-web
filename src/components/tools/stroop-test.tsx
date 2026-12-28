@@ -1740,7 +1740,31 @@ const ZU: Strings = {
   ms: "ms",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI };
+// ລາວ (27.12.2026): клавиши 1–4 (набирать лаосские буквы неудобно). «ຟ້າ» — синий: обычное лаосское слово для blue.
+const LO: Strings = {
+  colors: {
+    red: { label: "ແດງ", hotkey: "1" },
+    green: { label: "ຂຽວ", hotkey: "2" },
+    blue: { label: "ຟ້າ", hotkey: "3" },
+    yellow: { label: "ເຫຼືອງ", hotkey: "4" },
+  },
+  intro: (n, keys) => [
+    "ຊື່ສີຈະປາກົດຂຶ້ນດ້ວຍໝຶກສີຕ່າງໆ. ໃຫ້ຄລິກ",
+    "ສີຂອງໝຶກ",
+    ` ບໍ່ແມ່ນສີທີ່ຄຳນັ້ນບອກ. ມີທັງໝົດ ${n} ຄຳ, ຕອບໃຫ້ໄວ ແລະ ຖືກທີ່ສຸດ. ແປ້ນພິມ: ${keys}.`,
+  ],
+  start: "ເລີ່ມແບບທົດສອບ Stroop",
+  effect: "ປະກົດການ Stroop ຂອງທ່ານ",
+  matching: "ສີກົງກັບຄຳ",
+  mismatched: "ສີບໍ່ກົງກັບຄຳ",
+  accuracy: "ຄວາມຖືກຕ້ອງ",
+  again: "ລອງອີກຄັ້ງ",
+  explain: "ປະກົດການ Stroop ແມ່ນເວລາທີ່ທ່ານຕອບຊ້າລົງເມື່ອຄຳກັບສີໝຶກບໍ່ກົງກັນ. ນັບສະເພາະຄຳຕອບທີ່ຖືກ.",
+  smallest: "ຜົນນ້ອຍທີ່ສຸດຂອງທ່ານ:",
+  ms: "ມິລລິວິນາທີ",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI, lo: LO };
 
 export function StroopTest({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];

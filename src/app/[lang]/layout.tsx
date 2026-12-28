@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Cairo, Inter, Manrope, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Hebrew, Noto_Sans_Tamil, Noto_Sans_Telugu, Noto_Sans_Gujarati, Noto_Sans_Kannada, Noto_Sans_Malayalam, Noto_Sans_Thai, Noto_Sans_Gurmukhi, Noto_Sans_Khmer, Noto_Sans_Myanmar, Noto_Sans_Armenian, Noto_Sans_Georgian, Noto_Sans_Sinhala, Noto_Sans_Ethiopic } from "next/font/google";
+import { Cairo, Inter, Manrope, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Hebrew, Noto_Sans_Tamil, Noto_Sans_Telugu, Noto_Sans_Gujarati, Noto_Sans_Kannada, Noto_Sans_Malayalam, Noto_Sans_Thai, Noto_Sans_Gurmukhi, Noto_Sans_Khmer, Noto_Sans_Lao, Noto_Sans_Myanmar, Noto_Sans_Armenian, Noto_Sans_Georgian, Noto_Sans_Sinhala, Noto_Sans_Ethiopic } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SiteAnalytics } from "@/components/site-analytics";
 import { SiteHeader } from "@/components/site-header";
@@ -50,6 +50,8 @@ const notoThai = Noto_Sans_Thai({ subsets: ["thai", "latin"], variable: "--font-
 const notoGurmukhi = Noto_Sans_Gurmukhi({ subsets: ["gurmukhi", "latin"], variable: "--font-gurmukhi", display: "swap", preload: false });
 // Кхмерское письмо (km, 17.12.2026): Noto Sans Khmer, как фолбэк в приложении.
 const notoKhmer = Noto_Sans_Khmer({ subsets: ["khmer", "latin"], variable: "--font-khmer", display: "swap", preload: false });
+// Лаосское письмо (lo, 27.12.2026): Noto Sans Lao.
+const notoLao = Noto_Sans_Lao({ subsets: ["lao", "latin"], variable: "--font-lao", display: "swap", preload: false });
 
 // Киргизский (ky, 17.12.2026): в Manrope нет `Ң ң` (U+04A2/04A3, проверено fontTools по cyrillic-ext) — весь
 // текст на Inter, как в приложении (`appFontFamilyFor`): посимвольный фолбэк смешал бы гарнитуры внутри слова.
@@ -93,6 +95,7 @@ const SCRIPT_FONT: Partial<Record<string, { className: string; cssVar: string }>
   th: { className: notoThai.variable, cssVar: "--font-thai" },
   pa: { className: notoGurmukhi.variable, cssVar: "--font-gurmukhi" },
   km: { className: notoKhmer.variable, cssVar: "--font-khmer" },
+  lo: { className: notoLao.variable, cssVar: "--font-lao" },
   ky: { className: inter.variable, cssVar: "--font-inter" },
   my: { className: notoMyanmar.variable, cssVar: "--font-myanmar" },
   az: { className: inter.variable, cssVar: "--font-inter" },

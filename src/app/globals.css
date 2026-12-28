@@ -56,6 +56,15 @@ h1, h2, h3 {
   line-height: 1.3;
 }
 
+/* Лаосский (lo, 27.12.2026): тоны стоят над гласными в два яруса — с плотным интерлиньяжем заголовков они задевали
+   строку выше; отрицательная разрядка (tracking-tight) сталкивала соседние буквы. */
+:lang(lo) h1,
+:lang(lo) h2,
+:lang(lo) h3 {
+  line-height: 1.4;
+  letter-spacing: normal;
+}
+
 /* Появление новой плитки в «Слиянии чисел» (components/tools/merge-numbers-game.tsx). */
 @keyframes pop {
   from { transform: scale(0.6); opacity: 0.4; }

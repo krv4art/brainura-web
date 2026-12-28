@@ -85,6 +85,7 @@ import { MN } from "./mn";
 import { SI } from "./si";
 import { AM } from "./am";
 import { ZU } from "./zu";
+import { LO } from "./lo";
 
 /** Инструменты в браузере — у каждого свой словарь строк по языкам. */
 export type ToolKey = "memory-test" | "reading-speed-test" | "reaction-time-test" | "schulte-table" | "stroop-test";
@@ -193,5 +194,6 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
   si: SI,
   am: AM,
   zu: ZU,
+  lo: LO,
   qa: QA,
 };

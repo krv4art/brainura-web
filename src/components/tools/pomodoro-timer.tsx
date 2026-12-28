@@ -1919,7 +1919,34 @@ const ZU: Strings = {
   note: "Isebenza kule thebhu ngisho nangaphandle kwe-inthanethi, akudingeki ubhalise. Izilungiselelo nenani lanamuhla kuhlala kusiphequluli sakho kuphela.",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI };
+// ລາວ (27.12.2026): те же слова кнопок — в тексте статьи (lo-articles-2.ts).
+const LO: Strings = {
+  phase: { focus: "ຕັ້ງສະມາທິ", short: "ພັກສັ້ນ", long: "ພັກຍາວ" },
+  tab: { focus: "ສະມາທິ", short: "ພັກ", long: "ພັກຍາວ" },
+  start: "ເລີ່ມ",
+  pause: "ຢຸດຊົ່ວຄາວ",
+  resume: "ເຮັດຕໍ່",
+  reset: "ຣີເຊັດ",
+  skip: "ຂ້າມ",
+  settings: "ຕັ້ງຄ່າ",
+  done: "ແລ້ວ",
+  focusMin: "ຕັ້ງສະມາທິ (ນາທີ)",
+  shortMin: "ພັກສັ້ນ (ນາທີ)",
+  longMin: "ພັກຍາວ (ນາທີ)",
+  longEvery: "ພັກຍາວຫຼັງຈາກ",
+  sound: "ສຽງເມື່ອໝົດເວລາ",
+  restore: "ກັບເປັນ 25 / 5 / 15",
+  today: (n) => `ມື້ນີ້ ${n} pomodoro`,
+  cycle: (i, n) => `Pomodoro ທີ ${i} ຈາກ ${n}`,
+  ended: {
+    focus: "ຄົບໜຶ່ງ pomodoro ແລ້ວ. ຮອດເວລາພັກ.",
+    short: "ໝົດເວລາພັກແລ້ວ. ພ້ອມສຳລັບ pomodoro ຕໍ່ໄປບໍ່?",
+    long: "ໝົດເວລາພັກຍາວແລ້ວ. ເລີ່ມຊຸດໃໝ່ໄດ້ເມື່ອພ້ອມ.",
+  },
+  note: "ໃຊ້ໄດ້ແບບອອບລາຍໃນແທັບນີ້ ບໍ່ຕ້ອງລົງທະບຽນ. ການຕັ້ງຄ່າ ແລະ ຈຳນວນຂອງມື້ນີ້ເກັບໄວ້ໃນບຣາວເຊີຂອງທ່ານເທົ່ານັ້ນ.",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI, lo: LO };
 
 function clamp(n: number, lo: number, hi: number) {
   return Math.min(hi, Math.max(lo, Math.round(n)));

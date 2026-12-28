@@ -1276,7 +1276,25 @@ const ZU: Strings = {
   challenge: "Ungangishaya?",
 };
 
-const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI };
+// ລາວ (27.12.2026): имя игры — «ຈັບຄູ່ບັດ» (STATUS_lo.md).
+const LO: Strings = {
+  size: "ບັດ:",
+  pairs: (n) => `${n} ຄູ່`,
+  moves: (n) => `${n} ເທື່ອ`,
+  found: (d, t) => `ຄູ່ທີ່ພົບ ${d}/${t}`,
+  best: "ດີທີ່ສຸດ:",
+  start: "ເລີ່ມ",
+  result: (m, s) => `${m} ເທື່ອ · ${s} ວິນາທີ — ຫຼິ້ນອີກຄັ້ງ`,
+  hint: "ເປີດບັດເທື່ອລະສອງໃບ. ຖ້າພາບກົງກັນ ບັດຈະເປີດຄ້າງໄວ້, ຖ້າບໍ່ກົງກໍຈະຂວ້ຳຄືນ. ຈື່ໃຫ້ໄດ້ວ່າພາບໃດຢູ່ບ່ອນໃດ ແລ້ວເປີດໃຫ້ຄົບທຸກຄູ່ດ້ວຍຈຳນວນເທື່ອໜ້ອຍທີ່ສຸດ.",
+  card: "ບັດ",
+  sec: "ວິ",
+  name: "ຈັບຄູ່ບັດ",
+  stat: (m, s) => `${m} ເທື່ອ · ${s} ວິນາທີ`,
+  share: (m, s) => `ຈັບຄູ່ບັດ: ພົບຄົບທຸກຄູ່ໃນ ${m} ເທື່ອ, ${s} ວິນາທີ 🧠 ເຮັດໄດ້ດີກວ່ານີ້ບໍ່?`,
+  challenge: "ເຮັດໄດ້ດີກວ່ານີ້ບໍ່?",
+};
+
+const STRINGS: Record<Locale, Strings> = { en: EN, am: AM, ru: RU, uk: UK, de: DE, es: ES, pt: PT, qa: EN, it: IT, fr: FR, pl: PL, nl: NL , ja: JA, tr: TR, cs: CS, sv: SV, ro: RO, hu: HU, el: EL, id: ID, vi: VI, da: DA, nb: NB, fi: FI, sk: SK, hr: HR, bg: BG, sr: SR, sl: SL, lt: LT, lv: LV, et: ET, ms: MS, ar: AR, fil: FIL, ca: CA, he: HE, fa: FA, ur: UR, hi: HI, mr: MR, ne: NE, bn: BN, ta: TA, te: TE, gu: GU, kn: KN, ml: ML, th: TH, ko: KO, pa: PA, km: KM, ky: KY, my: MY, az: AZ, be: BE, uz: UZ, kk: KK, tg: TG, zh: ZH, zhs: ZHS, is: IS, hy: HY, ka: KA, sw: SW, sq: SQ, af: AF, mk: MK, zu: ZU, mn: MN, eu: EU, gl: GL, si: SI, lo: LO };
 
 export function CardMatchGame({ lang = "en" }: { lang?: Locale }) {
   const tx = STRINGS[lang];
