@@ -2,6 +2,7 @@
 import type { Locale } from "@/lib/i18n";
 import type { StockSpec, StockText } from "./types";
 import { SPEC as b3_spec } from "./b3/spec";
+import b3_af from "./b3/af";
 import b3_ar from "./b3/ar";
 import b3_bg from "./b3/bg";
 import b3_ca from "./b3/ca";
@@ -15,6 +16,7 @@ import b3_et from "./b3/et";
 import b3_fa from "./b3/fa";
 import b3_fi from "./b3/fi";
 import b3_fr from "./b3/fr";
+import b3_gl from "./b3/gl";
 import b3_he from "./b3/he";
 import b3_hr from "./b3/hr";
 import b3_hu from "./b3/hu";
@@ -23,6 +25,7 @@ import b3_it from "./b3/it";
 import b3_ja from "./b3/ja";
 import b3_lt from "./b3/lt";
 import b3_lv from "./b3/lv";
+import b3_mk from "./b3/mk";
 import b3_ms from "./b3/ms";
 import b3_nb from "./b3/nb";
 import b3_nl from "./b3/nl";
@@ -76,4 +79,7 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   ca: b3_ca,
   he: b3_he,
   fa: b3_fa,
+  af: b3_af,
+  mk: b3_mk,
+  gl: b3_gl,
 };
