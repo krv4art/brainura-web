@@ -231,7 +231,7 @@ export const ZU_GAMES: LocalizedGame[] = [
         { q: "Udlalwa kanjani umdlalo wenkumbulo?", a: "Wonke amakhadi avaliwe. Ngomzamo ngamunye uvula amabili: uma efana uthatha ipheya; uma engafani uyawavala ukhumbule ukuthi abekuphi. Umdlalo uphela uma onke amapheya etholakele." },
         { q: "Ubafanele abantu abadala?", a: "Yebo: kuyindlela elula nemnandi yokuvivinya inkumbulo yakho yokubona, futhi amabhodi amakhulu ayinselelo nakubadlali abanolwazi. Lindela ukuthuthuka emdlalweni uqobo; ucwaningo aluqinisekisi izithembiso zenkumbulo engcono empilweni yansuku zonke." },
         { q: "Mangaki amakhadi?", a: "Ku-Brainura umdlalo uqala ngamakhadi angu-16 (amapheya angu-8), emalevelini aphezulu kuba ngu-64 (amapheya angu-32)." },
-        { q: "Umahhala?", a: "Yebo. Ungomunye wemidlalo engu-12 yamahhala ye-Brainura, ngaphandle kwezikhangiso. Kuleli khasi nakhona udlala mahhala." },
+        { q: "Umahhala?", a: "Yebo. Ungomunye wemidlalo engu-13 yamahhala ye-Brainura, ngaphandle kwezikhangiso. Kuleli khasi nakhona udlala mahhala." },
         { q: "Iliphi isu elihle kakhulu?", a: "Khumbula kahle izindawo ezimbalwa ngenkathi amakhadi evuliwe, vula amakhadi amasha ngaphambi kokuqagela, uthathe ipheya olaziyo ngokushesha. Emabhodini amakhulu isu lihlula inhlanhla." },
       ],
       sources: [SIMONS_2016],
@@ -400,7 +400,7 @@ export const ZU_GAMES: LocalizedGame[] = [
               items: [
                 { value: "0", label: "izikhangiso, nhlobo" },
                 { value: "1", label: "isixazululo ngephazili, sitholakala ngokucabanga" },
-                { value: "Mahhala", label: "omunye wemidlalo engu-12 yamahhala" },
+                { value: "Mahhala", label: "omunye wemidlalo engu-13 yamahhala" },
               ],
             },
             shot("Sudoku", "поле 9×9 с заметками в нескольких клетках и панель цифр под ним"),
@@ -425,7 +425,7 @@ export const ZU_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Ithini imithetho ye-sudoku?", a: "Igridi engu-9×9 ihlukaniswe ngamabhokisi ayisishiyagalolunye angu-3×3. Emugqeni ngamunye, kukholomu ngayinye nasebhokisini ngalinye, inombolo ngayinye kusuka ku-1 kuya ku-9 kufanele ivele kanye nje." },
         { q: "Ngiyixazulula kanjani ngokushesha?", a: "Qala ugcwalise izikwele ezinenketho eyodwa, bese ubheka inombolo ngenombolo ukuthi ikuphi lapho ingena endaweni eyodwa. Amanothi akonga ukuthi ukhumbule izinketho, inkinobho yokuhlehlisa isusa ukwesaba amaphutha." },
-        { q: "Ikhona i-sudoku engenazikhangiso?", a: "I-Brainura ayinazo izikhangiso. I-Sudoku imahhala, njengeminye imidlalo engu-11; i-Premium ivula yonke eminye kwengu-24." },
+        { q: "Ikhona i-sudoku engenazikhangiso?", a: "I-Brainura ayinazo izikhangiso. I-Sudoku imahhala, njengeminye imidlalo engu-12; i-Premium ivula yonke eminye kwengu-28." },
         { q: "Iyini i-sudoku enama-diagonal?", a: "Uhlobo lapho, ngaphezu kwemigqa, amakholomu namabhokisi, nama-diagonal amabili amakhulu enenombolo ngayinye 1–9 kanye nje." },
         { q: "Iphazili ngayinye inesixazululo?", a: "Yebo, ngayinye inesixazululo esisodwa ncamashi, futhi usithola ngokucabanga." },
       ],

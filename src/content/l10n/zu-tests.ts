@@ -184,7 +184,7 @@ export const ZU_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Qeqesha inkumbulo yakho imizuzu embalwa ngosuku",
-      body: "I-Brainura inemidlalo yenkumbulo efana no-“Amakhadi Afanayo” no-“Ibhodi Lenkumbulo” ekhula nawe, neminye emifushane engu-22 yokunaka, isivinini nokucabanga. Azikho izikhangiso.",
+      body: "I-Brainura inemidlalo yenkumbulo efana no-“Amakhadi Afanayo” no-“Ibhodi Lenkumbulo” ekhula nawe, neminye emifushane engu-26 yokunaka, isivinini nokucabanga. Azikho izikhangiso.",
     },
     updated: U,
   },
@@ -338,7 +338,7 @@ export const ZU_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Isisekelo esithembekile sokusabela okusheshayo wubuthongo, ukuzivocavoca njalo neziphazamiso ezimbalwa. Uma uthanda le nselelo, i-Brainura inomdlalo “Ukusabela” neminye emifushane engu-23 yenkumbulo, ukunaka, isivinini nokucabanga; ubunzima buzivumelanisa nawe.",
+            text: "Isisekelo esithembekile sokusabela okusheshayo wubuthongo, ukuzivocavoca njalo neziphazamiso ezimbalwa. Uma uthanda le nselelo, i-Brainura inomdlalo “Ukusabela” neminye emifushane engu-27 yenkumbulo, ukunaka, isivinini nokucabanga; ubunzima buzivumelanisa nawe.",
           },
         ],
       },
@@ -387,7 +387,7 @@ export const ZU_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Zijwayeze ukusabela nsuku zonke",
-      body: "I-Brainura inomdlalo “Ukusabela” neminye emifushane engu-23 yenkumbulo, ukunaka nokucabanga. Imizuzu emihlanu ngosuku, azikho izikhangiso.",
+      body: "I-Brainura inomdlalo “Ukusabela” neminye emifushane engu-27 yenkumbulo, ukunaka nokucabanga. Imizuzu emihlanu ngosuku, azikho izikhangiso.",
     },
     updated: U,
   },
@@ -548,7 +548,7 @@ export const ZU_TESTS: TestPageContent[] = [
           },
           {
             t: "p",
-            text: "Zama [nethebula le-Schulte](/izivivinyo/ithebula-le-schulte) lokusesha ngamehlo noma uhlole [isivinini sokusabela](/izivivinyo/isivinini-sokusabela). Ku-Brainura u-“Isivivinyo Stroop” ungomunye wemidlalo emifushane engu-24, enamaleveli azivumelanisa nawe.",
+            text: "Zama [nethebula le-Schulte](/izivivinyo/ithebula-le-schulte) lokusesha ngamehlo noma uhlole [isivinini sokusabela](/izivivinyo/isivinini-sokusabela). Ku-Brainura u-“Isivivinyo Stroop” ungomunye wemidlalo emifushane engu-28, enamaleveli azivumelanisa nawe.",
           },
         ],
       },
@@ -595,7 +595,7 @@ export const ZU_TESTS: TestPageContent[] = [
     ],
     download: {
       title: "Dlala i-Stroop Test nsuku zonke",
-      body: "Umdlalo “Isivivinyo Stroop” ku-Brainura uba nzima ngesivinini sakho, kanti eminye emifushane engu-23 yenkumbulo, ukunaka nokucabanga ikulindile. Azikho izikhangiso.",
+      body: "Umdlalo “Isivivinyo Stroop” ku-Brainura uba nzima ngesivinini sakho, kanti eminye emifushane engu-27 yenkumbulo, ukunaka nokucabanga ikulindile. Azikho izikhangiso.",
     },
     updated: U,
   },
@@ -780,7 +780,7 @@ export const ZU_TESTS: TestPageContent[] = [
     sources: [RAYNER_2016, SIMONS_2016],
     download: {
       title: "Amathebula e-Schulte nsuku zonke, ephaketheni lakho",
-      body: "Umdlalo “Ithebula Schulte” ku-Brainura ukhula nawe ileveli ngeleveli, kanye neminye emifushane engu-23 yenkumbulo, ukunaka nokucabanga. Azikho izikhangiso.",
+      body: "Umdlalo “Ithebula Schulte” ku-Brainura ukhula nawe ileveli ngeleveli, kanye neminye emifushane engu-27 yenkumbulo, ukunaka nokucabanga. Azikho izikhangiso.",
     },
     updated: U,
   },

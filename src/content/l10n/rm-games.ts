@@ -230,7 +230,7 @@ export const RM_GAMES: LocalizedGame[] = [
         { q: "Co gioga ins il Memory?", a: "Tut las chartas èn zuppadas. En mintga tratg volvas ti duas: sch'ellas èn tuttina, has ti chattà in pèr; uschiglio las volvas ti enavos e tegnas endament nua ch'ellas eran. Il gieu finescha, cura che tut ils pèrs èn chattads." },
         { q: "È in gieu da memoria er insatge per creschids?", a: "Gea: el è ina moda simpla ed allegraivla d'empruvar la memoria curta visuala, e gronds champs sfidan era giugadras e giugaders versads. Spetga progress en il gieu; empermischuns d'ina meglra memoria en la vita da mintgadi na conferma la perscrutaziun betg." },
         { q: "Quantas chartas datti?", a: "En Brainura cumenza il gieu cun 16 chartas (8 pèrs), ed en ils nivels ils pli auts èn quai 64 (32 pèrs)." },
-        { q: "È il gieu gratuit?", a: "Gea. El è in dals 12 gieus gratuits da Brainura, senza reclama. Sin questa pagina pos ti era giugar directamain online." },
+        { q: "È il gieu gratuit?", a: "Gea. El è in dals 13 gieus gratuits da Brainura, senza reclama. Sin questa pagina pos ti era giugar directamain online." },
         { q: "Tge è la meglra strategia?", a: "Memorisescha bain paucs lieus, uschè ditg che las chartas èn avertas, volva novas chartas avant che sminar e prenda in pèr enconuschent dalunga. Sin gronds champs vala la strategia dapli che la fortuna." },
       ],
       sources: [SIMONS_2016],
@@ -399,7 +399,7 @@ export const RM_GAMES: LocalizedGame[] = [
               items: [
                 { value: "0", label: "reclamas, dal tut naginas" },
                 { value: "1", label: "schliaziun per engiavinera, chattada cun logica" },
-                { value: "Gratuit", label: "in da 12 gieus gratuits" },
+                { value: "Gratuit", label: "in da 13 gieus gratuits" },
               ],
             },
             shot("Sudoku", "поле 9×9 с заметками в нескольких клетках и панель цифр под ним"),
@@ -424,7 +424,7 @@ export const RM_GAMES: LocalizedGame[] = [
       faq: [
         { q: "Tge èn las reglas dal sudoku?", a: "Il giatter da 9×9 è partì en nov blocs da 3×3. En mintga retscha, mintga colonna e mintga bloc sto mintga dumber dad 1 fin 9 star exactamain ina giada." },
         { q: "Co schlia ins in sudoku svelt?", a: "Emplenescha l'emprim tut las chaschettas cun ina suletta pussaivladad e tschertga lura singuls zuppads, dumber per dumber. Las notizias ta spargnan da tegnair endament las pussaivladads, ed il buttun per far enavos prenda la tema dals sbagls." },
-        { q: "Datti in'app senza reclama?", a: "Brainura n'ha nagina reclama. Il sudoku è gratuit, sco era 11 auters gieus; Premium avra il rest dals 24 gieus." },
+        { q: "Datti in'app senza reclama?", a: "Brainura n'ha nagina reclama. Il sudoku è gratuit, sco era 12 auters gieus; Premium avra il rest dals 28 gieus." },
         { q: "Tge è in sudoku diagonal?", a: "Ina varianta, en la quala era las duas diagonalas principalas cuntegnan mintga dumber dad 1 fin 9 exactamain ina giada, ultra da las retschas, colonnas e dals blocs." },
         { q: "Ha mintga sudoku ina schliaziun?", a: "Gea, mintg'engiavinera en Brainura ha exactamain ina schliaziun, e quella chattas ti cun logica." },
       ],
