@@ -1,0 +1,15 @@
+{
+  "perRelease": 2,
+  "queue": [
+    { "key": "nets-of-a-cube", "published": null },
+    { "key": "photographic-memory-test", "published": null },
+    { "key": "2048-strategy", "published": null },
+    { "key": "fastest-human-reaction-time", "published": null },
+    { "key": "how-to-solve-shikaku", "published": null },
+    { "key": "chunking-memory", "published": null },
+    { "key": "mental-math-tricks", "published": null },
+    { "key": "doorway-effect", "published": null },
+    { "key": "how-to-memorize-pi", "published": null },
+    { "key": "corsi-block-test", "published": null }
+  ]
+}

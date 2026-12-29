@@ -14,6 +14,7 @@ import type { Locale } from "@/lib/i18n";
 import type { Article } from "../articles";
 import type { GamePageContent } from "../games";
 import { BATCH2 } from "../batch2";
+import { stockArticles } from "../stock/build";
 import { buildBatch2 } from "../batch2/build";
 import { QA } from "./qa";
 import { RU } from "./ru";
@@ -205,5 +206,7 @@ export const L10N: Partial<Record<Locale, LocaleContent>> = {
 // Статьи пачки 2 (src/content/batch2) — у языков, на которых они написаны.
 for (const [lang, c] of Object.entries(L10N) as [Locale, LocaleContent][]) {
   const text = BATCH2[lang];
-  if (text) L10N[lang] = { ...c, articles: [...c.articles, ...buildBatch2(text, lang, c.tests)] };
+  const batch2 = text ? buildBatch2(text, lang, c.tests) : [];
+  // Запас статей: сюда попадают только вышедшие по очереди (src/content/stock/queue.json).
+  L10N[lang] = { ...c, articles: [...c.articles, ...batch2, ...stockArticles(lang, c.tests, c.games)] };
 }

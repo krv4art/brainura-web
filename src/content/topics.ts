@@ -14,6 +14,7 @@ import type { Locale } from "@/lib/i18n";
 import { DEFAULT_LOCALE, subdomainLocales } from "@/lib/i18n";
 import { ARTICLES_ALL, type Article } from "./articles";
 import { L10N } from "./l10n";
+import { SPECS } from "./stock";
 
 export type TopicKey =
   | "memory"
@@ -2831,6 +2832,8 @@ export const ARTICLE_TOPIC: Record<string, TopicKey> = {
   "average-reaction-time-by-age": "attention",
   "digit-span-test": "memory",
   "task-switching-test": "attention",
+  // Раздел статей запаса — в их каркасе (src/content/stock/<пачка>/spec.ts).
+  ...Object.fromEntries(SPECS.map((s) => [s.key, s.topic])),
 };
 
 export function articlesOf(lang: Locale): Article[] {

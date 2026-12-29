@@ -13,6 +13,8 @@ import type { WidgetId } from "@/components/tools/widget-for";
 import { PORTAL_ARTICLES_1 } from "./articles-portal-1";
 import { BATCH2 } from "./batch2";
 import { buildBatch2 } from "./batch2/build";
+import { GAME_PAGES } from "./games";
+import { stockArticles } from "./stock/build";
 import { TESTS_EN } from "./tests";
 
 export interface Article {
@@ -672,6 +674,7 @@ export const ARTICLES_ALL: Article[] = [
   },
   ...PORTAL_ARTICLES_1,
   ...buildBatch2(BATCH2.en!, "en", TESTS_EN),
+  ...stockArticles("en", TESTS_EN, GAME_PAGES().map((g) => ({ ...g, key: g.slug }))),
 ];
 
 export function articleBySlug(slug: string) {
