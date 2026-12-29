@@ -25,6 +25,7 @@ import b3_hu from "./b3/hu";
 import b3_id from "./b3/id";
 import b3_it from "./b3/it";
 import b3_ja from "./b3/ja";
+import b3_ko from "./b3/ko";
 import b3_lt from "./b3/lt";
 import b3_lv from "./b3/lv";
 import b3_mk from "./b3/mk";
@@ -43,6 +44,8 @@ import b3_sv from "./b3/sv";
 import b3_tr from "./b3/tr";
 import b3_uk from "./b3/uk";
 import b3_vi from "./b3/vi";
+import b3_zh from "./b3/zh";
+import b3_zhs from "./b3/zhs";
 
 export const SPECS: StockSpec[] = [...b3_spec];
 
@@ -83,7 +86,10 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   ca: b3_ca,
   he: b3_he,
   fa: b3_fa,
+  ko: b3_ko,
   az: b3_az,
+  zh: b3_zh,
+  zhs: b3_zhs,
   sq: b3_sq,
   af: b3_af,
   mk: b3_mk,
