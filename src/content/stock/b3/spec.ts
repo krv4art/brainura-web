@@ -19,7 +19,7 @@ export const SPEC: StockSpec[] = [
     topic: "thinking",
     tool: "cube-nets",
     take: 3,
-    faq: 3,
+    faq: 4,
     sections: [
       { id: "all-11", blocks: ["p", { widget: "all-cube-nets" }, { table: [["1–4–1", 6], ["2–3–1", 3], ["2–2–2", 1], ["3–3", 1]] }] },
       { id: "check", blocks: [{ steps: 3 }, "tip"] },
@@ -60,7 +60,7 @@ export const SPEC: StockSpec[] = [
       { id: "moves", blocks: ["p", { table: [[128, 58], [512, 233], [1024, 465], [2048, 931], [4096, 1862]] }] },
       { id: "mistakes", blocks: [{ ul: 3 }] },
     ],
-    must: ["2048", "90", "10"],
+    must: ["2048", "90", "10", "131072"],
     sources: [],
   },
   {
@@ -92,7 +92,7 @@ export const SPEC: StockSpec[] = [
       { id: "rules", blocks: [{ ul: 3 }] },
       { id: "steps", blocks: [{ steps: 4 }] },
       { id: "shapes", blocks: ["p", { table: [[2, "1×2"], [3, "1×3"], [4, "1×4, 2×2"], [5, "1×5"], [6, "1×6, 2×3"], [8, "1×8, 2×4"], [9, "1×9, 3×3"], [12, "1×12, 2×6, 3×4"]] }] },
-      { id: "stuck", blocks: [{ ul: 3 }, { cta: "games/shikaku" }] },
+      { id: "stuck", blocks: [{ ul: 3 }, { cta: "games/quarters" }] },
     ],
     must: ["7", "6"],
     sources: [],
@@ -102,7 +102,7 @@ export const SPEC: StockSpec[] = [
     topic: "memory",
     tool: "digit-span",
     take: 3,
-    faq: 3,
+    faq: 4,
     sections: [
       { id: "example", blocks: ["p", { table: [["20261231", "2026 · 12 · 31"], ["1001000", "100 · 1000"], ["314159265", "314 · 159 · 265"]] }] },
       { id: "limit", blocks: ["p", "note"] },
@@ -123,14 +123,14 @@ export const SPEC: StockSpec[] = [
     topic: "thinking",
     tool: "mental-math",
     take: 3,
-    faq: 3,
+    faq: 5,
     sections: [
       { id: "tricks", blocks: ["p", { table: [["43 × 11", "4 (4 + 3) 3 = 473"], ["65 × 65", "6 × 7 = 42 → 4225"], ["36 × 25", "36 / 4 × 100 = 900"], ["47 × 9", "470 − 47 = 423"], ["86 × 5", "86 / 2 × 10 = 430"], ["365 + 198", "365 + 200 − 2 = 563"], ["503 − 297", "503 − 300 + 3 = 206"]] }] },
       { id: "eleven", blocks: ["p"] },
       { id: "left-to-right", blocks: ["p", "tip"] },
       { id: "practise", blocks: [{ steps: 3 }, { cta: "games/quick-math" }] },
     ],
-    must: ["11", "858", "85"],
+    must: ["11", "858", "85", "322"],
     sources: [],
   },
   {
@@ -156,7 +156,7 @@ export const SPEC: StockSpec[] = [
     topic: "memory",
     tool: "pi-trainer",
     take: 3,
-    faq: 3,
+    faq: 4,
     sections: [
       { id: "digits", blocks: ["p", { table: [["1–12", "1415 9265 3589"], ["13–24", "7932 3846 2643"], ["25–36", "3832 7950 2884"], ["37–48", "1971 6939 9375"], ["49–60", "1058 2097 4944"]] }] },
       { id: "how", blocks: [{ steps: 4 }] },

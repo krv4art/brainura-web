@@ -31,6 +31,7 @@ const T: Record<string, StockText> = {
       ["How many nets does a cube have?", "Exactly 11, if turned and mirrored copies count as one."],
       ["How many edges do you cut to unfold a cube?", "A cube has 12 edges. You cut 7 and leave 5, so that all six squares stay connected."],
       ["Which net is best for a paper cube?", "The cross or any other 1–4–1 net. The row of four wraps round, and the two single squares close the top and bottom."],
+      ["How do I draw a net that can be glued?", "Draw a 1–4–1 net, for example with 5 cm squares. Then add 7 glue tabs, one on every second edge of the outline. Each tab meets an edge without one."],
     ],
   },
   "photographic-memory-test": {
@@ -97,7 +98,7 @@ const T: Record<string, StockText> = {
     faq: [
       ["Is 2048 luck or skill?", "Mostly skill. New tiles are random, but an orderly board survives bad ones."],
       ["Which corner is best?", "Any of the four. The board is symmetrical, so choose the one that suits your hand."],
-      ["Can you go beyond 2048?", "Yes. The game continues with 4096, 8192 and higher. The same corner method works."],
+      ["Can you go beyond 2048?", "Yes. The game continues with 4096, 8192 and higher, and the same corner method works. On a 4×4 board the largest tile possible in theory is 131,072."],
     ],
   },
   "fastest-human-reaction-time": {
@@ -128,7 +129,7 @@ const T: Record<string, StockText> = {
       ]],
     ],
     faq: [
-      ["What is a good reaction time?", "In an online test, under 250 ms is good. In a lab, young adults average 218 ms for a light."],
+      ["What is the average human reaction time?", "For a light on a screen, 218 ms at ages 18–24 in the lab. In an online test most people get 250–350 ms, so anything under 250 ms is good."],
       ["Is 200 ms fast?", "Yes. It is faster than the average of any age group in the study of 1,469 people."],
       ["Is a 100 ms reaction possible?", "To a sound, for trained sprinters, yes. In a click test it almost always means that the person guessed."],
     ],
@@ -199,6 +200,7 @@ const T: Record<string, StockText> = {
       ["What is an example of chunking?", "Remembering 1001000 as 100 and 1000. Or a shopping list by shelves in the shop."],
       ["Does chunking improve memory in general?", "It improves memory for the material you know how to group. It doesn't enlarge memory for everything."],
       ["How big should a chunk be?", "Three or four items for something new. Larger if the group already has a meaning."],
+      ["How do I use chunking to study?", "Split a topic into three or four parts and give each one a short name. Learn one part, recall it without looking, then add the next. In the end the names alone bring back the rest."],
     ],
   },
   "mental-math-tricks": {
@@ -228,6 +230,8 @@ const T: Record<string, StockText> = {
       ["How can I get better at mental math?", "Learn a few shortcuts and use them daily. Knowing the times tables by heart helps the most."],
       ["What is a good result in the test?", "Ten correct answers in under a minute is quick. Accuracy matters more than speed at first."],
       ["Does mental math make you smarter?", "It makes you better at arithmetic. There is no good evidence that it raises general intelligence."],
+      ["How do I work out a percentage in my head?", "Start with 10%: move the decimal point one place to the left. For 15% of 80, take 8, add half of it, 4, and you get 12."],
+      ["How do I multiply two-digit numbers in my head?", "Split one of them. 23 × 14 is 23 × 10 = 230 plus 23 × 4 = 92, together 322."],
     ],
   },
   "doorway-effect": {
@@ -291,6 +295,7 @@ const T: Record<string, StockText> = {
       ["How long does it take to learn 100 digits?", "There is no reliable average. With groups of four, ten new digits a day gets you there in ten days."],
       ["Does pi ever end?", "No. Its digits never end and never fall into a repeating pattern."],
       ["What is the easiest way to remember 3.14159?", "Three groups: 3, then 14, then 159. Say them with a pause."],
+      ["Is there a phrase that helps you remember pi?", "Yes. Count the letters in each word of “May I have a large container of coffee”: 3, 1, 4, 1, 5, 9, 2, 6. That gives you 3.1415926."],
     ],
   },
   "corsi-block-test": {
