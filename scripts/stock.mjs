@@ -196,7 +196,7 @@ function shouldBuild() {
   const hidden = (b) => { const spec = path.join(DIR, b, "spec.ts"); return fs.existsSync(spec) && ![...read(spec).matchAll(/^    key: "([^"]+)"/gm)].some((m) => live.has(m[1])); };
   const published = (sha) => { try { return git(`show ${sha}:src/content/stock/queue.json`).match(/"published": "[^"]+"/g)?.join() ?? ""; } catch { return ""; } };
   for (const f of files) {
-    if (/^(\.github|scripts)\/|\.md$|^src\/content\/stock\/index\.ts$/.test(f)) continue;
+    if (/^(\.github|scripts)\/|\.md$|^\.gitignore$|^src\/content\/stock\/index\.ts$/.test(f)) continue;
     const m = f.match(/^src\/content\/stock\/([a-z0-9]+)\//);
     if (m && hidden(m[1])) continue;
     if (f === "src/content/stock/queue.json" && published(prev) === published("HEAD")) continue;
