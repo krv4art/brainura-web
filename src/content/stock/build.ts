@@ -1,6 +1,6 @@
 import type { Block, BlockSection } from "@/components/seo/blocks";
 import type { Locale } from "@/lib/i18n";
-import { sectionPath } from "@/lib/i18n";
+import { LOCALES, sectionPath } from "@/lib/i18n";
 import { UI } from "@/lib/ui";
 import type { Article } from "../articles";
 import { SPECS, TEXTS } from "./index";
@@ -22,7 +22,19 @@ export function stockArticles(lang: Locale, tests: Ref[], games: Ref[]): Article
   });
 }
 
-function build(spec: StockSpec, x: StockText, published: string, lang: Locale, tests: Ref[], games: Ref[]): Article {
+/** В письме справа налево «47 + 38 = 85» без изоляции показывается задом наперёд. */
+const FORMULA = /[(\d][\d.,()]*(?:\s?[+×−=/→·–:]\s?[\d.,()]*\d[\d()]*)+/g;
+const ltr = (s: string) => s.replace(FORMULA, (m) => `\u2066${m}\u2069`);
+function isolate<T>(v: T): T {
+  if (typeof v === "string") return ltr(v) as T;
+  if (Array.isArray(v)) return v.map(isolate) as T;
+  if (v && typeof v === "object") return Object.fromEntries(Object.entries(v).map(([k, w]) => [k, k === "slug" ? w : isolate(w)])) as T;
+  return v;
+}
+
+function build(spec: StockSpec, source: StockText, published: string, lang: Locale, tests: Ref[], games: Ref[]): Article {
+  const rtl = LOCALES[lang].dir === "rtl";
+  const x = rtl ? isolate(source) : source;
   const block = (b: SpecBlock, next: () => BlockText): Block[] => {
     if (b === "p") return [{ t: "p", text: next() as string }];
     if (b === "tip" || b === "note") return [{ t: "callout", kind: b, text: next() as string }];
@@ -32,7 +44,7 @@ function build(spec: StockSpec, x: StockText, published: string, lang: Locale, t
     if ("widget" in b) return [{ t: "widget", id: b.widget }];
     if ("table" in b) {
       const t = next() as TableText;
-      const rows = b.table.map((r, i) => [...r.map(String), ...(t.rows?.[i] ?? [])].map((c, j) => (j ? c : `**${c}**`)));
+      const rows = b.table.map((r, i) => [...r.map((c) => (rtl ? `\u2066${c}\u2069` : String(c))), ...(t.rows?.[i] ?? [])].map((c, j) => (j ? c : `**${c}**`)));
       return [{ t: "table", head: t.head, rows, note: t.note }];
     }
     const [section, key] = b.cta.split("/") as ["tests" | "games", string];

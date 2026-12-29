@@ -185,6 +185,8 @@ function shouldBuild() {
   const prev = process.env.VERCEL_GIT_PREVIOUS_SHA;
   if (!prev) build("нет прошлой выкладки");
   const git = (c) => execSync(`git ${c}`, { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] });
+  // Метка в сообщении коммита: код вливаем сейчас, а на сайт он попадёт с ближайшей выкладкой.
+  try { if (git("log -1 --format=%B").includes("[skip deploy]")) { console.log("[skip deploy] — ждём ближайшей выкладки"); process.exit(0); } } catch {}
   let files;
   try {
     try { git(`cat-file -e ${prev}`); } catch { git("fetch --quiet --depth=300 https://github.com/krv4art/brainura-web.git main"); }
