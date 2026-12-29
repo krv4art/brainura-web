@@ -4,6 +4,7 @@ import type { StockSpec, StockText } from "./types";
 import { SPEC as b3_spec } from "./b3/spec";
 import b3_af from "./b3/af";
 import b3_ar from "./b3/ar";
+import b3_az from "./b3/az";
 import b3_bg from "./b3/bg";
 import b3_ca from "./b3/ca";
 import b3_cs from "./b3/cs";
@@ -15,6 +16,7 @@ import b3_es from "./b3/es";
 import b3_et from "./b3/et";
 import b3_fa from "./b3/fa";
 import b3_fi from "./b3/fi";
+import b3_fil from "./b3/fil";
 import b3_fr from "./b3/fr";
 import b3_gl from "./b3/gl";
 import b3_he from "./b3/he";
@@ -35,6 +37,7 @@ import b3_ro from "./b3/ro";
 import b3_ru from "./b3/ru";
 import b3_sk from "./b3/sk";
 import b3_sl from "./b3/sl";
+import b3_sq from "./b3/sq";
 import b3_sr from "./b3/sr";
 import b3_sv from "./b3/sv";
 import b3_tr from "./b3/tr";
@@ -76,9 +79,12 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   et: b3_et,
   ms: b3_ms,
   ar: b3_ar,
+  fil: b3_fil,
   ca: b3_ca,
   he: b3_he,
   fa: b3_fa,
+  az: b3_az,
+  sq: b3_sq,
   af: b3_af,
   mk: b3_mk,
   gl: b3_gl,
