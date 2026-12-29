@@ -52,7 +52,7 @@ const T: Record<string, StockText> = {
       ["La mémoire eidétique existe-t-elle ?", "Certains enfants décrivent encore une image quelque temps après qu’on la leur a retirée, comme si elle était devant eux. C’est ce qu’on appelle la mémoire eidétique. Elle est rare, s’efface en quelques minutes et contient aussi des erreurs.", [["Avec une mémoire photographique, on ne se trompe jamais sur un détail.", "Certaines personnes se rappellent presque chaque jour de leur vie. D’après une étude de 2013, elles ont autant de faux souvenirs que les autres."]]],
       ["Une mémoire ordinaire retient plus qu’on ne croit", [
         "Dans une étude, les participants ont vu **2500 images** d’objets en cinq heures et demie environ.",
-        "Ils ont ensuite reconnu la bonne image parmi deux dans **87–92 %** des cas, même quand la différence était mince.",
+        "Ils ont ensuite reconnu la bonne image parmi deux dans **87–92 %** des cas, même quand la différence était mince.",
         "Reconnaître est donc facile pour presque tout le monde. Se rappeler sans indice l’est beaucoup moins.",
       ]],
       ["Améliorer sa mémoire visuelle", [
@@ -78,7 +78,7 @@ const T: Record<string, StockText> = {
     take: [
       "Choisissez un coin et jouez dans les deux directions qui y mènent.",
       "Rangez les tuiles le long du bord, de la plus grande à la plus petite, **sans trou dans la suite**.",
-      "Un 2 apparaît dans **90 %** des cas, un 4 dans **10 %** seulement. L’ordre compte plus que la chance.",
+      "Un 2 apparaît dans **90 %** des cas, un 4 dans **10 %** seulement. L’ordre compte plus que la chance.",
     ],
     s: [
       ["La stratégie du coin en quatre étapes", [
@@ -228,7 +228,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Comment multiplier de tête deux nombres à deux chiffres ?", "Décomposez l’un des deux. 23 × 14, c’est 23 × 10 = 230 plus 23 × 4 = 92, soit 322."],
-      ["Comment calculer un pourcentage de tête ?", "Partez de 10 % : la virgule recule d’un rang vers la gauche. Pour 15 % de 80, prenez 8, ajoutez la moitié, soit 4, et vous obtenez 12."],
+      ["Comment calculer un pourcentage de tête ?", "Partez de 10 % : la virgule recule d’un rang vers la gauche. Pour 15 % de 80, prenez 8, ajoutez la moitié, soit 4, et vous obtenez 12."],
       ["Comment diviser rapidement ?", "Par 4, prenez deux fois la moitié : 372, 186, 93. Par 5, doublez puis divisez par 10 : 430 devient 860, la réponse est 86."],
       ["Quel est un bon résultat au test ?", "Dix bonnes réponses en moins d’une minute. Visez d’abord la justesse, la vitesse viendra."],
       ["Le calcul mental rend-il plus intelligent ?", "Vous calculerez mieux. Rien ne montre de façon convaincante que l’intelligence générale augmente."],

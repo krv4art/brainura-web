@@ -52,7 +52,7 @@ const T: Record<string, StockText> = {
       ["Finns eidetiskt minne?", "En del barn kan beskriva en bild en stund efter att den tagits bort, som om den låg kvar framför dem. Det kallas eidetiskt minne. Det är ovanligt, bleknar på några minuter och innehåller också fel.", [["Den som har fotografiskt minne missar aldrig en detalj.", "Det finns människor som minns nästan varje dag i sitt liv. Enligt en studie från 2013 får de falska minnen lika ofta som andra."]]],
       ["Ett vanligt minne klarar mer än du tror", [
         "I en studie fick deltagarna se **2500 bilder** av föremål under ungefär fem och en halv timme.",
-        "Sedan valde de den bekanta av två bilder och hade rätt i **87–92 %** av fallen, även när skillnaden var liten.",
+        "Sedan valde de den bekanta av två bilder och hade rätt i **87–92 %** av fallen, även när skillnaden var liten.",
         "Att känna igen är alltså lätt för nästan alla. Det svåra är att minnas utan ledtråd.",
       ]],
       ["Så tränar du ditt visuella minne", [
@@ -78,7 +78,7 @@ const T: Record<string, StockText> = {
     take: [
       "Välj ett hörn och spela åt de två håll som leder dit.",
       "Lägg brickorna längs kanten från störst till minst, **utan att hoppa över något steg**.",
-      "I **90 %** av fallen kommer en 2:a, bara i **10 %** en 4:a. Ordning betyder mer än tur.",
+      "I **90 %** av fallen kommer en 2:a, bara i **10 %** en 4:a. Ordning betyder mer än tur.",
     ],
     s: [
       ["Hörnstrategin i fyra steg", [
@@ -228,7 +228,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Hur multiplicerar man tvåsiffriga tal i huvudet?", "Dela upp det ena. 23 × 14 är 23 × 10 = 230 plus 23 × 4 = 92, tillsammans 322."],
-      ["Hur räknar man ut procent i huvudet?", "Börja med 10 %: flytta kommat ett steg åt vänster. För 15 % av 80 tar du 8, lägger till hälften, alltså 4, och får 12."],
+      ["Hur räknar man ut procent i huvudet?", "Börja med 10 %: flytta kommat ett steg åt vänster. För 15 % av 80 tar du 8, lägger till hälften, alltså 4, och får 12."],
       ["Hur delar man snabbt?", "Med 4: halvera två gånger, 372, 186, 93. Med 5: dubbla och dela med 10. 430 blir 860 och svaret är 86."],
       ["Vad är ett bra resultat i testet?", "Tio rätta svar på mindre än en minut. Satsa först på att få rätt, farten kommer sedan."],
       ["Blir man smartare av huvudräkning?", "Du blir bättre på att räkna. Det finns inga övertygande belägg för att den allmänna intelligensen ökar."],

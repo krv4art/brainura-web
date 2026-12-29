@@ -52,7 +52,7 @@ const T: Record<string, StockText> = {
       ["Ar yra eidetinė atmintis?", "Kai kurie vaikai dar trumpai gali apibūdinti jau paslėptą paveikslėlį, lyg jis tebebūtų prieš akis. Tai vadinama eidetine atmintimi. Ji reta, išblunka per kelias minutes ir irgi turi klaidų.", [["Kas turi fotografinę atmintį, nesuklysta nė dėl vienos smulkmenos.", "Yra žmonių, prisimenančių beveik kiekvieną savo gyvenimo dieną. 2013 m. tyrimas parodė, kad klaidingų prisiminimų jie turi kaip ir visi."]]],
       ["Įprasta atmintis gali daugiau, nei manote", [
         "Viename tyrime dalyviai per maždaug penkias su puse valandos peržiūrėjo **2500 daiktų nuotraukų**.",
-        "Paskui iš dviejų rinkosi matytą ir pataikė **87–92 %** atvejų, net kai skirtumas buvo mažas.",
+        "Paskui iš dviejų rinkosi matytą ir pataikė **87–92 %** atvejų, net kai skirtumas buvo mažas.",
         "Vadinasi, atpažinti lengva beveik kiekvienam. Sunku prisiminti be užuominos.",
       ]],
       ["Kaip lavinti regimąją atmintį", [
@@ -78,7 +78,7 @@ const T: Record<string, StockText> = {
     take: [
       "Pasirinkite kampą ir žaiskite dviem į jį vedančiomis kryptimis.",
       "Rikiuokite plyteles palei kraštą nuo didžiausios iki mažiausios, **nepraleisdami nė vieno laiptelio**.",
-      "**90 %** atvejų atsiranda dvejetas ir tik **10 %** – ketvertas. Tvarka svarbiau už sėkmę.",
+      "**90 %** atvejų atsiranda dvejetas ir tik **10 %** – ketvertas. Tvarka svarbiau už sėkmę.",
     ],
     s: [
       ["Kampo strategija keturiais žingsniais", [
@@ -228,7 +228,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Kaip mintyse dauginti dviženklius skaičius?", "Vieną išskaidykite. 23 × 14 yra 23 × 10 = 230 ir 23 × 4 = 92, iš viso 322."],
-      ["Kaip mintyse apskaičiuoti procentus?", "Pradėkite nuo 10 %: perkelkite kablelį viena vieta į kairę. Ieškodami 15 % nuo 80, imkite 8, pridėkite pusę, tai yra 4, ir gausite 12."],
+      ["Kaip mintyse apskaičiuoti procentus?", "Pradėkite nuo 10 %: perkelkite kablelį viena vieta į kairę. Ieškodami 15 % nuo 80, imkite 8, pridėkite pusę, tai yra 4, ir gausite 12."],
       ["Kaip greitai dalyti?", "Iš 4 – du kartus per pusę: 372, 186, 93. Iš 5 – padvigubinkite ir padalykite iš 10: 430 virsta 860, atsakymas 86."],
       ["Koks testo rezultatas geras?", "Dešimt teisingų greičiau nei per minutę. Pirmiausia siekite tikslumo, greitis ateis savaime."],
       ["Ar skaičiavimas mintinai didina intelektą?", "Geriau skaičiuosite. Įtikinamų įrodymų, kad auga bendras intelektas, nėra."],

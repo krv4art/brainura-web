@@ -52,7 +52,7 @@ const T: Record<string, StockText> = {
       ["Finnes eidetisk hukommelse?", "Noen barn kan beskrive et bilde en liten stund etter at det er tatt bort, som om det fortsatt lå foran dem. Det kalles eidetisk hukommelse. Den er sjelden, blekner på få minutter og inneholder også feil.", [["Den som har fotografisk hukommelse, tar aldri feil av en detalj.", "Det finnes mennesker som husker nesten hver dag i livet sitt. Ifølge en studie fra 2013 får de falske minner akkurat som andre."]]],
       ["Vanlig hukommelse tåler mer enn du tror", [
         "I en studie så deltakerne **2500 bilder** av gjenstander på omtrent fem og en halv time.",
-        "Etterpå valgte de det kjente av to bilder og traff i **87–92 %** av tilfellene, også når forskjellen var liten.",
+        "Etterpå valgte de det kjente av to bilder og traff i **87–92 %** av tilfellene, også når forskjellen var liten.",
         "Å kjenne igjen er altså lett for nesten alle. Det vanskelige er å huske uten hjelp.",
       ]],
       ["Slik trener du det visuelle minnet", [
@@ -78,7 +78,7 @@ const T: Record<string, StockText> = {
     take: [
       "Velg et hjørne, og spill i de to retningene som fører dit.",
       "Legg brikkene langs kanten fra størst til minst, **uten å hoppe over et trinn**.",
-      "I **90 %** av tilfellene kommer det en 2-er, bare i **10 %** en 4-er. Orden betyr mer enn flaks.",
+      "I **90 %** av tilfellene kommer det en 2-er, bare i **10 %** en 4-er. Orden betyr mer enn flaks.",
     ],
     s: [
       ["Hjørnestrategien i fire trinn", [
@@ -228,7 +228,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Hvordan ganger man tosifrede tall i hodet?", "Del opp det ene. 23 × 14 er 23 × 10 = 230 pluss 23 × 4 = 92, til sammen 322."],
-      ["Hvordan regner man prosent i hodet?", "Begynn med 10 %: Flytt kommaet én plass til venstre. For 15 % av 80 tar du 8, legger til halvparten, altså 4, og får 12."],
+      ["Hvordan regner man prosent i hodet?", "Begynn med 10 %: Flytt kommaet én plass til venstre. For 15 % av 80 tar du 8, legger til halvparten, altså 4, og får 12."],
       ["Hvordan deler man raskt?", "På 4: Halver to ganger, 372, 186, 93. På 5: Doble, og del på 10. 430 blir 860, og svaret er 86."],
       ["Hva er et godt resultat i testen?", "Ti riktige på under ett minutt. Sikt først på å regne riktig, farten kommer av seg selv."],
       ["Blir man smartere av hoderegning?", "Du blir flinkere til å regne. Det finnes ingen overbevisende holdepunkter for at den generelle intelligensen øker."],

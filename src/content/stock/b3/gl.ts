@@ -52,7 +52,7 @@ const T: Record<string, StockText> = {
       ["Existe a memoria eidética?", "Algúns nenos poden describir unha imaxe que xa se retirou coma se aínda a tivesen diante dos ollos. É a memoria eidética. É rara, esvaécese en poucos minutos e tamén contén erros.", [["Quen ten memoria fotográfica non falla en ningún detalle.", "Hai persoas que lembran case todos os días da súa vida. Un estudo de 2013 viu que tamén teñen recordos falsos, coma calquera."]]],
       ["A memoria normal pode máis do que parece", [
         "Nun estudo, os participantes miraron **2500 imaxes** de obxectos nunhas cinco horas e media.",
-        "Despois, entre dúas imaxes, escolleron a que xa viran e acertaron o **87–92 %** das veces, mesmo cando a diferenza era pequena.",
+        "Despois, entre dúas imaxes, escolleron a que xa viran e acertaron o **87–92 %** das veces, mesmo cando a diferenza era pequena.",
         "Recoñecer, pois, resúltalle doado a case todo o mundo. O difícil é lembrar sen ningunha pista.",
       ]],
       ["Como adestrar a memoria visual", [
@@ -78,7 +78,7 @@ const T: Record<string, StockText> = {
     take: [
       "Escolle unha esquina e xoga nas dúas direccións que levan a ela.",
       "Ordena as fichas polo bordo, da maior á menor, **sen saltar ningún chanzo**.",
-      "O **90 %** das veces sae un dous e só o **10 %** un catro. A orde conta máis ca a sorte.",
+      "O **90 %** das veces sae un dous e só o **10 %** un catro. A orde conta máis ca a sorte.",
     ],
     s: [
       ["A estratexia da esquina en catro pasos", [
@@ -228,7 +228,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Como se multiplican mentalmente números de dúas cifras?", "Parte un deles. 23 × 14 é 23 × 10 = 230 e 23 × 4 = 92, en total 322."],
-      ["Como se calculan porcentaxes sen calculadora?", "Comeza polo 10 %: move a coma un sitio cara á esquerda. Para o 15 % de 80, colle 8, súmalle a metade, 4, e tes 12."],
+      ["Como se calculan porcentaxes sen calculadora?", "Comeza polo 10 %: move a coma un sitio cara á esquerda. Para o 15 % de 80, colle 8, súmalle a metade, 4, e tes 12."],
       ["Como se divide axiña?", "Entre 4, fai a metade dúas veces: 372, 186, 93. Entre 5, dobra e divide entre 10: 430 pasa a 860 e o resultado é 86."],
       ["Que resultado do test é bo?", "Dez acertos en menos dun minuto. Busca primeiro a precisión, a velocidade xa virá."],
       ["O cálculo mental fainos máis intelixentes?", "Fai calcular mellor. Non hai probas convincentes de que aumente a intelixencia xeral."],

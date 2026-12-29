@@ -52,7 +52,7 @@ const T: Record<string, StockText> = {
       ["Eidetisches Gedächtnis: Gibt es das wirklich?", "Manche Kinder können ein Bild noch eine Weile beschreiben, nachdem es weggenommen wurde, als läge es vor ihnen. Das nennt man eidetisches Gedächtnis. Es ist selten, verblasst nach wenigen Minuten und enthält ebenfalls Fehler.", [["Wer ein fotografisches Gedächtnis hat, irrt sich nie im Detail.", "Es gibt Menschen, die sich an fast jeden Tag ihres Lebens erinnern. Laut einer Studie von 2013 fallen auch sie so oft auf falsche Erinnerungen herein wie alle anderen."]]],
       ["Was ein normales Gedächtnis schafft", [
         "In einer Studie sahen Menschen in etwa fünfeinhalb Stunden **2.500 Bilder** von Gegenständen.",
-        "Danach erkannten sie von zwei Bildern das richtige in **87–92 %** der Fälle, auch bei kleinen Unterschieden.",
+        "Danach erkannten sie von zwei Bildern das richtige in **87–92 %** der Fälle, auch bei kleinen Unterschieden.",
         "Wiedererkennen fällt also fast allen leicht. Schwer ist es, sich ohne Hinweis zu erinnern.",
       ]],
       ["So trainieren Sie Ihr visuelles Gedächtnis", [
@@ -78,7 +78,7 @@ const T: Record<string, StockText> = {
     take: [
       "Wählen Sie eine Ecke und wischen Sie in die beiden Richtungen, die dorthin führen.",
       "Ordnen Sie die Kacheln am Rand von groß nach klein, **ohne Lücken in der Folge**.",
-      "Neu erscheint in **90 %** der Fälle eine 2 und nur in **10 %** eine 4. Ordnung zählt deshalb mehr als Glück.",
+      "Neu erscheint in **90 %** der Fälle eine 2 und nur in **10 %** eine 4. Ordnung zählt deshalb mehr als Glück.",
     ],
     s: [
       ["Die Eckenstrategie in vier Schritten", [
@@ -228,7 +228,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Wie multipliziert man zweistellige Zahlen im Kopf?", "Zerlegen Sie eine davon. 23 × 14 ist 23 × 10 = 230 plus 23 × 4 = 92, zusammen 322."],
-      ["Wie rechnet man Prozente im Kopf aus?", "Beginnen Sie mit 10 %: Das Komma rückt eine Stelle nach links. Für 15 % von 80 nehmen Sie 8 und die Hälfte davon, also 4. Das macht 12."],
+      ["Wie rechnet man Prozente im Kopf aus?", "Beginnen Sie mit 10 %: Das Komma rückt eine Stelle nach links. Für 15 % von 80 nehmen Sie 8 und die Hälfte davon, also 4. Das macht 12."],
       ["Wie teile ich schnell im Kopf?", "Durch 4 heißt zweimal halbieren: 372, 186, 93. Durch 5 heißt verdoppeln und durch 10 teilen: Aus 430 werden 860, die Lösung ist 86."],
       ["Was ist im Test ein gutes Ergebnis?", "Zehn richtige Antworten in unter einer Minute. Rechnen Sie aber zuerst genau, das Tempo kommt von selbst."],
       ["Macht Kopfrechnen schlauer?", "Sie rechnen danach besser. Dass die allgemeine Intelligenz steigt, ist nicht überzeugend belegt."],

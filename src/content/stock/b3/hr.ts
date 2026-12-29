@@ -52,7 +52,7 @@ const T: Record<string, StockText> = {
       ["Postoji li eidetsko pamćenje?", "Neka djeca još kratko mogu opisivati sliku koju ste sklonili, kao da im je i dalje pred očima. To se zove eidetsko pamćenje. Rijetko je, izblijedi za nekoliko minuta i također sadrži pogreške.", [["Tko ima fotografsko pamćenje, ne pogriješi ni u jednoj pojedinosti.", "Ima ljudi koji se sjećaju gotovo svakog dana svojega života. Prema istraživanju iz 2013. imaju lažna sjećanja kao i svi drugi."]]],
       ["Obično pamćenje može više nego što mislite", [
         "U jednom su istraživanju sudionici pogledali **2500 slika** predmeta za otprilike pet i pol sati.",
-        "Potom su između dviju slika birali poznatu i pogodili u **87–92 %** slučajeva, čak i kad je razlika bila mala.",
+        "Potom su između dviju slika birali poznatu i pogodili u **87–92 %** slučajeva, čak i kad je razlika bila mala.",
         "Prepoznati je, dakle, lako gotovo svakome. Teško je sjetiti se bez pomoći.",
       ]],
       ["Kako vježbati vizualno pamćenje", [
@@ -78,7 +78,7 @@ const T: Record<string, StockText> = {
     take: [
       "Odaberite kut i igrajte u dva smjera koji vode prema njemu.",
       "Slažite pločice uz rub od najveće do najmanje, **bez preskočene stepenice**.",
-      "U **90 %** slučajeva stiže dvojka, a samo u **10 %** četvorka. Red vrijedi više od sreće.",
+      "U **90 %** slučajeva stiže dvojka, a samo u **10 %** četvorka. Red vrijedi više od sreće.",
     ],
     s: [
       ["Strategija kuta u četiri koraka", [
@@ -228,7 +228,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Kako napamet množiti dvoznamenkaste brojeve?", "Rastavite jedan. 23 × 14 je 23 × 10 = 230 i 23 × 4 = 92, ukupno 322."],
-      ["Kako napamet izračunati postotak?", "Krenite od 10 %: pomaknite zarez jedno mjesto ulijevo. Za 15 % od 80 uzmite 8, dodajte polovicu, to jest 4, i dobijete 12."],
+      ["Kako napamet izračunati postotak?", "Krenite od 10 %: pomaknite zarez jedno mjesto ulijevo. Za 15 % od 80 uzmite 8, dodajte polovicu, to jest 4, i dobijete 12."],
       ["Kako brzo dijeliti?", "S 4 dvaput prepolovite: 372, 186, 93. S 5 udvostručite i podijelite s 10: od 430 dobijete 860, a rezultat je 86."],
       ["Koji je rezultat na testu dobar?", "Deset točnih za manje od minute. Najprije ciljajte na točnost, brzina dolazi sama."],
       ["Povećava li računanje napamet inteligenciju?", "Bolje ćete računati. Uvjerljivih dokaza da raste opća inteligencija nema."],

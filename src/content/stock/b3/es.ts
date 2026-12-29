@@ -52,7 +52,7 @@ const T: Record<string, StockText> = {
       ["¿Existe la memoria eidética?", "Algunos niños siguen describiendo una imagen un rato después de que se la quiten, como si la tuvieran delante. A eso se le llama memoria eidética. Es poco común, se borra en minutos y también contiene errores.", [["Quien tiene memoria fotográfica nunca falla en los detalles.", "Hay personas que recuerdan casi todos los días de su vida. Según un estudio de 2013, caen en recuerdos falsos con la misma frecuencia que el resto."]]],
       ["Una memoria corriente guarda más de lo que parece", [
         "En un estudio, los participantes vieron **2500 imágenes** de objetos en unas cinco horas y media.",
-        "Luego distinguieron la imagen vista entre dos en el **87–92 %** de los casos, aunque se parecieran mucho.",
+        "Luego distinguieron la imagen vista entre dos en el **87–92 %** de los casos, aunque se parecieran mucho.",
         "Reconocer es fácil para casi todos. Lo difícil es recordar sin pistas.",
       ]],
       ["Cómo mejorar la memoria visual", [
@@ -78,7 +78,7 @@ const T: Record<string, StockText> = {
     take: [
       "Elige una esquina y juega con las dos direcciones que empujan hacia ella.",
       "Ordena las fichas por el borde de mayor a menor, **sin saltos**.",
-      "Sale un 2 en el **90 %** de los casos y un 4 solo en el **10 %**. El orden pesa más que la suerte.",
+      "Sale un 2 en el **90 %** de los casos y un 4 solo en el **10 %**. El orden pesa más que la suerte.",
     ],
     s: [
       ["La estrategia de la esquina en cuatro pasos", [
@@ -228,7 +228,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["¿Cómo multiplicar de cabeza números de dos cifras?", "Descompón uno. 23 × 14 es 23 × 10 = 230 más 23 × 4 = 92, en total 322."],
-      ["¿Cómo sacar porcentajes sin calculadora?", "Empieza por el 10 %: mueve la coma un lugar a la izquierda. Para el 15 % de 80, toma 8, suma la mitad, que es 4, y tienes 12."],
+      ["¿Cómo sacar porcentajes sin calculadora?", "Empieza por el 10 %: mueve la coma un lugar a la izquierda. Para el 15 % de 80, toma 8, suma la mitad, que es 4, y tienes 12."],
       ["¿Cómo dividir rápido?", "Entre 4, haz la mitad dos veces: 372, 186, 93. Entre 5, duplica y divide entre 10: 430 pasa a 860 y el resultado es 86."],
       ["¿Qué resultado es bueno en el test?", "Diez aciertos en menos de un minuto. Pero busca primero la precisión; la velocidad viene después."],
       ["¿El cálculo mental te hace más inteligente?", "Te hace calcular mejor. No hay pruebas sólidas de que aumente la inteligencia general."],

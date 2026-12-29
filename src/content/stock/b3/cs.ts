@@ -52,7 +52,7 @@ const T: Record<string, StockText> = {
       ["Existuje eidetická paměť?", "Některé děti dokážou obrázek ještě chvíli popisovat poté, co jim ho vezmete, jako by ho měly před očima. Říká se tomu eidetická paměť. Je vzácná, během několika minut slábne a obsahuje i chyby.", [["Kdo má fotografickou paměť, nesplete se v žádném detailu.", "Jsou lidé, kteří si pamatují skoro každý den svého života. Podle studie z roku 2013 podléhají falešným vzpomínkám stejně jako ostatní."]]],
       ["Běžná paměť toho zvládne víc, než čekáte", [
         "V jedné studii si účastníci prohlédli **2500 obrázků** předmětů asi za pět a půl hodiny.",
-        "Pak ze dvou obrázků vybírali ten známý a v **87–92 %** případů se trefili, i když byl rozdíl malý.",
+        "Pak ze dvou obrázků vybírali ten známý a v **87–92 %** případů se trefili, i když byl rozdíl malý.",
         "Poznat něco je tedy snadné skoro pro každého. Těžké je vybavit si to bez nápovědy.",
       ]],
       ["Jak zrakovou paměť trénovat", [
@@ -78,7 +78,7 @@ const T: Record<string, StockText> = {
     take: [
       "Vyberte si roh a hrajte těmi dvěma směry, které do něj vedou.",
       "Rovnejte dlaždice podél kraje od největší po nejmenší, **bez vynechaného stupně**.",
-      "V **90 %** případů přibude dvojka, jen v **10 %** čtyřka. Pořádek váží víc než štěstí.",
+      "V **90 %** případů přibude dvojka, jen v **10 %** čtyřka. Pořádek váží víc než štěstí.",
     ],
     s: [
       ["Strategie rohu ve čtyřech krocích", [
@@ -228,7 +228,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Jak z hlavy násobit dvojciferná čísla?", "Jedno rozložte. 23 × 14 je 23 × 10 = 230 a 23 × 4 = 92, dohromady 322."],
-      ["Jak z hlavy spočítat procenta?", "Začněte 10 %: posuňte čárku o jedno místo doleva. Pro 15 % z 80 vezměte 8, přidejte polovinu, tedy 4, a máte 12."],
+      ["Jak z hlavy spočítat procenta?", "Začněte 10 %: posuňte čárku o jedno místo doleva. Pro 15 % z 80 vezměte 8, přidejte polovinu, tedy 4, a máte 12."],
       ["Jak rychle dělit?", "Čtyřmi dvakrát na půl: 372, 186, 93. Pěti tak, že číslo zdvojnásobíte a vydělíte deseti: ze 430 je 860 a výsledek je 86."],
       ["Jaký výsledek v testu je dobrý?", "Deset správných odpovědí do minuty. Nejdřív ale dbejte na přesnost, rychlost přijde sama."],
       ["Zvyšuje počítání z hlavy inteligenci?", "Budete lépe počítat. Přesvědčivé důkazy, že roste obecná inteligence, nejsou."],

@@ -52,7 +52,7 @@ const T: Record<string, StockText> = {
       ["Existeix la memòria eidètica?", "Alguns infants poden descriure una imatge que ja s'ha retirat com si encara la tinguessin davant dels ulls. És la memòria eidètica. És rara, s'esvaeix en pocs minuts i també conté errors.", [["Qui té memòria fotogràfica no s'equivoca en cap detall.", "Hi ha persones que recorden gairebé cada dia de la seva vida. Un estudi del 2013 va veure que també tenen records falsos, com tothom."]]],
       ["La memòria normal pot més del que sembla", [
         "En un estudi, els participants van mirar **2500 imatges** d'objectes en unes cinc hores i mitja.",
-        "Després, entre dues imatges, van triar la que ja havien vist i van encertar el **87–92 %** de les vegades, fins i tot quan la diferència era petita.",
+        "Després, entre dues imatges, van triar la que ja havien vist i van encertar el **87–92 %** de les vegades, fins i tot quan la diferència era petita.",
         "Reconèixer, doncs, és fàcil per a gairebé tothom. El que costa és recordar sense cap pista.",
       ]],
       ["Com entrenar la memòria visual", [
@@ -78,7 +78,7 @@ const T: Record<string, StockText> = {
     take: [
       "Tria una cantonada i juga en les dues direccions que hi porten.",
       "Ordena les fitxes per la vora, de la més gran a la més petita, **sense saltar-te cap graó**.",
-      "El **90 %** de les vegades surt un dos i només el **10 %** un quatre. L'ordre compta més que la sort.",
+      "El **90 %** de les vegades surt un dos i només el **10 %** un quatre. L'ordre compta més que la sort.",
     ],
     s: [
       ["L'estratègia de la cantonada en quatre passos", [
@@ -228,7 +228,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Com es multipliquen mentalment nombres de dues xifres?", "Parteix-ne un. 23 × 14 és 23 × 10 = 230 i 23 × 4 = 92, en total 322."],
-      ["Com es calculen percentatges sense calculadora?", "Comença pel 10 %: mou la coma un lloc cap a l'esquerra. Per al 15 % de 80, agafa 8, suma-hi la meitat, 4, i tens 12."],
+      ["Com es calculen percentatges sense calculadora?", "Comença pel 10 %: mou la coma un lloc cap a l'esquerra. Per al 15 % de 80, agafa 8, suma-hi la meitat, 4, i tens 12."],
       ["Com es divideix de pressa?", "Entre 4, fes la meitat dues vegades: 372, 186, 93. Entre 5, dobla i divideix entre 10: 430 passa a 860 i el resultat és 86."],
       ["Quin resultat del test és bo?", "Deu encerts en menys d'un minut. Primer busca la precisió, la velocitat ja vindrà."],
       ["El càlcul mental fa més intel·ligent?", "Fa calcular millor. No hi ha proves convincents que augmenti la intel·ligència general."],

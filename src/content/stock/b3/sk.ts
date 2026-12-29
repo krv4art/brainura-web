@@ -52,7 +52,7 @@ const T: Record<string, StockText> = {
       ["Existuje eidetická pamäť?", "Niektoré deti vedia obrázok ešte chvíľu opisovať, aj keď im ho už vezmete, akoby ho mali pred očami. Volá sa to eidetická pamäť. Je zriedkavá, o pár minút vybledne a tiež obsahuje chyby.", [["Kto má fotografickú pamäť, nepomýli sa v nijakom detaile.", "Niektorí ľudia si pamätajú takmer každý deň svojho života. Podľa štúdie z roku 2013 majú falošné spomienky rovnako ako ostatní."]]],
       ["Obyčajná pamäť zvládne viac, než čakáte", [
         "V jednej štúdii si účastníci pozreli **2500 obrázkov** predmetov asi za päť a pol hodiny.",
-        "Potom z dvoch obrázkov vyberali ten známy a trafili v **87–92 %** prípadov, aj keď bol rozdiel malý.",
+        "Potom z dvoch obrázkov vyberali ten známy a trafili v **87–92 %** prípadov, aj keď bol rozdiel malý.",
         "Spoznať niečo je teda ľahké takmer pre každého. Ťažké je spomenúť si bez nápovedy.",
       ]],
       ["Ako trénovať zrakovú pamäť", [
@@ -78,7 +78,7 @@ const T: Record<string, StockText> = {
     take: [
       "Vyberte si roh a hrajte tými dvoma smermi, ktoré doň vedú.",
       "Ukladajte dlaždice pozdĺž okraja od najväčšej po najmenšiu, **bez vynechaného stupňa**.",
-      "V **90 %** prípadov pribudne dvojka, iba v **10 %** štvorka. Poriadok zaváži viac ako šťastie.",
+      "V **90 %** prípadov pribudne dvojka, iba v **10 %** štvorka. Poriadok zaváži viac ako šťastie.",
     ],
     s: [
       ["Stratégia rohu v štyroch krokoch", [
@@ -228,7 +228,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Ako spamäti násobiť dvojciferné čísla?", "Jedno rozložte. 23 × 14 je 23 × 10 = 230 a 23 × 4 = 92, spolu 322."],
-      ["Ako spamäti vypočítať percentá?", "Začnite 10 %: posuňte čiarku o jedno miesto doľava. Pri 15 % z 80 vezmite 8, pridajte polovicu, teda 4, a máte 12."],
+      ["Ako spamäti vypočítať percentá?", "Začnite 10 %: posuňte čiarku o jedno miesto doľava. Pri 15 % z 80 vezmite 8, pridajte polovicu, teda 4, a máte 12."],
       ["Ako rýchlo deliť?", "Štyrmi dvakrát na polovicu: 372, 186, 93. Piatimi tak, že číslo zdvojnásobíte a vydelíte desiatimi: zo 430 je 860 a výsledok je 86."],
       ["Aký výsledok v teste je dobrý?", "Desať správnych odpovedí do minúty. Najprv však dbajte na presnosť, rýchlosť príde sama."],
       ["Zvyšuje počítanie spamäti inteligenciu?", "Budete lepšie počítať. Presvedčivé dôkazy, že rastie všeobecná inteligencia, neexistujú."],

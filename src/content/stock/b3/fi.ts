@@ -52,7 +52,7 @@ const T: Record<string, StockText> = {
       ["Onko eideettistä muistia olemassa?", "Jotkut lapset osaavat kuvailla kuvaa vielä hetken sen jälkeen, kun se on viety pois, aivan kuin se olisi yhä edessä. Sitä kutsutaan eideettiseksi muistiksi. Se on harvinainen, haalistuu muutamassa minuutissa ja sisältää sekin virheitä.", [["Valokuvamuistin omistaja ei erehdy yhdestäkään yksityiskohdasta.", "On ihmisiä, jotka muistavat elämästään lähes joka päivän. Vuoden 2013 tutkimuksen mukaan heille syntyy valemuistoja kuten muillekin."]]],
       ["Tavallinen muisti kestää enemmän kuin luulet", [
         "Eräässä tutkimuksessa osallistujat katsoivat **2500 kuvaa** esineistä noin viidessä ja puolessa tunnissa.",
-        "Sitten he valitsivat kahdesta kuvasta tutun ja osuivat oikeaan **87–92 %** kerroista, vaikka ero oli pieni.",
+        "Sitten he valitsivat kahdesta kuvasta tutun ja osuivat oikeaan **87–92 %** kerroista, vaikka ero oli pieni.",
         "Tunnistaminen on siis helppoa lähes kaikille. Vaikeaa on muistaa ilman vihjettä.",
       ]],
       ["Näin harjoitat näkömuistia", [
@@ -78,7 +78,7 @@ const T: Record<string, StockText> = {
     take: [
       "Valitse kulma ja pelaa niihin kahteen suuntaan, jotka vievät sinne.",
       "Järjestä laatat reunalle suurimmasta pienimpään **ilman puuttuvaa porrasta**.",
-      "Uusi laatta on **90 %** ajasta kakkonen ja vain **10 %** nelonen. Järjestys ratkaisee enemmän kuin onni.",
+      "Uusi laatta on **90 %** ajasta kakkonen ja vain **10 %** nelonen. Järjestys ratkaisee enemmän kuin onni.",
     ],
     s: [
       ["Kulmastrategia neljässä vaiheessa", [
@@ -228,7 +228,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Miten kaksinumeroiset luvut kerrotaan päässä?", "Pilko toinen. 23 × 14 on 23 × 10 = 230 ja 23 × 4 = 92, yhteensä 322."],
-      ["Miten prosentit lasketaan päässä?", "Aloita 10 prosentista: siirrä pilkkua yksi paikka vasemmalle. Kun haluat 15 % luvusta 80, ota 8, lisää puolet eli 4 ja saat 12."],
+      ["Miten prosentit lasketaan päässä?", "Aloita 10 prosentista: siirrä pilkkua yksi paikka vasemmalle. Kun haluat 15 % luvusta 80, ota 8, lisää puolet eli 4 ja saat 12."],
       ["Miten jaetaan nopeasti?", "Neljällä puolittamalla kahdesti: 372, 186, 93. Viidellä kaksinkertaistamalla ja jakamalla kymmenellä: 430 on 860, ja vastaus on 86."],
       ["Mikä on testissä hyvä tulos?", "Kymmenen oikein alle minuutissa. Tähtää ensin tarkkuuteen, nopeus tulee itsestään."],
       ["Tekeekö päässälasku älykkäämmäksi?", "Opit laskemaan paremmin. Vakuuttavaa näyttöä yleisen älykkyyden kasvusta ei ole."],

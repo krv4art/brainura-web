@@ -52,7 +52,7 @@ const T: Record<string, StockText> = {
       ["Datti ina memoria fotografica?", "Intgins uffants descrivan in maletg ch'è gia davent, sco sch'el fiss anc avant els. Quai numn'ins memoria eidetica: ella è rara, svanescha suenter paucas minutas e fa era sbagls.", [["Tgi che ha ina memoria fotografica na sa sbaglia en nagin detagl.", "I dat persunas che sa regordan da quasi mintga di da lur vita. En in studi dal 2013 èn era tar ellas naschidas regurdientschas faussas."]]],
       ["La memoria normala è pli ferma ch'ins pensa", [
         "En in studi ha la glieud guardà **2500 fotografias** dad objects en var tschintg uras e mesa.",
-        "Lura han els tschernì da duas l'enconuschenta e chattà la gista en **87–92 %** dals cas, era cun differenzas pitschnas.",
+        "Lura han els tschernì da duas l'enconuschenta e chattà la gista en **87–92 %** dals cas, era cun differenzas pitschnas.",
         "Reconuscher insatge vis san quasi tuts. Pli grev èsi da sa regurdar senza agid.",
       ]],
       ["Co trenar la memoria visuala", [
@@ -78,7 +78,7 @@ const T: Record<string, StockText> = {
     take: [
       "Tscherna in chantun e stauscha mo en las duas direcziuns che mainan là.",
       "Ordaina las plattinas a l'ur da la gronda a la pitschna, **senza largias**.",
-      "En **90 %** dals cas cumpara in 2, en **10 %** in 4. L'urden quinta dapli che la fortuna.",
+      "En **90 %** dals cas cumpara in 2, en **10 %** in 4. L'urden quinta dapli che la fortuna.",
     ],
     s: [
       ["La strategia dal chantun en quatter pass", [
@@ -219,7 +219,7 @@ const T: Record<string, StockText> = {
     s: [
       ["Set trics en ina tabella", "A sanestra il quint, a dretga la via simpla.", { head: ["Quint", "Tric"], note: "Il tric da 65 × 65 va per mintga quadrat d'in numer cun in 5 a la fin: multiplitgescha il numer avant il 5 cun il proxim numer e scriva 25 a la fin." }],
       ["Giadas 11, sche la summa è sur 9", "Porta l'in vers sanestra. Tar 78 × 11 è 7 + 8 = 15: scriva 5 amez, ed il 7 daventa 8. Resultat: **858**."],
-      ["Pertge ch'igl è pli simpel da cumenzar a sanestra", "Sin palpiri cumenz'ins cun las unitads, en il chau è il cuntrari pli simpel: 47 + 38 è 40 + 30 = 70, lura 7 + 8 = 15, ensemen **85**. Il resultat approximativ è immediat enconuschent, ed ins sto tegnair damain endament.", "L'emprim arrundar, lura curreger. Per agiuntar 198 prenda 200 e tira giu 2."],
+      ["Pertge ch'igl è pli simpel da cumenzar a sanestra", "Sin palpiri cumenz'ins cun ils iners, en il chau è il cuntrari pli simpel: 47 + 38 è 40 + 30 = 70, lura 7 + 8 = 15, ensemen **85**. Il resultat approximativ è immediat enconuschent, ed ins sto tegnair damain endament.", "L'emprim arrundar, lura curreger. Per agiuntar 198 prenda 200 e tira giu 2."],
       ["Co trenar", [
         ["Emprenda bain la multiplicaziun", "Tut ils trics sa basan sin quella. Tscherna lura in tric e fa diesch quints en retscha."],
         ["Quinta en la butia", "Quints da cumpra, rabats e temps dal bus èn exercizis gratuits."],
@@ -228,7 +228,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Co multiplitgar a chau numers cun duas cifras?", "Parta in dals numers. 23 × 14 è 23 × 10 = 230 plus 23 × 4 = 92, ensemen 322."],
-      ["Co quintar pertschients senza calculatur?", "Cumenza cun 10 %: sposta la comma per in plaz a sanestra. 15 % da 80 èn 8 plus la mesadad, 4, ensemen 12."],
+      ["Co quintar pertschients senza calculatur?", "Cumenza cun 10 %: sposta la comma per in plaz a sanestra. 15 % da 80 èn 8 plus la mesadad, 4, ensemen 12."],
       ["Co divider svelt?", "Tras 4: duas giadas la mesadad, 372, 186, 93. Tras 5: dublegia e divida tras 10, 430 daventa 860, resultat 86."],
       ["Tge è in bun resultat en il test?", "Diesch respostas gistas en ina minuta. L'emprim exact, la sveltezza vegn da sasez."],
       ["Augmenta quintar a chau l'intelligenza?", "Il quintar vegn pli bun. I na dat naginas cumprovas segiras che l'intelligenza generala crescha."],

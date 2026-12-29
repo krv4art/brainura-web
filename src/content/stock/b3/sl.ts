@@ -52,7 +52,7 @@ const T: Record<string, StockText> = {
       ["Ali obstaja eidetski spomin?", "Nekateri otroci lahko sliko še kratek čas opisujejo, ko je že umaknjena, kot bi jo imeli pred očmi. To je eidetski spomin. Je redek, zbledi v nekaj minutah in tudi vsebuje napake.", [["Kdor ima fotografski spomin, se ne zmoti v nobeni podrobnosti.", "So ljudje, ki se spomnijo skoraj vsakega dne svojega življenja. Po raziskavi iz leta 2013 imajo lažne spomine kot vsi drugi."]]],
       ["Navaden spomin zmore več, kot si misliš", [
         "V eni od raziskav so si udeleženci ogledali **2500 slik** predmetov v približno petih urah in pol.",
-        "Nato so med dvema slikama izbirali znano in zadeli v **87–92 %** primerov, tudi ko je bila razlika majhna.",
+        "Nato so med dvema slikama izbirali znano in zadeli v **87–92 %** primerov, tudi ko je bila razlika majhna.",
         "Prepoznati je torej lahko skoraj za vsakogar. Težko se je spomniti brez namiga.",
       ]],
       ["Kako uriti vidni spomin", [
@@ -78,7 +78,7 @@ const T: Record<string, StockText> = {
     take: [
       "Izberi kot in igraj v smereh, ki vodita vanj.",
       "Ploščice razvrsti ob robu od največje do najmanjše, **brez izpuščene stopnice**.",
-      "V **90 %** primerov pride dvojka, le v **10 %** štirica. Red šteje več kot sreča.",
+      "V **90 %** primerov pride dvojka, le v **10 %** štirica. Red šteje več kot sreča.",
     ],
     s: [
       ["Strategija kota v štirih korakih", [
@@ -228,7 +228,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Kako na pamet množiti dvomestna števila?", "Eno razstavi. 23 × 14 je 23 × 10 = 230 in 23 × 4 = 92, skupaj 322."],
-      ["Kako na pamet izračunati odstotke?", "Začni z 10 %: vejico premakni za eno mesto v levo. Za 15 % od 80 vzemi 8, dodaj polovico, torej 4, in dobiš 12."],
+      ["Kako na pamet izračunati odstotke?", "Začni z 10 %: vejico premakni za eno mesto v levo. Za 15 % od 80 vzemi 8, dodaj polovico, torej 4, in dobiš 12."],
       ["Kako hitro deliti?", "S 4 dvakrat razpolovi: 372, 186, 93. S 5 podvoji in deli z 10: iz 430 nastane 860, rezultat je 86."],
       ["Kateri rezultat testa je dober?", "Deset pravilnih v manj kot minuti. Najprej ciljaj na natančnost, hitrost pride sama."],
       ["Ali računanje na pamet zviša inteligentnost?", "Izboljša se računanje. Prepričljivih dokazov, da raste splošna inteligentnost, ni."],
