@@ -5,6 +5,7 @@ import { SPEC as b3_spec } from "./b3/spec";
 import b3_af from "./b3/af";
 import b3_ar from "./b3/ar";
 import b3_az from "./b3/az";
+import b3_be from "./b3/be";
 import b3_bg from "./b3/bg";
 import b3_ca from "./b3/ca";
 import b3_cs from "./b3/cs";
@@ -25,7 +26,9 @@ import b3_hu from "./b3/hu";
 import b3_id from "./b3/id";
 import b3_it from "./b3/it";
 import b3_ja from "./b3/ja";
+import b3_kk from "./b3/kk";
 import b3_ko from "./b3/ko";
+import b3_ky from "./b3/ky";
 import b3_lt from "./b3/lt";
 import b3_lv from "./b3/lv";
 import b3_mk from "./b3/mk";
@@ -43,6 +46,7 @@ import b3_sr from "./b3/sr";
 import b3_sv from "./b3/sv";
 import b3_tr from "./b3/tr";
 import b3_uk from "./b3/uk";
+import b3_uz from "./b3/uz";
 import b3_vi from "./b3/vi";
 import b3_zh from "./b3/zh";
 import b3_zhs from "./b3/zhs";
@@ -87,7 +91,11 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   he: b3_he,
   fa: b3_fa,
   ko: b3_ko,
+  ky: b3_ky,
   az: b3_az,
+  be: b3_be,
+  uz: b3_uz,
+  kk: b3_kk,
   zh: b3_zh,
   zhs: b3_zhs,
   sq: b3_sq,
