@@ -8,16 +8,19 @@ import b3_de from "./b3/de";
 import b3_el from "./b3/el";
 import b3_en from "./b3/en";
 import b3_es from "./b3/es";
+import b3_fi from "./b3/fi";
 import b3_fr from "./b3/fr";
 import b3_hu from "./b3/hu";
 import b3_id from "./b3/id";
 import b3_it from "./b3/it";
 import b3_ja from "./b3/ja";
+import b3_nb from "./b3/nb";
 import b3_nl from "./b3/nl";
 import b3_pl from "./b3/pl";
 import b3_pt from "./b3/pt";
 import b3_ro from "./b3/ro";
 import b3_ru from "./b3/ru";
+import b3_sk from "./b3/sk";
 import b3_sv from "./b3/sv";
 import b3_tr from "./b3/tr";
 import b3_uk from "./b3/uk";
@@ -46,4 +49,7 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   id: b3_id,
   vi: b3_vi,
   da: b3_da,
+  nb: b3_nb,
+  fi: b3_fi,
+  sk: b3_sk,
 };
