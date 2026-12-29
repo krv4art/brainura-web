@@ -4,7 +4,7 @@
 // работало на всех языках. Списки посчитаны перебором 35 гексамино: 11 складываются, 24 — нет.
 
 import { useRef, useState } from "react";
-import { Check, RotateCcw, X } from "lucide-react";
+import { Check, Printer, RotateCcw, X } from "lucide-react";
 
 const NETS = ["000102112131", "001020213141", "001011122131", "001011212231", "001011213132", "000111122131", "001011212232", "000111212231", "000111213132", "011011122131", "011011212231"];
 const FAKES = ["001020304050", "000110203040", "001011203040", "001020213040", "000110112030", "000110202130", "000110203031", "000102102030", "001011202130", "001011122030", "001020303141", "000110112021", "000102101120", "000102101121", "000110202131", "000102101220", "001011202131", "000102112021", "001020212231", "001020213132", "001020212232", "000110111221", "000110111222", "000111122021"];
@@ -91,16 +91,24 @@ export function CubeNets({ start, again }: { start: string; again: string }) {
   );
 }
 
-/** Все 11 развёрток картинкой — блок внутри статьи. */
+/**
+ * Все 11 развёрток картинкой — блок внутри статьи. PDF с клапанами собирает
+ * scripts/seo/make_cube_nets_pdf.py (репо приложения); порядок развёрток там тот же, что в NETS.
+ */
 export function AllCubeNets() {
   return (
-    <div className="my-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
-      {NETS.map((code, i) => (
-        <div key={code} className="flex flex-col items-center justify-between gap-3 rounded-2xl border border-[var(--color-border)]/70 bg-white p-4">
-          <div className="flex flex-1 items-center"><Net code={code} size={24} /></div>
-          <span className="text-sm font-bold tabular-nums text-[var(--color-text-secondary)]">{i + 1}</span>
-        </div>
-      ))}
+    <div className="my-6">
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+        {NETS.map((code, i) => (
+          <div key={code} className="flex flex-col items-center justify-between gap-3 rounded-2xl border border-[var(--color-border)]/70 bg-white p-4">
+            <div className="flex flex-1 items-center"><Net code={code} size={24} /></div>
+            <span className="text-sm font-bold tabular-nums text-[var(--color-text-secondary)]">{i + 1}</span>
+          </div>
+        ))}
+      </div>
+      <a href="/print/cube-nets.pdf" target="_blank" rel="noopener" className="mt-4 inline-flex items-center gap-2 rounded-full border border-[var(--color-border)] bg-white px-6 py-3 font-semibold transition hover:shadow-md">
+        <Printer className="h-5 w-5" aria-hidden="true" /><span dir="ltr">PDF · A4</span>
+      </a>
     </div>
   );
 }

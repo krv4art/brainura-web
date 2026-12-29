@@ -31,7 +31,7 @@ const T: Record<string, StockText> = {
       ["How many nets does a cube have?", "Exactly 11, if turned and mirrored copies count as one."],
       ["How many edges do you cut to unfold a cube?", "A cube has 12 edges. You cut 7 and leave 5, so that all six squares stay connected."],
       ["Which net is best for a paper cube?", "The cross or any other 1–4–1 net. The row of four wraps round, and the two single squares close the top and bottom."],
-      ["How do I draw a net that can be glued?", "Draw a 1–4–1 net, for example with 5 cm squares. Then add 7 glue tabs, one on every second edge of the outline. Each tab meets an edge without one."],
+      ["Where can I print a cube net with tabs?", "Press the PDF button under the 11 nets. The first page folds into a 5 cm cube, and the other pages have all 11 nets with glue tabs. To draw your own, add 7 tabs, one on every second edge of the outline."],
     ],
   },
   "photographic-memory-test": {
