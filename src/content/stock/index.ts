@@ -15,6 +15,7 @@ import b3_el from "./b3/el";
 import b3_en from "./b3/en";
 import b3_es from "./b3/es";
 import b3_et from "./b3/et";
+import b3_eu from "./b3/eu";
 import b3_fa from "./b3/fa";
 import b3_fi from "./b3/fi";
 import b3_fil from "./b3/fil";
@@ -48,7 +49,9 @@ import b3_sl from "./b3/sl";
 import b3_sq from "./b3/sq";
 import b3_sr from "./b3/sr";
 import b3_sv from "./b3/sv";
+import b3_sw from "./b3/sw";
 import b3_tg from "./b3/tg";
+import b3_th from "./b3/th";
 import b3_tr from "./b3/tr";
 import b3_uk from "./b3/uk";
 import b3_uz from "./b3/uz";
@@ -95,6 +98,7 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   ca: b3_ca,
   he: b3_he,
   fa: b3_fa,
+  th: b3_th,
   ko: b3_ko,
   ky: b3_ky,
   az: b3_az,
@@ -107,9 +111,11 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   is: b3_is,
   hy: b3_hy,
   ka: b3_ka,
+  sw: b3_sw,
   sq: b3_sq,
   af: b3_af,
   mk: b3_mk,
   mn: b3_mn,
+  eu: b3_eu,
   gl: b3_gl,
 };
