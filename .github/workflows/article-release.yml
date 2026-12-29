@@ -1,0 +1,37 @@
+# Раз в неделю выпускает следующие статьи из запаса (src/content/stock/queue.json) на всех языках.
+# Отмечает их вышедшими и пушит в main — дальше Vercel собирает сайт, а indexnow.yml сообщает Bing.
+# Нечего выпускать — ничего не меняет, и лишней выкладки нет. Отчёт в Telegram шлёт репо приложения
+# (site_stock_report.yml, на следующий день). Устройство — docs/growth/ARTICLE_STOCK.md там же.
+name: Article release
+
+on:
+  schedule:
+    - cron: "17 6 * * 2" # вторник, 08:17 по Киеву зимой
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: article-release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Release next articles
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for try in 1 2 3; do
+            keys=$(node scripts/stock.mjs release | sed -n 's/^released=//p')
+            if [ -z "$keys" ]; then echo "Готовых статей нет"; exit 0; fi
+            git commit -qam "Articles from stock: ${keys//,/, }"
+            if git push -q origin "HEAD:${GITHUB_REF_NAME}"; then echo "Вышли: $keys"; exit 0; fi
+            git fetch -q origin "$GITHUB_REF_NAME" && git reset -q --hard "origin/$GITHUB_REF_NAME"
+          done
+          exit 1
