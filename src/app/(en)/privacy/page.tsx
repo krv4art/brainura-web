@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalShell title="Privacy Policy" updated="December 28, 2026">
+    <LegalShell title="Privacy Policy" updated="December 29, 2026">
       <p>
         This Privacy Policy explains how Brainura (&quot;Brainura&quot;,
         &quot;we&quot;, &quot;us&quot;, &quot;our&quot;) collects, uses, shares,
@@ -189,6 +189,18 @@ export default function PrivacyPage() {
         100 people. Crash logs are deleted after 90 days.
         Purchase records are retained for the period required by tax law
         (typically up to 7 years).
+      </p>
+
+      <h3>7.1 Android backup</h3>
+      <p>
+        If backup is turned on for your Android device, Android may save a copy
+        of your training progress (exercise results, levels, streaks,
+        achievements, profile and display settings) to your own Google Account,
+        so that it can be restored after you reinstall the app or change
+        devices. This copy is made and stored by Google; we have no access to
+        it. It does not include results from the Tests section or sign-in data.
+        You can turn backup off or delete the copy in your device&apos;s Google
+        settings.
       </p>
 
       <h2>8. Your rights</h2>
