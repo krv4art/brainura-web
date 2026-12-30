@@ -133,6 +133,7 @@ import b5_lt from "./b5/lt";
 import b5_lv from "./b5/lv";
 import b5_mk from "./b5/mk";
 import b5_ml from "./b5/ml";
+import b5_mn from "./b5/mn";
 import b5_mr from "./b5/mr";
 import b5_ms from "./b5/ms";
 import b5_my from "./b5/my";
@@ -235,7 +236,7 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   af: { ...b3_af, ...b5_af },
   rm: { ...b3_rm, ...b5_rm },
   mk: { ...b3_mk, ...b5_mk },
-  mn: b3_mn,
+  mn: { ...b3_mn, ...b5_mn },
   eu: b3_eu,
   gl: b3_gl,
   am: b3_am,
