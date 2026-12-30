@@ -95,6 +95,7 @@ import b4_sv from "./b4/sv";
 import b4_tr from "./b4/tr";
 import b4_uk from "./b4/uk";
 import { SPEC as b5_spec } from "./b5/spec";
+import b5_cs from "./b5/cs";
 import b5_de from "./b5/de";
 import b5_en from "./b5/en";
 import b5_es from "./b5/es";
@@ -105,6 +106,8 @@ import b5_nl from "./b5/nl";
 import b5_pl from "./b5/pl";
 import b5_pt from "./b5/pt";
 import b5_ru from "./b5/ru";
+import b5_sv from "./b5/sv";
+import b5_tr from "./b5/tr";
 import b5_uk from "./b5/uk";
 
 export const SPECS: StockSpec[] = [...b3_spec, ...b4_spec, ...b5_spec];
@@ -121,9 +124,9 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   pl: { ...b3_pl, ...b4_pl, ...b5_pl },
   nl: { ...b3_nl, ...b4_nl, ...b5_nl },
   ja: { ...b3_ja, ...b4_ja, ...b5_ja },
-  tr: { ...b3_tr, ...b4_tr },
-  cs: { ...b3_cs, ...b4_cs },
-  sv: { ...b3_sv, ...b4_sv },
+  tr: { ...b3_tr, ...b4_tr, ...b5_tr },
+  cs: { ...b3_cs, ...b4_cs, ...b5_cs },
+  sv: { ...b3_sv, ...b4_sv, ...b5_sv },
   ro: { ...b3_ro, ...b4_ro },
   hu: { ...b3_hu, ...b4_hu },
   el: { ...b3_el, ...b4_el },
