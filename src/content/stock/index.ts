@@ -109,6 +109,8 @@ import b5_hu from "./b5/hu";
 import b5_id from "./b5/id";
 import b5_it from "./b5/it";
 import b5_ja from "./b5/ja";
+import b5_lt from "./b5/lt";
+import b5_lv from "./b5/lv";
 import b5_nb from "./b5/nb";
 import b5_nl from "./b5/nl";
 import b5_pl from "./b5/pl";
@@ -153,8 +155,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   bg: { ...b3_bg, ...b5_bg },
   sr: { ...b3_sr, ...b5_sr },
   sl: { ...b3_sl, ...b5_sl },
-  lt: b3_lt,
-  lv: b3_lv,
+  lt: { ...b3_lt, ...b5_lt },
+  lv: { ...b3_lv, ...b5_lv },
   et: b3_et,
   ms: b3_ms,
   ar: b3_ar,
