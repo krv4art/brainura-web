@@ -291,7 +291,7 @@ const T: Record<string, StockText> = {
     ],
     s: [
       ["Răspunsul: acolo unde nu sunt găuri", "Vă vine să protejați aripile și fuzelajul, fiindcă acolo sunt găurile. Dar acele avioane s-au întors. La motoare și în cabină sunt puține lovituri dintr-un motiv trist: avioanele lovite acolo **nu s-au mai întors**. Acolo e nevoie de blindaj.", "Cifrele din joc sunt inventate, ca să arate ideea. Nu sunt date din război."],
-      ["Abraham Wald: ce e adevărat", "Matematicianul **Abraham Wald**, născut la Cluj, chiar a lucrat la această problemă în al Doilea Război Mondial. A estimat cât de periculoase sunt loviturile în diferite locuri, având date numai despre avioanele întoarse. În 1984, doi statisticieni i-au descris munca: sunt note pline de formule. Scena în care îi uimește pe generali a apărut mai târziu. Iar celebra imagine cu puncte roșii este o ilustrație modernă, nu un document de război."],
+      ["Abraham Wald: ce e adevărat", "Matematicianul **Abraham Wald** chiar a lucrat la această problemă în al Doilea Război Mondial. A estimat cât de periculoase sunt loviturile în diferite locuri, având date numai despre avioanele întoarse. În 1984, doi statisticieni i-au descris munca: sunt note pline de formule. Scena în care îi uimește pe generali a apărut mai târziu. Iar celebra imagine cu puncte roșii este o ilustrație modernă, nu un document de război."],
       ["Exemple din viață", [
         "**Povești de succes.** „A lăsat școala și s-a îmbogățit.” Despre cei care au lăsat-o și nu s-au îmbogățit nu se scriu cărți.",
         "**Fonduri de investiții.** Fondurile slabe se închid și dispar din liste. Media celor rămase pare mai bună decât a fost. Economiștii au arătat-o în 1996.",
