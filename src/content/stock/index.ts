@@ -95,16 +95,18 @@ import b4_sv from "./b4/sv";
 import b4_tr from "./b4/tr";
 import b4_uk from "./b4/uk";
 import { SPEC as b5_spec } from "./b5/spec";
+import b5_de from "./b5/de";
 import b5_en from "./b5/en";
 import b5_ru from "./b5/ru";
+import b5_uk from "./b5/uk";
 
 export const SPECS: StockSpec[] = [...b3_spec, ...b4_spec, ...b5_spec];
 
 export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> = {
   en: { ...b3_en, ...b4_en, ...b5_en },
   ru: { ...b3_ru, ...b4_ru, ...b5_ru },
-  uk: { ...b3_uk, ...b4_uk },
-  de: { ...b3_de, ...b4_de },
+  uk: { ...b3_uk, ...b4_uk, ...b5_uk },
+  de: { ...b3_de, ...b4_de, ...b5_de },
   es: { ...b3_es, ...b4_es },
   pt: { ...b3_pt, ...b4_pt },
   it: { ...b3_it, ...b4_it },
