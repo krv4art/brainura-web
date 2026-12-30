@@ -75,7 +75,7 @@ export function DualNBack({ start, again }: { start: string; again: string }) {
       <Choice items={[1, 2, 3]} value={n} onPick={(v) => { setN(v); setRun(null); }} label={(v) => `n = ${v}`} />
       {done ? <Score text={`${tally.all ? Math.round((tally.ok / tally.all) * 100) : 0}%`} again={again} onAgain={begin} /> : (
         <>
-          <div className="relative mx-auto mt-5 grid aspect-square w-full max-w-[17rem] grid-cols-3 gap-2">
+          <div className="relative mx-auto mt-5 grid aspect-square w-full max-w-[17rem] grid-cols-3 grid-rows-3 gap-2">
             {Array.from({ length: 9 }, (_, c) => (
               <span key={c} className={`flex items-center justify-center rounded-xl border bg-white ${item && visible && item.cell === c ? "border-[var(--color-primary)] shadow-md" : "border-[var(--color-border)]"}`}>
                 {item && visible && item.cell === c && Shape && <Shape className="h-3/5 w-3/5 text-[var(--color-primary)]" strokeWidth={2.5} aria-hidden="true" />}

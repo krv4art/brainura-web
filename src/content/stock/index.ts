@@ -77,15 +77,18 @@ import b3_zh from "./b3/zh";
 import b3_zhs from "./b3/zhs";
 import b3_zu from "./b3/zu";
 import { SPEC as b4_spec } from "./b4/spec";
+import b4_de from "./b4/de";
 import b4_en from "./b4/en";
+import b4_ru from "./b4/ru";
+import b4_uk from "./b4/uk";
 
 export const SPECS: StockSpec[] = [...b3_spec, ...b4_spec];
 
 export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> = {
   en: { ...b3_en, ...b4_en },
-  ru: b3_ru,
-  uk: b3_uk,
-  de: b3_de,
+  ru: { ...b3_ru, ...b4_ru },
+  uk: { ...b3_uk, ...b4_uk },
+  de: { ...b3_de, ...b4_de },
   es: b3_es,
   pt: b3_pt,
   it: b3_it,
