@@ -106,7 +106,7 @@ const T: Record<string, StockText> = {
     name: "Cecità attentiva",
     blurb: "Un test di 16 secondi: conta i rimbalzi delle palle bianche. Prima il test, poi la spiegazione.",
     title: "Cecità attentiva: fai il test prima di leggere",
-    description: "Test di attenzione selettiva: conta per 16 secondi i rimbalzi delle palle bianche. Fallo prima di leggere, poi scopri la cecità attentiva e il gorilla invisibile.",
+    description: "Test di attenzione selettiva: conta per 16 secondi i rimbalzi delle palle bianche. Fallo prima di leggere, poi scopri che cosa sono la cecità attentiva e i suoi effetti.",
     h1: "Cecità attentiva: prima il test",
     lead: "**Fai il test prima di scorrere**, perché il testo svela il segreto. Conta quante volte le palle **bianche** toccano il bordo. Ignora le nere. Dura 16 secondi.",
     take: [

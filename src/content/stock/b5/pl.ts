@@ -105,8 +105,8 @@ const T: Record<string, StockText> = {
     slug: "slepota-pozauwagowa",
     name: "Ślepota pozauwagowa",
     blurb: "Test na 16 sekund: policz odbicia białych piłek. Najpierw test, potem wyjaśnienie.",
-    title: "Ślepota pozauwagowa: najpierw test, potem goryl",
-    description: "Policz, ile razy białe piłki dotkną krawędzi. Zrób test przed czytaniem, a potem poznaj ślepotę pozauwagową i słynny eksperyment z gorylem.",
+    title: "Ślepota pozauwagowa: zrób najpierw krótki test",
+    description: "Policz, ile razy białe piłki dotkną krawędzi. Zrób test przed czytaniem, a potem poznaj ślepotę pozauwagową i słynne eksperymenty psychologów.",
     h1: "Ślepota pozauwagowa: zacznij od testu",
     lead: "**Zrób test, zanim przewiniesz stronę**, bo tekst zdradza rozwiązanie. Policz, ile razy **białe** piłki dotkną krawędzi. Czarne pomiń. Trwa to 16 sekund.",
     take: [

@@ -106,7 +106,7 @@ const T: Record<string, StockText> = {
     name: "Unaufmerksamkeitsblindheit",
     blurb: "Ein Aufmerksamkeitstest in 16 Sekunden: Zählen Sie die weißen Bälle. Erst testen, dann lesen.",
     title: "Unaufmerksamkeitsblindheit: erst der Test, dann mehr",
-    description: "Zählen Sie 16 Sekunden lang, wie oft die weißen Bälle den Rand berühren. Machen Sie den Test vor dem Lesen: Erst danach geht es um das Gorilla-Experiment.",
+    description: "Zählen Sie 16 Sekunden lang, wie oft die weißen Bälle den Rand berühren. Machen Sie den Test vor dem Lesen: Erst danach folgt die Erklärung.",
     h1: "Unaufmerksamkeitsblindheit: Machen Sie zuerst den Test",
     lead: "**Bitte erst testen, dann weiterlesen**, denn der Text verrät die Auflösung. Zählen Sie, wie oft die **weißen** Bälle den Rand berühren. Die schwarzen zählen nicht. Es dauert 16 Sekunden.",
     take: [

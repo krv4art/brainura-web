@@ -106,7 +106,7 @@ const T: Record<string, StockText> = {
     name: "Dikkatsizlik körlüğü",
     blurb: "16 saniyelik test: beyaz topların kenara çarpışlarını say. Açıklamayı sonra oku.",
     title: "Dikkatsizlik körlüğü: önce 16 saniyelik testi çöz",
-    description: "Beyaz toplar kenara kaç kez çarpıyor, 16 saniye boyunca say. Testi okumadan önce çöz; sonra dikkatsizlik körlüğünün ne olduğunu ve görünmez gorili öğren.",
+    description: "Beyaz toplar kenara kaç kez çarpıyor, 16 saniye boyunca say. Testi okumadan önce çöz; sonra dikkatsizlik körlüğünün ne olduğunu ve ünlü deneyleri öğren.",
     h1: "Dikkatsizlik körlüğü: önce test, sonra açıklama",
     lead: "**Aşağı inmeden önce testi çöz**, çünkü yazı sırrı söylüyor. **Beyaz** toplar kenara kaç kez çarpıyor, onu say. Siyahlara aldırma. 16 saniye sürer.",
     take: [

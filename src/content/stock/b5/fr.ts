@@ -106,7 +106,7 @@ const T: Record<string, StockText> = {
     name: "Cécité d'inattention",
     blurb: "Un test de 16 secondes : comptez les rebonds des balles blanches. Le test d'abord, l'explication ensuite.",
     title: "Cécité d'inattention : faites le test avant de lire",
-    description: "Comptez pendant 16 secondes les rebonds des balles blanches. Faites le test avant de lire, puis découvrez la cécité d'inattention et le gorille invisible.",
+    description: "Comptez pendant 16 secondes les rebonds des balles blanches. Faites le test avant de lire, puis découvrez ce qu'est la cécité d'inattention.",
     h1: "Cécité d'inattention : le test d'abord",
     lead: "**Faites le test avant de descendre**, car le texte dévoile le secret. Comptez combien de fois les balles **blanches** touchent le bord. Ne vous occupez pas des noires. Cela dure 16 secondes.",
     take: [
