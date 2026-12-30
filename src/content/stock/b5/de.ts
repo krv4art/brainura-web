@@ -41,11 +41,11 @@ const T: Record<string, StockText> = {
     name: "Geburtstagsparadoxon",
     blurb: "Bei 23 Menschen ist ein doppelter Geburtstag wahrscheinlicher als keiner. Rechner, Simulation und Erklärung.",
     title: "Geburtstagsparadoxon: Rechner, Simulation, Erklärung",
-    description: "Bei 23 Personen liegt die Chance auf einen gemeinsamen Geburtstag über 50 %. Rechner für jede Gruppe, Simulation zum Ausprobieren und eine Erklärung ohne Umwege.",
+    description: "Bei 23 Personen liegt die Chance auf einen gemeinsamen Geburtstag über 50 %. Rechner für jede Gruppe, Simulation zum Ausprobieren und eine Erklärung ohne Umwege.",
     h1: "Geburtstagsparadoxon: Rechner und Erklärung",
     lead: "Wie viele Menschen braucht es, damit zwei am selben Tag Geburtstag haben? **Schon ab 23** ist die Chance größer als die Hälfte. Schieben Sie den Regler und würfeln Sie dann eine Gruppe aus: Gibt es einen Treffer?",
     take: [
-      "Bei 23 Personen beträgt die Chance **50,7 %**, bei 50 sind es 97 %.",
+      "Bei 23 Personen beträgt die Chance **50,7 %**, bei 50 sind es 97 %.",
       "Es zählen nicht die Personen, sondern die **Paare**: Aus 23 Menschen werden 253.",
       "Ob jemand **Ihren** Geburtstag teilt, ist eine andere Frage. Das kommt viel seltener vor.",
     ],
@@ -57,7 +57,7 @@ const T: Record<string, StockText> = {
         ["Multiplizieren", "Die zweite Person verfehlt die erste mit 364/365, die dritte verfehlt beide mit 363/365. So geht es weiter bis zur letzten."],
         ["Von 1 abziehen", "Bei 23 Personen kommt 0,493 heraus. Ein Treffer hat also die Wahrscheinlichkeit 1 − 0,493 = 0,507."],
       ]],
-      ["Und wenn es mein Geburtstag sein soll?", "Unter 22 anderen Menschen hat nur mit etwa 6 % jemand an Ihrem Tag Geburtstag. Für eine ausgeglichene Chance brauchen Sie **253 andere Menschen**. Das ist dieselbe Zahl wie oben bei den Paaren, denn jedes Paar ist ein Versuch mit der Chance 1/365.", "In Wirklichkeit verteilen sich Geburten nicht gleichmäßig über das Jahr. 1977 wurde bewiesen, dass jede Ungleichheit die Chance nur erhöht. Auch im echten Leben genügen also 23."],
+      ["Und wenn es mein Geburtstag sein soll?", "Unter 22 anderen Menschen hat nur mit etwa 6 % jemand an Ihrem Tag Geburtstag. Für eine ausgeglichene Chance brauchen Sie **253 andere Menschen**. Das ist dieselbe Zahl wie oben bei den Paaren, denn jedes Paar ist ein Versuch mit der Chance 1/365.", "In Wirklichkeit verteilen sich Geburten nicht gleichmäßig über das Jahr. 1977 wurde bewiesen, dass jede Ungleichheit die Chance nur erhöht. Auch im echten Leben genügen also 23."],
     ],
     faq: [
       ["Ab wie vielen Personen ist ein Treffer sicher?", "Ab 367. Es gibt höchstens 366 verschiedene Geburtstage, die 367. Person muss also einen wiederholen. Ohne den 29. Februar reichen 366."],
@@ -117,10 +117,10 @@ const T: Record<string, StockText> = {
     s: [
       ["Was war das?", "Während Sie zählten, lief ein Gorilla über das Feld. Haben Sie ihn übersehen? Dann haben Sie **Unaufmerksamkeitsblindheit** erlebt: Etwas gut Sichtbares entgeht uns, weil die Aufmerksamkeit woanders ist. Die Augen sind in Ordnung, es fehlte nur die Aufmerksamkeit.", "Veränderungsblindheit ist etwas anderes. Dort sucht man einen Unterschied zwischen zwei Bildern und findet ihn nicht. Hier weiß man gar nicht, dass es etwas zu suchen gibt."],
       ["Das Gorilla-Experiment und andere Studien", [
-        "**1999, der Gorilla.** Zuschauer zählten Pässe in einem Video. Zwischen den Spielern lief jemand im Gorillakostüm oder eine Frau mit Regenschirm vorbei. Von 192 Zuschauern bemerkten **46 %** nichts Ungewöhnliches.",
+        "**1999, der Gorilla.** Zuschauer zählten Pässe in einem Video. Zwischen den Spielern lief jemand im Gorillakostüm oder eine Frau mit Regenschirm vorbei. Von 192 Zuschauern bemerkten **46 %** nichts Ungewöhnliches.",
         "**2010, der Clown.** Ein Clown fuhr auf dem Einrad an Fußgängern vorbei. Wer telefonierte, bemerkte ihn seltener als die anderen.",
-        "**2013, die Ärzte.** 24 Radiologen suchten Knoten in Lungenbildern. **83 %** übersahen einen Gorilla im Bild, obwohl er 48-mal so groß war wie ein Knoten.",
-        "**2017, die Polizei.** Bei einer nachgestellten Fahrzeugkontrolle lag eine Pistole offen auf dem Armaturenbrett. **58 %** der Anwärter und **33 %** der erfahrenen Polizisten sahen sie nicht.",
+        "**2013, die Ärzte.** 24 Radiologen suchten Knoten in Lungenbildern. **83 %** übersahen einen Gorilla im Bild, obwohl er 48-mal so groß war wie ein Knoten.",
+        "**2017, die Polizei.** Bei einer nachgestellten Fahrzeugkontrolle lag eine Pistole offen auf dem Armaturenbrett. **58 %** der Anwärter und **33 %** der erfahrenen Polizisten sahen sie nicht.",
       ]],
       ["Warum sehen wir so etwas nicht?", "Aufmerksamkeit wirkt wie ein Filter. Weiß sollte durch, Schwarz nicht. Der Gorilla ist dunkel, also blieb er hängen. Versuche bestätigen das: Je mehr ein unerwartetes Ding dem ähnelt, was Sie **ausblenden**, desto eher entgeht es Ihnen. Wer es bemerkt, bemerkt es meist sofort."],
       ["Was Sie daraus machen können", [
@@ -218,14 +218,14 @@ const T: Record<string, StockText> = {
     title: "Spielerfehlschluss: einfach erklärt mit Münzwurf",
     description: "Der Spielerfehlschluss (Gambler’s Fallacy) einfach erklärt: Warum nach fünfmal Kopf nicht Zahl fällig ist. Münzwurf zum Testen, Beispiele und Gegenmittel.",
     h1: "Spielerfehlschluss: Warum die Münze Ihnen nichts schuldet",
-    lead: "Fünfmal hintereinander Kopf. Ist Zahl jetzt wahrscheinlicher? **Nein, es bleibt bei 50 %.** Werfen Sie die Münze einmal oder zehntausendmal. Die Balken zeigen, was nach drei oder mehr gleichen Würfen kam.",
+    lead: "Fünfmal hintereinander Kopf. Ist Zahl jetzt wahrscheinlicher? **Nein, es bleibt bei 50 %.** Werfen Sie die Münze einmal oder zehntausendmal. Die Balken zeigen, was nach drei oder mehr gleichen Würfen kam.",
     take: [
       "Der Spielerfehlschluss ist der Glaube, der Zufall werde sich gleich **ausgleichen**.",
       "Eine Münze hat **kein Gedächtnis**: Jeder Wurf fängt bei null an.",
       "Lange Serien sind normal und häufiger, als man erwartet.",
     ],
     s: [
-      ["Warum fühlt es sich „fällig“ an?", "Auf lange Sicht kommen Kopf und Zahl ungefähr gleich oft. Das erwarten wir auch von einer kurzen Serie und halten jede Abweichung für einen Fehler, der behoben wird. Behoben wird aber nichts. Neue Würfe **verdünnen** die alte Serie nur: Fünfmal Kopf zu viel ist bei 10 Würfen viel und bei 10 000 fast nichts.", "Zwei Fragen klingen ähnlich. Wie wahrscheinlich ist sechsmal Kopf in Folge? 1 zu 64. Und ein sechster Kopf nach fünf? 1 zu 2, denn die fünf sind schon gefallen."],
+      ["Warum fühlt es sich „fällig“ an?", "Auf lange Sicht kommen Kopf und Zahl ungefähr gleich oft. Das erwarten wir auch von einer kurzen Serie und halten jede Abweichung für einen Fehler, der behoben wird. Behoben wird aber nichts. Neue Würfe **verdünnen** die alte Serie nur: Fünfmal Kopf zu viel ist bei 10 Würfen viel und bei 10 000 fast nichts.", "Zwei Fragen klingen ähnlich. Wie wahrscheinlich ist sechsmal Kopf in Folge? 1 zu 64. Und ein sechster Kopf nach fünf? 1 zu 2, denn die fünf sind schon gefallen."],
       ["Beispiele aus dem echten Leben", [
         "**Lotterie.** Im US-Bundesstaat Maryland setzten die Leute auf eine gerade gezogene Zahl viel weniger. Erst nach Monaten waren die Einsätze wieder normal (Studie von 1993).",
         "**Roulette.** Eine Arbeit von 2005 über Spiele in echten Kasinos untersuchte diesen Fehler und auch den umgekehrten, den Glauben an eine Glückssträhne.",
@@ -240,7 +240,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Woher kommt der Name Monte-Carlo-Fehlschluss?", "Vom Kasino in Monte Carlo. Roulette ist das klassische Beispiel, denn der Kessel merkt sich keine Farbe."],
-      ["Gleicht sich nicht alles irgendwann aus?", "Nur der Anteil nähert sich 50 %. Der Abstand zwischen der Zahl der Köpfe und der Zahlwürfe kann dabei sogar wachsen."],
+      ["Gleicht sich nicht alles irgendwann aus?", "Nur der Anteil nähert sich 50 %. Der Abstand zwischen der Zahl der Köpfe und der Zahlwürfe kann dabei sogar wachsen."],
       ["Spielt die Vergangenheit nie eine Rolle?", "Manchmal schon. Wer Karten zieht und nicht zurücklegt, verändert den Stapel und damit die Chancen."],
       ["Hilft es, nach einem Verlust zu verdoppeln?", "Nein. Die nächste Chance ändert sich dadurch nicht, und eine lange Pechsträhne frisst jedes Budget auf."],
     ],
@@ -326,7 +326,7 @@ const T: Record<string, StockText> = {
     ],
     s: [
       ["Ausdrucken und basteln", [
-        ["In Originalgröße drucken: 100 %", "Schalten Sie „An Seite anpassen“ aus. Papier mit 160–200 g/m² hält die Form am besten."],
+        ["In Originalgröße drucken: 100 %", "Schalten Sie „An Seite anpassen“ aus. Papier mit 160–200 g/m² hält die Form am besten."],
         ["Faltkanten vorritzen", "Fahren Sie die gestrichelten Linien mit einem leeren Kugelschreiber am Lineal nach. So werden die Kanten gerade."],
         ["An den durchgezogenen Linien ausschneiden", "Die Laschen bleiben dran."],
         ["Erst alles falten, dann kleben", "Immer nur eine Lasche bestreichen und kurz festhalten. Die letzte Fläche schließen Sie ganz am Ende."],
