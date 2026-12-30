@@ -97,6 +97,7 @@ import b4_uk from "./b4/uk";
 import { SPEC as b5_spec } from "./b5/spec";
 import b5_ar from "./b5/ar";
 import b5_bg from "./b5/bg";
+import b5_bn from "./b5/bn";
 import b5_ca from "./b5/ca";
 import b5_cs from "./b5/cs";
 import b5_da from "./b5/da";
@@ -121,6 +122,7 @@ import b5_lv from "./b5/lv";
 import b5_mr from "./b5/mr";
 import b5_ms from "./b5/ms";
 import b5_nb from "./b5/nb";
+import b5_ne from "./b5/ne";
 import b5_nl from "./b5/nl";
 import b5_pl from "./b5/pl";
 import b5_pt from "./b5/pt";
@@ -177,8 +179,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   ur: { ...b3_ur, ...b5_ur },
   hi: { ...b3_hi, ...b5_hi },
   mr: { ...b3_mr, ...b5_mr },
-  ne: b3_ne,
-  bn: b3_bn,
+  ne: { ...b3_ne, ...b5_ne },
+  bn: { ...b3_bn, ...b5_bn },
   ta: b3_ta,
   te: b3_te,
   gu: b3_gu,
