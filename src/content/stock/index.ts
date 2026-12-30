@@ -120,6 +120,7 @@ import b5_hu from "./b5/hu";
 import b5_id from "./b5/id";
 import b5_it from "./b5/it";
 import b5_ja from "./b5/ja";
+import b5_kk from "./b5/kk";
 import b5_km from "./b5/km";
 import b5_kn from "./b5/kn";
 import b5_ko from "./b5/ko";
@@ -145,11 +146,14 @@ import b5_sr from "./b5/sr";
 import b5_sv from "./b5/sv";
 import b5_ta from "./b5/ta";
 import b5_te from "./b5/te";
+import b5_tg from "./b5/tg";
 import b5_th from "./b5/th";
 import b5_tr from "./b5/tr";
 import b5_uk from "./b5/uk";
 import b5_ur from "./b5/ur";
+import b5_uz from "./b5/uz";
 import b5_vi from "./b5/vi";
+import b5_zh from "./b5/zh";
 
 export const SPECS: StockSpec[] = [...b3_spec, ...b4_spec, ...b5_spec];
 
@@ -209,10 +213,10 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   my: { ...b3_my, ...b5_my },
   az: { ...b3_az, ...b5_az },
   be: { ...b3_be, ...b5_be },
-  uz: b3_uz,
-  kk: b3_kk,
-  tg: b3_tg,
-  zh: b3_zh,
+  uz: { ...b3_uz, ...b5_uz },
+  kk: { ...b3_kk, ...b5_kk },
+  tg: { ...b3_tg, ...b5_tg },
+  zh: { ...b3_zh, ...b5_zh },
   zhs: b3_zhs,
   is: b3_is,
   hy: b3_hy,
