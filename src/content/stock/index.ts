@@ -105,10 +105,12 @@ import b5_el from "./b5/el";
 import b5_en from "./b5/en";
 import b5_es from "./b5/es";
 import b5_et from "./b5/et";
+import b5_fa from "./b5/fa";
 import b5_fi from "./b5/fi";
 import b5_fil from "./b5/fil";
 import b5_fr from "./b5/fr";
 import b5_he from "./b5/he";
+import b5_hi from "./b5/hi";
 import b5_hr from "./b5/hr";
 import b5_hu from "./b5/hu";
 import b5_id from "./b5/id";
@@ -116,6 +118,7 @@ import b5_it from "./b5/it";
 import b5_ja from "./b5/ja";
 import b5_lt from "./b5/lt";
 import b5_lv from "./b5/lv";
+import b5_mr from "./b5/mr";
 import b5_ms from "./b5/ms";
 import b5_nb from "./b5/nb";
 import b5_nl from "./b5/nl";
@@ -129,6 +132,7 @@ import b5_sr from "./b5/sr";
 import b5_sv from "./b5/sv";
 import b5_tr from "./b5/tr";
 import b5_uk from "./b5/uk";
+import b5_ur from "./b5/ur";
 import b5_vi from "./b5/vi";
 
 export const SPECS: StockSpec[] = [...b3_spec, ...b4_spec, ...b5_spec];
@@ -169,10 +173,10 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   fil: { ...b3_fil, ...b5_fil },
   ca: { ...b3_ca, ...b5_ca },
   he: { ...b3_he, ...b5_he },
-  fa: b3_fa,
-  ur: b3_ur,
-  hi: b3_hi,
-  mr: b3_mr,
+  fa: { ...b3_fa, ...b5_fa },
+  ur: { ...b3_ur, ...b5_ur },
+  hi: { ...b3_hi, ...b5_hi },
+  mr: { ...b3_mr, ...b5_mr },
   ne: b3_ne,
   bn: b3_bn,
   ta: b3_ta,
