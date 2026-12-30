@@ -82,6 +82,7 @@ import b4_en from "./b4/en";
 import b4_es from "./b4/es";
 import b4_fr from "./b4/fr";
 import b4_it from "./b4/it";
+import b4_ja from "./b4/ja";
 import b4_nl from "./b4/nl";
 import b4_pl from "./b4/pl";
 import b4_pt from "./b4/pt";
@@ -101,7 +102,7 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   fr: { ...b3_fr, ...b4_fr },
   pl: { ...b3_pl, ...b4_pl },
   nl: { ...b3_nl, ...b4_nl },
-  ja: b3_ja,
+  ja: { ...b3_ja, ...b4_ja },
   tr: b3_tr,
   cs: b3_cs,
   sv: b3_sv,
