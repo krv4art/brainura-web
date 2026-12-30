@@ -145,8 +145,10 @@ import b5_ru from "./b5/ru";
 import b5_si from "./b5/si";
 import b5_sk from "./b5/sk";
 import b5_sl from "./b5/sl";
+import b5_sq from "./b5/sq";
 import b5_sr from "./b5/sr";
 import b5_sv from "./b5/sv";
+import b5_sw from "./b5/sw";
 import b5_ta from "./b5/ta";
 import b5_te from "./b5/te";
 import b5_tg from "./b5/tg";
@@ -225,8 +227,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   is: { ...b3_is, ...b5_is },
   hy: { ...b3_hy, ...b5_hy },
   ka: { ...b3_ka, ...b5_ka },
-  sw: b3_sw,
-  sq: b3_sq,
+  sw: { ...b3_sw, ...b5_sw },
+  sq: { ...b3_sq, ...b5_sq },
   af: b3_af,
   rm: b3_rm,
   mk: b3_mk,
