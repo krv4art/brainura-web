@@ -131,6 +131,7 @@ import b5_ko from "./b5/ko";
 import b5_ky from "./b5/ky";
 import b5_lt from "./b5/lt";
 import b5_lv from "./b5/lv";
+import b5_mk from "./b5/mk";
 import b5_ml from "./b5/ml";
 import b5_mr from "./b5/mr";
 import b5_ms from "./b5/ms";
@@ -141,6 +142,7 @@ import b5_nl from "./b5/nl";
 import b5_pa from "./b5/pa";
 import b5_pl from "./b5/pl";
 import b5_pt from "./b5/pt";
+import b5_rm from "./b5/rm";
 import b5_ro from "./b5/ro";
 import b5_ru from "./b5/ru";
 import b5_si from "./b5/si";
@@ -231,8 +233,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   sw: { ...b3_sw, ...b5_sw },
   sq: { ...b3_sq, ...b5_sq },
   af: { ...b3_af, ...b5_af },
-  rm: b3_rm,
-  mk: b3_mk,
+  rm: { ...b3_rm, ...b5_rm },
+  mk: { ...b3_mk, ...b5_mk },
   mn: b3_mn,
   eu: b3_eu,
   gl: b3_gl,
