@@ -95,6 +95,7 @@ import b4_sv from "./b4/sv";
 import b4_tr from "./b4/tr";
 import b4_uk from "./b4/uk";
 import { SPEC as b5_spec } from "./b5/spec";
+import b5_af from "./b5/af";
 import b5_ar from "./b5/ar";
 import b5_az from "./b5/az";
 import b5_be from "./b5/be";
@@ -229,7 +230,7 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   ka: { ...b3_ka, ...b5_ka },
   sw: { ...b3_sw, ...b5_sw },
   sq: { ...b3_sq, ...b5_sq },
-  af: b3_af,
+  af: { ...b3_af, ...b5_af },
   rm: b3_rm,
   mk: b3_mk,
   mn: b3_mn,
