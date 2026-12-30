@@ -346,7 +346,7 @@ const T: Record<string, StockText> = {
         ["Quader mit drei verschiedenen Kantenlängen", "6"],
         ["Sechseckprisma", "8"],
       ], note: "Mit dem Computer gezählt, für regelmäßige Grundflächen." }],
-      ["Ein Netz selbst zeichnen", "Beginnen Sie mit der Grundfläche und setzen Sie an jede Seite eine Seitenfläche. Kanten, die beim Falten aufeinandertreffen, müssen **gleich lang** sein. Beim Zylinder ist das Rechteck so lang wie der Umfang des Kreises: Durchmesser mal 3,14. Für Laschen gilt: Von zwei Kanten, die sich treffen, bekommt nur eine eine Lasche."],
+      ["Ein Netz selbst zeichnen", "Beginnen Sie mit der Grundfläche und setzen Sie an jede Seite eine Seitenfläche. Kanten, die beim Falten aufeinandertreffen, müssen **gleich lang** sein. Beim Zylinder ist das Rechteck so lang wie der Umfang des Kreises: Durchmesser mal 3,14. Für Laschen gilt: Von zwei Kanten, die sich treffen, braucht nur eine der beiden eine Lasche."],
     ],
     faq: [
       ["Hat eine Kugel ein Netz?", "Nein. Eine Kugel lässt sich nicht flach ausbreiten, ohne dass sie sich dehnt oder reißt. Deshalb verzerrt jede flache Weltkarte etwas."],
