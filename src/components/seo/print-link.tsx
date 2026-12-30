@@ -8,7 +8,7 @@ import type { Locale } from "@/lib/i18n";
 
 const FILES: Record<string, { all: boolean; langs: string[] }> = PRINT;
 /** Статьи, к которым подходят задания игры: ключ статьи → набор. */
-const ARTICLE_SETS: Record<string, string> = { "how-to-solve-shikaku": "quarters", "mental-math-tricks": "quick-math" };
+const ARTICLE_SETS: Record<string, string> = { "how-to-solve-shikaku": "quarters", "mental-math-tricks": "quick-math", "memorize-times-tables": "times-tables" };
 
 export function PrintLink({ id: key, lang }: { id: string; lang: Locale }) {
   const id = ARTICLE_SETS[key] ?? key;
