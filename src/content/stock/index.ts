@@ -118,6 +118,7 @@ import b5_hu from "./b5/hu";
 import b5_id from "./b5/id";
 import b5_it from "./b5/it";
 import b5_ja from "./b5/ja";
+import b5_km from "./b5/km";
 import b5_kn from "./b5/kn";
 import b5_ko from "./b5/ko";
 import b5_lt from "./b5/lt";
@@ -133,6 +134,7 @@ import b5_pl from "./b5/pl";
 import b5_pt from "./b5/pt";
 import b5_ro from "./b5/ro";
 import b5_ru from "./b5/ru";
+import b5_si from "./b5/si";
 import b5_sk from "./b5/sk";
 import b5_sl from "./b5/sl";
 import b5_sr from "./b5/sr";
@@ -197,8 +199,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   th: { ...b3_th, ...b5_th },
   ko: { ...b3_ko, ...b5_ko },
   pa: { ...b3_pa, ...b5_pa },
-  km: b3_km,
-  si: b3_si,
+  km: { ...b3_km, ...b5_km },
+  si: { ...b3_si, ...b5_si },
   ky: b3_ky,
   my: b3_my,
   az: b3_az,
