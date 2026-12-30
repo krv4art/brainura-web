@@ -1,5 +1,5 @@
 {
-  "perRelease": 2,
+  "perRelease": 5,
   "queue": [
     { "key": "nets-of-a-cube", "published": null },
     { "key": "photographic-memory-test", "published": null },

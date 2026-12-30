@@ -11,6 +11,9 @@ import { UI } from "@/lib/ui";
 // Главная языка: <код>.brainura.app/. Если у языка есть лендинг — это он (перевод главной
 // brainura.app, hreflang в обе стороны) и ниже каталог разделов; иначе — только каталог.
 
+// Блок «Статьи» пополняется каждый будний день без пересборки сайта (isLive в content/articles.ts).
+export const revalidate = 43200;
+
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params;
   if (!isLocale(lang)) return {};

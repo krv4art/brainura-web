@@ -5,12 +5,15 @@ import { Breadcrumbs, JsonLd } from "@/components/seo/parts";
 import { breadcrumbLd } from "@/lib/schema";
 import { alternatesFor } from "@/lib/i18n";
 import { hubVersions } from "@/content/registry";
-import { ARTICLES_ALL } from "@/content/articles";
+import { articlesOf } from "@/content/topics";
 
 const PATH = "/learn";
 const TITLE = "Learn: Memory, Attention and Reading, Explained";
 const DESCRIPTION =
   "Plain-language articles on memory, attention, reading speed and brain training, with the research behind every claim.";
+
+// Список пополняется каждый будний день без пересборки сайта (isLive в content/articles.ts).
+export const revalidate = 43200;
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -30,7 +33,7 @@ export default function LearnHub() {
       <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-[var(--color-text)] sm:text-5xl">Learn</h1>
       <p className="mt-4 text-lg leading-relaxed text-[var(--color-text-secondary)]">{DESCRIPTION}</p>
       <div className="mt-10 space-y-4">
-        {ARTICLES_ALL.map((a) => (
+        {articlesOf("en").map((a) => (
           <Link
             key={a.slug}
             href={`${PATH}/${a.slug}`}

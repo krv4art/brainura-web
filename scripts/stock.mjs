@@ -3,7 +3,7 @@
 //   node scripts/stock.mjs sync             — пересобрать src/content/stock/index.ts (после нового файла языка)
 //   node scripts/stock.mjs check [код …]    — проверить тексты; код выхода 1, если есть ошибки
 //   node scripts/stock.mjs status           — что вышло, что ждёт, на сколько недель хватит
-//   node scripts/stock.mjs release          — отметить следующие статьи вышедшими (делает GitHub Actions)
+//   node scripts/stock.mjs release          — назначить следующие статьи на будни (делает GitHub Actions по понедельникам)
 //   node scripts/stock.mjs should-build     — для Vercel: 0 = сборка не нужна, 1 = нужна
 //
 // Статья выходит, только если написана на ВСЕХ языках и прошла проверку. Нужен Node 24 (читает .ts).
@@ -160,16 +160,27 @@ async function main() {
     const { queue, arts } = await state();
     const wait = queue.queue.filter((q) => !q.published);
     const ready = wait.filter((q) => arts.get(q.key)?.ready);
-    const last = queue.queue.map((q) => q.published).filter(Boolean).sort().at(-1) ?? null;
-    const out = { published: queue.queue.length - wait.length, last, lastKeys: queue.queue.filter((q) => q.published && q.published === last).map((q) => q.key), waiting: wait.length, ready: ready.length, next: ready.slice(0, queue.perRelease).map((q) => q.key), weeks: Math.ceil(ready.length / queue.perRelease) };
+    const day = (shift = 0) => new Date(Date.now() + shift * 864e5).toISOString().slice(0, 10);
+    const live = queue.queue.filter((q) => q.published && q.published <= day());
+    // lastKeys — вышли за последние 7 дней, scheduled — собраны и ждут своего дня.
+    const out = { published: live.length, last: live.map((q) => q.published).sort().at(-1) ?? null, lastKeys: live.filter((q) => q.published > day(-7)).map((q) => q.key), scheduled: queue.queue.filter((q) => q.published > day()).length, waiting: wait.length, ready: ready.length, next: ready.slice(0, queue.perRelease).map((q) => q.key), weeks: Math.ceil(ready.length / queue.perRelease) };
     return console.log(JSON.stringify(out, null, args.includes("--json") ? 0 : 2));
   }
   if (cmd === "release") {
     const { queue, arts } = await state();
-    const today = new Date().toISOString().slice(0, 10);
+    // По одной статье на будний день, начиная с сегодня или со дня после последней назначенной.
+    const last = queue.queue.map((q) => q.published).filter(Boolean).sort().at(-1) ?? "";
+    const d = new Date(new Date().toISOString().slice(0, 10));
+    const iso = () => d.toISOString().slice(0, 10);
+    const next = () => { d.setUTCDate(d.getUTCDate() + 1); };
+    while (iso() <= last || [0, 6].includes(d.getUTCDay())) next();
     const pick = queue.queue.filter((q) => !q.published && arts.get(q.key)?.ready).slice(0, queue.perRelease);
     if (!pick.length) return console.log("released=");
-    for (const q of pick) q.published = today;
+    for (const q of pick) {
+      while ([0, 6].includes(d.getUTCDay())) next();
+      q.published = iso();
+      next();
+    }
     fs.writeFileSync(QUEUE, `{\n  "perRelease": ${queue.perRelease},\n  "queue": [\n${queue.queue.map((q) => `    { "key": "${q.key}", "published": ${JSON.stringify(q.published)} }`).join(",\n")}\n  ]\n}\n`);
     return console.log(`released=${pick.map((q) => q.key).join(",")}`);
   }

@@ -7,6 +7,9 @@ import { topicSitemap } from "@/content/topics";
 // У поддоменов языков — свой /sitemap.xml (src/app/[lang]/sitemap.xml). Без /extension/*
 // (noindex), без ссылок Арены и API. hreflang — через `alternates` по ключу страницы.
 
+// Статьи появляются по дням без пересборки, поэтому карта считается при запросе.
+export const dynamic = "force-dynamic";
+
 function alternates(versions: LangVersion[]) {
   const languages: Record<string, string> = {};
   for (const v of versions) languages[LOCALES[v.lang].hreflang] = absoluteUrl(v.lang, v.path);

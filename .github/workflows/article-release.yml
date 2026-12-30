@@ -1,12 +1,13 @@
-# Раз в неделю выпускает следующие статьи из запаса (src/content/stock/queue.json) на всех языках.
-# Отмечает их вышедшими и пушит в main — дальше Vercel собирает сайт, а indexnow.yml сообщает Bing.
+# По понедельникам назначает следующие 5 статей из запаса (src/content/stock/queue.json) на дни недели,
+# по одной на будний день, и пушит в main: Vercel собирает сайт ОДИН раз (лимит ISR Reads), а в списках и
+# карте сайта статьи появляются каждая в свой день (isLive в src/content/articles.ts).
 # Нечего выпускать — ничего не меняет, и лишней выкладки нет. Отчёт в Telegram шлёт репо приложения
-# (site_stock_report.yml, на следующий день). Устройство — docs/growth/ARTICLE_STOCK.md там же.
+# (site_stock_report.yml, по пятницам). Устройство — docs/growth/ARTICLE_STOCK.md там же.
 name: Article release
 
 on:
   schedule:
-    - cron: "17 6 * * 2" # вторник, 08:17 по Киеву зимой
+    - cron: "17 6 * * 1" # понедельник, 08:17 по Киеву зимой
   workflow_dispatch:
 
 permissions:

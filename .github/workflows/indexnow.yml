@@ -4,6 +4,9 @@ name: IndexNow after deploy
 
 on:
   deployment_status:
+  # Будни: статья дня появляется в карте сайта без выкладки — сообщить о ней отдельно.
+  schedule:
+    - cron: "40 6 * * 1-5"
   workflow_dispatch:
     inputs:
       all:
@@ -15,6 +18,7 @@ jobs:
   indexnow:
     if: >-
       github.event_name == 'workflow_dispatch' ||
+      github.event_name == 'schedule' ||
       (github.event.deployment_status.state == 'success' &&
        contains(github.event.deployment.environment, 'roduction'))
     runs-on: ubuntu-latest
@@ -24,4 +28,4 @@ jobs:
         with:
           python-version: "3.12"
       - name: Submit changed URLs
-        run: python scripts/indexnow.py ${{ inputs.all && '--all' || '' }}
+        run: python scripts/indexnow.py ${{ inputs.all && '--all' || '' }} ${{ github.event_name == 'schedule' && '--days 0' || '' }}

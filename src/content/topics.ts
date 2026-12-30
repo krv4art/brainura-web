@@ -12,7 +12,7 @@
 
 import type { Locale } from "@/lib/i18n";
 import { DEFAULT_LOCALE, subdomainLocales } from "@/lib/i18n";
-import { ARTICLES_ALL, type Article } from "./articles";
+import { ARTICLES_ALL, isLive, type Article } from "./articles";
 import { L10N } from "./l10n";
 import { SPECS } from "./stock";
 
@@ -2836,8 +2836,13 @@ export const ARTICLE_TOPIC: Record<string, TopicKey> = {
   ...Object.fromEntries(SPECS.map((s) => [s.key, s.topic])),
 };
 
-export function articlesOf(lang: Locale): Article[] {
+function allArticlesOf(lang: Locale): Article[] {
   return lang === DEFAULT_LOCALE ? ARTICLES_ALL : (L10N[lang]?.articles ?? []);
+}
+
+/** Вышедшие статьи языка. */
+export function articlesOf(lang: Locale): Article[] {
+  return allArticlesOf(lang).filter(isLive);
 }
 
 export function topicOf(a: Article): TopicKey {
@@ -2884,7 +2889,7 @@ export function topicSitemap(lang: Locale, learnPath: (l: Locale) => string) {
 // 🔒 Слаг статьи не может совпасть со слагом раздела того же языка (один маршрут `learn/[slug]`).
 for (const lang of [DEFAULT_LOCALE, ...subdomainLocales()]) {
   const topicSlugs = new Set(Object.values(TOPICS[lang] ?? {}).map((t) => t!.slug));
-  for (const a of articlesOf(lang)) {
+  for (const a of allArticlesOf(lang)) {
     topicOf(a);
     if (topicSlugs.has(a.slug)) throw new Error(`topics.ts: слаг статьи «${a.slug}» (${lang}) совпадает со слагом раздела`);
   }

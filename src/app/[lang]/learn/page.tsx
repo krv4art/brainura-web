@@ -6,6 +6,9 @@ import { pagesOf } from "@/content/registry";
 
 // Хаб раздела на языке поддомена. Нет страниц раздела на языке — 404.
 
+// Список пополняется каждый будний день без пересборки сайта (isLive в content/articles.ts).
+export const revalidate = 43200;
+
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params;
   return isLocale(lang) ? hubMetadata("learn", lang) : {};

@@ -677,6 +677,13 @@ export const ARTICLES_ALL: Article[] = [
   ...stockArticles("en", TESTS_EN, GAME_PAGES().map((g) => ({ ...g, key: g.slug }))),
 ];
 
+/**
+ * Вышла ли статья. Статьи недели собираются одной выкладкой в понедельник, а в списках и карте сайта
+ * появляются каждая в свой будний день — без пересборки (docs/growth/ARTICLE_STOCK.md, репо приложения).
+ * До своего дня страница доступна только по прямому адресу. Вызывать при отрисовке, не в константах модуля.
+ */
+export const isLive = (a: { published: string }) => a.published <= new Date().toISOString().slice(0, 10);
+
 export function articleBySlug(slug: string) {
   return ARTICLES_ALL.find((a) => a.slug === slug);
 }

@@ -13,7 +13,7 @@ const PUBLISHED = new Map(QUEUE.queue.map((q) => [q.key, q.published as string |
 
 type Ref = { key: string; slug: string; name: string; blurb: string };
 
-/** Статьи запаса, которые уже вышли, на одном языке. */
+/** Статьи запаса с датой выхода — вышедшие и назначенные на ближайшие дни (списки отсекает isLive). */
 export function stockArticles(lang: Locale, tests: Ref[], games: Ref[]): Article[] {
   return SPECS.flatMap((spec) => {
     const date = PUBLISHED.get(spec.key) ?? (SHOW_ALL ? new Date().toISOString().slice(0, 10) : null);

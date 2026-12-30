@@ -8,6 +8,7 @@ import { ArticlePage, GamePage, ToolPage } from "./templates";
 import { BlockSections, Inline } from "./blocks";
 import { WidgetFor } from "@/components/tools/widget-for";
 import { homeCards } from "./home-blog";
+import { PrintLink } from "./print-link";
 import { Breadcrumbs, DownloadBlock, JsonLd } from "./parts";
 import { breadcrumbLd } from "@/lib/schema";
 import { absoluteUrl, alternatesFor, sectionPath, type Locale } from "@/lib/i18n";
@@ -125,7 +126,7 @@ export function ArticleView({ a, lang }: { a: Article; lang: Locale }) {
       published={a.published}
       modified={a.updated}
       download={ui.download}
-      tool={a.tool ? <WidgetFor id={a.tool} lang={lang} /> : undefined}
+      tool={a.tool ? <><WidgetFor id={a.tool} lang={lang} /><PrintLink id={a.key ?? a.slug} lang={lang} /></> : undefined}
     >
       <BlockSections sections={a.sections} pagePath={path} labels={ui.blocks} lang={lang} />
     </ArticlePage>
@@ -194,6 +195,7 @@ export function GameView({
               <GameFor slug={game.slug} name={name} lang={lang} />
             </section>
           )}
+          <PrintLink id={game.slug} lang={lang} />
         </>
       }
       faq={p.faq}
@@ -244,7 +246,7 @@ export function TestView({ t, lang }: { t: TestPageContent; lang: Locale }) {
       toolName={t.name}
       description={t.description}
       lead={<p><Inline text={t.lead} /></p>}
-      tool={<ToolFor tool={t.key} lang={lang} />}
+      tool={<><ToolFor tool={t.key} lang={lang} /><PrintLink id={t.key} lang={lang} /></>}
       faq={t.faq}
       sources={t.sources}
       related={related}

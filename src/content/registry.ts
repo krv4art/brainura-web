@@ -6,7 +6,7 @@
 import { absoluteUrl, DEFAULT_LOCALE, sectionPath, subdomainLocales, supportPath, type LangVersion, type Locale } from "@/lib/i18n";
 import { supportFor } from "./support";
 import { GAME_PAGES } from "./games";
-import { ARTICLES_ALL } from "./articles";
+import { ARTICLES_ALL, isLive, type Article } from "./articles";
 import { TESTS_EN } from "./tests";
 import { L10N } from "./l10n";
 import { landingFor } from "./landing";
@@ -41,13 +41,9 @@ export const GAMES: PageEntry[] = GAME_PAGES().map((g) => ({
   blurb: g.blurb,
   updated: g.page!.updated,
 }));
-export const ARTICLES: PageEntry[] = ARTICLES_ALL.map((a) => ({
-  key: a.key ?? a.slug,
-  slug: a.slug,
-  name: a.name,
-  blurb: a.blurb,
-  updated: a.updated ?? a.published,
-}));
+const articleEntry = (a: Article): PageEntry => ({ key: a.key ?? a.slug, slug: a.slug, name: a.name, blurb: a.blurb, updated: a.updated ?? a.published });
+/** Все статьи, включая назначенные на ближайшие дни; для списков — pagesOf. */
+export const ARTICLES: PageEntry[] = ARTICLES_ALL.map(articleEntry);
 export const COMPARISONS: PageEntry[] = [];
 
 export const SECTIONS = {
@@ -59,8 +55,12 @@ export const SECTIONS = {
 
 export type SectionKey = keyof typeof SECTIONS;
 
-/** Страницы раздела на языке. */
-export function pagesOf(section: SectionKey, lang: Locale): PageEntry[] {
+/** Страницы раздела на языке: статьи — только вышедшие; `scheduled` — вместе с назначенными на ближайшие дни. */
+export function pagesOf(section: SectionKey, lang: Locale, scheduled = false): PageEntry[] {
+  if (section === "learn") {
+    const all = lang === DEFAULT_LOCALE ? ARTICLES_ALL : (L10N[lang]?.articles ?? []);
+    return (scheduled ? all : all.filter(isLive)).map(articleEntry);
+  }
   if (lang === DEFAULT_LOCALE) return SECTIONS[section].pages as PageEntry[];
   const c = L10N[lang];
   if (!c) return [];
@@ -69,8 +69,6 @@ export function pagesOf(section: SectionKey, lang: Locale): PageEntry[] {
       return c.tests.map((t) => ({ key: t.key, slug: t.slug, name: t.name, blurb: t.blurb, updated: t.updated }));
     case "games":
       return c.games.map((g) => ({ key: g.key, slug: g.slug, name: g.name, blurb: g.blurb, updated: g.page.updated }));
-    case "learn":
-      return c.articles.map((a) => ({ key: a.key ?? a.slug, slug: a.slug, name: a.name, blurb: a.blurb, updated: a.updated ?? a.published }));
     case "compare":
       return [];
   }
@@ -85,7 +83,8 @@ export function builtLocales(): Locale[] {
 export function versionsOf(section: SectionKey, key: string): LangVersion[] {
   const out: LangVersion[] = [];
   for (const lang of builtLocales()) {
-    const p = pagesOf(section, lang).find((x) => x.key === key);
+    // Со статьями, которые ещё ждут своего дня: их страницы собраны заранее и hreflang им нужен сразу.
+    const p = pagesOf(section, lang, true).find((x) => x.key === key);
     if (p) out.push({ lang, path: `${sectionPath(lang, section)}/${p.slug}` });
   }
   return out;
