@@ -185,6 +185,7 @@ import b6_fa from "./b6/fa";
 import b6_fi from "./b6/fi";
 import b6_fil from "./b6/fil";
 import b6_fr from "./b6/fr";
+import b6_gu from "./b6/gu";
 import b6_he from "./b6/he";
 import b6_hi from "./b6/hi";
 import b6_hr from "./b6/hr";
@@ -192,6 +193,7 @@ import b6_hu from "./b6/hu";
 import b6_id from "./b6/id";
 import b6_it from "./b6/it";
 import b6_ja from "./b6/ja";
+import b6_kn from "./b6/kn";
 import b6_lt from "./b6/lt";
 import b6_lv from "./b6/lv";
 import b6_mr from "./b6/mr";
@@ -260,8 +262,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   bn: { ...b3_bn, ...b5_bn, ...b6_bn },
   ta: { ...b3_ta, ...b5_ta, ...b6_ta },
   te: { ...b3_te, ...b5_te, ...b6_te },
-  gu: { ...b3_gu, ...b5_gu },
-  kn: { ...b3_kn, ...b5_kn },
+  gu: { ...b3_gu, ...b5_gu, ...b6_gu },
+  kn: { ...b3_kn, ...b5_kn, ...b6_kn },
   ml: { ...b3_ml, ...b5_ml },
   th: { ...b3_th, ...b5_th },
   ko: { ...b3_ko, ...b5_ko },
