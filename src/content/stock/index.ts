@@ -172,14 +172,17 @@ import b5_zu from "./b5/zu";
 import { SPEC as b6_spec } from "./b6/spec";
 import b6_cs from "./b6/cs";
 import b6_de from "./b6/de";
+import b6_el from "./b6/el";
 import b6_en from "./b6/en";
 import b6_es from "./b6/es";
 import b6_fr from "./b6/fr";
+import b6_hu from "./b6/hu";
 import b6_it from "./b6/it";
 import b6_ja from "./b6/ja";
 import b6_nl from "./b6/nl";
 import b6_pl from "./b6/pl";
 import b6_pt from "./b6/pt";
+import b6_ro from "./b6/ro";
 import b6_ru from "./b6/ru";
 import b6_sv from "./b6/sv";
 import b6_tr from "./b6/tr";
@@ -202,9 +205,9 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   tr: { ...b3_tr, ...b4_tr, ...b5_tr, ...b6_tr },
   cs: { ...b3_cs, ...b4_cs, ...b5_cs, ...b6_cs },
   sv: { ...b3_sv, ...b4_sv, ...b5_sv, ...b6_sv },
-  ro: { ...b3_ro, ...b4_ro, ...b5_ro },
-  hu: { ...b3_hu, ...b4_hu, ...b5_hu },
-  el: { ...b3_el, ...b4_el, ...b5_el },
+  ro: { ...b3_ro, ...b4_ro, ...b5_ro, ...b6_ro },
+  hu: { ...b3_hu, ...b4_hu, ...b5_hu, ...b6_hu },
+  el: { ...b3_el, ...b4_el, ...b5_el, ...b6_el },
   id: { ...b3_id, ...b5_id },
   vi: { ...b3_vi, ...b5_vi },
   da: { ...b3_da, ...b5_da },
