@@ -160,13 +160,13 @@ const T: Record<string, StockText> = {
     slug: "krizci-in-krozci-kako-zmagati",
     name: "Križci in krožci: kako zmagati",
     blurb: "Plošča obarva vsako potezo: zmaga, neodločeno ali poraz. Poglej, zakaj pozoren igralec nikoli ne izgubi.",
-    title: "Križci in krožci: kako zmagati in nikoli izgubiti",
+    title: "Križci in krožci: kako zmagati in nikoli ne izgubiti",
     description: "Kako zmagati v igri križci in krožci: plošča pokaže, kam vodi vsaka poteza. Pet pravil po vrsti, varni odgovori, ko začne nasprotnik, in dvojna grožnja.",
     h1: "Križci in krožci: strategija, s katero ne izgubiš",
     lead: "Igraj proti računalniku. Gumb z očesom **obarva polja**: zelena vodijo do zmage, rumena do neodločenega izida, rdeča do poraza. Veseli nasprotnik se včasih zmoti, robot nikoli.",
     take: [
       "Vedno zmagati se ne da: če oba igrata pravilno, je izid **neodločen**.",
-      "Nikoli izgubiti pa se da, tudi ko začne nasprotnik.",
+      "Nikoli ne izgubiti pa je mogoče, tudi ko začne nasprotnik.",
       "Večina zmag pride iz **dvojne grožnje**: dveh groženj hkrati.",
     ],
     s: [

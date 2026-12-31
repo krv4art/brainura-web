@@ -184,6 +184,8 @@ import b6_hu from "./b6/hu";
 import b6_id from "./b6/id";
 import b6_it from "./b6/it";
 import b6_ja from "./b6/ja";
+import b6_lt from "./b6/lt";
+import b6_lv from "./b6/lv";
 import b6_nb from "./b6/nb";
 import b6_nl from "./b6/nl";
 import b6_pl from "./b6/pl";
@@ -228,8 +230,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   bg: { ...b3_bg, ...b5_bg, ...b6_bg },
   sr: { ...b3_sr, ...b5_sr, ...b6_sr },
   sl: { ...b3_sl, ...b5_sl, ...b6_sl },
-  lt: { ...b3_lt, ...b5_lt },
-  lv: { ...b3_lv, ...b5_lv },
+  lt: { ...b3_lt, ...b5_lt, ...b6_lt },
+  lv: { ...b3_lv, ...b5_lv, ...b6_lv },
   et: { ...b3_et, ...b5_et },
   ms: { ...b3_ms, ...b5_ms },
   ar: { ...b3_ar, ...b5_ar },
