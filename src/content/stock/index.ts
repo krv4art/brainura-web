@@ -180,6 +180,7 @@ import b6_el from "./b6/el";
 import b6_en from "./b6/en";
 import b6_es from "./b6/es";
 import b6_et from "./b6/et";
+import b6_fa from "./b6/fa";
 import b6_fi from "./b6/fi";
 import b6_fil from "./b6/fil";
 import b6_fr from "./b6/fr";
@@ -204,6 +205,7 @@ import b6_sr from "./b6/sr";
 import b6_sv from "./b6/sv";
 import b6_tr from "./b6/tr";
 import b6_uk from "./b6/uk";
+import b6_ur from "./b6/ur";
 import b6_vi from "./b6/vi";
 
 export const SPECS: StockSpec[] = [...b3_spec, ...b4_spec, ...b5_spec, ...b6_spec];
@@ -244,8 +246,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   fil: { ...b3_fil, ...b5_fil, ...b6_fil },
   ca: { ...b3_ca, ...b5_ca, ...b6_ca },
   he: { ...b3_he, ...b5_he, ...b6_he },
-  fa: { ...b3_fa, ...b5_fa },
-  ur: { ...b3_ur, ...b5_ur },
+  fa: { ...b3_fa, ...b5_fa, ...b6_fa },
+  ur: { ...b3_ur, ...b5_ur, ...b6_ur },
   hi: { ...b3_hi, ...b5_hi },
   mr: { ...b3_mr, ...b5_mr },
   ne: { ...b3_ne, ...b5_ne },
