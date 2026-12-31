@@ -339,7 +339,7 @@ const T: Record<string, StockText> = {
         "**Een cirkelsector en één cirkel** vormen een kegel.",
       ]],
       ["Hoeveel bouwplaten heeft een figuur?", "Je kunt een figuur langs verschillende ribben openknippen, en elke keer krijg je een andere uitslag. Gedraaide en gespiegelde tellen als één.", { head: ["Bouwplaten", "Figuur", "Vlakken"], rows: [
-        ["Viervlak", "4"],
+        ["Regelmatig viervlak", "4"],
         ["Vierzijdige piramide", "5"],
         ["Driezijdig prisma", "5"],
         ["Kubus", "6"],

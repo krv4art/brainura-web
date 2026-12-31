@@ -339,7 +339,7 @@ const T: Record<string, StockText> = {
         "**Un sector y un círculo** forman un cono.",
       ]],
       ["¿Cuántos desarrollos tiene cada cuerpo?", "Un cuerpo se puede abrir por aristas distintas, y cada vez sale un desarrollo diferente. Los girados y reflejados cuentan como uno.", { head: ["Desarrollos", "Cuerpo", "Caras"], rows: [
-        ["Tetraedro", "4"],
+        ["Tetraedro regular", "4"],
         ["Pirámide cuadrangular", "5"],
         ["Prisma triangular", "5"],
         ["Cubo", "6"],

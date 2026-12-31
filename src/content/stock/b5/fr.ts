@@ -339,7 +339,7 @@ const T: Record<string, StockText> = {
         "**Un secteur et un disque** donnent un cône.",
       ]],
       ["Combien de patrons par solide ?", "On peut ouvrir un solide le long d'arêtes différentes, et l'on obtient chaque fois un autre patron. Tournés ou reflétés, ils comptent pour un.", { head: ["Patrons", "Solide", "Faces"], rows: [
-        ["Tétraèdre", "4"],
+        ["Tétraèdre régulier", "4"],
         ["Pyramide à base carrée", "5"],
         ["Prisme triangulaire", "5"],
         ["Cube", "6"],

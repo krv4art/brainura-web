@@ -339,7 +339,7 @@ const T: Record<string, StockText> = {
         "**Wycinek koła i jedno koło** dają stożek.",
       ]],
       ["Ile siatek ma bryła?", "Bryłę można rozciąć wzdłuż różnych krawędzi i za każdym razem powstaje inna siatka. Obrócone i odbite liczymy jako jedną.", { head: ["Siatki", "Bryła", "Ściany"], rows: [
-        ["Czworościan", "4"],
+        ["Czworościan foremny", "4"],
         ["Ostrosłup czworokątny", "5"],
         ["Graniastosłup trójkątny", "5"],
         ["Sześcian", "6"],

@@ -339,7 +339,7 @@ const T: Record<string, StockText> = {
         "**Un settore e un cerchio** formano un cono.",
       ]],
       ["Quanti sviluppi ha ogni solido?", "Un solido si può aprire lungo spigoli diversi, e ogni volta lo sviluppo cambia. Quelli girati o riflessi contano come uno.", { head: ["Sviluppi", "Solido", "Facce"], rows: [
-        ["Tetraedro", "4"],
+        ["Tetraedro regolare", "4"],
         ["Piramide a base quadrata", "5"],
         ["Prisma triangolare", "5"],
         ["Cubo", "6"],

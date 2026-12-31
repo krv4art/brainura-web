@@ -339,7 +339,7 @@ const T: Record<string, StockText> = {
         "**Ein Kreisausschnitt und ein Kreis** ergeben einen Kegel.",
       ]],
       ["Wie viele Netze hat ein Körper?", "Man kann einen Körper an verschiedenen Kanten aufschneiden und bekommt verschiedene Netze. Gedrehte und gespiegelte zählen als eins.", { head: ["Netze", "Körper", "Flächen"], rows: [
-        ["Tetraeder", "4"],
+        ["Regelmäßiger Tetraeder", "4"],
         ["Quadratische Pyramide", "5"],
         ["Dreiecksprisma", "5"],
         ["Würfel", "6"],

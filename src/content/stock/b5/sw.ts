@@ -339,7 +339,7 @@ const T: Record<string, StockText> = {
         "**Kipande cha duara na duara moja** ni koni.",
       ]],
       ["Umbo moja lina nyavu ngapi?", "Unaweza kukata umbo kwenye kingo tofauti, na kila mara hupata wavu mpya. Zilizozungushwa na kugeuzwa huhesabiwa kama moja.", { head: ["Nyavu", "Umbo", "Nyuso"], rows: [
-        ["Tetrahedroni ya kawaida", "4"],
+        ["Tetrahedroni yenye nyuso sawa", "4"],
         ["Piramidi yenye kitako cha mraba", "5"],
         ["Prizimu ya pembetatu", "5"],
         ["Mchemraba", "6"],

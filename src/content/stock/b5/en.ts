@@ -339,7 +339,7 @@ const T: Record<string, StockText> = {
         "**A sector and one circle** make a cone.",
       ]],
       ["How many nets does each solid have?", "Different ways to cut along the edges give different nets. Turned and mirrored ones count as one.", { head: ["Nets", "Solid", "Faces"], rows: [
-        ["Tetrahedron", "4"],
+        ["Regular tetrahedron", "4"],
         ["Square pyramid", "5"],
         ["Triangular prism", "5"],
         ["Cube", "6"],

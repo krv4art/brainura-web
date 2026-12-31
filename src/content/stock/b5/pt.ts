@@ -339,7 +339,7 @@ const T: Record<string, StockText> = {
         "**Um setor e um círculo** formam um cone.",
       ]],
       ["Quantas planificações tem cada sólido?", "Dá para abrir um sólido por arestas diferentes, e cada vez sai uma planificação diferente. As giradas e espelhadas contam como uma.", { head: ["Planificações", "Sólido", "Faces"], rows: [
-        ["Tetraedro", "4"],
+        ["Tetraedro regular", "4"],
         ["Pirâmide de base quadrada", "5"],
         ["Prisma triangular", "5"],
         ["Cubo", "6"],
