@@ -28,6 +28,16 @@ import { WasonCards } from "./wason-cards";
 import { WeekdayTrainer } from "./weekday-trainer";
 import { weekdayData } from "./weekday-data";
 import { WingFinder } from "./wing-finder";
+import { DotFlash } from "./dot-flash";
+import { FlickerScene } from "./flicker-scene";
+import { KimsTray } from "./kims-tray";
+import { Matchsticks } from "./matchsticks";
+import { NeckerCube } from "./necker-cube";
+import { PairsMoves } from "./pairs-moves";
+import { RootLine } from "./root-line";
+import { SudokuSteps } from "./sudoku-steps";
+import { ThousandPeople } from "./thousand-people";
+import { TicTacToe } from "./tic-tac-toe";
 import { MergeNumbersGame } from "./merge-numbers-game";
 import { PageCalculator } from "./page-calculator";
 import { PiTrainer } from "./pi-trainer";
@@ -41,7 +51,8 @@ export type WidgetId = "pomodoro-timer" | "self-estimate-quiz" | "page-calculato
   // Инструменты запаса статей (src/content/stock): без своих слов, «Начать / Ещё раз / Ошибки» — из batch2.
   | "memory-grid" | "merge-numbers" | "cube-nets" | "all-cube-nets" | "mental-math" | "pi-trainer" | "shikaku-mini"
   | "mines-mini" | "dual-n-back" | "blind-spot" | "killer-combos" | "weekday" | "lights-out" | "queens" | "wason" | "aim"
-  | "xy-wing" | "x-wing" | "solid-nets" | "times-tables" | "coin-streaks" | "birthday" | "ball-count" | "pentomino" | "pentomino-set" | "abacus" | "plane-armor";
+  | "xy-wing" | "x-wing" | "solid-nets" | "times-tables" | "coin-streaks" | "birthday" | "ball-count" | "pentomino" | "pentomino-set" | "abacus" | "plane-armor"
+  | "flicker" | "thousand-people" | "root-line" | "necker-cube" | "matchsticks" | "tic-tac-toe" | "sudoku-steps" | "kims-tray" | "pairs-moves" | "dot-flash";
 
 export function WidgetFor({ id, lang }: { id: WidgetId; lang: Locale }) {
   switch (id) {
@@ -111,6 +122,26 @@ export function WidgetFor({ id, lang }: { id: WidgetId; lang: Locale }) {
       return <Abacus />;
     case "plane-armor":
       return <PlaneArmor />;
+    case "flicker":
+      return <FlickerScene start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} sec={unitTemplate(lang, "second")} />;
+    case "thousand-people":
+      return <ThousandPeople />;
+    case "root-line":
+      return <RootLine start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} locale={LOCALES[lang].dateLocale} />;
+    case "necker-cube":
+      return <NeckerCube start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} />;
+    case "matchsticks":
+      return <Matchsticks />;
+    case "tic-tac-toe":
+      return <TicTacToe />;
+    case "sudoku-steps":
+      return <SudokuSteps />;
+    case "kims-tray":
+      return <KimsTray start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} />;
+    case "pairs-moves":
+      return <PairsMoves start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} />;
+    case "dot-flash":
+      return <DotFlash start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} />;
     case "page-calculator":
       return (
         <PageCalculator

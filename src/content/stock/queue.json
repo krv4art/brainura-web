@@ -30,6 +30,16 @@
     { "key": "gamblers-fallacy", "published": null },
     { "key": "pentominoes", "published": null },
     { "key": "survivorship-bias-plane", "published": null },
-    { "key": "nets-of-3d-shapes", "published": null }
+    { "key": "nets-of-3d-shapes", "published": null },
+    { "key": "change-blindness", "published": null },
+    { "key": "base-rate-fallacy", "published": null },
+    { "key": "square-root-without-calculator", "published": null },
+    { "key": "necker-cube", "published": null },
+    { "key": "matchstick-puzzles", "published": null },
+    { "key": "tic-tac-toe-strategy", "published": null },
+    { "key": "how-to-solve-hard-sudoku", "published": null },
+    { "key": "kims-game", "published": null },
+    { "key": "memory-card-game-strategy", "published": null },
+    { "key": "subitizing", "published": null }
   ]
 }

@@ -47,6 +47,14 @@
   "all": true,
   "langs": []
  },
+ "matchstick-puzzles": {
+  "all": true,
+  "langs": []
+ },
+ "kims-game": {
+  "all": true,
+  "langs": []
+ },
  "bourdon-test": {
   "all": true,
   "langs": [
