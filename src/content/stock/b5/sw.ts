@@ -33,7 +33,7 @@ const T: Record<string, StockText> = {
       ["X-Wing huhitajika lini?", "Katika sudoku ngumu, pale namba pekee, jozi na visanduku vya 3×3 vinapokuwa havitoshi tena. Viwango rahisi na vya kati hutatuliwa bila mbinu hii."],
       ["Je, pembe lazima ziwe kwenye visanduku tofauti vya 3×3?", "Hapana. Pembe mbili zinaweza kuwa ndani ya kisanduku kimoja cha 3×3. Muhimu ni safu na safuwima tu."],
       ["Kuna tofauti gani kati ya X-Wing na XY-Wing?", "X-Wing huangalia namba moja katika visanduku vinne. XY-Wing huunganisha visanduku vitatu na namba tatu. Majina yanafanana, mantiki ni tofauti."],
-      ["Nijifunze nini baada ya hapo?", "Swordfish, yaani chuchunge. Ni wazo lilelile, ila kwa safu tatu na safuwima tatu."],
+      ["Nijifunze nini baada ya hapo?", "Swordfish, yaani samaki-upanga. Ni wazo lilelile, ila kwa safu tatu na safuwima tatu."],
     ],
   },
   "birthday-paradox": {
@@ -60,10 +60,10 @@ const T: Record<string, StockText> = {
       ["Na ikiwa lazima iwe siku yangu?", "Uwezekano kwamba mmoja kati ya watu 22 wengine amezaliwa siku yako ni takriban 6% tu. Ili kufikia uwezekano wa 1/2 unahitaji **watu wengine 253**. Hiyo ni sawa na idadi ya jozi hapo juu, kwa sababu kila jozi ni jaribio moja lenye uwezekano wa 1/365.", "Katika maisha halisi, siku za kuzaliwa hazijagawanyika sawasawa katika mwaka. Mwaka 1977 ilithibitishwa kwamba kutokuwa sawa huko kunaweza tu kuongeza uwezekano. Kwa hiyo hata katika hali halisi watu 23 wanatosha."],
     ],
     faq: [
-      ["Unahitaji watu wangapi ili kufanana kuwe na uhakika?", "Watu 367. Kuna siku tofauti za kuzaliwa 366 zaidi, kwa hiyo mtu wa 367 lazima afanane na mmoja wao. Bila tarehe 29 Februari, 366 wanatosha."],
-      ["Kwa nini kinaitwa kitendawili?", "Kwa sababu jibu linashangaza. Hakuna mkanganyiko wa kweli; ni makisio yetu tu yanayokosea."],
+      ["Unahitaji watu wangapi ili kufanana kuwe na uhakika?", "Watu 367. Siku tofauti za kuzaliwa haziwezi kuzidi 366, kwa hiyo mtu wa 367 lazima afanane na mmoja wao. Bila tarehe 29 Februari, 366 wanatosha."],
+      ["Kwa nini kinaitwa kitendawili?", "Kwa sababu jibu linashangaza. Hakuna ukinzani wa kweli; ni makisio yetu tu yanayokosea."],
       ["Je, mapacha hubadilisha kitu?", "Ndiyo, kundi lenye mapacha karibu hakika litakuwa na siku zinazofanana. Hesabu hii inachukulia kwamba siku za kuzaliwa hazitegemeani."],
-      ["Hili lina faida gani?", "Kwa mfano, katika usalama wa kompyuta. Hivi ndivyo hukadiriwa hatari ya faili mbili tofauti kupata msimbo mfupi uleule kwa bahati."],
+      ["Hili lina faida gani?", "Kwa mfano, katika usalama wa kompyuta. Hivi ndivyo inavyokadiriwa hatari ya faili mbili tofauti kupata msimbo mfupi uleule kwa bahati."],
     ],
   },
   "how-to-use-an-abacus": {
@@ -335,7 +335,7 @@ const T: Record<string, StockText> = {
         "**Miraba sita** hutoa mchemraba, lakini ikipangwa sawasawa tu.",
         "**Poligoni mbili zinazofanana na ukanda wa mistatili** ni prizimu. Poligoni ndiyo huipa jina.",
         "**Poligoni moja na pembetatu** ni piramidi.",
-        "**Mstatili mmoja na duara mbili** ni silinda.",
+        "**Mstatili mmoja na maduara mawili** ni silinda.",
         "**Kipande cha duara na duara moja** ni koni.",
       ]],
       ["Umbo moja lina nyavu ngapi?", "Unaweza kukata umbo kwenye kingo tofauti, na kila mara hupata wavu mpya. Zilizozungushwa na kugeuzwa huhesabiwa kama moja.", { head: ["Nyavu", "Umbo", "Nyuso"], rows: [
@@ -343,7 +343,7 @@ const T: Record<string, StockText> = {
         ["Piramidi yenye kitako cha mraba", "5"],
         ["Prizimu ya pembetatu", "5"],
         ["Mchemraba", "6"],
-        ["Mchemraba mstatili wenye kingo tatu tofauti", "6"],
+        ["Mche mstatili wenye kingo tatu tofauti", "6"],
         ["Prizimu ya pembesita", "8"],
       ], note: "Imehesabiwa kwa kompyuta kwa maumbo ambayo kitako chake ni poligoni ya kawaida." }],
       ["Jinsi ya kuchora wavu mwenyewe", "Anza na kitako na uchore uso mmoja wa pembeni kwenye kila upande wake. Kingo zinazokutana lazima ziwe na **urefu sawa**. Kwa silinda, urefu wa mstatili ni sawa na mzingo wa duara: zidisha kipenyo kwa 3.14. Kati ya kingo mbili zinazoungana, moja tu inahitaji kipande cha kugundishia."],
@@ -351,7 +351,7 @@ const T: Record<string, StockText> = {
     faq: [
       ["Je, tufe lina wavu?", "Hapana. Tufe haliwezi kulazwa bapa bila kulivuta au kulirarua. Ndiyo maana kila ramani bapa ya dunia hupotosha kitu fulani."],
       ["Mchemraba una nyavu ngapi?", "11, ukihesabu zilizozungushwa na kugeuzwa kama moja."],
-      ["Nianze na umbo gani?", "Mchemraba au mchemraba mstatili. Gumu zaidi ni koni, kwa sababu lazima uikunje kwa kuviringisha."],
+      ["Nianze na umbo gani?", "Mchemraba au mche mstatili. Gumu zaidi ni koni, kwa sababu lazima uiviringishe, si kuikunja tu."],
       ["Uso na kipande cha kugundishia vinatofautianaje?", "Nyuso ni sehemu ya nje ya umbo. Vipande vya kugundishia hufichwa ndani na hutumika kuunganisha tu."],
     ],
   },

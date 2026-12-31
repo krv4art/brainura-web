@@ -54,7 +54,7 @@ const T: Record<string, StockText> = {
       ["Nega shuncha oz odam yetadi?", "Biz odatda o‘zimizdan boshlaymiz: mening tug‘ilgan kunim kimniki bilan mos keladi? Lekin istalgan odam istalgan odam bilan mos kelishi mumkin. Ikkinchi odam bir kishi bilan, uchinchisi ikki, o‘ninchisi to‘qqiz kishi bilan solishtiriladi. 23 kishida 23 × 22 : 2 = **253 imkoniyat** bor, yilda esa atigi 365 kun."],
       ["Qanday hisoblanadi", [
         ["Savolni teskari qiling", "Barcha tug‘ilgan kunlar har xil bo‘lish ehtimoli qancha? Buni hisoblash osonroq."],
-        ["Ko‘paytiring", "Ikkinchi odamning kuni birinchinikidan farq qilish ehtimoli 364/365. Uchinchisiniki ikkalasinikidan farq qilish ehtimoli 363/365. Oxirgi odamgacha shunday davom eting."],
+        ["Ko‘paytiring", "Ikkinchi odamning kuni birinchinikidan farq qilish ehtimoli 364/365. Uchinchi odamniki ikkalasinikidan farq qilish ehtimoli 363/365. Oxirgi odamgacha shunday davom eting."],
         ["1 dan ayiring", "23 kishi uchun ko‘paytma 0,493. Demak, tug‘ilgan kun mos kelish ehtimoli 1 − 0,493 = 0,507."],
       ]],
       ["Aynan mening tug‘ilgan kunim bo‘lsa-chi?", "Qolgan 22 kishidan biri siz bilan bir kunda tug‘ilgan bo‘lish ehtimoli atigi 6% atrofida. Ikkidan bir imkoniyat uchun **yana 253 kishi** kerak. Bu yuqoridagi juftliklar soniga teng, chunki har bir juftlik — ehtimoli 1/365 bo‘lgan bitta urinish.", "Aslida tug‘ilishlar yil bo‘ylab teng taqsimlanmagan. 1977-yilda har qanday notekislik mos kelish ehtimolini faqat oshirishi isbotlangan. Demak, haqiqiy hayotda ham 23 kishi yetadi."],
