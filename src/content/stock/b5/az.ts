@@ -225,7 +225,7 @@ const T: Record<string, StockText> = {
       "Uzun eyni seriyalar normaldır və düşündüyünüzdən daha tez-tez olur.",
     ],
     s: [
-      ["Niyə elə gəlir ki, növbə rəqəmindir?", "Uzun müddətdə gerb ilə rəqəm demək olar ki, bərabər düşür. Qısa seriyadan da bunu gözləyirik, ona görə hər fərq düzəldilməli səhv kimi görünür. Amma heç kim heç nəyi düzəltmir. Yeni nəticələr fərqi sadəcə **durulaşdırır**: beş artıq gerb 10 atışda çoxdur, 10 000 atışda demək olar ki, hiss olunmur.", "İki sual oxşar səslənir. Ardıcıl altı gerb ehtimalı nə qədərdir? 1/64. Bəs beş gerbdən sonra altıncınınkı? 1/2, çünki beşi artıq düşüb."],
+      ["Niyə elə gəlir ki, növbə rəqəmindir?", "Uzun müddətdə gerb ilə rəqəm demək olar ki, bərabər düşür. Qısa seriyadan da bunu gözləyirik, ona görə hər fərq düzəldilməli səhv kimi görünür. Amma heç kim heç nəyi düzəltmir. Yeni nəticələr fərqi sadəcə **durulaşdırır**: beş artıq gerb 10 atışda çoxdur, 10.000 atışda demək olar ki, hiss olunmur.", "İki sual oxşar səslənir. Ardıcıl altı gerb ehtimalı nə qədərdir? 1/64. Bəs beş gerbdən sonra altıncınınkı? 1/2, çünki beşi artıq düşüb."],
       ["Həyatdan misallar", [
         "**Lotereya.** ABŞ-ın Merilend ştatında insanlar yenicə udan rəqəmə xeyli az pul qoyurdu. Məbləğin əvvəlki səviyyəyə qayıtması aylar çəkirdi (1993-cü il tədqiqatı).",
         "**Ruletka.** 2005-ci il tədqiqatı real kazino qonaqlarında həm bu səhvi, həm də əksini, bəxtin davam edəcəyinə inamı tapıb.",

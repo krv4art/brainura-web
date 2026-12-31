@@ -225,7 +225,7 @@ const T: Record<string, StockText> = {
       "Le serie lunghe sono normali e capitano più spesso di quanto pensiamo.",
     ],
     s: [
-      ["Perché sembra che «tocchi» a croce", "Alla lunga testa e croce escono più o meno lo stesso numero di volte. Ci aspettiamo lo stesso da una serie breve e prendiamo ogni squilibrio per un errore da correggere. Ma nessuno corregge niente. I nuovi lanci **diluiscono** la serie: cinque teste in più pesano molto su 10 lanci e quasi niente su 10 000.", "Due domande si somigliano. Quanto è probabile fare sei teste di fila? 1 su 64. E una sesta dopo cinque? 1 su 2, perché le cinque sono già uscite."],
+      ["Perché sembra che «tocchi» a croce", "Alla lunga testa e croce escono più o meno lo stesso numero di volte. Ci aspettiamo lo stesso da una serie breve e prendiamo ogni squilibrio per un errore da correggere. Ma nessuno corregge niente. I nuovi lanci **diluiscono** la serie: cinque teste in più pesano molto su 10 lanci e quasi niente su 10.000.", "Due domande si somigliano. Quanto è probabile fare sei teste di fila? 1 su 64. E una sesta dopo cinque? 1 su 2, perché le cinque sono già uscite."],
       ["Esempi reali", [
         "**Lotteria.** Nel Maryland, negli Stati Uniti, si puntava molto meno su un numero appena uscito. Servivano mesi perché le puntate tornassero normali (studio del 1993).",
         "**Roulette.** Un lavoro del 2005 su partite in casinò veri ha studiato questo errore e anche quello opposto, la fiducia nel momento fortunato.",

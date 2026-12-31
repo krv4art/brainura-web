@@ -116,7 +116,7 @@ const T: Record<string, StockText> = {
     ],
     s: [
       ["Što se dogodilo?", "Dok ste brojili, slikom je prošetala gorila. Niste je vidjeli? To je **sljepoća zbog nepažnje** (inattentional blindness): nešto posve očito prođe nezapaženo jer je pažnja drugdje. S očima je sve u redu, nedostajala je samo pažnja.", "Sljepoća za promjene nešto je drugo. Tamo tražite razliku između dviju slika i ne nalazite je. Ovdje ni ne znate da treba nešto tražiti."],
-      ["Nevidljivi gorila i drugi pokusi", [
+      ["Nevidljiva gorila i drugi pokusi", [
         "**1999., gorila.** Gledatelji su brojili dodavanja na snimci. Među igračima je prošla osoba u kostimu gorile ili žena s kišobranom. Od 192 osobe **46 %** nije primijetilo ništa neobično.",
         "**2010., klaun.** Pokraj pješaka provezao se klaun na monociklu. Oni koji su razgovarali na mobitel primijetili su ga rjeđe od ostalih.",
         "**2013., liječnici.** 24 radiologa tražila su čvoriće na snimkama pluća. **83 %** nije vidjelo gorilu na snimci, iako je bila 48 puta veća od čvorića.",
@@ -124,7 +124,7 @@ const T: Record<string, StockText> = {
       ]],
       ["Zašto je ne vidimo?", "Pažnja je kao filtar. Rekli ste joj da propušta bijelo, a crno ostavi po strani. Gorila je tamna, pa je ostala vani. Pokusi pokazuju isto: što je neočekivana stvar sličnija onome na što **ne obraćate pozornost**, to vam lakše promakne. A tko je primijeti, obično je primijeti odmah."],
       ["Što iz toga možemo naučiti?", [
-        ["Ne vjerujte rečenici „ja bih to vidio”", "I oni koji znaju za gorilu previde druga iznenađenja. To je 2010. provjereno novom snimkom."],
+        ["Ne vjerujte rečenici „meni to ne bi promaknulo”", "I oni koji znaju za gorilu previde druga iznenađenja. To je 2010. provjereno novom snimkom."],
         ["Ostavite drugi zadatak", "Bez mobitela za volanom, a ni dok prelazite cestu."],
         ["Pogledajte dvaput, s različitim ciljem", "Najprije pronađite ono što vam treba. Zatim se upitajte: čega još ovdje ima?"],
       ]],

@@ -225,7 +225,7 @@ const T: Record<string, StockText> = {
       "Lange Serien sind normal und häufiger, als man erwartet.",
     ],
     s: [
-      ["Warum fühlt es sich „fällig“ an?", "Auf lange Sicht kommen Kopf und Zahl ungefähr gleich oft. Das erwarten wir auch von einer kurzen Serie und halten jede Abweichung für einen Fehler, der behoben wird. Behoben wird aber nichts. Neue Würfe **verdünnen** die alte Serie nur: Fünfmal Kopf zu viel ist bei 10 Würfen viel und bei 10 000 fast nichts.", "Zwei Fragen klingen ähnlich. Wie wahrscheinlich ist sechsmal Kopf in Folge? 1 zu 64. Und ein sechster Kopf nach fünf? 1 zu 2, denn die fünf sind schon gefallen."],
+      ["Warum fühlt es sich „fällig“ an?", "Auf lange Sicht kommen Kopf und Zahl ungefähr gleich oft. Das erwarten wir auch von einer kurzen Serie und halten jede Abweichung für einen Fehler, der behoben wird. Behoben wird aber nichts. Neue Würfe **verdünnen** die alte Serie nur: Fünfmal Kopf zu viel ist bei 10 Würfen viel und bei 10.000 fast nichts.", "Zwei Fragen klingen ähnlich. Wie wahrscheinlich ist sechsmal Kopf in Folge? 1 zu 64. Und ein sechster Kopf nach fünf? 1 zu 2, denn die fünf sind schon gefallen."],
       ["Beispiele aus dem echten Leben", [
         "**Lotterie.** Im US-Bundesstaat Maryland setzten die Leute auf eine gerade gezogene Zahl viel weniger. Erst nach Monaten waren die Einsätze wieder normal (Studie von 1993).",
         "**Roulette.** Eine Arbeit von 2005 über Spiele in echten Kasinos untersuchte diesen Fehler und auch den umgekehrten, den Glauben an eine Glückssträhne.",
@@ -339,7 +339,7 @@ const T: Record<string, StockText> = {
         "**Ein Kreisausschnitt und ein Kreis** ergeben einen Kegel.",
       ]],
       ["Wie viele Netze hat ein Körper?", "Man kann einen Körper an verschiedenen Kanten aufschneiden und bekommt verschiedene Netze. Gedrehte und gespiegelte zählen als eins.", { head: ["Netze", "Körper", "Flächen"], rows: [
-        ["Regelmäßiger Tetraeder", "4"],
+        ["Regelmäßiges Tetraeder", "4"],
         ["Quadratische Pyramide", "5"],
         ["Dreiecksprisma", "5"],
         ["Würfel", "6"],

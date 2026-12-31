@@ -225,7 +225,7 @@ const T: Record<string, StockText> = {
       "Sequências longas são normais e aparecem mais do que a gente espera.",
     ],
     s: [
-      ["Por que parece que está na hora", "No longo prazo, cara e coroa saem mais ou menos por igual. Esperamos o mesmo de uma sequência curta e achamos que qualquer desequilíbrio será corrigido. Só que ninguém corrige nada. As jogadas novas apenas **diluem** a sequência: cinco caras a mais pesam muito em 10 jogadas e quase nada em 10 000.", "Duas perguntas se parecem. Qual é a chance de seis caras seguidas? 1 em 64. E de uma sexta depois de cinco? 1 em 2, porque as cinco já saíram."],
+      ["Por que parece que está na hora", "No longo prazo, cara e coroa saem mais ou menos por igual. Esperamos o mesmo de uma sequência curta e achamos que qualquer desequilíbrio será corrigido. Só que ninguém corrige nada. As jogadas novas apenas **diluem** a sequência: cinco caras a mais pesam muito em 10 jogadas e quase nada em 10.000.", "Duas perguntas se parecem. Qual é a chance de seis caras seguidas? 1 em 64. E de uma sexta depois de cinco? 1 em 2, porque as cinco já saíram."],
       ["Exemplos reais", [
         "**Loteria.** Em Maryland, nos Estados Unidos, as pessoas apostavam bem menos no número que tinha acabado de sair. As apostas levavam meses para voltar ao normal (estudo de 1993).",
         "**Roleta.** Um trabalho de 2005 sobre jogos em cassinos de verdade estudou esse erro e também o contrário, a crença na maré de sorte.",

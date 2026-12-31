@@ -124,7 +124,7 @@ const T: Record<string, StockText> = {
       ]],
       ["Zakaj je ne vidimo?", "Pozornost je kot filter. Naročiš ji, naj prepušča belo in črno pusti ob strani. Gorila je temna, zato ostane zunaj. Poskusi kažejo isto: bolj ko je nepričakovana stvar podobna temu, česar **ne spremljaš**, laže ti uide. In kdor jo opazi, jo navadno opazi takoj."],
       ["Kaj nam to pove?", [
-        ["Ne verjemi stavku »to bi jaz videl«", "Tudi ljudje, ki za gorilo vedo, spregledajo druga presenečenja. Leta 2010 so to preverili z novim posnetkom."],
+        ["Ne verjemi stavku »meni to ne bi ušlo«", "Tudi ljudje, ki za gorilo vedo, spregledajo druga presenečenja. Leta 2010 so to preverili z novim posnetkom."],
         ["Pusti drugo nalogo", "Brez telefona za volanom in tudi pri prečkanju ceste."],
         ["Poglej dvakrat, z drugim ciljem", "Najprej najdi, kar potrebuješ. Nato se vprašaj: kaj je tu še?"],
       ]],

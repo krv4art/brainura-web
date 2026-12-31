@@ -124,7 +124,7 @@ const T: Record<string, StockText> = {
       ]],
       ["Dlaczego tego nie widać?", "Uwaga działa jak filtr. Miała przepuszczać białe, a odrzucać czarne. Goryl jest ciemny, więc odpadł. Doświadczenia to potwierdzają: im bardziej coś niespodziewanego przypomina to, co **ignorujesz**, tym łatwiej to przeoczyć. A kto zauważa, zwykle zauważa od razu."],
       ["Co możesz z tym zrobić", [
-        ["Nie wierz myśli „ja bym to zauważył”", "Nawet osoby znające goryla przeoczają inne niespodzianki. Sprawdzono to w 2010 roku na nowym filmie."],
+        ["Nie wierz myśli „mnie by to nie umknęło”", "Nawet osoby znające goryla przeoczają inne niespodzianki. Sprawdzono to w 2010 roku na nowym filmie."],
         ["Zrezygnuj z drugiego zadania", "Żadnych rozmów przez telefon za kierownicą i na przejściu."],
         ["Patrz dwa razy, za każdym razem w innym celu", "Najpierw znajdź to, czego potrzebujesz. Potem zapytaj: co jeszcze tu jest?"],
       ]],
@@ -225,7 +225,7 @@ const T: Record<string, StockText> = {
       "Długie serie są normalne i zdarzają się częściej, niż myślimy.",
     ],
     s: [
-      ["Skąd wrażenie, że „teraz pora”", "Na dłuższą metę orłów i reszek jest mniej więcej tyle samo. Tego samego oczekujemy po krótkiej serii, a każde odchylenie bierzemy za błąd do naprawienia. Nikt go jednak nie naprawia. Nowe rzuty tylko **rozcieńczają** serię: pięć orłów za dużo to sporo przy 10 rzutach i prawie nic przy 10 000.", "Dwa pytania brzmią podobnie. Jaka jest szansa na sześć orłów z rzędu? 1 do 64. A na szóstego po pięciu? 1 do 2, bo tamte pięć już wypadło."],
+      ["Skąd wrażenie, że „teraz pora”", "Na dłuższą metę orłów i reszek jest mniej więcej tyle samo. Tego samego oczekujemy po krótkiej serii, a każde odchylenie bierzemy za błąd do naprawienia. Nikt go jednak nie naprawia. Nowe rzuty tylko **rozcieńczają** serię: pięć orłów za dużo to sporo przy 10 rzutach i prawie nic przy 10 000.", "Dwa pytania brzmią podobnie. Jaka jest szansa na sześć orłów z rzędu? 1 na 64. A na szóstego po pięciu? 1 na 2, bo tamte pięć już wypadło."],
       ["Przykłady z życia", [
         "**Loteria.** W amerykańskim stanie Maryland na liczbę, która właśnie wypadła, stawiano dużo mniej. Zakłady wracały do normy dopiero po kilku miesiącach (badanie z 1993 roku).",
         "**Ruletka.** Praca z 2005 roku o grze w prawdziwych kasynach badała ten błąd i błąd odwrotny, czyli wiarę w dobrą passę.",

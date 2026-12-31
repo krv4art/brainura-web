@@ -171,7 +171,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["¿Cuánto se tarda en aprenderlas?", "Depende de cada persona. Con ratos cortos a diario, a muchos les bastan unas semanas. No empieces una tabla nueva hasta que la anterior salga sola."],
-      ["¿Y si mi hijo o hija no las retiene?", "Volved a una sola tabla y a objetos que se puedan poner en filas. Jugad cinco minutos y parad mientras siga siendo divertido. Elogia el esfuerzo, no la velocidad."],
+      ["¿Y si mi hijo o hija no las retiene?", "Vuelve a una sola tabla y a objetos que se puedan poner en filas. Juega cinco minutos y para mientras siga siendo divertido. Elogia el esfuerzo, no la velocidad."],
       ["¿Cuáles son las más difíciles?", "Casi siempre las del 6, el 7 y el 8. En la práctica de arriba hay un grupo con las 21 difíciles: el botón de la estrella."],
       ["¿Hay algo para imprimir?", "Sí, el botón de abajo abre un PDF con la tabla completa, una cuadrícula vacía y multiplicaciones mezcladas con soluciones."],
     ],

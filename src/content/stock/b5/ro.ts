@@ -225,7 +225,7 @@ const T: Record<string, StockText> = {
       "Seriile lungi sunt normale și apar mai des decât ne așteptăm.",
     ],
     s: [
-      ["De ce pare că e rândul pajurei?", "Pe termen lung, capul și pajura ies cam la fel de des. Așteptăm același lucru și de la o serie scurtă, iar orice abatere ni se pare o greșeală care trebuie corectată. Dar nimeni nu corectează nimic. Aruncările noi doar **diluează** seria: cinci capete în plus sunt mult la 10 aruncări și aproape nimic la 10 000.", "Două întrebări seamănă între ele. Care e șansa de șase capete la rând? 1 din 64. Și șansa celui de-al șaselea după cinci? 1 din 2, pentru că cele cinci au ieșit deja."],
+      ["De ce pare că e rândul pajurei?", "Pe termen lung, capul și pajura ies cam la fel de des. Așteptăm același lucru și de la o serie scurtă, iar orice abatere ni se pare o greșeală care trebuie corectată. Dar nimeni nu corectează nimic. Aruncările noi doar **diluează** seria: cinci capete în plus sunt mult la 10 aruncări și aproape nimic la 10.000.", "Două întrebări seamănă între ele. Care e șansa de șase capete la rând? 1 din 64. Și șansa celui de-al șaselea după cinci? 1 din 2, pentru că cele cinci au ieșit deja."],
       ["Exemple reale", [
         "**Loteria.** În statul american Maryland, lumea paria mult mai puțin pe un număr abia extras. A durat luni până când mizele au revenit la normal (studiu din 1993).",
         "**Ruleta.** Un studiu din 2005 pe jucători din cazinouri adevărate a cercetat atât această eroare, cât și pe cea inversă, credința în seria norocoasă.",

@@ -339,7 +339,7 @@ const T: Record<string, StockText> = {
         "**Satu juring lingkaran dan satu lingkaran** menjadi kerucut.",
       ]],
       ["Berapa jaring-jaring yang dimiliki satu bangun?", "Sebuah bangun bisa dipotong di rusuk yang berbeda, dan hasilnya jaring-jaring yang berbeda pula. Yang diputar atau dibalik dihitung satu.", { head: ["Jaring-jaring", "Bangun ruang", "Sisi"], rows: [
-        ["Limas segitiga beraturan (tetrahedron)", "4"],
+        ["Bidang empat beraturan (tetrahedron)", "4"],
         ["Limas segi empat", "5"],
         ["Prisma segitiga", "5"],
         ["Kubus", "6"],

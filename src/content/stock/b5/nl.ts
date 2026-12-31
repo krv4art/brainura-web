@@ -225,7 +225,7 @@ const T: Record<string, StockText> = {
       "Lange reeksen zijn normaal en komen vaker voor dan we verwachten.",
     ],
     s: [
-      ["Waarom voelt het alsof munt aan de beurt is?", "Op de lange duur vallen kop en munt ongeveer even vaak. We verwachten dat ook van een korte reeks en zien elke afwijking als een fout die hersteld wordt. Maar er wordt niets hersteld. Nieuwe worpen **verdunnen** de reeks alleen maar: vijf keer te veel kop is veel op 10 worpen en bijna niets op 10 000.", "Twee vragen lijken op elkaar. Hoe groot is de kans op zes keer kop achter elkaar? 1 op 64. En op een zesde keer na vijf? 1 op 2, want die vijf zijn er al."],
+      ["Waarom voelt het alsof munt aan de beurt is?", "Op de lange duur vallen kop en munt ongeveer even vaak. We verwachten dat ook van een korte reeks en zien elke afwijking als een fout die hersteld wordt. Maar er wordt niets hersteld. Nieuwe worpen **verdunnen** de reeks alleen maar: vijf keer te veel kop is veel op 10 worpen en bijna niets op 10.000.", "Twee vragen lijken op elkaar. Hoe groot is de kans op zes keer kop achter elkaar? 1 op 64. En op een zesde keer na vijf? 1 op 2, want die vijf zijn er al."],
       ["Voorbeelden uit het echt", [
         "**Loterij.** In de Amerikaanse staat Maryland werd er veel minder ingezet op een getal dat net was gevallen. Pas na maanden was de inzet weer normaal (onderzoek uit 1993).",
         "**Roulette.** Een studie uit 2005 naar spelers in echte casino's bekeek deze fout en ook de omgekeerde, het geloof in een gelukkige reeks.",

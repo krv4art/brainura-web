@@ -225,7 +225,7 @@ const T: Record<string, StockText> = {
       "Uzun seriler olağandır ve beklediğimizden sık çıkar.",
     ],
     s: [
-      ["Neden sıra yazıdaymış gibi gelir?", "Uzun vadede yazı ve tura aşağı yukarı eşit gelir. Aynısını kısa seriden de bekler, her sapmayı düzeltilecek bir hata sayarız. Ama kimse bir şeyi düzeltmez. Yeni atışlar seriyi yalnızca **seyreltir**: beş fazla tura 10 atışta çok, 10 000 atışta neredeyse hiçtir.", "İki soru birbirine benzer. Üst üste altı tura gelme ihtimali kaç? 64’te 1. Beş turadan sonra altıncının gelme ihtimali? 2’de 1, çünkü o beşi zaten geldi."],
+      ["Neden sıra yazıdaymış gibi gelir?", "Uzun vadede yazı ve tura aşağı yukarı eşit gelir. Aynısını kısa seriden de bekler, her sapmayı düzeltilecek bir hata sayarız. Ama kimse bir şeyi düzeltmez. Yeni atışlar seriyi yalnızca **seyreltir**: beş fazla tura 10 atışta çok, 10.000 atışta neredeyse hiçtir.", "İki soru birbirine benzer. Üst üste altı tura gelme ihtimali kaç? 64’te 1. Beş turadan sonra altıncının gelme ihtimali? 2’de 1, çünkü o beşi zaten geldi."],
       ["Gerçek hayattan örnekler", [
         "**Piyango.** ABD’nin Maryland eyaletinde, yeni çıkmış bir sayıya oynayanlar belirgin biçimde azaldı. Bahislerin eski düzeyine dönmesi aylar sürdü (1993 araştırması).",
         "**Rulet.** 2005’te gerçek kumarhane oyuncularını inceleyen bir çalışma hem bu yanılgıyı hem de tersini, şanslı seriye inancı ele aldı.",
@@ -300,7 +300,7 @@ const T: Record<string, StockText> = {
       ]],
       ["Kendini nasıl denetlersin?", [
         ["Kimin eksik olduğunu sor", "Kim elendi, kapandı, vazgeçti, yanıt vermedi?"],
-        ["Kaç kişinin başladığını sor", "20 kişiden 10 kazanan ile 10 000 kişiden 10 kazanan bambaşka hikâyelerdir."],
+        ["Kaç kişinin başladığını sor", "20 kişiden 10 kazanan ile 10.000 kişiden 10 kazanan bambaşka hikâyelerdir."],
         ["Kaybedenlerle karşılaştır", "Onlar da aynısını yaptıysa başarının sırrı bu değildir."],
       ]],
     ],
