@@ -283,7 +283,7 @@ const T: Record<string, StockText> = {
         "**Legați vecinii.** Pisica de lângă minge se joacă cu ea. O imagine în loc de două.",
         "**Nu vă grăbiți.** Priviți ambele cărți până se întorc la loc. Secunda aceea nu costă nimic.",
       ]],
-      ["Când jucați împotriva cuiva", "Acum fiecare carte nouă îl ajută și pe adversar. Dacă nu știți perechea primei cărți, a doua poate fi **una pe care au văzut-o deja toți**. Așa nu dați nimic de gol. La început aproape nu contează, dar spre sfârșit hotărăște partida. Și fiți atenți chiar și când nu e rândul vostru: jumătate din informații vin din mutările celorlalți."],
+      ["Când jucați împotriva cuiva", "Acum fiecare carte nouă îl ajută și pe adversar. Dacă nu știți perechea primei cărți, a doua poate fi **una pe care au văzut-o deja toți**. Așa nu dați nimic de gol. La început aproape nu contează, dar spre sfârșit hotărăște partida. Și fiți atenți chiar și când mută altcineva: jumătate din informații vin din mutările celorlalți."],
     ],
     faq: [
       ["Copiii sunt chiar mai buni decât adulții?", "Mulți părinți cred asta. Într-un studiu din 1988 au jucat 26 de adulți și 123 de copii între cinci și nouă ani, iar numărul de mutări a fost cam același."],
