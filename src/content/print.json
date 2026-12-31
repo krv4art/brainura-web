@@ -35,6 +35,18 @@
   "all": true,
   "langs": []
  },
+ "nets-of-3d-shapes": {
+  "all": true,
+  "langs": []
+ },
+ "times-tables": {
+  "all": true,
+  "langs": []
+ },
+ "pentominoes": {
+  "all": true,
+  "langs": []
+ },
  "bourdon-test": {
   "all": true,
   "langs": [

@@ -5,9 +5,29 @@
 import type { Locale } from "@/lib/i18n";
 import { unitTemplate } from "@/lib/units";
 import { BATCH2 } from "@/content/batch2";
+import { LOCALES } from "@/lib/i18n";
+import { Abacus } from "./abacus";
+import { AimTest } from "./aim-test";
+import { BallCount } from "./ball-count";
+import { BirthdayOdds } from "./birthday-odds";
+import { BlindSpot } from "./blind-spot";
+import { CoinStreaks } from "./coin-streaks";
 import { AllCubeNets, CubeNets } from "./cube-nets";
+import { DualNBack } from "./dual-n-back";
+import { KillerCombos } from "./killer-combos";
+import { LightsOut } from "./lights-out";
 import { MemoryTest } from "./memory-test";
 import { MentalMath } from "./mental-math";
+import { MinesMini } from "./mines-mini";
+import { PentominoBoard, PentominoSet } from "./pentomino-board";
+import { PlaneArmor } from "./plane-armor";
+import { QueensBoard } from "./queens-board";
+import { SolidNets } from "./solid-nets";
+import { TimesTables } from "./times-tables";
+import { WasonCards } from "./wason-cards";
+import { WeekdayTrainer } from "./weekday-trainer";
+import { weekdayData } from "./weekday-data";
+import { WingFinder } from "./wing-finder";
 import { MergeNumbersGame } from "./merge-numbers-game";
 import { PageCalculator } from "./page-calculator";
 import { PiTrainer } from "./pi-trainer";
@@ -19,7 +39,9 @@ import { TaskSwitchTest } from "./task-switch-test";
 
 export type WidgetId = "pomodoro-timer" | "self-estimate-quiz" | "page-calculator" | "reaction-time" | "digit-span" | "task-switching"
   // Инструменты запаса статей (src/content/stock): без своих слов, «Начать / Ещё раз / Ошибки» — из batch2.
-  | "memory-grid" | "merge-numbers" | "cube-nets" | "all-cube-nets" | "mental-math" | "pi-trainer" | "shikaku-mini";
+  | "memory-grid" | "merge-numbers" | "cube-nets" | "all-cube-nets" | "mental-math" | "pi-trainer" | "shikaku-mini"
+  | "mines-mini" | "dual-n-back" | "blind-spot" | "killer-combos" | "weekday" | "lights-out" | "queens" | "wason" | "aim"
+  | "xy-wing" | "x-wing" | "solid-nets" | "times-tables" | "coin-streaks" | "birthday" | "ball-count" | "pentomino" | "pentomino-set" | "abacus" | "plane-armor";
 
 export function WidgetFor({ id, lang }: { id: WidgetId; lang: Locale }) {
   switch (id) {
@@ -47,6 +69,48 @@ export function WidgetFor({ id, lang }: { id: WidgetId; lang: Locale }) {
       return <PiTrainer again={BATCH2[lang]!.swap.tool.again} />;
     case "shikaku-mini":
       return <ShikakuMini />;
+    case "mines-mini":
+      return <MinesMini start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} />;
+    case "dual-n-back":
+      return <DualNBack start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} />;
+    case "blind-spot":
+      return <BlindSpot />;
+    case "killer-combos":
+      return <KillerCombos />;
+    case "weekday":
+      return <WeekdayTrainer data={weekdayData(lang, LOCALES[lang].dateLocale)} start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} />;
+    case "lights-out":
+      return <LightsOut />;
+    case "queens":
+      return <QueensBoard />;
+    case "wason":
+      return <WasonCards again={BATCH2[lang]!.swap.tool.again} />;
+    case "aim":
+      return <AimTest start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} ms={unitTemplate(lang, "millisecond")} />;
+    case "xy-wing":
+      return <WingFinder kind="xy" />;
+    case "x-wing":
+      return <WingFinder kind="x" />;
+    case "solid-nets":
+      return <SolidNets start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} />;
+    case "times-tables": {
+      const t = BATCH2[lang]!.swap.tool;
+      return <TimesTables start={t.start} again={t.again} errors={t.errors} sec={unitTemplate(lang, "second")} />;
+    }
+    case "coin-streaks":
+      return <CoinStreaks />;
+    case "birthday":
+      return <BirthdayOdds />;
+    case "ball-count":
+      return <BallCount start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} />;
+    case "pentomino":
+      return <PentominoBoard />;
+    case "pentomino-set":
+      return <PentominoSet />;
+    case "abacus":
+      return <Abacus />;
+    case "plane-armor":
+      return <PlaneArmor />;
     case "page-calculator":
       return (
         <PageCalculator

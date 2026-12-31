@@ -76,82 +76,175 @@ import b3_vi from "./b3/vi";
 import b3_zh from "./b3/zh";
 import b3_zhs from "./b3/zhs";
 import b3_zu from "./b3/zu";
+import { SPEC as b4_spec } from "./b4/spec";
+import b4_cs from "./b4/cs";
+import b4_de from "./b4/de";
+import b4_el from "./b4/el";
+import b4_en from "./b4/en";
+import b4_es from "./b4/es";
+import b4_fr from "./b4/fr";
+import b4_hu from "./b4/hu";
+import b4_it from "./b4/it";
+import b4_ja from "./b4/ja";
+import b4_nl from "./b4/nl";
+import b4_pl from "./b4/pl";
+import b4_pt from "./b4/pt";
+import b4_ro from "./b4/ro";
+import b4_ru from "./b4/ru";
+import b4_sv from "./b4/sv";
+import b4_tr from "./b4/tr";
+import b4_uk from "./b4/uk";
+import { SPEC as b5_spec } from "./b5/spec";
+import b5_af from "./b5/af";
+import b5_am from "./b5/am";
+import b5_ar from "./b5/ar";
+import b5_az from "./b5/az";
+import b5_be from "./b5/be";
+import b5_bg from "./b5/bg";
+import b5_bn from "./b5/bn";
+import b5_ca from "./b5/ca";
+import b5_cs from "./b5/cs";
+import b5_da from "./b5/da";
+import b5_de from "./b5/de";
+import b5_el from "./b5/el";
+import b5_en from "./b5/en";
+import b5_es from "./b5/es";
+import b5_et from "./b5/et";
+import b5_eu from "./b5/eu";
+import b5_fa from "./b5/fa";
+import b5_fi from "./b5/fi";
+import b5_fil from "./b5/fil";
+import b5_fr from "./b5/fr";
+import b5_gl from "./b5/gl";
+import b5_gu from "./b5/gu";
+import b5_he from "./b5/he";
+import b5_hi from "./b5/hi";
+import b5_hr from "./b5/hr";
+import b5_hu from "./b5/hu";
+import b5_hy from "./b5/hy";
+import b5_id from "./b5/id";
+import b5_is from "./b5/is";
+import b5_it from "./b5/it";
+import b5_ja from "./b5/ja";
+import b5_ka from "./b5/ka";
+import b5_kk from "./b5/kk";
+import b5_km from "./b5/km";
+import b5_kn from "./b5/kn";
+import b5_ko from "./b5/ko";
+import b5_ky from "./b5/ky";
+import b5_lo from "./b5/lo";
+import b5_lt from "./b5/lt";
+import b5_lv from "./b5/lv";
+import b5_mk from "./b5/mk";
+import b5_ml from "./b5/ml";
+import b5_mn from "./b5/mn";
+import b5_mr from "./b5/mr";
+import b5_ms from "./b5/ms";
+import b5_my from "./b5/my";
+import b5_nb from "./b5/nb";
+import b5_ne from "./b5/ne";
+import b5_nl from "./b5/nl";
+import b5_pa from "./b5/pa";
+import b5_pl from "./b5/pl";
+import b5_pt from "./b5/pt";
+import b5_rm from "./b5/rm";
+import b5_ro from "./b5/ro";
+import b5_ru from "./b5/ru";
+import b5_si from "./b5/si";
+import b5_sk from "./b5/sk";
+import b5_sl from "./b5/sl";
+import b5_sq from "./b5/sq";
+import b5_sr from "./b5/sr";
+import b5_sv from "./b5/sv";
+import b5_sw from "./b5/sw";
+import b5_ta from "./b5/ta";
+import b5_te from "./b5/te";
+import b5_tg from "./b5/tg";
+import b5_th from "./b5/th";
+import b5_tr from "./b5/tr";
+import b5_uk from "./b5/uk";
+import b5_ur from "./b5/ur";
+import b5_uz from "./b5/uz";
+import b5_vi from "./b5/vi";
+import b5_zh from "./b5/zh";
+import b5_zhs from "./b5/zhs";
+import b5_zu from "./b5/zu";
 
-export const SPECS: StockSpec[] = [...b3_spec];
+export const SPECS: StockSpec[] = [...b3_spec, ...b4_spec, ...b5_spec];
 
 export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> = {
-  en: b3_en,
-  ru: b3_ru,
-  uk: b3_uk,
-  de: b3_de,
-  es: b3_es,
-  pt: b3_pt,
-  it: b3_it,
-  fr: b3_fr,
-  pl: b3_pl,
-  nl: b3_nl,
-  ja: b3_ja,
-  tr: b3_tr,
-  cs: b3_cs,
-  sv: b3_sv,
-  ro: b3_ro,
-  hu: b3_hu,
-  el: b3_el,
-  id: b3_id,
-  vi: b3_vi,
-  da: b3_da,
-  nb: b3_nb,
-  fi: b3_fi,
-  sk: b3_sk,
-  hr: b3_hr,
-  bg: b3_bg,
-  sr: b3_sr,
-  sl: b3_sl,
-  lt: b3_lt,
-  lv: b3_lv,
-  et: b3_et,
-  ms: b3_ms,
-  ar: b3_ar,
-  fil: b3_fil,
-  ca: b3_ca,
-  he: b3_he,
-  fa: b3_fa,
-  ur: b3_ur,
-  hi: b3_hi,
-  mr: b3_mr,
-  ne: b3_ne,
-  bn: b3_bn,
-  ta: b3_ta,
-  te: b3_te,
-  gu: b3_gu,
-  kn: b3_kn,
-  ml: b3_ml,
-  th: b3_th,
-  ko: b3_ko,
-  pa: b3_pa,
-  km: b3_km,
-  si: b3_si,
-  ky: b3_ky,
-  my: b3_my,
-  az: b3_az,
-  be: b3_be,
-  uz: b3_uz,
-  kk: b3_kk,
-  tg: b3_tg,
-  zh: b3_zh,
-  zhs: b3_zhs,
-  is: b3_is,
-  hy: b3_hy,
-  ka: b3_ka,
-  sw: b3_sw,
-  sq: b3_sq,
-  af: b3_af,
-  rm: b3_rm,
-  mk: b3_mk,
-  mn: b3_mn,
-  eu: b3_eu,
-  gl: b3_gl,
-  am: b3_am,
-  zu: b3_zu,
-  lo: b3_lo,
+  en: { ...b3_en, ...b4_en, ...b5_en },
+  ru: { ...b3_ru, ...b4_ru, ...b5_ru },
+  uk: { ...b3_uk, ...b4_uk, ...b5_uk },
+  de: { ...b3_de, ...b4_de, ...b5_de },
+  es: { ...b3_es, ...b4_es, ...b5_es },
+  pt: { ...b3_pt, ...b4_pt, ...b5_pt },
+  it: { ...b3_it, ...b4_it, ...b5_it },
+  fr: { ...b3_fr, ...b4_fr, ...b5_fr },
+  pl: { ...b3_pl, ...b4_pl, ...b5_pl },
+  nl: { ...b3_nl, ...b4_nl, ...b5_nl },
+  ja: { ...b3_ja, ...b4_ja, ...b5_ja },
+  tr: { ...b3_tr, ...b4_tr, ...b5_tr },
+  cs: { ...b3_cs, ...b4_cs, ...b5_cs },
+  sv: { ...b3_sv, ...b4_sv, ...b5_sv },
+  ro: { ...b3_ro, ...b4_ro, ...b5_ro },
+  hu: { ...b3_hu, ...b4_hu, ...b5_hu },
+  el: { ...b3_el, ...b4_el, ...b5_el },
+  id: { ...b3_id, ...b5_id },
+  vi: { ...b3_vi, ...b5_vi },
+  da: { ...b3_da, ...b5_da },
+  nb: { ...b3_nb, ...b5_nb },
+  fi: { ...b3_fi, ...b5_fi },
+  sk: { ...b3_sk, ...b5_sk },
+  hr: { ...b3_hr, ...b5_hr },
+  bg: { ...b3_bg, ...b5_bg },
+  sr: { ...b3_sr, ...b5_sr },
+  sl: { ...b3_sl, ...b5_sl },
+  lt: { ...b3_lt, ...b5_lt },
+  lv: { ...b3_lv, ...b5_lv },
+  et: { ...b3_et, ...b5_et },
+  ms: { ...b3_ms, ...b5_ms },
+  ar: { ...b3_ar, ...b5_ar },
+  fil: { ...b3_fil, ...b5_fil },
+  ca: { ...b3_ca, ...b5_ca },
+  he: { ...b3_he, ...b5_he },
+  fa: { ...b3_fa, ...b5_fa },
+  ur: { ...b3_ur, ...b5_ur },
+  hi: { ...b3_hi, ...b5_hi },
+  mr: { ...b3_mr, ...b5_mr },
+  ne: { ...b3_ne, ...b5_ne },
+  bn: { ...b3_bn, ...b5_bn },
+  ta: { ...b3_ta, ...b5_ta },
+  te: { ...b3_te, ...b5_te },
+  gu: { ...b3_gu, ...b5_gu },
+  kn: { ...b3_kn, ...b5_kn },
+  ml: { ...b3_ml, ...b5_ml },
+  th: { ...b3_th, ...b5_th },
+  ko: { ...b3_ko, ...b5_ko },
+  pa: { ...b3_pa, ...b5_pa },
+  km: { ...b3_km, ...b5_km },
+  si: { ...b3_si, ...b5_si },
+  ky: { ...b3_ky, ...b5_ky },
+  my: { ...b3_my, ...b5_my },
+  az: { ...b3_az, ...b5_az },
+  be: { ...b3_be, ...b5_be },
+  uz: { ...b3_uz, ...b5_uz },
+  kk: { ...b3_kk, ...b5_kk },
+  tg: { ...b3_tg, ...b5_tg },
+  zh: { ...b3_zh, ...b5_zh },
+  zhs: { ...b3_zhs, ...b5_zhs },
+  is: { ...b3_is, ...b5_is },
+  hy: { ...b3_hy, ...b5_hy },
+  ka: { ...b3_ka, ...b5_ka },
+  sw: { ...b3_sw, ...b5_sw },
+  sq: { ...b3_sq, ...b5_sq },
+  af: { ...b3_af, ...b5_af },
+  rm: { ...b3_rm, ...b5_rm },
+  mk: { ...b3_mk, ...b5_mk },
+  mn: { ...b3_mn, ...b5_mn },
+  eu: { ...b3_eu, ...b5_eu },
+  gl: { ...b3_gl, ...b5_gl },
+  am: { ...b3_am, ...b5_am },
+  zu: { ...b3_zu, ...b5_zu },
+  lo: { ...b3_lo, ...b5_lo },
 };
