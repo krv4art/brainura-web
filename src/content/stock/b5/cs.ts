@@ -124,7 +124,7 @@ const T: Record<string, StockText> = {
       ]],
       ["Proč ji nevidíme?", "Pozornost je jako filtr. Řekli jste jí, ať pouští bílou a zadrží černou. Gorila je tmavá, takže zůstala venku. Pokusy to potvrzují: čím víc se nečekaná věc podobá tomu, co **ignorujete**, tím snáz ji přehlédnete. A kdo si jí všimne, udělá to většinou hned."],
       ["K čemu je to dobré vědět", [
-        ["Nevěřte větě „já bych si všiml“", "I lidé, kteří gorilu znají, přehlédnou jiná překvapení. V roce 2010 to ověřilo nové video."],
+        ["Nevěřte větě „mně by to neuniklo“", "I lidé, kteří gorilu znají, přehlédnou jiná překvapení. V roce 2010 to ověřilo nové video."],
         ["Odložte druhou činnost", "Žádný telefon za volantem ani na přechodu."],
         ["Podívejte se dvakrát s jiným cílem", "Nejdřív najděte, co potřebujete. Pak se zeptejte: co dalšího tu je?"],
       ]],

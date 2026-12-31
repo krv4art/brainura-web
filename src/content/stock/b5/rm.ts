@@ -120,7 +120,7 @@ const T: Record<string, StockText> = {
         "**1999, gorilla.** La glieud dumbrava ils pass da la balla en in video. Tranter ils giugaders è passada ina persuna en in costum da gorilla u ina dunna cun paraplievgia. Da 192 persunas n'han **46%** remartgà nagut spezial.",
         "**2010, pajass.** In pajass sin in velo d'ina roda è passà sper las persunas a pe. Tgi che telefonava al remartgava pli darar ch'ils auters.",
         "**2013, medis.** 24 radiologs tschertgavan nufs sin maletgs dals pulmuns. **83%** dad els n'han betg vis il gorilla sin il maletg, schebain ch'el era 48 giadas pli grond ch'in nuf.",
-        "**2017, polizia.** En in exercizi cun fermar in auto era ina pistola en in lieu bain vesaivel davant sin l'armatura. **58%** dals recruts e **33%** da las persunas cun experientscha na l'han betg remartgada.",
+        "**2017, polizia.** En in exercizi cun fermar in auto era ina pistola en in lieu bain vesaivel davant en l'auto. **58%** dals recruts e **33%** da las persunas cun experientscha na l'han betg remartgada.",
       ]],
       ["Pertge na vesain nus quai betg?", "L'attenziun è sco in filter. Ella ha survegnì in'incumbensa: laschar passar l'alv, tegnair enavos il nair. Il gorilla è stgir ed è perquai restà ordaifer. Era las emprovas mussan quai: pli fitg che la surpraisa sumeglia quai che nus **ignorain**, e pli tgunsch ch'ella mitscha. Tgi che la vesa, la vesa per il pli immediat."],
       ["Tge pon ins emprender da quai?", [
