@@ -134,6 +134,8 @@ import b4_uk from "./b4/uk";
 import b4_ur from "./b4/ur";
 import b4_uz from "./b4/uz";
 import b4_vi from "./b4/vi";
+import b4_zh from "./b4/zh";
+import b4_zhs from "./b4/zhs";
 import { SPEC as b5_spec } from "./b5/spec";
 import b5_af from "./b5/af";
 import b5_am from "./b5/am";
@@ -319,8 +321,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   uz: { ...b3_uz, ...b4_uz, ...b5_uz },
   kk: { ...b3_kk, ...b4_kk, ...b5_kk },
   tg: { ...b3_tg, ...b4_tg, ...b5_tg },
-  zh: { ...b3_zh, ...b5_zh },
-  zhs: { ...b3_zhs, ...b5_zhs },
+  zh: { ...b3_zh, ...b4_zh, ...b5_zh },
+  zhs: { ...b3_zhs, ...b4_zhs, ...b5_zhs },
   is: { ...b3_is, ...b5_is },
   hy: { ...b3_hy, ...b5_hy },
   ka: { ...b3_ka, ...b5_ka },
