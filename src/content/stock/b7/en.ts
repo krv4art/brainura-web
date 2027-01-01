@@ -249,6 +249,105 @@ const T: Record<string, StockText> = {
       ["Why is the pause random?", "So that nobody can count along. Otherwise the best guesser would win, not the fastest driver."],
     ],
   },
+  "knights-tour": {
+    slug: "knights-tour",
+    name: "Knight's tour",
+    blurb: "Visit every square once with a knight. Three boards and one simple rule that almost always works.",
+    title: "Knight's Tour: Play Online and Learn the Trick",
+    description: "Play the knight's tour online on a 5x5, 6x6 or 8x8 board: visit every square once. One simple rule gets you to the end almost every time.",
+    h1: "Knight's tour: visit every square once",
+    lead: "A knight has to land on **every square of the board exactly once**. Tap a starting square, then jump on. The yellow numbers show how many ways out each square still has. Go where the number is **smallest**, and you will nearly always get through. Stuck? The bulb helps.",
+    take: [
+      "The trick: **always jump to the square with the fewest ways out**.",
+      "An ordinary chessboard has **64 squares**, so you need 63 jumps.",
+      "On 3 × 3 and 4 × 4 boards it is **impossible**.",
+    ],
+    s: [
+      ["How to solve it", [
+        ["Start in a corner", "That works on every board here. Corners are the hardest to reach later."],
+        ["Look at the yellow numbers", "They count the free squares the knight could jump to from there."],
+        ["Take the smallest number", "If two are equal, try either."],
+        ["A dead end? Go back", "Undo two or three jumps and take another square with a small number."],
+      ]],
+      ["Why the trick works", "A square with few ways out is easily cut off: once its neighbours are used, nobody can get there any more. So you visit the difficult squares first and save the easy ones in the middle for later. H. C. von Warnsdorff described this rule in **1823**. It isn't a guarantee: on large boards it can lead to a dead end now and then."],
+      ["How many solutions are there?", "Here every starting square and both directions count separately. On the 4 × 4 board there is none at all, and on 8 × 8 there are so many that nobody could write them all down.", { head: ["Board", "Solutions"], note: "We counted the boards up to 5 × 5 ourselves with a computer. The last two numbers are known from mathematics." }],
+      ["Does the starting square matter?", "On 8 × 8 and 6 × 6 no: you can finish from any square. On 5 × 5 yes. The knight changes colour with every jump, and the board has 13 squares of one colour and 12 of the other. So it must start on one of the **13 squares** that have the same colour as the corners.", "If you can jump from the last square back to the first, the tour is closed. Try it on 6 × 6. On 5 × 5 it can't be done because of the colours."],
+    ],
+    faq: [
+      ["Is a knight's tour always possible?", "On square boards from 5 × 5 up, yes. On 3 × 3 the knight can never reach the middle, and on 4 × 4 there is no solution either."],
+      ["Do I need to play chess?", "No. You only need the knight's move: two squares straight and one to the side, like the letter L."],
+      ["Which board should I start with?", "5 × 5. It takes only 24 jumps, and you soon see what the numbers are for."],
+      ["Does it help in chess?", "A little: you learn to see the knight's jumps without counting. It doesn't teach strategy."],
+    ],
+  },
+  "goldfish-memory": {
+    slug: "goldfish-memory",
+    name: "Goldfish memory",
+    blurb: "Three seconds? No: goldfish learn, still know it days later and can even steer a tank on wheels.",
+    title: "Goldfish Memory: Is It Really Only 3 Seconds?",
+    description: "Do goldfish really have a 3-second memory? No. Experiments show that they learn and still remember days later. See what was tested and where the myth fails.",
+    h1: "Goldfish memory: the 3-second myth",
+    lead: "**No, a goldfish remembers for much longer than 3 seconds.** In experiments goldfish learned a task and could still do it days later. Here is what was tested, and how you can teach a fish something at home.",
+    take: [
+      "The **3-second** story has no study behind it.",
+      "In experiments goldfish still knew what they had learned after **3 days**.",
+      "They can judge distances and find their way to a goal.",
+    ],
+    s: [
+      ["What the experiments show", "Goldfish have been used in memory research for decades. That would make no sense if they forgot everything at once. Three examples:", [
+        "**1987: still there after 3 days.** Goldfish trained for 4 hours to swim with a small float attached to them. Three days later the researchers tested what was left of it.",
+        "**2022: measuring distance.** In Oxford 9 fish learned to swim 70 cm, turn round and come back for food. They judged the distance by the stripes in the tank.",
+        "**2022: driving.** In Israel goldfish steered a tank on wheels by swimming in the direction they wanted to go. They found their way to a target in a room, even from new starting points.",
+      ]],
+      ["Myths and facts", [
+        ["A goldfish forgets everything after 3 seconds.", "It can learn a task and repeat it days later. Biologists who study fish speak of weeks and months."],
+        ["It is happy in a small bowl because every round is new to it.", "It knows its surroundings. A goldfish needs a large tank with a filter and grows far bigger than most people think."],
+        ["Fish are simple and can't learn.", "A 2015 review found that in many tasks fish do as well as other vertebrates."],
+      ]],
+      ["Teach your fish something", [
+        ["Choose a signal", "For example, a coloured spoon that you hold against the glass, always in the same place."],
+        ["Feed right after it", "Every day at feeding time: first the signal, then the food at that spot."],
+        ["Test it", "After two or three weeks show only the signal. Does the fish come? Then it has remembered."],
+      ], "Use the normal amount of food, not extra. Too much food is bad for the fish and for the water."],
+      ["And your own memory?", "People say “I have a memory like a goldfish” when they have forgotten a name or an errand. In fact we often forget such things because we weren't paying attention, not because our memory is poor. How many digits can you keep in mind? The test shows it in two minutes."],
+    ],
+    faq: [
+      ["How long does a goldfish remember?", "At least several days, as experiments have shown. Fish researchers speak of months. Nobody has found an exact limit."],
+      ["Where does the myth come from?", "Nobody knows for sure. There is no study with 3 seconds or any other such number. The story is simply short and funny, so it gets passed on."],
+      ["Do goldfish recognise people?", "Many owners see their fish swim up when they come. It has probably learned that a person by the tank means food. That is memory too."],
+      ["Which animal really has a short memory?", "It is hard to say, because memory has many kinds. An animal may forget a picture quickly and remember a feeding place for months."],
+    ],
+  },
+  "tower-of-hanoi": {
+    slug: "tower-of-hanoi",
+    name: "Tower of Hanoi",
+    blurb: "Move the tower to the third peg, one disk at a time. Play with 3 to 7 disks and see the shortest way.",
+    title: "Tower of Hanoi: Play Online, Solution and Minimum Moves",
+    description: "Play the Tower of Hanoi online with 3 to 7 disks. See the solution step by step, a table of minimum moves and a simple rule for any number of disks.",
+    h1: "Tower of Hanoi: how to solve it",
+    lead: "Move the whole tower to the **right-hand peg**. You may move one disk at a time and never put a bigger one on a smaller one. Tap the peg you take from, then the one you move to. At the top you see your moves and the **smallest possible number**.",
+    take: [
+      "With 3 disks you need at least **7 moves**, with 4 you need 15.",
+      "Every extra disk **doubles the work** and adds one move.",
+      "The smallest disk moves **every other time**.",
+    ],
+    s: [
+      ["The solution for 3 disks", [
+        ["Clear the way", "Move the two small disks to the middle peg. That takes 3 moves: small one right, medium one to the middle, small one on top of it."],
+        ["Move the big one", "The largest disk goes to the right-hand peg. That is move number 4."],
+        ["Build the tower again", "Bring the two small disks over in 3 moves. Done: 7 in all."],
+      ], "For any number of disks: every other move belongs to the smallest disk, and it always goes round in the same direction. In between there is only one possible move. With an odd number of disks the smallest one starts towards the target peg, with an even number towards the middle one."],
+      ["Minimum number of moves", "The formula is 2ⁿ − 1, where n is the number of disks. At one move per second it would take:", { head: ["Disks", "Moves", "Time"], rows: [["7 seconds"], ["15 seconds"], ["31 seconds"], ["about 2 minutes"], ["about 17 minutes"], ["about 585 billion years"]] }],
+      ["Why there is no shorter way", "The biggest disk can only move when all the others are on the middle peg. So you have to move the smaller tower **twice**: out of the way, and back on top. In between comes one move with the big disk. So from 7 moves for three disks you get 7 + 1 + 7 = 15 for four, then 31, 63 and so on."],
+      ["Where the puzzle comes from", "The French mathematician Édouard Lucas brought it out as a toy in **1883**. With it came a story about a temple where priests move 64 golden disks. When they finish, the world will end. The story was made up for the toy. Later the puzzle was used in psychology: in 1985 researchers showed that the same problem gets much easier or harder depending on how the rules are told."],
+    ],
+    faq: [
+      ["How many moves do 5 disks need?", "31. With 6 disks it is 63, with 7 it is 127."],
+      ["What is the first move?", "With 3, 5 or 7 disks the smallest disk goes to the right-hand peg, with 4 or 6 to the middle one."],
+      ["What if I have made a mistake?", "Carry on from where you are: you can reach the goal from any position. The bulb shows the best next move."],
+      ["What is it good for?", "For planning ahead: you learn to break a big task into the same smaller ones. Programmers use it to explain recursion."],
+    ],
+  },
 };
 
 export default T;

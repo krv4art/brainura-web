@@ -16,6 +16,8 @@ import { CoinStreaks } from "./coin-streaks";
 import { AllCubeNets, CubeNets } from "./cube-nets";
 import { DualNBack } from "./dual-n-back";
 import { KillerCombos } from "./killer-combos";
+import { HanoiTower } from "./hanoi-tower";
+import { KnightsTour } from "./knights-tour";
 import { LightsOut } from "./lights-out";
 import { MemoryTest } from "./memory-test";
 import { MentalMath } from "./mental-math";
@@ -60,7 +62,7 @@ export type WidgetId = "pomodoro-timer" | "self-estimate-quiz" | "page-calculato
   | "mines-mini" | "dual-n-back" | "blind-spot" | "killer-combos" | "weekday" | "lights-out" | "queens" | "wason" | "aim"
   | "xy-wing" | "x-wing" | "solid-nets" | "times-tables" | "coin-streaks" | "birthday" | "ball-count" | "pentomino" | "pentomino-set" | "abacus" | "plane-armor"
   | "flicker" | "thousand-people" | "root-line" | "necker-cube" | "matchsticks" | "tic-tac-toe" | "sudoku-steps" | "kims-tray" | "pairs-moves" | "dot-flash"
-  | "area-multiply" | "magic-square" | "matrix-quiz" | "nine-dots" | "ruler-drop" | "seven-check" | "start-lights";
+  | "area-multiply" | "knights-tour" | "hanoi" | "magic-square" | "matrix-quiz" | "nine-dots" | "ruler-drop" | "seven-check" | "start-lights";
 
 export function WidgetFor({ id, lang }: { id: WidgetId; lang: Locale }) {
   switch (id) {
@@ -150,6 +152,10 @@ export function WidgetFor({ id, lang }: { id: WidgetId; lang: Locale }) {
       return <PairsMoves start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} />;
     case "dot-flash":
       return <DotFlash start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} />;
+    case "hanoi":
+      return <HanoiTower />;
+    case "knights-tour":
+      return <KnightsTour />;
     case "area-multiply":
       return <AreaMultiply />;
     case "magic-square":

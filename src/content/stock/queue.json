@@ -47,6 +47,9 @@
     { "key": "pattern-recognition-test", "published": null },
     { "key": "magic-square-4x4", "published": null },
     { "key": "ruler-drop-test", "published": null },
-    { "key": "multiply-two-digit-numbers", "published": null }
+    { "key": "multiply-two-digit-numbers", "published": null },
+    { "key": "goldfish-memory", "published": null },
+    { "key": "knights-tour", "published": null },
+    { "key": "tower-of-hanoi", "published": null }
   ]
 }
