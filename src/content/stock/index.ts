@@ -91,10 +91,12 @@ import b4_el from "./b4/el";
 import b4_en from "./b4/en";
 import b4_es from "./b4/es";
 import b4_et from "./b4/et";
+import b4_eu from "./b4/eu";
 import b4_fa from "./b4/fa";
 import b4_fi from "./b4/fi";
 import b4_fil from "./b4/fil";
 import b4_fr from "./b4/fr";
+import b4_gl from "./b4/gl";
 import b4_gu from "./b4/gu";
 import b4_he from "./b4/he";
 import b4_hi from "./b4/hi";
@@ -340,8 +342,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   rm: { ...b3_rm, ...b4_rm, ...b5_rm },
   mk: { ...b3_mk, ...b4_mk, ...b5_mk },
   mn: { ...b3_mn, ...b4_mn, ...b5_mn },
-  eu: { ...b3_eu, ...b5_eu },
-  gl: { ...b3_gl, ...b5_gl },
+  eu: { ...b3_eu, ...b4_eu, ...b5_eu },
+  gl: { ...b3_gl, ...b4_gl, ...b5_gl },
   am: { ...b3_am, ...b5_am },
   zu: { ...b3_zu, ...b5_zu },
   lo: { ...b3_lo, ...b5_lo },
