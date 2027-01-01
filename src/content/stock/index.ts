@@ -78,6 +78,7 @@ import b3_zhs from "./b3/zhs";
 import b3_zu from "./b3/zu";
 import { SPEC as b4_spec } from "./b4/spec";
 import b4_af from "./b4/af";
+import b4_am from "./b4/am";
 import b4_ar from "./b4/ar";
 import b4_az from "./b4/az";
 import b4_be from "./b4/be";
@@ -112,6 +113,7 @@ import b4_km from "./b4/km";
 import b4_kn from "./b4/kn";
 import b4_ko from "./b4/ko";
 import b4_ky from "./b4/ky";
+import b4_lo from "./b4/lo";
 import b4_lt from "./b4/lt";
 import b4_lv from "./b4/lv";
 import b4_mk from "./b4/mk";
@@ -146,6 +148,7 @@ import b4_uz from "./b4/uz";
 import b4_vi from "./b4/vi";
 import b4_zh from "./b4/zh";
 import b4_zhs from "./b4/zhs";
+import b4_zu from "./b4/zu";
 import { SPEC as b5_spec } from "./b5/spec";
 import b5_af from "./b5/af";
 import b5_am from "./b5/am";
@@ -344,7 +347,7 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   mn: { ...b3_mn, ...b4_mn, ...b5_mn },
   eu: { ...b3_eu, ...b4_eu, ...b5_eu },
   gl: { ...b3_gl, ...b4_gl, ...b5_gl },
-  am: { ...b3_am, ...b5_am },
-  zu: { ...b3_zu, ...b5_zu },
-  lo: { ...b3_lo, ...b5_lo },
+  am: { ...b3_am, ...b4_am, ...b5_am },
+  zu: { ...b3_zu, ...b4_zu, ...b5_zu },
+  lo: { ...b3_lo, ...b4_lo, ...b5_lo },
 };
