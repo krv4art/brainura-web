@@ -99,9 +99,11 @@ import b4_he from "./b4/he";
 import b4_hi from "./b4/hi";
 import b4_hr from "./b4/hr";
 import b4_hu from "./b4/hu";
+import b4_hy from "./b4/hy";
 import b4_id from "./b4/id";
 import b4_it from "./b4/it";
 import b4_ja from "./b4/ja";
+import b4_ka from "./b4/ka";
 import b4_kk from "./b4/kk";
 import b4_km from "./b4/km";
 import b4_kn from "./b4/kn";
@@ -324,8 +326,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   zh: { ...b3_zh, ...b4_zh, ...b5_zh },
   zhs: { ...b3_zhs, ...b4_zhs, ...b5_zhs },
   is: { ...b3_is, ...b5_is },
-  hy: { ...b3_hy, ...b5_hy },
-  ka: { ...b3_ka, ...b5_ka },
+  hy: { ...b3_hy, ...b4_hy, ...b5_hy },
+  ka: { ...b3_ka, ...b4_ka, ...b5_ka },
   sw: { ...b3_sw, ...b5_sw },
   sq: { ...b3_sq, ...b5_sq },
   af: { ...b3_af, ...b5_af },
