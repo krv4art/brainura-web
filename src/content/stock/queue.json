@@ -40,6 +40,13 @@
     { "key": "how-to-solve-hard-sudoku", "published": null },
     { "key": "kims-game", "published": null },
     { "key": "memory-card-game-strategy", "published": null },
-    { "key": "subitizing", "published": null }
+    { "key": "subitizing", "published": null },
+    { "key": "nine-dots-puzzle", "published": null },
+    { "key": "f1-driver-reaction-time", "published": null },
+    { "key": "divisibility-by-7", "published": null },
+    { "key": "pattern-recognition-test", "published": null },
+    { "key": "magic-square-4x4", "published": null },
+    { "key": "ruler-drop-test", "published": null },
+    { "key": "multiply-two-digit-numbers", "published": null }
   ]
 }

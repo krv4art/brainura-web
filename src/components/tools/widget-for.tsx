@@ -8,6 +8,7 @@ import { BATCH2 } from "@/content/batch2";
 import { LOCALES } from "@/lib/i18n";
 import { Abacus } from "./abacus";
 import { AimTest } from "./aim-test";
+import { AreaMultiply } from "./area-multiply";
 import { BallCount } from "./ball-count";
 import { BirthdayOdds } from "./birthday-odds";
 import { BlindSpot } from "./blind-spot";
@@ -38,6 +39,12 @@ import { RootLine } from "./root-line";
 import { SudokuSteps } from "./sudoku-steps";
 import { ThousandPeople } from "./thousand-people";
 import { TicTacToe } from "./tic-tac-toe";
+import { MagicSquare } from "./magic-square";
+import { MatrixQuiz } from "./matrix-quiz";
+import { NineDots } from "./nine-dots";
+import { RulerDrop } from "./ruler-drop";
+import { SevenCheck } from "./seven-check";
+import { StartLights } from "./start-lights";
 import { MergeNumbersGame } from "./merge-numbers-game";
 import { PageCalculator } from "./page-calculator";
 import { PiTrainer } from "./pi-trainer";
@@ -52,7 +59,8 @@ export type WidgetId = "pomodoro-timer" | "self-estimate-quiz" | "page-calculato
   | "memory-grid" | "merge-numbers" | "cube-nets" | "all-cube-nets" | "mental-math" | "pi-trainer" | "shikaku-mini"
   | "mines-mini" | "dual-n-back" | "blind-spot" | "killer-combos" | "weekday" | "lights-out" | "queens" | "wason" | "aim"
   | "xy-wing" | "x-wing" | "solid-nets" | "times-tables" | "coin-streaks" | "birthday" | "ball-count" | "pentomino" | "pentomino-set" | "abacus" | "plane-armor"
-  | "flicker" | "thousand-people" | "root-line" | "necker-cube" | "matchsticks" | "tic-tac-toe" | "sudoku-steps" | "kims-tray" | "pairs-moves" | "dot-flash";
+  | "flicker" | "thousand-people" | "root-line" | "necker-cube" | "matchsticks" | "tic-tac-toe" | "sudoku-steps" | "kims-tray" | "pairs-moves" | "dot-flash"
+  | "area-multiply" | "magic-square" | "matrix-quiz" | "nine-dots" | "ruler-drop" | "seven-check" | "start-lights";
 
 export function WidgetFor({ id, lang }: { id: WidgetId; lang: Locale }) {
   switch (id) {
@@ -142,6 +150,20 @@ export function WidgetFor({ id, lang }: { id: WidgetId; lang: Locale }) {
       return <PairsMoves start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} />;
     case "dot-flash":
       return <DotFlash start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} />;
+    case "area-multiply":
+      return <AreaMultiply />;
+    case "magic-square":
+      return <MagicSquare />;
+    case "matrix-quiz":
+      return <MatrixQuiz start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} />;
+    case "nine-dots":
+      return <NineDots />;
+    case "ruler-drop":
+      return <RulerDrop unitMs={unitTemplate(lang, "millisecond")} />;
+    case "seven-check":
+      return <SevenCheck />;
+    case "start-lights":
+      return <StartLights start={BATCH2[lang]!.swap.tool.start} again={BATCH2[lang]!.swap.tool.again} unitMs={unitTemplate(lang, "millisecond")} />;
     case "page-calculator":
       return (
         <PageCalculator
