@@ -258,7 +258,7 @@ const T: Record<string, StockText> = {
       ["Prečo je to také ťažké", "Úlohu opísal psychológ Peter Wason v roku 1968. Radi vyberáme karty, ktoré pravidlo spomína, lebo hľadáme príklady, ktoré mu vyhovujú. Súvisí to s konfirmačným skreslením: ľahšie si všimneme to, čo nám dáva za pravdu, než to, čo nás vyvracia. Analýza 228 pokusov z roku 2018 ukázala podobný obraz: najprv rýchly výber vyhovujúcich príkladov a až potom niektorí hľadajú protipríklady."],
       ["Prečo je to s nápojmi ľahké", "V roku 1982 dostali ľudia tú istú úlohu ako pravidlo z bežného života: kto pije pivo, musí mať dosť rokov. Koho skontrolujete? Toho s pivom a toho najmladšieho. Takto väčšina odpovedala správne, hoci logika je presne rovnaká.", "Nie je to len tým, že situáciu poznáme. Pri pravidle o tom, čo sa smie, sami od seba hľadáme toho, kto ho porušuje."],
       ["Na čo je to dobré v živote", [
-        ["Opýtajte sa, čo by vás vyvrátilo", "„Ak sa mýlim, čo by som mal vidieť?“ A hľadajte práve to."],
+        ["Opýtajte sa, čo by vás vyvrátilo", "„Ak sa mýlim, čo by malo byť vidieť?“ A hľadajte práve to."],
         ["Overte aj sedmičku", "Nepozerajte len na prípady, keď to vyšlo, ale aj na tie, kde výsledok chýbal."],
         ["Zmeňte to na pravidlo o ľuďoch", "Zložitá podmienka je potom jasnejšia: „kto tu porušuje pravidlo?“"],
       ]],
