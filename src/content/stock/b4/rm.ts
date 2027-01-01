@@ -43,10 +43,10 @@ const T: Record<string, StockText> = {
   "dual-n-back": {
     slug: "dual-n-back-online",
     name: "Dual n-back",
-    blurb: "Gieuga dual n-back en il navigatur e guarda tge ch'el porta propi a la memoria ed a l'IQ.",
+    blurb: "Gioga dual n-back en il navigatur e guarda tge ch'el porta propi a la memoria ed a l'IQ.",
     title: "Dual n-back online gratuit: reglas e niz",
-    description: "Gieuga dual n-back online, gratuit e senza registraziun. Co ch'i va, cun tge nivel cumenzar e tge che studis din davart la memoria da lavur e l'intelligenza.",
-    h1: "Dual n-back: gieuga online e guarda sch'i funcziuna",
+    description: "Gioga dual n-back online, gratuit e senza registraziun. Co ch'i va, cun tge nivel cumenzar e tge che studis din davart la memoria da lavur e l'intelligenza.",
+    h1: "Dual n-back: gioga online e guarda sch'i funcziuna",
     lead: "Ti observas duas chaussas a medem temp, il **plaz** e la **furma**, e smatgas, sch'ellas èn las medemas sco **avant n pass**. Cumenza cun n = 1. Tge vegn meglier? Surtut l'abilitad en quest exercizi sez.",
     take: [
       "Il trenament meglierescha cleramain il resultat en **n-back** ed en incumbensas sumegliantas.",
@@ -87,8 +87,8 @@ const T: Record<string, StockText> = {
     h1: "Il punct tschorv da l'egl: il test",
     lead: "Mintga egl saun ha in lieu che **na vesa propi nagut**. Chatta el uschia: serra l'egl sanester, guarda cun il dretg sin la crusch e mova il punct cotschen. En in mument svanescha el simplamain.",
     take: [
-      "Il punct tschorv è var **14 grads** davent dal center da l'egliada, da la vart da la taimpra.",
-      "Il nerv optic banduna l'egl precis là, e **i na dat naginas cellas sensiblas a la glisch**.",
+      "Il punct tschorv è var **14 grads** davent dal center da l'egliada, da la vart da la tempra.",
+      "Il gnerv optic banduna l'egl precis là, e **i na dat naginas cellas sensiblas a la glisch**.",
       "Ti n'al percepeschas betg, perquai ch'il tscharvè **emplenescha** la largia.",
     ],
     s: [
@@ -98,8 +98,8 @@ const T: Record<string, StockText> = {
         ["Mova il punct plaun", "Tira il regulatur u activescha il moviment. Observa nua ch'il punct svanescha e nua ch'el cumpara puspè."],
         ["I na capita nagut?", "Va in pau pli datiers dal visur u pli lontan ed emprova anc ina giada."],
       ]],
-      ["Pertge che mintga egl ha in punct tschorv", "La glisch vegn captada da cellas en la retina, davos en l'egl. Lur signals van tras il nerv optic al tscharvè. Là nua ch'il nerv passa tras la retina n'hai nagin plaz per questas cellas, e perquai na ves'ins betg quai che croda là. Il punct è da la vart da la taimpra: a dretga en l'egl dretg, a sanestra en l'egl sanester."],
-      ["Pertge che nus na vesain betg ina foura", "L'auter egl cuvra la largia, perquai ch'ils dus puncts èn en differents lieus. Sch'in egl è serrà, emplenescha il tscharvè il lieu cun quai ch'è enturn. Perquai ves'ins il funs alv e betg ina foura naira.", "Dissegna il punct sin palpiri colurà u cun strivlas. La largia vegn emplenida cun la medema colur u cun las medemas strivlas."],
+      ["Pertge che mintga egl ha in punct tschorv", "La glisch vegn tschiffada da cellas en la retina, davos en l'egl. Lur signals van tras il gnerv optic al tscharvè. Là nua ch'il gnerv passa tras la retina n'hai nagin plaz per questas cellas, e perquai na ves'ins betg quai che croda là. Il punct è da la vart da la tempra: a dretga en l'egl dretg, a sanestra en l'egl sanester."],
+      ["Pertge che nus na vesain betg ina fora", "L'auter egl cuvra la largia, perquai ch'ils dus puncts èn en differents lieus. Sch'in egl è serrà, emplenescha il tscharvè il lieu cun quai ch'è enturn. Perquai ves'ins il funs alv e betg ina fora naira.", "Dissegna il punct sin palpiri colurà u cun strivlas. La largia vegn emplenida cun la medema colur u cun las medemas strivlas."],
       ["En tge distanza ch'ins duess seser", "Il punct svanescha, sche l'egl è var quatter giadas uschè lontan dal visur sco il punct da la crusch. Quai resulta da l'angul da 14 grads, mesirà l'onn 2017 cun dapli che 11 000 examinaziuns da l'egl.", { head: ["Da la crusch al punct, cm", "Da l'egl al visur, cm"], note: "Las valurs èn approximativas: il lieu exact variescha in pau da persuna a persuna." }],
     ],
     faq: [
@@ -123,8 +123,8 @@ const T: Record<string, StockText> = {
       "La summa da mintga retscha, colonna e mintga bloc è **45**.",
     ],
     s: [
-      ["Summas cun mo ina soluziun", "Quellas vali la paina d'emprender ordadora: ellas èn la via la pli svelta en mintga sudoku. L'urden dals dumbers n'enconuschas ti anc betg, ma ils dumbers sezs bain.", { head: ["Chaschettas", "Summas las pli pitschnas", "Summas las pli grondas"] }],
-      ["La regla dals 45", "Ils dumbers dad 1 fin 9 dattan ensemen 45. Sche gruppas cuvran pia ina retscha entira cun excepziun d'ina chaschetta, stat là 45 minus la summa da las gruppas. Il medem vala per ina colonna, in bloc da 3×3 e per duas u trais retschas ensemen: 90 e 135.", "Ina gruppa surpassa il bloc cun ina chaschetta? Adda tut las gruppas e tira giu 45: ti survegns il dumber da la chaschetta che surpassa."],
+      ["Summas cun mo ina soluziun", "Quellas vali la paina d'emprender a memoria: ellas èn la via la pli svelta en mintga sudoku. L'urden dals dumbers n'enconuschas ti anc betg, ma ils dumbers sezs bain.", { head: ["Chaschettas", "Summas las pli pitschnas", "Summas las pli grondas"] }],
+      ["La regla dals 45", "Ils dumbers dad 1 fin 9 dattan ensemen 45. Sche gruppas cuvran pia ina retscha entira cun excepziun d'ina chaschetta, stat là 45 minus la summa da las gruppas. Il medem vala per ina colonna, in bloc da 3×3 e per duas u trais retschas ensemen: 90 e 135.", "Ina gruppa surpassa il bloc cun ina chaschetta? Dumbra ensemen tut las gruppas e tira giu 45: ti survegns il dumber da la chaschetta che surpassa."],
       ["Co duvrar las cumbinaziuns", [
         ["Tschertga las gruppas stretgas", "Duas chaschettas cun summa 3, 4, 16 u 17; trais chaschettas cun summa 6, 7, 23 u 24."],
         ["Stritga lur dumbers en la retscha", "Sch'ina gruppa en ina retscha è 8 e 9, na pon quels betg star en las autras chaschettas da la retscha."],
@@ -153,11 +153,11 @@ const T: Record<string, StockText> = {
       "Suenter in pau exercizi dovra ina data 10–20 secundas.",
     ],
     s: [
-      ["La data d'ancra da mintga mais", "Ils mais pèrs èn simpels: 4.4., 6.6., 8.8., 10.10. e 12.12. Ils mais nunpèrs vegnan en pèra: 9.5. e 5.9., 11.7. e 7.11. En parantesa stat il di per in onn bisest.", { head: ["Mais", "Di"] }],
+      ["La data d'ancra da mintga mais", "Ils mais pèrs èn simpels: 4.4., 6.6., 8.8., 10.10. e 12.12. Ils mais spèrs vegnan en pèra: 9.5. e 5.9., 11.7. e 7.11. En parantesa stat il di per in onn basest.", { head: ["Mais", "Di"] }],
       ["Il di da mintga tschientaner", "Quai è il punct da partenza per l'emprim onn, pia 1900 u 2000. Per las bleras datas bastan duas lingias.", { head: ["Onns", "Di"], rows: [["venderdi"], ["mesemna"], ["mardi"], ["dumengia"]] }],
       ["Ils quatter pass", [
         ["Prenda las ultimas duas cifras da l'onn", "Guarda quantas giadas che 12 ha plaz e quant che resta."],
-        ["Adda trais dumbers", "Quantas giadas che 12 ha gì plaz, il rest e quantas giadas che 4 ha plaz en quest rest."],
+        ["Dumbra ensemen trais dumbers", "Quantas giadas che 12 ha gì plaz, il rest e quantas giadas che 4 ha plaz en quest rest."],
         ["Va enavant dal di dal tschientaner", "Emnas entiras pos ti laschar davent: 7, 14 ed uschia vinavant. Ussa has ti il di d'ancra da l'onn."],
         ["Va tar tia data", "Dumbra enavant u enavos da la data d'ancra dal mais."],
       ]],
@@ -165,7 +165,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Tge di da l'emna era mia naschientscha?", "Scriva tia data da naschientscha en il champ sut l'exercizi u calculescha cun ils quatter pass: els valan per mintga onn."],
-      ["Tge sa mida en onns bisests?", "Mo schaner e favrer: 4 e 29 enstagl da 3 e 28. Il rest è gia resguardà en il pass cun 4."],
+      ["Tge sa mida en onns basests?", "Mo schaner e favrer: 4 e 29 enstagl da 3 e 28. Il rest è gia resguardà en il pass cun 4."],
       ["Vala quai per datas veglias?", "Gea, tenor il chalender gregorian. En il Grischun han las davosas vischnancas midà pir l'onn 1812, perquai ston ins convertir l'emprim las datas pli veglias."],
       ["Tgi ha inventà questa metoda?", "Il matematicher John Conway, en ils onns 1970. El trenava cun in computer che dumandava datas casualas."],
     ],
@@ -173,9 +173,9 @@ const T: Record<string, StockText> = {
   "lights-out": {
     slug: "soluziun-lights-out",
     name: "Lights Out",
-    blurb: "Gieuga sin il champ da 5×5, chatscha las glischs engiu e finescha cun ina tabella da set lingias.",
+    blurb: "Gioga sin il champ da 5×5, chatscha las glischs engiu e finescha cun ina tabella da set lingias.",
     title: "Lights Out: la soluziun dal gieu da glischs 5×5",
-    description: "Co schliar mintga Lights Out da 5×5: chatscha las glischs engiu, tschertga l'ultima retscha en la tabella da set lingias e va tras anc ina giada. Gieuga gist qua.",
+    description: "Co schliar mintga Lights Out da 5×5: chatscha las glischs engiu, tschertga l'ultima retscha en la tabella da set lingias e va tras anc ina giada. Gioga gist qua.",
     h1: "Lights Out: co stizzar tut las glischs",
     lead: "Sche ti smatgas sin ina chaschetta, sa mida ella **ensemen cun ses vischins** sura, sut, a sanestra ed a dretga. Tut las glischs ston ir ora. Il buttun cun il pair mussa tge smatgar sco proxim, ma emprova l'emprim la metoda sutvart.",
     take: [
@@ -196,7 +196,7 @@ const T: Record<string, StockText> = {
         ["Va anc ina giada engiu", "Puspè retscha per retscha. Questa giada va tut ora."],
       ]],
       ["Tge smatgar en la retscha sura", "In rudè plain a sanestra è ina glisch envidada, a dretga ina chaschetta da smatgar. Sch'il gieu ha ina soluziun, na datti nagina autra ultima retscha.", { head: ["Ultima retscha", "Smatga sura"] }],
-      ["Tge che la matematica di", "Betg mintga muster sa lascha stizzar: tar 5×5 mo in da quatter. Quels che van han precis 4 soluziuns, e la pli curta n'ha mai dapli che 15 smatgs. Quai vegn da l'algebra lineara, nua ch'ins adda simplamain ils smatgs."],
+      ["Tge che la matematica di", "Betg mintga muster sa lascha stizzar: tar 5×5 mo in da quatter. Quels che van han precis 4 soluziuns, e la pli curta n'ha mai dapli che 15 smatgs. Quai vegn da l'algebra lineara, nua ch'ins dumbra simplamain ensemen ils smatgs."],
     ],
     faq: [
       ["Ha mintga Lights Out ina soluziun?", "Tar 5×5 betg, mo in quart dals musters. Ils gieus construeschan il champ or da la stgiradetgna cun smatgar chaschettas, perquai datti adina ina soluziun. Tar 3×3 van tuts."],
@@ -255,10 +255,10 @@ const T: Record<string, StockText> = {
         "**4: laschar.** Tut tge che stat davos, la regla vala: nagin n'ha ditg ch'i stoppia star in A tar il 4.",
         "**7: volver.** Sch'i stat in A davos, è la regla rutta. Gist questa carta emblidan ils blers.",
       ]],
-      ["Pertge ch'i è uschè grev", "L'incumbensa ha descrit il psicolog Peter Wason l'onn 1968. Nus tschernain per ordinari las cartas che la regla numna, perquai che nus tschertgain exempels che constattan. Quai è parentà cun la tendenza da confermar sasez: quai che ans dat raschun vesain nus tgunsch, quai che ans cuntradi mo cun fadia. L'onn 2018 ha in'analisa da 228 experiments mussà in maletg sumegliant: l'emprim ina tscherna svelta dad exempels che constattan, e pir suenter tschertgan intgins in cunterexempel."],
+      ["Pertge ch'i è uschè grev", "L'incumbensa ha descrit il psicolog Peter Wason l'onn 1968. Nus tschernin per ordinari las cartas che la regla numna, perquai che nus tschertgain exempels che constattan. Quai è parentà cun la tendenza da confermar sasez: quai che ans dat raschun vesain nus tgunsch, quai che ans cuntradi mo cun fadia. L'onn 2018 ha in'analisa da 228 experiments mussà in maletg sumegliant: l'emprim ina tscherna svelta dad exempels che constattan, e pir suenter tschertgan intgins in cunterexempel."],
       ["Pertge ch'i è simpel cun bavrondas", "L'onn 1982 han ins dà la medema incumbensa sco regla da mintgadi: tgi che baiva biera sto avair la vegliadetgna necessaria. Tgi controllassas ti? Quella persuna cun la biera e la pli giuvna. Dumandads uschia han ils blers respundì endretg, schebain che la logica è precis la medema.", "Il motiv n'è betg mo la situaziun enconuschenta. Sch'ina regla di tge ch'è lubì, tschertgain nus da sasez quella persuna che la surpassa."],
       ["Per tge ch'ins dovra quai en la vita", [
-        ["Dumonda tge che ta cuntradiess", "«Sche jau n'hai betg raschun, tge stuess jau vesair?» Tschertga lura gist quai."],
+        ["Dumonda tge che mussass il cuntrari", "«Sche jau n'hai betg raschun, tge stuess jau vesair?» Tschertga lura gist quai."],
         ["Controllescha era il 7", "Guarda betg mo ils success, mabain era ils cas senza resultat."],
         ["Fa londeror ina regla davart persunas", "Ina cundiziun cumplitgada vegn uschia clera: «tgi rumpa qua la regla?»"],
       ]],
@@ -272,11 +272,11 @@ const T: Record<string, StockText> = {
   "how-to-improve-reaction-time": {
     slug: "meglierar-il-temp-da-reacziun",
     name: "Co meglierar il temp da reacziun",
-    blurb: "Tge che acceleria propi: sien, il dretg trenament e l'abilitad da vesair ordavant.",
+    blurb: "Tge che accelerescha propi: sien, il dretg trenament e l'abilitad da vesair ordavant.",
     title: "Co meglierar il temp da reacziun: tge che gida",
     description: "Co meglierar il temp da reacziun en gieus, sport ed a la rolla: sien, trenament en situaziuns realas e vesair ordavant. Cun exercizis simpels ed in test.",
     h1: "Co meglierar il temp da reacziun",
-    lead: "Il pli svelt gida **bun sien**; il pli bler gidi da **vesair ad uras tge che vegn a capitar**. La sveltezza dals nervs sezza na sa mida quasi betg. Fa il test ussa, scriva si la media e repeta el suenter duas emnas.",
+    lead: "Il pli svelt gida **bun sien**; il pli bler gida **vesair ad uras tge che vegn a capitar**. La sveltezza dals gnervs sezza na sa mida quasi betg. Fa il test ussa, scriva si la media e repeta el suenter duas emnas.",
     take: [
       "Memia pauc sien fa il pli donn a **l'attenziun simpla**: signals mitschan.",
       "Trenescha **quai che ti dovras**: il gieu, il sport, ir cun auto.",
@@ -286,21 +286,21 @@ const T: Record<string, StockText> = {
       ["Tge che funcziuna", [
         ["Dorma avunda", "Ina survista da 70 studis da l'onn 2010: suenter ina notg senza sien creschan il pli ils fals d'attenziun, perfin dapli ch'ils sbagls da patratgar."],
         ["Trenescha en la situaziun reala", "Là emprenda il tscharvè tge signals ch'èn impurtants. Tutgar in quadrat verd na mussa betg co retrair ina balla."],
-        ["Gieuga gieus svelts cun mesira", "Ina survista da l'onn 2009: tgi che giuga gieus d'acziun reagescha pli svelt era en autras incumbensas, senza far dapli sbagls."],
+        ["Gioga gieus svelts cun mesira", "Ina survista da l'onn 2009: tgi che gioga gieus d'acziun reagescha pli svelt era en autras incumbensas, senza far dapli sbagls."],
         ["Saja pront", "Ta stgauda, guarda sin il dretg lieu, tegna pront il det u il pe. Ina part dal temp va a perder gia avant il moviment."],
       ]],
       ["Exercizis simpels", [
-        "**La lingiala che croda.** Insatgi lascha dar ina lingiala, ti la tschiffas. Pli pauc ch'ella croda, pli svelta ch'è la reacziun.",
+        "**La lingera che croda.** Insatgi lascha dar ina lingera, ti la tschiffas. Pli pauc ch'ella croda, pli svelta ch'è la reacziun.",
         "**Balla e paraid.** Bitta ina balla da tennis cunter la paraid, la tschiffa e va pau a pau pli datiers.",
         "**Diesch emprovas al di.** Fa il test a la medema ura, sin il medem apparat, e scriva si la media.",
       ]],
-      ["Vesair ordavant batta la sveltezza", "Buns giugaders ed automobilists n'han betg nervs spezials. Els vesan pli baud ils segns: in givè che sa volva, la glisch da franar dus autos enavant, in ramur davos il chantun. Il moviment cumenza baud e para sco in chametg. Questa abilitad po crescher durant onns."],
+      ["Vesair ordavant batta la sveltezza", "Buns giugaders ed automobilists n'han betg gnervs spezials. Els vesan pli baud ils segns: in givè che sa volva, la glisch da franar dus autos enavant, in ramur davos il chantun. Il moviment cumenza baud e para sco in chametg. Questa abilitad po crescher durant onns."],
       ["Tge ch'è grev da midar", "La vegliadetgna ha in'influenza: en in studi cun 1469 persunas è il temp da reacziun mesaun creschì plaun cun ils onns. Era l'apparat: in telefonin u ina mieur senza cabel retarda, perquai cumpareglia mo resultats dal medem apparat.", "Sche tia reacziun pegiurescha ferm senza motiv cler, discurra cun in medi. Na va betg cun auto, sche ti has sien."],
     ],
     faq: [
       ["Pon ins propi meglierar il temp da reacziun?", "Gea, fin ad in tschert punct. Ils emprims dis vegn il resultat meglier surtut perquai che ti ta disas vi dal test. Suenter gidan sien e vesair ordavant dapli."],
       ["Èn 200 ms ina buna reacziun?", "Gea, per in test online è quai svelt. Ils blers cuntanschan 250–350 ms."],
-      ["Co reagesch jau pli svelt en gieus?", "Trenescha en quest gieu sez, reducescha il retard dal visur e da la mieur, guarda là nua ch'il cuntragiugader vegn a cumparair, e fa pausas."],
+      ["Co reagesch jau pli svelt en gieus?", "Trenescha en quest gieu sez, reducescha il retard dal visur e da la mieur, guarda là nua che l'adversari vegn a cumparair, e fa pausas."],
       ["Gidan exercizis da reacziun en la vita?", "Els treneschan surtut sasezs. Per mesirar e sa stgaudar èn els buns, ma in vair trenament na remplazzan els betg."],
     ],
   },
@@ -331,8 +331,8 @@ const T: Record<string, StockText> = {
     faq: [
       ["Co pon ins controllar la coordinaziun egl-maun?", "Cun ils puncts sin questa pagina, u bitta ina balla cunter la paraid e dumbra quantas giadas che ti la tschiffas nettamain en 30 secundas. Repeta quai suenter in'emna en las medemas cundiziuns."],
       ["Per tge dovr'ins ella?", "Ella gida en gieus cun balla, a la rolla, en la musica, tar il dissegnar e tar mintga lavur fina cun ils mauns."],
-      ["Pon era creschids la meglierar?", "Gea. Mintga abilitad, nua che l'egl maina il maun, vegn meglra cun trenar, en mintga vegliadetgna. Il pli bler crescha gist quai che ti trenas."],
-      ["È quai in examen medicinal?", "Na. Sche tes moviments èn daventads malengianus u sche tes mauns cumenzan a tremblar, va tar in medi."],
+      ["Pon era creschids la meglierar?", "Gea. Mintga abilitad, nua che l'egl maina il maun, vegn meglra cun trenar, en mintga vegliadetgna. Il pli bler crescha gist quai che ti treneschas."],
+      ["È quai in examen medicinal?", "Na. Sche tes moviments èn daventads malinschignaivels u sche tes mauns cumenzan a tremblar, va tar in medi."],
     ],
   },
 };

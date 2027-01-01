@@ -74,7 +74,7 @@ const T: Record<string, StockText> = {
     faq: [
       ["Ingabe i-dual n-back ikhulisa i-IQ?", "Abukho ubufakazi obuqinile. Umphumela wango-2008 awuzange uqinisekiswe ocwaningweni oluqinile olwaluneqembu elihle lokuqhathanisa."],
       ["Yiliphi izinga le-n-back elihle?", "Ekuqaleni abaningi bafika kanzima ku-n = 2. U-n = 3 ozinzile ngumphumela onamandla."],
-      ["Yehluke ngani ku-n-back ejwayelekile?", "Kwejwayelekile ulandela uchungechunge olulodwa, kule ezimbili ngasikhathi sinye. Ocwaningweni inzuzo yayicishe ifane."],
+      ["Yehluke ngani ku-n-back ejwayelekile?", "Kwejwayelekile ulandela uchungechunge olulodwa, kuyi-dual ulandela ezimbili ngasikhathi sinye. Ocwaningweni inzuzo yayicishe ifane."],
       ["Kumele ngizilolonge isikhathi esingakanani?", "Ocwaningweni isikhathi esisodwa sasivame ukuthatha imizuzu engu-20–30. Ukuzijabulisa nje, imizuzu emihlanu noma eyishumi yanele."],
     ],
   },
