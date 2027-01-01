@@ -101,6 +101,7 @@ import b4_id from "./b4/id";
 import b4_it from "./b4/it";
 import b4_ja from "./b4/ja";
 import b4_kn from "./b4/kn";
+import b4_ko from "./b4/ko";
 import b4_lt from "./b4/lt";
 import b4_lv from "./b4/lv";
 import b4_ml from "./b4/ml";
@@ -109,6 +110,7 @@ import b4_ms from "./b4/ms";
 import b4_nb from "./b4/nb";
 import b4_ne from "./b4/ne";
 import b4_nl from "./b4/nl";
+import b4_pa from "./b4/pa";
 import b4_pl from "./b4/pl";
 import b4_pt from "./b4/pt";
 import b4_ro from "./b4/ro";
@@ -298,8 +300,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   kn: { ...b3_kn, ...b4_kn, ...b5_kn, ...b6_kn },
   ml: { ...b3_ml, ...b4_ml, ...b5_ml, ...b6_ml },
   th: { ...b3_th, ...b4_th, ...b5_th, ...b6_th },
-  ko: { ...b3_ko, ...b5_ko },
-  pa: { ...b3_pa, ...b5_pa },
+  ko: { ...b3_ko, ...b4_ko, ...b5_ko },
+  pa: { ...b3_pa, ...b4_pa, ...b5_pa },
   km: { ...b3_km, ...b5_km },
   si: { ...b3_si, ...b5_si },
   ky: { ...b3_ky, ...b5_ky },
