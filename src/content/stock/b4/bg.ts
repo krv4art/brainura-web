@@ -236,7 +236,7 @@ const T: Record<string, StockText> = {
     ],
   },
   "wason-selection-task": {
-    slug: "test-na-uason-s-chetiri-karti",
+    slug: "test-na-ueysan-s-chetiri-karti",
     name: "Тестът на Уейсън с картите",
     blurb: "Четири карти и едно правило. Повечето хора грешат, докато не стане дума за напитки.",
     title: "Тестът на Уейсън с четири карти: проверете логиката",

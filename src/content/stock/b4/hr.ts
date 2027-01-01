@@ -58,7 +58,7 @@ const T: Record<string, StockText> = {
         ["Držite u glavi posljednje korake", "Za n = 2 uspoređujete sliku na zaslonu s onom od prije dva koraka."],
         ["Pritisnite kad se poklapa", "Lijevi gumb: isto mjesto. Desni gumb: isti oblik. Ako se poklapa oboje, pritisnite oba."],
         ["Ako se ništa ne poklapa, ne radite ništa", "Suvišan pritisak je pogreška, a propušteno poklapanje također."],
-      ], "Na tipkovnici koristite lijevu i desnu strelicu. U klasičnoj inačici drugi su niz slova koja se izgovaraju. Ovdje su to oblici pa možete igrati i bez zvuka."],
+      ], "Na tipkovnici koristite lijevu i desnu strelicu. U klasičnoj inačici drugi niz čine slova koja se izgovaraju. Ovdje su to oblici pa možete igrati i bez zvuka."],
       ["Djeluje li dual n-back?", "Ovisi o tome što očekujete. Istražuje se godinama, a što su istraživanja stroža, to je odgovor jasniji.", [
         "**2008.** Poznato istraživanje objavilo je da vježbanje n-backa povećava fluidnu inteligenciju. Tako je vježba postala slavna.",
         "**2013.** Nakon 20 vježbanja sudionici su bili bolji u n-backu, ali ne i u testovima inteligencije, u usporedbi sa skupinom koja je vježbala nešto drugo.",

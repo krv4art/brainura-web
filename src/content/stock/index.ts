@@ -98,6 +98,8 @@ import b4_pt from "./b4/pt";
 import b4_ro from "./b4/ro";
 import b4_ru from "./b4/ru";
 import b4_sk from "./b4/sk";
+import b4_sl from "./b4/sl";
+import b4_sr from "./b4/sr";
 import b4_sv from "./b4/sv";
 import b4_tr from "./b4/tr";
 import b4_uk from "./b4/uk";
@@ -254,8 +256,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   sk: { ...b3_sk, ...b4_sk, ...b5_sk, ...b6_sk },
   hr: { ...b3_hr, ...b4_hr, ...b5_hr, ...b6_hr },
   bg: { ...b3_bg, ...b4_bg, ...b5_bg, ...b6_bg },
-  sr: { ...b3_sr, ...b5_sr, ...b6_sr },
-  sl: { ...b3_sl, ...b5_sl, ...b6_sl },
+  sr: { ...b3_sr, ...b4_sr, ...b5_sr, ...b6_sr },
+  sl: { ...b3_sl, ...b4_sl, ...b5_sl, ...b6_sl },
   lt: { ...b3_lt, ...b5_lt, ...b6_lt },
   lv: { ...b3_lv, ...b5_lv, ...b6_lv },
   et: { ...b3_et, ...b5_et, ...b6_et },
