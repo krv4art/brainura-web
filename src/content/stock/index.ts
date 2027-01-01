@@ -83,6 +83,7 @@ import b4_de from "./b4/de";
 import b4_el from "./b4/el";
 import b4_en from "./b4/en";
 import b4_es from "./b4/es";
+import b4_fi from "./b4/fi";
 import b4_fr from "./b4/fr";
 import b4_hu from "./b4/hu";
 import b4_id from "./b4/id";
@@ -94,6 +95,7 @@ import b4_pl from "./b4/pl";
 import b4_pt from "./b4/pt";
 import b4_ro from "./b4/ro";
 import b4_ru from "./b4/ru";
+import b4_sk from "./b4/sk";
 import b4_sv from "./b4/sv";
 import b4_tr from "./b4/tr";
 import b4_uk from "./b4/uk";
@@ -246,8 +248,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   vi: { ...b3_vi, ...b4_vi, ...b5_vi, ...b6_vi },
   da: { ...b3_da, ...b4_da, ...b5_da, ...b6_da },
   nb: { ...b3_nb, ...b4_nb, ...b5_nb, ...b6_nb },
-  fi: { ...b3_fi, ...b5_fi, ...b6_fi },
-  sk: { ...b3_sk, ...b5_sk, ...b6_sk },
+  fi: { ...b3_fi, ...b4_fi, ...b5_fi, ...b6_fi },
+  sk: { ...b3_sk, ...b4_sk, ...b5_sk, ...b6_sk },
   hr: { ...b3_hr, ...b5_hr, ...b6_hr },
   bg: { ...b3_bg, ...b5_bg, ...b6_bg },
   sr: { ...b3_sr, ...b5_sr, ...b6_sr },
