@@ -277,9 +277,11 @@ import b6_vi from "./b6/vi";
 import { SPEC as b7_spec } from "./b7/spec";
 import b7_cs from "./b7/cs";
 import b7_de from "./b7/de";
+import b7_el from "./b7/el";
 import b7_en from "./b7/en";
 import b7_es from "./b7/es";
 import b7_fr from "./b7/fr";
+import b7_hu from "./b7/hu";
 import b7_it from "./b7/it";
 import b7_ja from "./b7/ja";
 import b7_nl from "./b7/nl";
@@ -309,8 +311,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   cs: { ...b3_cs, ...b4_cs, ...b5_cs, ...b6_cs, ...b7_cs },
   sv: { ...b3_sv, ...b4_sv, ...b5_sv, ...b6_sv, ...b7_sv },
   ro: { ...b3_ro, ...b4_ro, ...b5_ro, ...b6_ro, ...b7_ro },
-  hu: { ...b3_hu, ...b4_hu, ...b5_hu, ...b6_hu },
-  el: { ...b3_el, ...b4_el, ...b5_el, ...b6_el },
+  hu: { ...b3_hu, ...b4_hu, ...b5_hu, ...b6_hu, ...b7_hu },
+  el: { ...b3_el, ...b4_el, ...b5_el, ...b6_el, ...b7_el },
   id: { ...b3_id, ...b4_id, ...b5_id, ...b6_id },
   vi: { ...b3_vi, ...b4_vi, ...b5_vi, ...b6_vi },
   da: { ...b3_da, ...b4_da, ...b5_da, ...b6_da },
