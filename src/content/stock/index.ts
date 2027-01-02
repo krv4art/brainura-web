@@ -275,6 +275,7 @@ import b6_uk from "./b6/uk";
 import b6_ur from "./b6/ur";
 import b6_vi from "./b6/vi";
 import { SPEC as b7_spec } from "./b7/spec";
+import b7_cs from "./b7/cs";
 import b7_de from "./b7/de";
 import b7_en from "./b7/en";
 import b7_es from "./b7/es";
@@ -284,7 +285,10 @@ import b7_ja from "./b7/ja";
 import b7_nl from "./b7/nl";
 import b7_pl from "./b7/pl";
 import b7_pt from "./b7/pt";
+import b7_ro from "./b7/ro";
 import b7_ru from "./b7/ru";
+import b7_sv from "./b7/sv";
+import b7_tr from "./b7/tr";
 import b7_uk from "./b7/uk";
 
 export const SPECS: StockSpec[] = [...b3_spec, ...b4_spec, ...b5_spec, ...b6_spec, ...b7_spec];
@@ -301,10 +305,10 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   pl: { ...b3_pl, ...b4_pl, ...b5_pl, ...b6_pl, ...b7_pl },
   nl: { ...b3_nl, ...b4_nl, ...b5_nl, ...b6_nl, ...b7_nl },
   ja: { ...b3_ja, ...b4_ja, ...b5_ja, ...b6_ja, ...b7_ja },
-  tr: { ...b3_tr, ...b4_tr, ...b5_tr, ...b6_tr },
-  cs: { ...b3_cs, ...b4_cs, ...b5_cs, ...b6_cs },
-  sv: { ...b3_sv, ...b4_sv, ...b5_sv, ...b6_sv },
-  ro: { ...b3_ro, ...b4_ro, ...b5_ro, ...b6_ro },
+  tr: { ...b3_tr, ...b4_tr, ...b5_tr, ...b6_tr, ...b7_tr },
+  cs: { ...b3_cs, ...b4_cs, ...b5_cs, ...b6_cs, ...b7_cs },
+  sv: { ...b3_sv, ...b4_sv, ...b5_sv, ...b6_sv, ...b7_sv },
+  ro: { ...b3_ro, ...b4_ro, ...b5_ro, ...b6_ro, ...b7_ro },
   hu: { ...b3_hu, ...b4_hu, ...b5_hu, ...b6_hu },
   el: { ...b3_el, ...b4_el, ...b5_el, ...b6_el },
   id: { ...b3_id, ...b4_id, ...b5_id, ...b6_id },
