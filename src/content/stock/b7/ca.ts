@@ -66,7 +66,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Quin és un bon resultat?", "Per a una persona adulta, 15–20 cm és ràpid. No hi ha valors oficials: compara't amb la teva mitjana anterior."],
-      ["Per què a la prova en línia soc més lent?", "La pantalla i el ratolí hi afegeixen el seu propi retard. El regle no en té, però és més fàcil endevinar. Compara només resultats de la mateixa prova."],
+      ["Per què a la prova en línia trigo més?", "La pantalla i el ratolí hi afegeixen el seu propi retard. El regle no en té, però és més fàcil endevinar. Compara només resultats de la mateixa prova."],
       ["Es pot fer sense ajuda?", "No gaire: sabries quan caurà el regle. Prova més aviat el test de reacció en línia."],
       ["I si el regle s'escapa?", "Vol dir que han passat més de 247 ms. Fes servir un regle més llarg o no comptis l'intent, i apunta-ho al costat de la mitjana."],
     ],

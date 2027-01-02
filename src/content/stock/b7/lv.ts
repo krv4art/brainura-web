@@ -254,7 +254,7 @@ const T: Record<string, StockText> = {
     name: "Zirdziņa ceļojums",
     blurb: "Ar zirdziņu apmeklējiet katru lauciņu tieši vienreiz. Trīs galdiņi un vienkāršs likums, kas gandrīz vienmēr palīdz.",
     title: "Zirdziņa ceļojums: šaha mīkla tiešsaistē",
-    description: "Spēlējiet zirdziņa ceļojumu tiešsaistē uz 5x5, 6x6 vai 8x8 galdiņa: ar šaha zirdziņu apmeklējiet katru lauciņu tieši vienreiz. Viens likums gandrīz vienmēr aizved līdz galam.",
+    description: "Spēlējiet zirdziņa ceļojumu tiešsaistē uz 5x5, 6x6 vai 8x8 galdiņa: ar šaha zirdziņu apmeklējiet katru lauciņu tieši vienreiz. Viens likums gandrīz vienmēr palīdz.",
     h1: "Zirdziņa ceļojums: katrs lauciņš tieši vienreiz",
     lead: "Zirdziņam jānostājas **uz katra galdiņa lauciņa tieši vienreiz**. Pieskarieties sākuma lauciņam un leciet tālāk. Dzeltenie skaitļi rāda, cik izeju katram lauciņam vēl ir. Ejiet turp, kur skaitlis ir **mazākais**, un gandrīz vienmēr tiksiet līdz galam. Iestrēgāt? Palīdzēs spuldzīte.",
     take: [
