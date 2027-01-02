@@ -101,7 +101,7 @@ function checkText(spec, x, lang, en) {
     const own = letters.filter((c) => new RegExp(`\\p{Script=${SCRIPT[lang]}}`, "u").test(c)).length;
     if (own / letters.length < 0.85) say(`своего письма ${Math.round((own / letters.length) * 100)} %`);
   } else if (!SHORT.has(lang) && letters.some((c) => !/\p{Script=Latin}|[ʻʼµπ]/u.test(c))) say(`чужое письмо: ${letters.filter((c) => !/\p{Script=Latin}|[ʻʼµπ]/u.test(c)).slice(0, 5).join("")}`);
-  const leak = FOREIGN[lang] && body.replace(/(?:Dürer|Édouard|Melencolia)\p{L}*/gu, "").replace(/\b(?:[A-Z][\w-]+|[XYZ]|xy?-wing)\b/g, "").match(FOREIGN[lang]);
+  const leak = FOREIGN[lang] && body.replace(/(?:Dürer|Édouard|Melencolia)\p{L}*|\d+x\d+/gu, "").replace(/\b(?:[A-Z][\w-]+|[XYZ]|xy?-wing)\b/g, "").match(FOREIGN[lang]);
   if (leak) say(`чужая буква «${leak[0]}»: …${body.slice(Math.max(0, body.indexOf(leak[0]) - 15), body.indexOf(leak[0]) + 15).replace(/\n/g, " ")}…`);
   if (en && lang !== "en") {
     const same = all.filter((s) => s.length > 25 && strings(en).includes(s));
