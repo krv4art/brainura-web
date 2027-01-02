@@ -74,7 +74,7 @@ const T: Record<string, StockText> = {
   "nine-dots-puzzle": {
     slug: "9-pik-4-crte",
     name: "9 pik in 4 črte",
-    blurb: "Poveži 9 pik s 4 črtami, ne da bi dvignili svinčnik. Riši tukaj in izvedi, zakaj je to tako težko.",
+    blurb: "Poveži 9 pik s 4 črtami brez dviganja svinčnika. Riši tukaj in izvedi, zakaj je to tako težko.",
     title: "9 pik, 4 črte: uganka in rešitev",
     description: "Poveži 9 pik s 4 ravnimi črtami brez dviganja svinčnika: poskusi uganko na spletu, vzemi namig ali rešitev in izvedi, zakaj je tako težka.",
     h1: "9 pik, 4 črte: uganka in rešitev",
@@ -125,7 +125,7 @@ const T: Record<string, StockText> = {
         ["Poglej stolpce", "Drugo pravilo se pogosto skriva tam."],
         ["Najprej si zamisli odgovor, nato ga poišči", "Odloči se, kakšna mora biti slika, in šele potem poglej možnosti. Tako te podobne ne zmedejo."],
       ]],
-      ["Katera pravila boš srečal(a)", "Manj jih je, kot se zdi. Tu se mešajo štiri vrste:", [
+      ["Katera pravila te čakajo", "Manj jih je, kot se zdi. Tu se mešajo štiri vrste:", [
         "**Postopna sprememba.** En, dva, trije liki ali vsakič malo večji zasuk.",
         "**Enako v vrstici.** Vrstice se med seboj razlikujejo, znotraj vrstice pa se nič ne spremeni.",
         "**Enako v stolpcu.** Ista zamisel, od zgoraj navzdol.",
@@ -136,7 +136,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Koliko pravilnih odgovorov je dobro?", "Tu ni norm. Prve tri mreže so lahke skoraj vsem. Z 8 ali več dobro ločuješ dve do tri pravila."],
-      ["Ali je čas omejen?", "Ne. Ne hiti: na začetku je pomembneje najti pravilo kot biti hiter."],
+      ["Ali je čas omejen?", "Ne. Ne hiti: na začetku je pomembneje najti pravilo kot hiteti."],
       ["Ali je prepoznavanje vzorcev isto kot inteligentnost?", "Ni, je le njen del. Testi inteligentnosti vsebujejo tudi besede, števila in spomin."],
       ["Kje še pride prav?", "Pri matematiki, glasbi, šahu, programiranju in branju grafov: povsod, kjer je treba iz primerov razbrati pravilo."],
     ],
@@ -234,7 +234,7 @@ const T: Record<string, StockText> = {
         ["Premor", "Naključno ga izbere računalnik, od 0,2 do 3 sekunde."],
         ["Vse luči ugasnejo hkrati", "To je znak. Zelene luči ni."],
       ]],
-      ["Kako hitri so vozniki?", "Po podatkih formule 1 speljejo povprečno 0,2 sekunde, torej 200 ms, po ugasnitvi luči. V tem času ni samo opaženje znaka, temveč tudi gib roke, ki spusti sklopko.", "Znanstvene raziskave z normami za dirkače nismo našli. Pri preglednicah, ki vsakemu vozniku pripišejo natančno številko, bodi previden ali previdna."],
+      ["Kako hitri so vozniki?", "Po podatkih formule 1 speljejo povprečno 0,2 sekunde, torej 200 ms, po ugasnitvi luči. V tem času ni samo opaženje znaka, temveč tudi gib roke, ki spusti sklopko.", "Znanstvene raziskave z normami za dirkače nismo našli. Preglednicam, ki vsakemu vozniku pripišejo natančno številko, ne zaupaj preveč."],
       ["Kaj pa ti?", "V laboratorijski raziskavi so ljudje od 18 do 24 let gumb pritisnili povprečno po **218 ms**. Razlika je torej majhna. Spletni testi kažejo višje številke, pogosto 250 do 350 ms, ker zaslon, miška ali telefon dodajo svojo zamudo. Primerjaj se s svojimi prejšnjimi časi, na isti napravi."],
       ["Kaj odloča o startu", "Nekaj stotink pri odzivu je vrednih kvečjemu nekaj metrov. Več štejejo druge stvari:", [
         "**Oprijem.** Če kolesa zdrsavajo, je čas izgubljen, pa naj bo odziv še tako hiter.",

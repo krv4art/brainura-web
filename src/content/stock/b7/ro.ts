@@ -136,7 +136,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Câte răspunsuri corecte sunt un rezultat bun?", "Aici nu există norme. Primele trei tabele sunt ușoare pentru aproape toată lumea. Cu 8 sau mai multe, deosebești bine două-trei reguli."],
-      ["Există limită de timp?", "Nu. Nu te grăbi: la început e mai important să găsești regula decât să fii rapid."],
+      ["Există limită de timp?", "Nu. Nu te grăbi: la început e mai important să găsești regula decât să mergi repede."],
       ["Recunoașterea tiparelor înseamnă inteligență?", "Nu, este doar o parte din ea. Testele de inteligență conțin și cuvinte, numere și memorie."],
       ["Unde mai este de folos?", "La matematică, muzică, șah, programare și la citirea graficelor: oriunde trebuie să scoți o regulă din exemple."],
     ],

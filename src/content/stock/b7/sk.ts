@@ -136,7 +136,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Koľko správnych odpovedí je dobrý výsledok?", "Normy tu nie sú. Prvé tri tabuľky sú ľahké takmer pre každého. S 8 a viac bodmi dobre rozlišujete dve až tri pravidlá."],
-      ["Je tu časový limit?", "Nie. Neponáhľajte sa: na začiatku je dôležitejšie nájsť pravidlo než byť rýchly."],
+      ["Je tu časový limit?", "Nie. Neponáhľajte sa: na začiatku je dôležitejšie nájsť pravidlo než ísť rýchlo."],
       ["Je rozpoznávanie vzorov to isté ako inteligencia?", "Nie, je to len jej časť. V testoch inteligencie sú aj slová, čísla a pamäť."],
       ["Kde inde sa to hodí?", "V matematike, hudbe, šachu, programovaní a pri čítaní grafov: všade, kde treba z príkladov zistiť pravidlo."],
     ],

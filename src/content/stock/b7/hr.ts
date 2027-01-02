@@ -136,7 +136,7 @@ const T: Record<string, StockText> = {
     ],
     faq: [
       ["Koliko je točnih odgovora dobro?", "Ovdje nema normi. Prve tri tablice lake su gotovo svima. S 8 ili više dobro razlikujete dva do tri pravila."],
-      ["Postoji li vremensko ograničenje?", "Ne. Ne žurite: u početku je važnije pronaći pravilo nego biti brz."],
+      ["Postoji li vremensko ograničenje?", "Ne. Ne žurite: u početku je važnije pronaći pravilo nego žuriti."],
       ["Je li prepoznavanje uzoraka isto što i inteligencija?", "Nije, samo je njezin dio. Testovi inteligencije sadrže i riječi, brojeve i pamćenje."],
       ["Gdje još koristi?", "U matematici, glazbi, šahu, programiranju i čitanju grafikona: svugdje gdje iz primjera treba izvući pravilo."],
     ],
