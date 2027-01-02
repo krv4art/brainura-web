@@ -285,7 +285,7 @@ const T: Record<string, StockText> = {
     name: "Goldfisch-Gedächtnis",
     blurb: "Drei Sekunden? Nein: Goldfische lernen, wissen es Tage später noch und steuern sogar ein Aquarium auf Rädern.",
     title: "Goldfisch-Gedächtnis: wirklich nur 3 Sekunden?",
-    description: "Hat ein Goldfisch wirklich nur 3 Sekunden Gedächtnis? Nein: In Versuchen lernten Goldfische und erinnerten sich Tage später. Was geprüft wurde und was am Mythos nicht stimmt.",
+    description: "Hat ein Goldfisch wirklich nur 3 Sekunden Gedächtnis? Nein: In Versuchen lernten die Fische und wussten es Tage später noch. Was dabei getestet wurde.",
     h1: "Goldfisch-Gedächtnis: der Mythos von den 3 Sekunden",
     lead: "**Nein, ein Goldfisch merkt sich Dinge viel länger als 3 Sekunden.** In Versuchen lernten Goldfische eine Aufgabe und konnten sie Tage später noch. Hier lesen Sie, was geprüft wurde und wie Sie einem Fisch zu Hause etwas beibringen.",
     take: [

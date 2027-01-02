@@ -279,6 +279,10 @@ import b7_de from "./b7/de";
 import b7_en from "./b7/en";
 import b7_es from "./b7/es";
 import b7_fr from "./b7/fr";
+import b7_it from "./b7/it";
+import b7_ja from "./b7/ja";
+import b7_nl from "./b7/nl";
+import b7_pl from "./b7/pl";
 import b7_pt from "./b7/pt";
 import b7_ru from "./b7/ru";
 import b7_uk from "./b7/uk";
@@ -292,11 +296,11 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   de: { ...b3_de, ...b4_de, ...b5_de, ...b6_de, ...b7_de },
   es: { ...b3_es, ...b4_es, ...b5_es, ...b6_es, ...b7_es },
   pt: { ...b3_pt, ...b4_pt, ...b5_pt, ...b6_pt, ...b7_pt },
-  it: { ...b3_it, ...b4_it, ...b5_it, ...b6_it },
+  it: { ...b3_it, ...b4_it, ...b5_it, ...b6_it, ...b7_it },
   fr: { ...b3_fr, ...b4_fr, ...b5_fr, ...b6_fr, ...b7_fr },
-  pl: { ...b3_pl, ...b4_pl, ...b5_pl, ...b6_pl },
-  nl: { ...b3_nl, ...b4_nl, ...b5_nl, ...b6_nl },
-  ja: { ...b3_ja, ...b4_ja, ...b5_ja, ...b6_ja },
+  pl: { ...b3_pl, ...b4_pl, ...b5_pl, ...b6_pl, ...b7_pl },
+  nl: { ...b3_nl, ...b4_nl, ...b5_nl, ...b6_nl, ...b7_nl },
+  ja: { ...b3_ja, ...b4_ja, ...b5_ja, ...b6_ja, ...b7_ja },
   tr: { ...b3_tr, ...b4_tr, ...b5_tr, ...b6_tr },
   cs: { ...b3_cs, ...b4_cs, ...b5_cs, ...b6_cs },
   sv: { ...b3_sv, ...b4_sv, ...b5_sv, ...b6_sv },
