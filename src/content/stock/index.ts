@@ -277,6 +277,7 @@ import b6_vi from "./b6/vi";
 import { SPEC as b7_spec } from "./b7/spec";
 import b7_ar from "./b7/ar";
 import b7_bg from "./b7/bg";
+import b7_bn from "./b7/bn";
 import b7_ca from "./b7/ca";
 import b7_cs from "./b7/cs";
 import b7_da from "./b7/da";
@@ -301,6 +302,7 @@ import b7_lv from "./b7/lv";
 import b7_mr from "./b7/mr";
 import b7_ms from "./b7/ms";
 import b7_nb from "./b7/nb";
+import b7_ne from "./b7/ne";
 import b7_nl from "./b7/nl";
 import b7_pl from "./b7/pl";
 import b7_pt from "./b7/pt";
@@ -357,8 +359,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   ur: { ...b3_ur, ...b4_ur, ...b5_ur, ...b6_ur, ...b7_ur },
   hi: { ...b3_hi, ...b4_hi, ...b5_hi, ...b6_hi, ...b7_hi },
   mr: { ...b3_mr, ...b4_mr, ...b5_mr, ...b6_mr, ...b7_mr },
-  ne: { ...b3_ne, ...b4_ne, ...b5_ne, ...b6_ne },
-  bn: { ...b3_bn, ...b4_bn, ...b5_bn, ...b6_bn },
+  ne: { ...b3_ne, ...b4_ne, ...b5_ne, ...b6_ne, ...b7_ne },
+  bn: { ...b3_bn, ...b4_bn, ...b5_bn, ...b6_bn, ...b7_bn },
   ta: { ...b3_ta, ...b4_ta, ...b5_ta, ...b6_ta },
   te: { ...b3_te, ...b4_te, ...b5_te, ...b6_te },
   gu: { ...b3_gu, ...b4_gu, ...b5_gu, ...b6_gu },
