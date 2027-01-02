@@ -296,6 +296,8 @@ import b7_pt from "./b7/pt";
 import b7_ro from "./b7/ro";
 import b7_ru from "./b7/ru";
 import b7_sk from "./b7/sk";
+import b7_sl from "./b7/sl";
+import b7_sr from "./b7/sr";
 import b7_sv from "./b7/sv";
 import b7_tr from "./b7/tr";
 import b7_uk from "./b7/uk";
@@ -329,8 +331,8 @@ export const TEXTS: Partial<Record<Locale, Partial<Record<string, StockText>>>> 
   sk: { ...b3_sk, ...b4_sk, ...b5_sk, ...b6_sk, ...b7_sk },
   hr: { ...b3_hr, ...b4_hr, ...b5_hr, ...b6_hr, ...b7_hr },
   bg: { ...b3_bg, ...b4_bg, ...b5_bg, ...b6_bg, ...b7_bg },
-  sr: { ...b3_sr, ...b4_sr, ...b5_sr, ...b6_sr },
-  sl: { ...b3_sl, ...b4_sl, ...b5_sl, ...b6_sl },
+  sr: { ...b3_sr, ...b4_sr, ...b5_sr, ...b6_sr, ...b7_sr },
+  sl: { ...b3_sl, ...b4_sl, ...b5_sl, ...b6_sl, ...b7_sl },
   lt: { ...b3_lt, ...b4_lt, ...b5_lt, ...b6_lt },
   lv: { ...b3_lv, ...b4_lv, ...b5_lv, ...b6_lv },
   et: { ...b3_et, ...b4_et, ...b5_et, ...b6_et },
